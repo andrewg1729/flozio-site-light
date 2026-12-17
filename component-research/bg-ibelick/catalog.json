@@ -1,0 +1,601 @@
+{
+  "schemaVersion": 1,
+  "library": "BG.Ibelick / Background Snippets",
+  "officialSite": "https://bg.ibelick.com/",
+  "repository": "https://github.com/ibelick/background-snippets",
+  "reviewDate": "2026-10-31",
+  "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+  "license": "No repository LICENSE file or package license declaration found at pinned revision; redistribution permission unresolved. Treat snippets as research references, not approved reusable source.",
+  "licenseStatus": "unresolved-no-license-file-or-package-declaration",
+  "sourceProvenanceStatus": "pinned-repository-commit-and-file-hashes-recorded",
+  "sourceUrls": [
+    "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+    "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/playground.tsx",
+    "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/page.tsx"
+  ],
+  "inventory": {
+    "sourceExportOptions": 22,
+    "officialPreviewControls": 22,
+    "repositoryReadmeClaims": 20,
+    "sourceReviewed": 22,
+    "liveVerified": 0,
+    "unavailableSourceHashes": 0
+  },
+  "dependencies": [
+    "React",
+    "Tailwind CSS",
+    "Lucide React (gallery)",
+    "Sonner (gallery)",
+    "Next.js (site)"
+  ],
+  "records": [
+    {
+      "id": "bg-light-gradient-1",
+      "name": "Background Light Gradient 1",
+      "family": "light-gradient",
+      "theme": "light",
+      "appearance": "White base, wide pale grid, upper-right lavender radial glow",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "conditional",
+      "tags": [
+        "background",
+        "light",
+        "grid",
+        "lavender-glow",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    },
+    {
+      "id": "bg-light-gradient-2",
+      "name": "Background Light Gradient 2",
+      "family": "light-gradient",
+      "theme": "light",
+      "appearance": "White viewport with rotated soft pink radial wash",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "conditional",
+      "tags": [
+        "background",
+        "light",
+        "pink",
+        "radial-glow",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    },
+    {
+      "id": "bg-light-gradient-3",
+      "name": "Background Light Gradient 3",
+      "family": "light-gradient",
+      "theme": "light",
+      "appearance": "White viewport with a faint cyan radial wash at the top",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "candidate",
+      "tags": [
+        "background",
+        "light",
+        "cyan",
+        "top-radial",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    },
+    {
+      "id": "bg-light-gradient-4",
+      "name": "Background Light Gradient 4",
+      "family": "light-gradient",
+      "theme": "light",
+      "appearance": "White host with an offset 500px blurred purple orb",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "conditional",
+      "tags": [
+        "background",
+        "light",
+        "purple",
+        "blurred-orb",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    },
+    {
+      "id": "bg-light-gradient-5",
+      "name": "Background Light Gradient 5",
+      "family": "light-gradient",
+      "theme": "light",
+      "appearance": "White viewport with broad lavender radial glow from upper edge",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "conditional",
+      "tags": [
+        "background",
+        "light",
+        "lavender",
+        "radial",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    },
+    {
+      "id": "bg-light-gradient-6",
+      "name": "Background Light Gradient 6",
+      "family": "light-gradient",
+      "theme": "light",
+      "appearance": "White center with stronger violet color toward outer radial edge",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "reject",
+      "tags": [
+        "background",
+        "light",
+        "violet",
+        "high-color",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    },
+    {
+      "id": "bg-light-grid",
+      "name": "Background Light Grid",
+      "family": "light-grid",
+      "theme": "light",
+      "appearance": "White ground with 16px repeating pale dot grid",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "conditional",
+      "tags": [
+        "background",
+        "light",
+        "dot-grid",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    },
+    {
+      "id": "bg-light-grid-2",
+      "name": "Background Light Grid 2",
+      "family": "light-grid",
+      "theme": "light",
+      "appearance": "16px pale dot grid with centered elliptical fade mask",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "conditional",
+      "tags": [
+        "background",
+        "light",
+        "dot-grid",
+        "mask",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    },
+    {
+      "id": "bg-light-grid-3",
+      "name": "Background Light Grid 3",
+      "family": "light-grid",
+      "theme": "light",
+      "appearance": "Very low-contrast fine orthogonal line grid on white",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "candidate",
+      "tags": [
+        "background",
+        "light",
+        "line-grid",
+        "subtle",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    },
+    {
+      "id": "bg-light-grid-4",
+      "name": "Background Light Grid 4",
+      "family": "light-grid",
+      "theme": "light",
+      "appearance": "Wide-spaced pale orthogonal line grid on white",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "conditional",
+      "tags": [
+        "background",
+        "light",
+        "line-grid",
+        "wide-spacing",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    },
+    {
+      "id": "bg-light-grid-5",
+      "name": "Background Light Grid 5",
+      "family": "light-grid",
+      "theme": "light",
+      "appearance": "Fine gray line grid with top-centered elliptical fade",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "conditional",
+      "tags": [
+        "background",
+        "light",
+        "line-grid",
+        "mask",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    },
+    {
+      "id": "bg-light-grid-gradient-1",
+      "name": "Background Light Grid Gradient 1",
+      "family": "light-grid-gradient",
+      "theme": "light",
+      "appearance": "Fine faint grid with centered blurred fuchsia glow",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "conditional",
+      "tags": [
+        "background",
+        "light",
+        "grid",
+        "fuchsia",
+        "blur",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    },
+    {
+      "id": "bg-light-grid-gradient-2",
+      "name": "Background Light Grid Gradient 2",
+      "family": "light-grid-gradient",
+      "theme": "light",
+      "appearance": "Wide-spaced pale grid with upper-middle cyan radial glow",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "conditional",
+      "tags": [
+        "background",
+        "light",
+        "grid",
+        "cyan",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    },
+    {
+      "id": "bg-dark-gradient-1",
+      "name": "Background Dark Gradient",
+      "family": "dark-gradient",
+      "theme": "dark",
+      "appearance": "Near-black center with saturated violet outer radial field",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "reject",
+      "tags": [
+        "background",
+        "dark",
+        "violet",
+        "radial",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    },
+    {
+      "id": "bg-dark-gradient-2",
+      "name": "Background Dark Gradient 2",
+      "family": "dark-gradient",
+      "theme": "dark",
+      "appearance": "Neutral-black base and restrained purple-blue top glow",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "conditional",
+      "tags": [
+        "background",
+        "dark",
+        "purple-blue",
+        "top-glow",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    },
+    {
+      "id": "bg-dark-gradient-3",
+      "name": "Background Dark Gradient 3",
+      "family": "dark-gradient",
+      "theme": "dark",
+      "appearance": "Neutral charcoal base with full-layer low-opacity fuchsia blur",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "conditional",
+      "tags": [
+        "background",
+        "dark",
+        "fuchsia",
+        "blur",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    },
+    {
+      "id": "bg-dark-gradient-4",
+      "name": "Background Dark Gradient 4",
+      "family": "dark-gradient",
+      "theme": "dark",
+      "appearance": "Slate-black ground with muted upper-middle gray radial glow",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "conditional",
+      "tags": [
+        "background",
+        "dark",
+        "gray-glow",
+        "radial",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    },
+    {
+      "id": "bg-dark-gradient-5",
+      "name": "Background Dark Gradient 5",
+      "family": "dark-gradient",
+      "theme": "dark",
+      "appearance": "Slate-black ground with paired cropped magenta radial orbs",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "conditional",
+      "tags": [
+        "background",
+        "dark",
+        "magenta",
+        "dual-orb",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    },
+    {
+      "id": "bg-dark-grid-gradient-1",
+      "name": "Background Dark Grid Gradient 1",
+      "family": "dark-grid-gradient",
+      "theme": "dark",
+      "appearance": "Black ground, fine low-contrast grid, large top-centered light-to-black glow",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "conditional",
+      "tags": [
+        "background",
+        "dark",
+        "line-grid",
+        "radial-glow",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    },
+    {
+      "id": "bg-dark-grid-1",
+      "name": "Background Dark Grid 1",
+      "family": "dark-grid",
+      "theme": "dark",
+      "appearance": "Blue-black base with 20px pale dot grid",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "conditional",
+      "tags": [
+        "background",
+        "dark",
+        "dot-grid",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    },
+    {
+      "id": "bg-dark-grid-2",
+      "name": "Background Dark Grid 2",
+      "family": "dark-grid",
+      "theme": "dark",
+      "appearance": "Slate-black base with fine 14px by 24px line grid",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "conditional",
+      "tags": [
+        "background",
+        "dark",
+        "line-grid",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    },
+    {
+      "id": "bg-dark-grid-3",
+      "name": "Background Dark Grid 3",
+      "family": "dark-grid",
+      "theme": "dark",
+      "appearance": "Slate-black base with 14px by 24px grid and elliptical top fade",
+      "motion": "none",
+      "interaction": "none (gallery preview/copy only)",
+      "fit": "conditional",
+      "tags": [
+        "background",
+        "dark",
+        "line-grid",
+        "mask",
+        "static"
+      ],
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "sourceHash": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "evidenceType": "pinned-source-and-official-gallery-configuration"
+    }
+  ],
+  "completion": {
+    "sourceReviewed": 22,
+    "sourceTotal": 22,
+    "liveVerified": 0,
+    "sourceGoalStatus": "source-complete for source-grounded cataloging: all 22 static background snippets, official preview/copy wrapper, page usage, dependencies, exact pinned source and hashes reviewed. License remains unresolved and reuse must wait for permission clarification."
+  },
+  "sourceCheckout": ".component-lab-cache/bg-ibelick-git (detached at e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f)",
+  "sharedSourceFiles": [
+    {
+      "path": "app/components/background.tsx",
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/background.tsx",
+      "sha256": "6f3a57109bffa71f25d915a48ddb7c61182125104b452fb72454e8b504257b08"
+    },
+    {
+      "path": "app/components/playground.tsx",
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/components/playground.tsx",
+      "sha256": "d501b5e25977723d2b574ab78e0f0f6662c217661f48a3a2a9fb56da92726acb"
+    },
+    {
+      "path": "app/page.tsx",
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/page.tsx",
+      "sha256": "15eacc7482b38915260a0c034e225fcb93a1ebb02ed010aa96d69339dbcfe2d5"
+    },
+    {
+      "path": "app/globals.css",
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/globals.css",
+      "sha256": "3c090601d308104283bac5129d2683587caebb427ee81e3045453208dbba296f"
+    },
+    {
+      "path": "app/layout.tsx",
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/app/layout.tsx",
+      "sha256": "184566d615f7e0f88ac3beecf5d5cad6b7afba6093418e60d80836d6ef45da4e"
+    },
+    {
+      "path": "package.json",
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/package.json",
+      "sha256": "52cbcd44ae8efc4c64c17287b1d41329176d172786208bccb22c7951a2ee56a9"
+    },
+    {
+      "path": "package-lock.json",
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/package-lock.json",
+      "sha256": "4e3234409e39d0fadb1b2e96022b55636b7565279b975520b4bf74d483fab67e"
+    },
+    {
+      "path": "tailwind.config.js",
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/tailwind.config.js",
+      "sha256": "95edd2b4b2bcc6c84247252eb864086631c3199866b64eb49a5599dcaad7f855"
+    },
+    {
+      "path": "README.md",
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/README.md",
+      "sha256": "2cf3c678c0c10f36472bd7eea4fa988e1d61745a7c9b97bdf0245d502e7e9232"
+    },
+    {
+      "path": "public/cover.webp",
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/public/cover.webp",
+      "sha256": "c9295a9ffed806014bbe431a05560de80e9e9dca7f0d626ffbb09ec6d128fe88"
+    },
+    {
+      "path": "public/banner.jpg",
+      "sourceUrl": "https://github.com/ibelick/background-snippets/blob/e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f/public/banner.jpg",
+      "sha256": "eb4bce5fb7661b60a27725ac6e5003ae4cf2644421508aeb18ad61c14ec42c71"
+    }
+  ]
+}

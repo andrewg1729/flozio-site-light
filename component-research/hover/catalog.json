@@ -1,0 +1,42 @@
+﻿{
+    "library":  "Hover.dev",
+    "officialSite":  "https://www.hover.dev/",
+    "retrieved":  "2026-10-30",
+    "sourceRevision":  null,
+    "license":  "All rights reserved/copyright statement; redistribution requires written consent",
+    "licenseUrl":  "https://www.hover.dev/components",
+    "counts":  {
+                   "inventory":  "not reconciled",
+                   "publicCategoriesChecked":  [
+                                                   "Buttons",
+                                                   "Navigation",
+                                                   "Heros",
+                                                   "Carousels"
+                                               ],
+                   "sourceReviewed":  0,
+                   "sourceMissing":  "Interactive CODE toggle payload unavailable through the available web text tool",
+                   "liveVerified":  0
+               },
+    "cursor":  {
+                   "status":  "skipped",
+                   "reason":  "No retrievable source payload or official source repository available in this environment."
+               },
+    "records":  [
+                    {
+                        "id":  "inventory:hover-public-site",
+                        "kind":  "inventory-audit",
+                        "name":  "Public category inventory",
+                        "status":  "source-missing",
+                        "sourceUrl":  "https://www.hover.dev/components",
+                        "analysis":  "Site exposes preview names, selected free labels, filename buttons, and Pro gates, but the source code is behind a JavaScript code-toggle interaction inaccessible to available tools. Exact catalog and free/paid count not reconciled; no behavior inferred.",
+                        "tags":  [
+                                     "react",
+                                     "tailwind",
+                                     "animation",
+                                     "freemium",
+                                     "copyrighted",
+                                     "source-inaccessible"
+                                 ]
+                    }
+                ]
+}

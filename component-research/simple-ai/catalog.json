@@ -1,0 +1,314 @@
+﻿{
+    "library":  "Simple AI",
+    "officialSite":  "https://www.simple-ai.dev/",
+    "repository":  "https://github.com/Alwurts/simple-ai",
+    "revision":  "fa8c45ff020019afe74f1819e40fcde5cf44693c",
+    "license":  "MIT",
+    "retrievedAt":  "2026-10-31",
+    "sourceStatus":  "Current six public registry entries source-reviewed; 4 docs-visible component pages lack current implementation payloads, 3 legacy routes redirect to Chat Input; Starter is a template navigation item. Do not infer implementation behavior from docs demos.",
+    "liveVerified":  0,
+    "scope":  {
+                  "currentRegistryEntries":  6,
+                  "ui":  5,
+                  "examples":  5,
+                  "blocks":  1,
+                  "blockPayloadFiles":  13,
+                  "staleDocsOnlyNames":  [
+                                             "chat-message-area",
+                                             "chat-message",
+                                             "chat-suggestions",
+                                             "jsx-renderer",
+                                             "markdown-content",
+                                             "model-selector",
+                                             "tool-invocation",
+                                             "starter"
+                                         ]
+              },
+    "registryAgreement":  "Pinned repository registry and current public no-token registry both contain the same six names.",
+    "records":  [
+                    {
+                        "variants":  1,
+                        "name":  "chat-input",
+                        "tags":  [
+                                     "chat",
+                                     "composer",
+                                     "rich-text",
+                                     "mentions",
+                                     "keyboard",
+                                     "streaming"
+                                 ],
+                        "example":  "chat-input-demo",
+                        "kind":  "registry:ui",
+                        "fit":  "candidate",
+                        "sourceReviewed":  true
+                    },
+                    {
+                        "variants":  1,
+                        "name":  "reasoning",
+                        "tags":  [
+                                     "assistant",
+                                     "disclosure",
+                                     "markdown",
+                                     "streaming-state"
+                                 ],
+                        "example":  "reasoning-demo",
+                        "kind":  "registry:ui",
+                        "fit":  "conditional",
+                        "sourceReviewed":  true
+                    },
+                    {
+                        "variants":  1,
+                        "name":  "shell",
+                        "tags":  [
+                                     "app-shell",
+                                     "sidebar",
+                                     "workspace",
+                                     "layout"
+                                 ],
+                        "example":  "shell-demo",
+                        "kind":  "registry:ui",
+                        "fit":  "candidate",
+                        "sourceReviewed":  true
+                    },
+                    {
+                        "variants":  1,
+                        "name":  "tool",
+                        "tags":  [
+                                     "agent-tool",
+                                     "operation-log",
+                                     "disclosure",
+                                     "approval",
+                                     "error-state"
+                                 ],
+                        "example":  "tool-demo",
+                        "kind":  "registry:ui",
+                        "fit":  "candidate",
+                        "sourceReviewed":  true
+                    },
+                    {
+                        "variants":  1,
+                        "name":  "worked",
+                        "tags":  [
+                                     "assistant",
+                                     "activity-summary",
+                                     "duration-label",
+                                     "disclosure"
+                                 ],
+                        "example":  "worked-demo",
+                        "kind":  "registry:ui",
+                        "fit":  "conditional",
+                        "sourceReviewed":  true
+                    },
+                    {
+                        "fit":  "conditional",
+                        "sourceReviewed":  true,
+                        "sourceFiles":  13,
+                        "example":  null,
+                        "tags":  [
+                                     "AI-chat",
+                                     "workspace",
+                                     "file-tree",
+                                     "resizable-panel",
+                                     "mentions",
+                                     "attachments",
+                                     "tool-approval",
+                                     "mock-transport"
+                                 ],
+                        "name":  "chat-page",
+                        "kind":  "registry:block",
+                        "variants":  1
+                    }
+                ],
+    "examples":  [
+                     "chat-input-demo",
+                     "reasoning-demo",
+                     "shell-demo",
+                     "tool-demo",
+                     "worked-demo"
+                 ],
+    "staleDocsOnly":  [
+                          {
+                              "status":  "docs-example-source-missing",
+                              "name":  "chat-message-area",
+                              "reason":  "Current docs page presents a 12-message conversation and example composition using ChatMessageArea/Content/ScrollButton; pinned/current free registry and Git tree contain no implementation payload.",
+                              "officialUrl":  "https://www.simple-ai.dev/docs/components/chat-message-area",
+                              "evidence":  "Current docs page presents a 12-message conversation and example composition using ChatMessageArea/Content/ScrollButton; pinned/current free registry and Git tree contain no implementation payload."
+                          },
+                          {
+                              "status":  "redirect-alias",
+                              "name":  "chat-message",
+                              "reason":  "Route redirects to Chat Input; the old Chat Message implementation is not documented at this path.",
+                              "officialUrl":  "https://www.simple-ai.dev/docs/components/chat-message",
+                              "evidence":  "Route redirects to Chat Input; the old Chat Message implementation is not documented at this path."
+                          },
+                          {
+                              "status":  "redirect-alias",
+                              "name":  "chat-suggestions",
+                              "reason":  "Route redirects to Chat Input; no separate current page or implementation source.",
+                              "officialUrl":  "https://www.simple-ai.dev/docs/components/chat-suggestions",
+                              "evidence":  "Route redirects to Chat Input; no separate current page or implementation source."
+                          },
+                          {
+                              "status":  "docs-example-source-missing",
+                              "name":  "jsx-renderer",
+                              "reason":  "Current docs show JSX-string rendering examples and states; linked API reference is third-party react-jsx-parser, not the Simple AI component implementation. No matching payload in pinned/current registry.",
+                              "officialUrl":  "https://www.simple-ai.dev/docs/components/jsx-renderer",
+                              "evidence":  "Current docs show JSX-string rendering examples and states; linked API reference is third-party react-jsx-parser, not the Simple AI component implementation. No matching payload in pinned/current registry."
+                          },
+                          {
+                              "status":  "docs-example-source-missing",
+                              "name":  "markdown-content",
+                              "reason":  "Current docs show static Markdown and a streaming demo and claim memoization; implementation source is not in the pinned/current registry.",
+                              "officialUrl":  "https://www.simple-ai.dev/docs/components/markdown-content",
+                              "evidence":  "Current docs show static Markdown and a streaming demo and claim memoization; implementation source is not in the pinned/current registry."
+                          },
+                          {
+                              "status":  "redirect-alias",
+                              "name":  "model-selector",
+                              "reason":  "Route redirects to Chat Input; no separate current page or implementation source.",
+                              "officialUrl":  "https://www.simple-ai.dev/docs/components/model-selector",
+                              "evidence":  "Route redirects to Chat Input; no separate current page or implementation source."
+                          },
+                          {
+                              "status":  "docs-example-source-missing",
+                              "name":  "tool-invocation",
+                              "reason":  "Current docs show tool-call states and a collapsible argument/result/error example; imported implementation files are absent from the pinned/current registry.",
+                              "officialUrl":  "https://www.simple-ai.dev/docs/components/tool-invocation",
+                              "evidence":  "Current docs show tool-call states and a collapsible argument/result/error example; imported implementation files are absent from the pinned/current registry."
+                          },
+                          {
+                              "status":  "non-component-template-link",
+                              "name":  "starter",
+                              "reason":  "Docs navigation lists Starter under Templates; it is not a component record. A direct template page could not be retrieved in the available web tool.",
+                              "officialUrl":  "https://www.simple-ai.dev/docs/templates",
+                              "evidence":  "Docs navigation lists Starter under Templates; it is not a component record. A direct template page could not be retrieved in the available web tool."
+                          }
+                      ],
+    "sourceHashes":  [
+                         {
+                             "path":  "packages/registry/registry/blocks/chat-page/item.ts",
+                             "sha256":  "d852becf865cbeff0ae4e6717cab4f64134270f78c87d41589ee99769c6c3e7e",
+                             "bytes":  3227
+                         },
+                         {
+                             "path":  "packages/registry/registry/blocks/chat-page/page.tsx",
+                             "sha256":  "24ff5f1e48e4a7cdb290f6d50b4be40b53069007375a0c685638139fa5aa433d",
+                             "bytes":  459
+                         },
+                         {
+                             "path":  "packages/registry/registry/blocks/chat-page/components/app-sidebar.tsx",
+                             "sha256":  "9e5b2fa93adffbae1e3f26fd97d23ffc7631c46038b034901e41d35c5972af3a",
+                             "bytes":  2288
+                         },
+                         {
+                             "path":  "packages/registry/registry/blocks/chat-page/components/chat-input.tsx",
+                             "sha256":  "74b52a6028d226192ab28bd273bb654bfe51bd0158aa5c2b86a661929875c67f",
+                             "bytes":  6336
+                         },
+                         {
+                             "path":  "packages/registry/registry/blocks/chat-page/components/chat-message-parts.tsx",
+                             "sha256":  "eb32ec3d234e5f0a4963d0ef42afd20abb43c54c875efe9b65aab3818c152de1",
+                             "bytes":  8553
+                         },
+                         {
+                             "path":  "packages/registry/registry/blocks/chat-page/components/chat-side-panel.tsx",
+                             "sha256":  "c51f9f449b328c3aec0686acb1c17aa8b8a51baec03b22afc719a712c0a43704",
+                             "bytes":  9286
+                         },
+                         {
+                             "path":  "packages/registry/registry/blocks/chat-page/components/file-explorer-tree.tsx",
+                             "sha256":  "df3a9cea43974afaf96dd8cab41fcbd1401dccceb067f031a5df596d53c40024",
+                             "bytes":  2553
+                         },
+                         {
+                             "path":  "packages/registry/registry/blocks/chat-page/components/full-screen-chat.tsx",
+                             "sha256":  "18ed9b53d6856cce61567f9d351ede626dc7045bc139de7dcb829219decd2d3e",
+                             "bytes":  8410
+                         },
+                         {
+                             "path":  "packages/registry/registry/blocks/chat-page/hooks/use-chat-side-panel.ts",
+                             "sha256":  "05a16da124281e70f94d51e4729955ed809720139b3830fdffbb39c722226a5a",
+                             "bytes":  1966
+                         },
+                         {
+                             "path":  "packages/registry/registry/blocks/chat-page/lib/ai-types.ts",
+                             "sha256":  "9d21a096a1a61921178c7ec95498305b85b600e2785ee7d95e409623e94fdd43",
+                             "bytes":  512
+                         },
+                         {
+                             "path":  "packages/registry/registry/blocks/chat-page/lib/chat-transport.ts",
+                             "sha256":  "8471aea9b8e5f598b3625dfa376260cd64b05925f7c379c1f60207569d3adc82",
+                             "bytes":  478
+                         },
+                         {
+                             "path":  "packages/registry/registry/blocks/chat-page/lib/mock-chat-messages.ts",
+                             "sha256":  "9984ca763d6214e20f28fb723fac0ac67c6b9ba9693f9e60bb83aa062e27e914",
+                             "bytes":  20562
+                         },
+                         {
+                             "path":  "packages/registry/registry/blocks/chat-page/lib/mock-members.ts",
+                             "sha256":  "be7d8685ce818f352bcda224f52127832eb2465b79c98fea24718158870a55dc",
+                             "bytes":  332
+                         },
+                         {
+                             "path":  "packages/registry/registry/blocks/chat-page/lib/mock-workspace-tree.ts",
+                             "sha256":  "50484b70460d52ce45afa9e8693b53a92f782439e87f0cda0012d373aee52bc5",
+                             "bytes":  3520
+                         },
+                         {
+                             "path":  "packages/registry/registry/examples/chat-input-demo.tsx",
+                             "sha256":  "9aa3fd2af61d86ab176b2cc340fc88466198ef7e3f91a708cf1b06523c2c701b",
+                             "bytes":  1076
+                         },
+                         {
+                             "path":  "packages/registry/registry/examples/reasoning-demo.tsx",
+                             "sha256":  "22d523650aa6bd4aea1f7d8c1ca7c0b0b64efda0402a8e0f44c897118e448f8c",
+                             "bytes":  535
+                         },
+                         {
+                             "path":  "packages/registry/registry/examples/shell-demo.tsx",
+                             "sha256":  "9e4a0e9e3057d1dc2d51494ac600c783b2cfe87ddc1c5ce8327af3bb3caa797a",
+                             "bytes":  1522
+                         },
+                         {
+                             "path":  "packages/registry/registry/examples/tool-demo.tsx",
+                             "sha256":  "cdfc3b26af97778799ff138249fd7a3dd633cb0d1da4bbe99b1d46dea2c79340",
+                             "bytes":  858
+                         },
+                         {
+                             "path":  "packages/registry/registry/examples/worked-demo.tsx",
+                             "sha256":  "24ad7d7285aed24846d0f1681f7441d7cd50063920fb6c9e92f3fd7923a8b6c8",
+                             "bytes":  539
+                         },
+                         {
+                             "path":  "packages/registry/registry/ui/chat-input.tsx",
+                             "sha256":  "2c171fb65cf3047d13d419bb12961ebf271a1d8da5b38a6b843449211ef94f40",
+                             "bytes":  20112
+                         },
+                         {
+                             "path":  "packages/registry/registry/ui/reasoning.tsx",
+                             "sha256":  "d083103c4538a0edaf222915b4b378af8facb7f62fd8dcfa43a3c03a55d6397c",
+                             "bytes":  3590
+                         },
+                         {
+                             "path":  "packages/registry/registry/ui/shell.tsx",
+                             "sha256":  "682ae253d45405120962a32eefbadc1f99764cce782b68f9018177a2bdf0714a",
+                             "bytes":  4354
+                         },
+                         {
+                             "path":  "packages/registry/registry/ui/tool.tsx",
+                             "sha256":  "8c357e75a2b8bba1eff7e9a6c11dbebfd7cedd3ff02695175af67fb0402faa39",
+                             "bytes":  5908
+                         },
+                         {
+                             "path":  "packages/registry/registry/ui/worked.tsx",
+                             "sha256":  "78f38b5b7879160167b9d57d7e76b972abfe58774e1c4fc8c517c83a29830b2c",
+                             "bytes":  5248
+                         },
+                         {
+                             "path":  "packages/registry/registry/ui/_registry.ts",
+                             "sha256":  "b4a9ae09972fe4dbc6d3a7aedefee90f0a6703e115c98c67c232ac999ce2107f",
+                             "bytes":  2068
+                         }
+                     ]
+}

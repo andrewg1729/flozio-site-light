@@ -1,0 +1,10 @@
+/* Page integration only. Composition, type and surfaces come from the exact feature-page modules. */
+.lead-research-page{--spacing-desktop-padding-gutter:20px;--spacing-mobile-padding-gutter:20px}
+.research-component{width:100%;min-width:0}
+[class*="_mediaWrapper_o5dei_"]{flex-direction:column;justify-content:center;gap:16px;padding:32px}
+.research-caption{font:12px/1.6 Inter,sans-serif;color:#646464;text-align:center}
+#explore{margin-block:0}
+#explore [class*="_tabContentActive_"]{padding:40px;min-height:660px}
+.research-cta-brand{font:650 28px/1.2 'Plus Jakarta Sans',sans-serif;letter-spacing:-1px;color:white}
+.research-cta-mark{object-fit:contain!important;max-height:300px;width:100%!important;position:static!important}
+@media(max-width:700px){[class*="_mediaWrapper_o5dei_"]{padding:24px 12px}#explore [class*="_tabContentActive_"]{padding:20px;min-height:0}}

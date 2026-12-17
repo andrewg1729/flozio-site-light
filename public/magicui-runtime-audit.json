@@ -6,12 +6,14 @@
       "previewReady": true,
       "previewCount": 2,
       "demoRunningAnimations": 0,
-      "animationNames": []
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "hover-target-and-auto-sample"
+    "activated": true,
+    "inputMode": "pointer-sweep"
   },
   "android": {
     "url": "https://magicui.design/docs/components/android",
@@ -23,8 +25,8 @@
       "animationNames": []
     },
     "second": null,
-    "frameChangedBetweenSamples": true,
-    "activated": false,
+    "frameChangedBetweenSamples": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "warp-background": {
@@ -34,11 +36,13 @@
       "previewReady": true,
       "previewCount": 1,
       "demoRunningAnimations": 0,
-      "animationNames": []
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "line-shadow-text": {
@@ -54,7 +58,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "aurora-text": {
@@ -70,7 +74,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "morphing-text": {
@@ -80,11 +84,13 @@
       "previewReady": true,
       "previewCount": 1,
       "demoRunningAnimations": 0,
-      "animationNames": []
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "scroll-progress": {
@@ -94,12 +100,14 @@
       "previewReady": true,
       "previewCount": 1,
       "demoRunningAnimations": 0,
-      "animationNames": []
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "pointer-hover-and-auto-sample"
+    "activated": true,
+    "inputMode": "scroll"
   },
   "lens": {
     "url": "https://magicui.design/docs/components/lens",
@@ -111,9 +119,9 @@
       "animationNames": []
     },
     "second": null,
-    "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "hover-target-and-auto-sample"
+    "frameChangedBetweenSamples": false,
+    "activated": true,
+    "inputMode": "pointer-sweep"
   },
   "pointer": {
     "url": "https://magicui.design/docs/components/pointer",
@@ -125,9 +133,9 @@
       "animationNames": []
     },
     "second": null,
-    "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "pointer-hover-and-auto-sample"
+    "frameChangedBetweenSamples": false,
+    "activated": true,
+    "inputMode": "pointer-sweep"
   },
   "smooth-cursor": {
     "url": "https://magicui.design/docs/components/smooth-cursor",
@@ -140,8 +148,8 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "pointer-hover-and-auto-sample"
+    "activated": true,
+    "inputMode": "pointer-sweep"
   },
   "progressive-blur": {
     "url": "https://magicui.design/docs/components/progressive-blur",
@@ -154,8 +162,8 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "pointer-hover-and-auto-sample"
+    "activated": true,
+    "inputMode": "scroll"
   },
   "neon-gradient-card": {
     "url": "https://magicui.design/docs/components/neon-gradient-card",
@@ -170,7 +178,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "meteors": {
@@ -186,7 +194,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "grid-pattern": {
@@ -200,7 +208,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "striped-pattern": {
@@ -214,7 +222,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "interactive-grid-pattern": {
@@ -223,13 +231,15 @@
     "first": {
       "previewReady": true,
       "previewCount": 2,
-      "demoRunningAnimations": 0,
-      "animationNames": []
+      "demoRunningAnimations": 1,
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "pointer-hover-and-auto-sample"
+    "activated": true,
+    "inputMode": "drag"
   },
   "dot-pattern": {
     "url": "https://magicui.design/docs/components/dot-pattern",
@@ -237,12 +247,14 @@
     "first": {
       "previewReady": true,
       "previewCount": 3,
-      "demoRunningAnimations": 0,
-      "animationNames": []
+      "demoRunningAnimations": 1248,
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "flickering-grid": {
@@ -252,11 +264,13 @@
       "previewReady": true,
       "previewCount": 2,
       "demoRunningAnimations": 0,
-      "animationNames": []
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "hero-video-dialog": {
@@ -266,7 +280,9 @@
       "previewReady": true,
       "previewCount": 2,
       "demoRunningAnimations": 0,
-      "animationNames": []
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
@@ -280,28 +296,30 @@
       "previewReady": true,
       "previewCount": 1,
       "demoRunningAnimations": 0,
-      "animationNames": []
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
-    "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "pointer-hover-and-auto-sample"
+    "frameChangedBetweenSamples": false,
+    "activated": true,
+    "inputMode": "hover"
   },
   "marquee": {
     "url": "https://magicui.design/docs/components/marquee",
     "status": "runtime-preview-rendered",
     "first": {
       "previewReady": true,
-      "previewCount": 3,
-      "demoRunningAnimations": 8,
+      "previewCount": 4,
+      "demoRunningAnimations": 12,
       "animationNames": [
         "detected-by-runtime-audit"
       ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "pointer-hover-and-auto-sample"
+    "activated": true,
+    "inputMode": "hover"
   },
   "glyph-matrix": {
     "url": "https://magicui.design/docs/components/glyph-matrix",
@@ -310,11 +328,13 @@
       "previewReady": true,
       "previewCount": 1,
       "demoRunningAnimations": 0,
-      "animationNames": []
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "globe": {
@@ -324,10 +344,12 @@
       "previewReady": true,
       "previewCount": 1,
       "demoRunningAnimations": 0,
-      "animationNames": []
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
-    "frameChangedBetweenSamples": false,
+    "frameChangedBetweenSamples": true,
     "activated": true,
     "inputMode": "drag"
   },
@@ -344,8 +366,8 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "hover-target-and-auto-sample"
+    "activated": true,
+    "inputMode": "pointer-hover-and-auto-sample"
   },
   "tweet-card": {
     "url": "https://magicui.design/docs/components/tweet-card",
@@ -357,9 +379,9 @@
       "animationNames": []
     },
     "second": null,
-    "frameChangedBetweenSamples": false,
-    "activated": false,
-    "inputMode": "pointer-hover-and-auto-sample"
+    "frameChangedBetweenSamples": true,
+    "activated": true,
+    "inputMode": "hover"
   },
   "client-tweet-card": {
     "url": "https://magicui.design/docs/components/tweet-card",
@@ -381,15 +403,15 @@
     "first": {
       "previewReady": true,
       "previewCount": 2,
-      "demoRunningAnimations": 5,
+      "demoRunningAnimations": 4,
       "animationNames": [
         "detected-by-runtime-audit"
       ]
     },
     "second": null,
-    "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "hover-target-and-auto-sample"
+    "frameChangedBetweenSamples": false,
+    "activated": true,
+    "inputMode": "hover"
   },
   "particles": {
     "url": "https://magicui.design/docs/components/particles",
@@ -398,12 +420,14 @@
       "previewReady": true,
       "previewCount": 1,
       "demoRunningAnimations": 0,
-      "animationNames": []
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "pointer-hover-and-auto-sample"
+    "activated": true,
+    "inputMode": "pointer-sweep"
   },
   "number-ticker": {
     "url": "https://magicui.design/docs/components/number-ticker",
@@ -416,7 +440,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "ripple": {
@@ -432,7 +456,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "retro-grid": {
@@ -441,14 +465,14 @@
     "first": {
       "previewReady": true,
       "previewCount": 1,
-      "demoRunningAnimations": 1,
+      "demoRunningAnimations": 0,
       "animationNames": [
         "detected-by-runtime-audit"
       ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "animated-list": {
@@ -464,7 +488,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "animated-shiny-text": {
@@ -480,7 +504,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "animated-grid-pattern": {
@@ -494,7 +518,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "border-beam": {
@@ -508,8 +532,8 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "hover-target-and-auto-sample"
+    "activated": true,
+    "inputMode": "pointer-hover-and-auto-sample"
   },
   "animated-beam": {
     "url": "https://magicui.design/docs/components/animated-beam",
@@ -518,11 +542,13 @@
       "previewReady": true,
       "previewCount": 5,
       "demoRunningAnimations": 0,
-      "animationNames": []
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "text-reveal": {
@@ -531,15 +557,15 @@
     "first": {
       "previewReady": true,
       "previewCount": 1,
-      "demoRunningAnimations": 8,
+      "demoRunningAnimations": 0,
       "animationNames": [
         "detected-by-runtime-audit"
       ]
     },
     "second": null,
-    "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "pointer-hover-and-auto-sample"
+    "frameChangedBetweenSamples": false,
+    "activated": true,
+    "inputMode": "scroll"
   },
   "hyper-text": {
     "url": "https://magicui.design/docs/components/hyper-text",
@@ -551,9 +577,9 @@
       "animationNames": []
     },
     "second": null,
-    "frameChangedBetweenSamples": false,
-    "activated": false,
-    "inputMode": "pointer-hover-and-auto-sample"
+    "frameChangedBetweenSamples": true,
+    "activated": true,
+    "inputMode": "hover"
   },
   "animated-gradient-text": {
     "url": "https://magicui.design/docs/components/animated-gradient-text",
@@ -568,7 +594,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "orbiting-circles": {
@@ -584,7 +610,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "dock": {
@@ -598,7 +624,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "word-rotate": {
@@ -608,11 +634,13 @@
       "previewReady": true,
       "previewCount": 1,
       "demoRunningAnimations": 0,
-      "animationNames": []
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "avatar-circles": {
@@ -626,7 +654,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "typing-animation": {
@@ -634,13 +662,15 @@
     "status": "runtime-preview-rendered",
     "first": {
       "previewReady": true,
-      "previewCount": 9,
-      "demoRunningAnimations": 0,
-      "animationNames": []
+      "previewCount": 8,
+      "demoRunningAnimations": 3,
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "sparkles-text": {
@@ -656,7 +686,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "spinning-text": {
@@ -666,11 +696,13 @@
       "previewReady": true,
       "previewCount": 2,
       "demoRunningAnimations": 0,
-      "animationNames": []
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "comic-text": {
@@ -680,11 +712,13 @@
       "previewReady": true,
       "previewCount": 1,
       "demoRunningAnimations": 0,
-      "animationNames": []
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "icon-cloud": {
@@ -694,7 +728,9 @@
       "previewReady": true,
       "previewCount": 3,
       "demoRunningAnimations": 0,
-      "animationNames": []
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
@@ -714,7 +750,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "scroll-based-velocity": {
@@ -724,12 +760,14 @@
       "previewReady": true,
       "previewCount": 2,
       "demoRunningAnimations": 0,
-      "animationNames": []
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "pointer-hover-and-auto-sample"
+    "activated": true,
+    "inputMode": "scroll"
   },
   "shiny-button": {
     "url": "https://magicui.design/docs/components/shiny-button",
@@ -738,12 +776,14 @@
       "previewReady": true,
       "previewCount": 1,
       "demoRunningAnimations": 0,
-      "animationNames": []
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
-    "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "hover-target-and-auto-sample"
+    "frameChangedBetweenSamples": false,
+    "activated": true,
+    "inputMode": "click"
   },
   "shine-border": {
     "url": "https://magicui.design/docs/components/shine-border",
@@ -758,8 +798,8 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "hover-target-and-auto-sample"
+    "activated": true,
+    "inputMode": "pointer-hover-and-auto-sample"
   },
   "animated-circular-progress-bar": {
     "url": "https://magicui.design/docs/components/animated-circular-progress-bar",
@@ -774,7 +814,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "confetti": {
@@ -783,13 +823,15 @@
     "first": {
       "previewReady": true,
       "previewCount": 8,
-      "demoRunningAnimations": 0,
-      "animationNames": []
+      "demoRunningAnimations": 1,
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
     "activated": true,
-    "inputMode": "click"
+    "inputMode": "hover"
   },
   "cool-mode": {
     "url": "https://magicui.design/docs/components/cool-mode",
@@ -797,8 +839,10 @@
     "first": {
       "previewReady": true,
       "previewCount": 2,
-      "demoRunningAnimations": 0,
-      "animationNames": []
+      "demoRunningAnimations": 1,
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
@@ -818,8 +862,8 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "hover-target-and-auto-sample"
+    "activated": true,
+    "inputMode": "click"
   },
   "ripple-button": {
     "url": "https://magicui.design/docs/components/ripple-button",
@@ -841,8 +885,10 @@
     "first": {
       "previewReady": true,
       "previewCount": 1,
-      "demoRunningAnimations": 0,
-      "animationNames": []
+      "demoRunningAnimations": 5,
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
@@ -856,11 +902,13 @@
       "previewReady": true,
       "previewCount": 2,
       "demoRunningAnimations": 0,
-      "animationNames": []
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "safari": {
@@ -873,8 +921,8 @@
       "animationNames": []
     },
     "second": null,
-    "frameChangedBetweenSamples": false,
-    "activated": false,
+    "frameChangedBetweenSamples": true,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "iphone-15-pro": {
@@ -887,8 +935,8 @@
       "animationNames": []
     },
     "second": null,
-    "frameChangedBetweenSamples": true,
-    "activated": false,
+    "frameChangedBetweenSamples": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "rainbow-button": {
@@ -904,8 +952,8 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "hover-target-and-auto-sample"
+    "activated": true,
+    "inputMode": "pointer-hover-and-auto-sample"
   },
   "interactive-hover-button": {
     "url": "https://magicui.design/docs/components/interactive-hover-button",
@@ -918,8 +966,8 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "hover-target-and-auto-sample"
+    "activated": true,
+    "inputMode": "click"
   },
   "terminal": {
     "url": "https://magicui.design/docs/components/terminal",
@@ -928,11 +976,13 @@
       "previewReady": true,
       "previewCount": 2,
       "demoRunningAnimations": 0,
-      "animationNames": []
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "video-text": {
@@ -946,7 +996,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "pixel-image": {
@@ -962,7 +1012,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "highlighter": {
@@ -972,13 +1022,11 @@
       "previewReady": true,
       "previewCount": 1,
       "demoRunningAnimations": 0,
-      "animationNames": [
-        "detected-by-runtime-audit"
-      ]
+      "animationNames": []
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "animated-theme-toggler": {
@@ -988,7 +1036,9 @@
       "previewReady": true,
       "previewCount": 8,
       "demoRunningAnimations": 0,
-      "animationNames": []
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
@@ -1006,7 +1056,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "dia-text-reveal": {
@@ -1020,39 +1070,11 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "dotted-map": {
     "url": "https://magicui.design/docs/components/dotted-map",
-    "status": "page-load-incomplete",
-    "first": {
-      "previewReady": false,
-      "previewCount": 0,
-      "demoRunningAnimations": 0,
-      "animationNames": []
-    },
-    "second": null,
-    "frameChangedBetweenSamples": false,
-    "activated": false,
-    "inputMode": "pointer-hover-and-auto-sample"
-  },
-  "floating-3d-particles": {
-    "url": "https://magicui.design/docs/components/floating-3d-particles",
-    "status": "runtime-preview-rendered",
-    "first": {
-      "previewReady": true,
-      "previewCount": 2,
-      "demoRunningAnimations": 0,
-      "animationNames": []
-    },
-    "second": null,
-    "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "hover-target-and-auto-sample"
-  },
-  "glare-hover": {
-    "url": "https://magicui.design/docs/components/glare-hover",
     "status": "runtime-preview-rendered",
     "first": {
       "previewReady": true,
@@ -1062,8 +1084,40 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "hover-target-and-auto-sample"
+    "activated": true,
+    "inputMode": "pointer-hover-and-auto-sample"
+  },
+  "floating-3d-particles": {
+    "url": "https://magicui.design/docs/components/floating-3d-particles",
+    "status": "runtime-preview-rendered",
+    "first": {
+      "previewReady": true,
+      "previewCount": 2,
+      "demoRunningAnimations": 0,
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
+    },
+    "second": null,
+    "frameChangedBetweenSamples": true,
+    "activated": true,
+    "inputMode": "pointer-hover-and-auto-sample"
+  },
+  "glare-hover": {
+    "url": "https://magicui.design/docs/components/glare-hover",
+    "status": "runtime-preview-rendered",
+    "first": {
+      "previewReady": true,
+      "previewCount": 3,
+      "demoRunningAnimations": 2,
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
+    },
+    "second": null,
+    "frameChangedBetweenSamples": true,
+    "activated": true,
+    "inputMode": "hover"
   },
   "hexagon-pattern": {
     "url": "https://magicui.design/docs/components/hexagon-pattern",
@@ -1076,7 +1130,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "kinetic-text": {
@@ -1090,8 +1144,8 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "pointer-hover-and-auto-sample"
+    "activated": true,
+    "inputMode": "hover"
   },
   "light-rays": {
     "url": "https://magicui.design/docs/components/light-rays",
@@ -1104,7 +1158,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "noise-texture": {
@@ -1118,7 +1172,7 @@
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
+    "activated": true,
     "inputMode": "pointer-hover-and-auto-sample"
   },
   "text-3d-flip": {
@@ -1127,12 +1181,14 @@
     "first": {
       "previewReady": true,
       "previewCount": 2,
-      "demoRunningAnimations": 0,
-      "animationNames": []
+      "demoRunningAnimations": 16,
+      "animationNames": [
+        "detected-by-runtime-audit"
+      ]
     },
     "second": null,
     "frameChangedBetweenSamples": true,
-    "activated": false,
-    "inputMode": "pointer-hover-and-auto-sample"
+    "activated": true,
+    "inputMode": "hover"
   }
 }

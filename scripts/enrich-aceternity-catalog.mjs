@@ -31,7 +31,7 @@ const articleBySlug = new Map(articleData.map((value) => [value.name, value]));
 const results = JSON.parse(await fs.readFile(path.join(cacheRoot, "browser-audit/runtime-results.json"), "utf8"));
 const resultByKey = new Map(results.map((value) => [value.key, value]));
 const previewInventory = JSON.parse(await fs.readFile(path.join(appRoot, "preview-inventory.json"), "utf8"));
-const previewByName = new Map(previewInventory.routeInventory.map((value) => [value.name, value]));
+const previewByName = new Map(previewInventory.routeInventory.filter((value) => value.kind === "component").map((value) => [value.name, value]));
 const sourceAudit = JSON.parse(await fs.readFile(path.join(cacheRoot, "source-audit.json"), "utf8"));
 const sourceByName = new Map(sourceAudit.records.map((value) => [value.name, value]));
 
@@ -223,6 +223,65 @@ const motionSummaryFor = (name, source, variants) => {
 
 let missingOfficial = 0;
 for (const item of catalog.items) {
+  if (item.kind === "example-variant" && item.officialTier === "free-example") {
+    const result = resultByKey.get(`${item.name}:official-example`);
+    const sourcePath = path.join(cacheRoot, "registry-extras", `${item.name}.json`);
+    const registry = JSON.parse((await fs.readFile(sourcePath, "utf8")).replace(/^\uFEFF/, ""));
+    const sourceText = registry.files.filter((file) => file.content).map((file) => file.content).join("\n");
+    const sourceSha256 = (await import("node:crypto")).createHash("sha256").update(sourceText).digest("hex");
+    const screenshotsPresent = Boolean(result?.screenshots?.initial?.path && result?.screenshots?.active?.path && result?.screenshots?.mobileReduced?.path);
+    const isStatic = item.name === "features-section-demo-1";
+    const observedChange = Boolean(result?.screenshotChangedAfterInput);
+    const globeMotionDisabledByDependency = item.name === "features-section-demo-3" && result?.continuousMotionProbe?.changed === false;
+    const motionInspected = isStatic || observedChange || globeMotionDisabledByDependency;
+    const reviewStatus = screenshotsPresent && motionInspected
+      ? "free-example-preview-and-motion-reviewed"
+      : "in-progress-motion-evidence-incomplete";
+    const interactionSummary = {
+      "cards-demo-1": "Pointer hover swaps the still fern background for an animated GIF; the observed CSS background changes on hover. Hover is unavailable to touch; no keyboard trigger is defined.",
+      "cards-demo-2": "Pointer hover darkens the photo with a CSS background overlay over 300ms. The overlay is an effect, not an action control; no keyboard trigger is defined.",
+      "cards-demo-3": "The cyan beam travels vertically while five tool logos pulse in a staggered repeating sequence and small particles twinkle. The loop begins on mount; there is no user trigger.",
+      "features-section-demo-1": "Static eight-card feature grid with line-pattern decoration; waiting produced no changing frame and the source defines no animated lifecycle.",
+      "features-section-demo-2": "Hovering a feature card fades in a gradient wash, grows and colors a left accent, and shifts the heading right over a 200ms transition; pointer leave restores the initial style.",
+      "features-section-demo-3": "Four feature panels use image-based illustrations. Hovering an image applies a visible 12px blur. The globe remains static: the example passes an onRender callback, but the installed Cobe 2.0.1 API does not define or call that option.",
+    }[item.name] ?? "Public official example inspected; record the exact trigger and lifecycle from the source and browser evidence.";
+    item.review = {
+      status: reviewStatus,
+      sourceRead: true,
+      sourceSha256,
+      visualInspected: screenshotsPresent,
+      motionInspected,
+      variants: [{
+        id: "official-example",
+        sourceSha256: item.sourceSha256,
+        route: result?.route ?? `/x/${item.name}`,
+        browserStatus: result?.status ?? "pending-browser-audit",
+        desktopScreenshots: screenshotsPresent ? {
+          initial: result.screenshots.initial.path,
+          afterInput: result.screenshots.active.path,
+        } : null,
+        mobileScreenshot: result?.screenshots?.mobileReduced?.path ?? null,
+        mobileWidth: result?.mobile?.width ?? null,
+        mobileHorizontalOverflow: result?.mobile?.overflow ?? null,
+        reducedMotion: result?.mobile?.reducedMotion ?? null,
+        input: result?.interaction ?? null,
+        secondaryInteraction: result?.secondaryInteraction ?? null,
+        observedFrameChange: result?.screenshotChangedAfterInput ?? null,
+        continuousMotionProbe: result?.continuousMotionProbe ?? null,
+        motionObservation: interactionSummary,
+        consoleWarnings: result?.consoleMessages ?? [],
+      }],
+      motionSignals: item.searchTags.filter((tag) => tag.startsWith("motion:")),
+      flozioFit: item.flozioFit,
+      reviewNotes: [
+        "This record covers a separately published free documentation example, not an additional component in Aceternity's 114-component registry.",
+        ...(globeMotionDisabledByDependency ? ["Verified behavior: the example's onRender callback is unsupported by Cobe 2.0.1 (its published type definition omits the option); browser captures remained pixel-identical over 1.4 seconds and no repeated animation-frame callbacks were observed. Treat the globe as static unless the dependency integration is repaired."] : []),
+        ...(result?.consoleMessages?.length ? ["The public example emits console warnings; inspect variant console evidence before adapting its source."] : []),
+      ],
+    };
+    item.reviewStatus = reviewStatus;
+    continue;
+  }
   if (item.kind !== "component") continue;
   if (item.officialTier !== "free") continue;
   const official = officialBySlug.get(item.name);
@@ -359,8 +418,8 @@ catalog.componentAudit = {
   paidCatalogComponents: catalog.items.filter((item) => item.kind === "component" && item.officialTier === "pro").length,
   missingOfficialMetadata: missingOfficial,
   browserAuditRecords: results.length,
-  browserAuditRoutes: previewInventory.routeInventory.reduce((sum, item) => sum + item.variants.length, 0),
-  nextUnreviewedRoute: previewInventory.routeInventory.flatMap((item) => item.variants.map((variant) => `${item.name}:${variant.id}`))
+  browserAuditRoutes: previewInventory.routeInventory.reduce((sum, item) => sum + item.variants.filter((variant) => variant.route).length, 0),
+  nextUnreviewedRoute: previewInventory.routeInventory.flatMap((item) => item.variants.filter((variant) => variant.route).map((variant) => `${item.name}:${variant.id}`))
     .find((key) => !resultByKey.has(key)) ?? null,
   paidItems: "Paid pro components, blocks, and templates remain inventoried with explicit access blockers; they were not imported or represented as reviewed.",
 };

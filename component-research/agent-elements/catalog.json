@@ -1,0 +1,1641 @@
+﻿{
+    "library":  "Agent Elements",
+    "officialSite":  "https://agent-elements.21st.dev/",
+    "repository":  "https://github.com/21st-dev/agent-elements",
+    "sourceRevision":  "b04b36cb6381a1dd1a0e86cc7c90564ddcd56d37",
+    "checkedAt":  "2026-10-28",
+    "license":  "MIT",
+    "licenseFileSha256":  "e2190f6993c1156e0189e16645b5a23fd6bf6b1df810651fcc5eaa206a7d1d50",
+    "registryIndexSha256":  "a726a1fc38f012979cade8eb5b3b16079f1fb5a650d42e32e30b909c2afce018",
+    "sourceCheckout":  ".component-lab-cache/agent-elements-source (isolated; ignored)",
+    "counts":  {
+                   "registryItems":  25,
+                   "sourceReviewed":  25,
+                   "liveVerified":  0,
+                   "registryFiles":  156
+               },
+    "cursor":  {
+                   "nextIndex":  25,
+                   "nextItem":  null,
+                   "status":  "25 of 25 registry source records directly reviewed; validate official site/release scope before completion"
+               },
+    "items":  [
+                  {
+                      "name":  "agent-chat",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "@base-ui/react",
+                                           "@tabler/icons-react",
+                                           "ai",
+                                           "clsx",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+                                                   "https://agent-elements.21st.dev/r/attachment-button.json",
+                                                   "https://agent-elements.21st.dev/r/bash-tool.json",
+                                                   "https://agent-elements.21st.dev/r/edit-tool.json",
+                                                   "https://agent-elements.21st.dev/r/error-message.json",
+                                                   "https://agent-elements.21st.dev/r/file-attachment.json",
+                                                   "https://agent-elements.21st.dev/r/generic-tool.json",
+                                                   "https://agent-elements.21st.dev/r/input-bar.json",
+                                                   "https://agent-elements.21st.dev/r/markdown.json",
+                                                   "https://agent-elements.21st.dev/r/mcp-tool.json",
+                                                   "https://agent-elements.21st.dev/r/message-list.json",
+                                                   "https://agent-elements.21st.dev/r/plan-tool.json",
+                                                   "https://agent-elements.21st.dev/r/question-tool.json",
+                                                   "https://agent-elements.21st.dev/r/search-tool.json",
+                                                   "https://agent-elements.21st.dev/r/send-button.json",
+                                                   "https://agent-elements.21st.dev/r/spiral-loader.json",
+                                                   "https://agent-elements.21st.dev/r/suggestions.json",
+                                                   "https://agent-elements.21st.dev/r/text-shimmer.json",
+                                                   "https://agent-elements.21st.dev/r/thinking-tool.json",
+                                                   "https://agent-elements.21st.dev/r/todo-tool.json",
+                                                   "https://agent-elements.21st.dev/r/tool-group.json",
+                                                   "https://agent-elements.21st.dev/r/user-message.json"
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/agent-chat.tsx",
+                                        "installTarget":  "components/agent-elements/agent-chat.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "10be40254e5960d1e694e2b5e536f9d7b761f5053adbcb6c86bf2f261d37d554"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/types.ts",
+                                        "installTarget":  "components/agent-elements/types.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "17792f2b12ea313a4e679c1f827c607e4d50482eed7ecfc34aa18e6b6735540b"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/question/question-prompt.tsx",
+                                        "installTarget":  "components/agent-elements/question/question-prompt.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "0d5a337ff3f06c3ff2bfafea118f5d5d54b88bd51eeed605cac60b3525f46f37"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/tool-row-base.tsx",
+                                        "installTarget":  "components/agent-elements/tools/tool-row-base.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "f049928325d2a323b2d158c318737333bed40c5ed22190798c6f7d7b8684ac57"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/tool-renderer.tsx",
+                                        "installTarget":  "components/agent-elements/tools/tool-renderer.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "4ad8df2041311b80d8808ddf2dc982f7afdd748302d8f20e91bf5966c94c8dda"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/tool-part-normalizer.ts",
+                                        "installTarget":  "components/agent-elements/utils/tool-part-normalizer.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "781f73fe62bd3d44aefa6fc4f74d1807328fdd6f38dfb7a2f8f9e80262cf5ecd"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/input/input-typing.tsx",
+                                        "installTarget":  "components/agent-elements/input/input-typing.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "b80ebb92bed404d01e783c8a88d5b5dee5798dbe3a3b94bf6fad2793d28f9403"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/image-lightbox.tsx",
+                                        "installTarget":  "components/agent-elements/image-lightbox.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "4760a4fd4ac9d863a35accc26acff0504fe1e604f402af90b31b9b810346895c"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/tool-registry.ts",
+                                        "installTarget":  "components/agent-elements/tools/tool-registry.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "75a9146afa108008b869d3ab0d2b2842c2cdb02845a86560902f1ccac4d3e2fa"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/format-tool.ts",
+                                        "installTarget":  "components/agent-elements/utils/format-tool.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "f65ef6ca216936846142e66f616595a1b1a3be11f5c032980ad0ed5291695e5b"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/spiral-loader-data.ts",
+                                        "installTarget":  "components/agent-elements/spiral-loader-data.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "6e90e646de678de9a8773e368c055d7c4f1a510e3011e7cab82d9137d6eed9a9"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/types/timeline.ts",
+                                        "installTarget":  "components/agent-elements/types/timeline.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "473a2eee0935a7095af87ce5906fb13b3ee8f102bf7e09cfe5811d4c0711faf7"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/hooks/use-tool-complete.ts",
+                                        "installTarget":  "components/agent-elements/hooks/use-tool-complete.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "8ebcacc22b933095ce04a8ca71c2954d758f2a6955ef09fcb1241a924f011da7"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/tool-adapters.ts",
+                                        "installTarget":  "components/agent-elements/utils/tool-adapters.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "1f3a748c20aed59deb3f12cb1b640b8a9c4110f63202041ddd2b8b31d45451c1"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/tool-approval-footer.tsx",
+                                        "installTarget":  "components/agent-elements/tools/tool-approval-footer.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "98249ac7469004851fa1f3688c8fe003b5fd9c3ade2a4b90645c1851e597ec73"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/icons/file-ext-icon.tsx",
+                                        "installTarget":  "components/agent-elements/icons/file-ext-icon.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "4c4307b54c03c6ec199ef4beebd2b7587590d7d891f067329aed6de0fa0d7037"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/icons.tsx",
+                                        "installTarget":  "components/agent-elements/icons.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "5deb63b538acb93562895f40eeaa1d367657d8f99956d52ca47ab6ba6f067aa6"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/icons/source-icons.ts",
+                                        "installTarget":  "components/agent-elements/icons/source-icons.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "1606ce1c3626d8d6d80637215b3b7cf79f9c4ae534cde9adf2c5fad79aa90cf8"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "c358cc61bf8eee4a5304d5848a086fbfbc51cf8a562061c3dbf50049eb82142d",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "chat",
+                                   "assistant",
+                                   "composition",
+                                   "streaming",
+                                   "tools"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "message-list",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "@base-ui/react",
+                                           "@tabler/icons-react",
+                                           "ai",
+                                           "clsx",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+                                                   "https://agent-elements.21st.dev/r/bash-tool.json",
+                                                   "https://agent-elements.21st.dev/r/edit-tool.json",
+                                                   "https://agent-elements.21st.dev/r/error-message.json",
+                                                   "https://agent-elements.21st.dev/r/file-attachment.json",
+                                                   "https://agent-elements.21st.dev/r/generic-tool.json",
+                                                   "https://agent-elements.21st.dev/r/markdown.json",
+                                                   "https://agent-elements.21st.dev/r/mcp-tool.json",
+                                                   "https://agent-elements.21st.dev/r/plan-tool.json",
+                                                   "https://agent-elements.21st.dev/r/question-tool.json",
+                                                   "https://agent-elements.21st.dev/r/search-tool.json",
+                                                   "https://agent-elements.21st.dev/r/spiral-loader.json",
+                                                   "https://agent-elements.21st.dev/r/suggestions.json",
+                                                   "https://agent-elements.21st.dev/r/text-shimmer.json",
+                                                   "https://agent-elements.21st.dev/r/thinking-tool.json",
+                                                   "https://agent-elements.21st.dev/r/todo-tool.json",
+                                                   "https://agent-elements.21st.dev/r/tool-group.json",
+                                                   "https://agent-elements.21st.dev/r/user-message.json"
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/message-list.tsx",
+                                        "installTarget":  "components/agent-elements/message-list.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "9e757ae282f1203baf4642c279b619c567952cf1f69c518357204ffff94cbc46"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/types.ts",
+                                        "installTarget":  "components/agent-elements/types.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "17792f2b12ea313a4e679c1f827c607e4d50482eed7ecfc34aa18e6b6735540b"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/tool-row-base.tsx",
+                                        "installTarget":  "components/agent-elements/tools/tool-row-base.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "f049928325d2a323b2d158c318737333bed40c5ed22190798c6f7d7b8684ac57"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/tool-renderer.tsx",
+                                        "installTarget":  "components/agent-elements/tools/tool-renderer.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "4ad8df2041311b80d8808ddf2dc982f7afdd748302d8f20e91bf5966c94c8dda"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/tool-part-normalizer.ts",
+                                        "installTarget":  "components/agent-elements/utils/tool-part-normalizer.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "781f73fe62bd3d44aefa6fc4f74d1807328fdd6f38dfb7a2f8f9e80262cf5ecd"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/image-lightbox.tsx",
+                                        "installTarget":  "components/agent-elements/image-lightbox.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "4760a4fd4ac9d863a35accc26acff0504fe1e604f402af90b31b9b810346895c"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/question/question-prompt.tsx",
+                                        "installTarget":  "components/agent-elements/question/question-prompt.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "0d5a337ff3f06c3ff2bfafea118f5d5d54b88bd51eeed605cac60b3525f46f37"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/tool-registry.ts",
+                                        "installTarget":  "components/agent-elements/tools/tool-registry.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "75a9146afa108008b869d3ab0d2b2842c2cdb02845a86560902f1ccac4d3e2fa"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/format-tool.ts",
+                                        "installTarget":  "components/agent-elements/utils/format-tool.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "f65ef6ca216936846142e66f616595a1b1a3be11f5c032980ad0ed5291695e5b"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/spiral-loader-data.ts",
+                                        "installTarget":  "components/agent-elements/spiral-loader-data.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "6e90e646de678de9a8773e368c055d7c4f1a510e3011e7cab82d9137d6eed9a9"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/types/timeline.ts",
+                                        "installTarget":  "components/agent-elements/types/timeline.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "473a2eee0935a7095af87ce5906fb13b3ee8f102bf7e09cfe5811d4c0711faf7"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/hooks/use-tool-complete.ts",
+                                        "installTarget":  "components/agent-elements/hooks/use-tool-complete.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "8ebcacc22b933095ce04a8ca71c2954d758f2a6955ef09fcb1241a924f011da7"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/tool-adapters.ts",
+                                        "installTarget":  "components/agent-elements/utils/tool-adapters.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "1f3a748c20aed59deb3f12cb1b640b8a9c4110f63202041ddd2b8b31d45451c1"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/tool-approval-footer.tsx",
+                                        "installTarget":  "components/agent-elements/tools/tool-approval-footer.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "98249ac7469004851fa1f3688c8fe003b5fd9c3ade2a4b90645c1851e597ec73"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/icons/file-ext-icon.tsx",
+                                        "installTarget":  "components/agent-elements/icons/file-ext-icon.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "4c4307b54c03c6ec199ef4beebd2b7587590d7d891f067329aed6de0fa0d7037"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/icons.tsx",
+                                        "installTarget":  "components/agent-elements/icons.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "5deb63b538acb93562895f40eeaa1d367657d8f99956d52ca47ab6ba6f067aa6"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/icons/source-icons.ts",
+                                        "installTarget":  "components/agent-elements/icons/source-icons.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "1606ce1c3626d8d6d80637215b3b7cf79f9c4ae534cde9adf2c5fad79aa90cf8"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "7cc936a6456bf7543c23b6e43437833b74d8e5540fa9d240b5da25989b75ec70",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "chat",
+                                   "messages",
+                                   "scroll",
+                                   "copy",
+                                   "transcript"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "input-bar",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "@tabler/icons-react",
+                                           "ai",
+                                           "clsx",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+                                                   "https://agent-elements.21st.dev/r/attachment-button.json",
+                                                   "https://agent-elements.21st.dev/r/file-attachment.json",
+                                                   "https://agent-elements.21st.dev/r/send-button.json",
+                                                   "https://agent-elements.21st.dev/r/suggestions.json"
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/input-bar.tsx",
+                                        "installTarget":  "components/agent-elements/input-bar.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "4a85f7da95071a456baaa0be3fe64bcb89f27c1f440d0724341fff96bc8a4ad2"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/input/input-typing.tsx",
+                                        "installTarget":  "components/agent-elements/input/input-typing.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "b80ebb92bed404d01e783c8a88d5b5dee5798dbe3a3b94bf6fad2793d28f9403"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/question/question-prompt.tsx",
+                                        "installTarget":  "components/agent-elements/question/question-prompt.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "0d5a337ff3f06c3ff2bfafea118f5d5d54b88bd51eeed605cac60b3525f46f37"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/image-lightbox.tsx",
+                                        "installTarget":  "components/agent-elements/image-lightbox.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "4760a4fd4ac9d863a35accc26acff0504fe1e604f402af90b31b9b810346895c"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "1045bd0688d464acbf62372852fd461dd7ca89ab339c30b62f391e6d4ab7fb67",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "chat",
+                                   "composer",
+                                   "input",
+                                   "attachments",
+                                   "suggestions",
+                                   "questions"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "suggestions",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "clsx",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/input/suggestions.tsx",
+                                        "installTarget":  "components/agent-elements/input/suggestions.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "7364fed98fe743c8b24c6b0a3d650ab08641d5b3e7e11d2b96e7c3fbd762a8eb"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "5fb1927b55b61477bfb856d89b902dd7c5f56e91f108d46c1e16ba829c0e980f",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "chat",
+                                   "prompt",
+                                   "actions"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "model-picker",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "@base-ui/react",
+                                           "@tabler/icons-react",
+                                           "ai",
+                                           "clsx",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+                                                   "https://agent-elements.21st.dev/r/suggestions.json"
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/input/model-picker.tsx",
+                                        "installTarget":  "components/agent-elements/input/model-picker.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "b4c3e478d8b6486c882c81cae65e234742f4f935c58eb702876b599ac068c00c"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/types.ts",
+                                        "installTarget":  "components/agent-elements/types.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "17792f2b12ea313a4e679c1f827c607e4d50482eed7ecfc34aa18e6b6735540b"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/input/popover.tsx",
+                                        "installTarget":  "components/agent-elements/input/popover.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "db3e78c147bfcb101e3e733a020d7f51b06c92f43f474bceb1f71306d07223ed"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/question/question-prompt.tsx",
+                                        "installTarget":  "components/agent-elements/question/question-prompt.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "0d5a337ff3f06c3ff2bfafea118f5d5d54b88bd51eeed605cac60b3525f46f37"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "84e159edb038397caed148830d48651edd1ad469e54724da4ff8cd8929e18a8f",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "chat",
+                                   "model-selection",
+                                   "popover"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "mode-selector",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "@base-ui/react",
+                                           "@tabler/icons-react",
+                                           "clsx",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/input/mode-selector.tsx",
+                                        "installTarget":  "components/agent-elements/input/mode-selector.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "ccdd2de30de4b3242864f17a98943d46287f619279dc6b93a2945bb3f495bfe6"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/input/popover.tsx",
+                                        "installTarget":  "components/agent-elements/input/popover.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "db3e78c147bfcb101e3e733a020d7f51b06c92f43f474bceb1f71306d07223ed"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "f809f818b388cac2861ffff4bc57143f753211ff696bd551cc20b216b4a9fe24",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "chat",
+                                   "mode-selection",
+                                   "popover"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "user-message",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "@tabler/icons-react",
+                                           "ai",
+                                           "clsx",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+                                                   "https://agent-elements.21st.dev/r/file-attachment.json"
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/user-message.tsx",
+                                        "installTarget":  "components/agent-elements/user-message.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "8d3a5fec29a7f6edbf3e6ed87adbcff22306ee8c6e930b8380e0c8b4e65ee471"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/image-lightbox.tsx",
+                                        "installTarget":  "components/agent-elements/image-lightbox.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "4760a4fd4ac9d863a35accc26acff0504fe1e604f402af90b31b9b810346895c"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "0b23cc2958ce33233fbb8da44d0fd988426b1be361e4d12c3c909e7f7e070fd5",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "chat",
+                                   "message",
+                                   "attachments",
+                                   "lightbox"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "error-message",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "clsx",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/error-message.tsx",
+                                        "installTarget":  "components/agent-elements/error-message.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "7aff59f36a3b01b7c51ff09acb6d218fb0bbcb6b3ba6944b4de9cc410342b2ee"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "bcfeec67e8695698cd4742cc19c6e5a73ebfd8fe1b6c01fd6329e25ab4963b6a",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "chat",
+                                   "error",
+                                   "alert"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "markdown",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "@streamdown/code",
+                                           "clsx",
+                                           "streamdown",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/markdown.tsx",
+                                        "installTarget":  "components/agent-elements/markdown.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "5774a8ea60ff39ce635d0fff34ad47edf9655f6f6defa3f05942587f16db92ac"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "8204fb5c1c71b676e099b20680a177eabd7361b5c09c59541b3ec80cef861d05",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "chat",
+                                   "markdown",
+                                   "streaming",
+                                   "code"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "send-button",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "@tabler/icons-react",
+                                           "clsx",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/input/send-button.tsx",
+                                        "installTarget":  "components/agent-elements/input/send-button.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "a3e59598834e3e854e5b96f1f665391b4a2c2eef4a0e77d5b2464ba1e87293cc"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "89b4995d06aa38cded6369ee09f51aaa54c036aa40795078b30382ff68778bac",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "chat",
+                                   "composer",
+                                   "send",
+                                   "stop"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "attachment-button",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "@tabler/icons-react"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/input/attachment-button.tsx",
+                                        "installTarget":  "components/agent-elements/input/attachment-button.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "dd91d50da400e1881918be0b1a1382badf6e8a6853fa3d58245802a5bb7da47d"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "5f62686840baa105d98becd601c5efd25f76bcf7282d410d404afadbebe78b7c",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "chat",
+                                   "composer",
+                                   "attachment"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "file-attachment",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "@tabler/icons-react",
+                                           "clsx",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/input/file-attachment.tsx",
+                                        "installTarget":  "components/agent-elements/input/file-attachment.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "8619d5cd4b445d329e8ba706be317148bbae386788538832e610db763cd7a7bd"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/image-lightbox.tsx",
+                                        "installTarget":  "components/agent-elements/image-lightbox.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "4760a4fd4ac9d863a35accc26acff0504fe1e604f402af90b31b9b810346895c"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "b11be7c4f8738b9934cd2aa806b2dc5af1d89d4dbbc4e56026130b235a7ec1ed",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "chat",
+                                   "attachment",
+                                   "file",
+                                   "image",
+                                   "lightbox"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "text-shimmer",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "clsx",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/text-shimmer.tsx",
+                                        "installTarget":  "components/agent-elements/text-shimmer.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "70d6753e15afbdc9424a724b96ad03569834defc74de7edf51ae7f3acb0c1870"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "ded526bc97e752a62bc38ef169d8ee9c234b69700f2cb398a7b0012c8956995c",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "motion",
+                                   "loading",
+                                   "text"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "spiral-loader",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "clsx",
+                                           "lottie-react",
+                                           "next-themes",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/spiral-loader.tsx",
+                                        "installTarget":  "components/agent-elements/spiral-loader.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "c2d0fe50aeb3dac3b001a767dc8f15dfc137253ddb9c4a2415318c617d706250"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/spiral-loader-data.ts",
+                                        "installTarget":  "components/agent-elements/spiral-loader-data.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "6e90e646de678de9a8773e368c055d7c4f1a510e3011e7cab82d9137d6eed9a9"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "4a726a5b26be2dfe50b018e0104c583ef11c4b9fa790aeecca26afb195bd3d71",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "motion",
+                                   "loading",
+                                   "lottie"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "bash-tool",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "clsx",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+                                                   "https://agent-elements.21st.dev/r/text-shimmer.json"
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/bash-tool.tsx",
+                                        "installTarget":  "components/agent-elements/tools/bash-tool.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "37b761d3edda9cdc463bfd0b70f6828f34fa9c86599edbd4db921456370ef478"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/types/timeline.ts",
+                                        "installTarget":  "components/agent-elements/types/timeline.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "473a2eee0935a7095af87ce5906fb13b3ee8f102bf7e09cfe5811d4c0711faf7"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/hooks/use-tool-complete.ts",
+                                        "installTarget":  "components/agent-elements/hooks/use-tool-complete.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "8ebcacc22b933095ce04a8ca71c2954d758f2a6955ef09fcb1241a924f011da7"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/tool-adapters.ts",
+                                        "installTarget":  "components/agent-elements/utils/tool-adapters.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "1f3a748c20aed59deb3f12cb1b640b8a9c4110f63202041ddd2b8b31d45451c1"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/tool-approval-footer.tsx",
+                                        "installTarget":  "components/agent-elements/tools/tool-approval-footer.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "98249ac7469004851fa1f3688c8fe003b5fd9c3ade2a4b90645c1851e597ec73"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "e67352943642929d448aa44f77d45ccf4873b72ce2028e5f67fee25cb26cda7e",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "agent",
+                                   "tool",
+                                   "terminal",
+                                   "approval"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "edit-tool",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "@pierre/diffs",
+                                           "@tabler/icons-react",
+                                           "clsx",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+                                                   "https://agent-elements.21st.dev/r/text-shimmer.json"
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/edit-tool.tsx",
+                                        "installTarget":  "components/agent-elements/tools/edit-tool.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "1f7533ac4cc4f933dcf76e73e2ec1bd2434d51199a60c314465cc8e4197aa627"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/types/timeline.ts",
+                                        "installTarget":  "components/agent-elements/types/timeline.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "473a2eee0935a7095af87ce5906fb13b3ee8f102bf7e09cfe5811d4c0711faf7"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/hooks/use-tool-complete.ts",
+                                        "installTarget":  "components/agent-elements/hooks/use-tool-complete.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "8ebcacc22b933095ce04a8ca71c2954d758f2a6955ef09fcb1241a924f011da7"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/icons/file-ext-icon.tsx",
+                                        "installTarget":  "components/agent-elements/icons/file-ext-icon.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "4c4307b54c03c6ec199ef4beebd2b7587590d7d891f067329aed6de0fa0d7037"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/tool-adapters.ts",
+                                        "installTarget":  "components/agent-elements/utils/tool-adapters.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "1f3a748c20aed59deb3f12cb1b640b8a9c4110f63202041ddd2b8b31d45451c1"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/tool-approval-footer.tsx",
+                                        "installTarget":  "components/agent-elements/tools/tool-approval-footer.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "98249ac7469004851fa1f3688c8fe003b5fd9c3ade2a4b90645c1851e597ec73"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "9726ad5c31c029fe28e82bbe578baed99f09c6f8a3672a514efa54d622291f93",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "agent",
+                                   "tool",
+                                   "diff",
+                                   "approval",
+                                   "code"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "search-tool",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "@base-ui/react",
+                                           "@tabler/icons-react",
+                                           "clsx",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+                                                   "https://agent-elements.21st.dev/r/text-shimmer.json"
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/search-tool.tsx",
+                                        "installTarget":  "components/agent-elements/tools/search-tool.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "8c4f6445e812356e456e85041eee0db52920cac2808499bdf0df4083de4e5b58"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/types/timeline.ts",
+                                        "installTarget":  "components/agent-elements/types/timeline.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "473a2eee0935a7095af87ce5906fb13b3ee8f102bf7e09cfe5811d4c0711faf7"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/icons/source-icons.ts",
+                                        "installTarget":  "components/agent-elements/icons/source-icons.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "1606ce1c3626d8d6d80637215b3b7cf79f9c4ae534cde9adf2c5fad79aa90cf8"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/tool-row-base.tsx",
+                                        "installTarget":  "components/agent-elements/tools/tool-row-base.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "f049928325d2a323b2d158c318737333bed40c5ed22190798c6f7d7b8684ac57"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/hooks/use-tool-complete.ts",
+                                        "installTarget":  "components/agent-elements/hooks/use-tool-complete.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "8ebcacc22b933095ce04a8ca71c2954d758f2a6955ef09fcb1241a924f011da7"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/tool-adapters.ts",
+                                        "installTarget":  "components/agent-elements/utils/tool-adapters.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "1f3a748c20aed59deb3f12cb1b640b8a9c4110f63202041ddd2b8b31d45451c1"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "15ea6d49ce6f3eaa2170790681e071b0ef096c617802922909d61b5f2d7a9751",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "agent",
+                                   "tool",
+                                   "search",
+                                   "results"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "todo-tool",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "clsx",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+                                                   "https://agent-elements.21st.dev/r/text-shimmer.json"
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/todo-tool.tsx",
+                                        "installTarget":  "components/agent-elements/tools/todo-tool.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "8983f046db0953d27c9a0d010c89de965ac6f15f1a7e24e09695df79c06bb36a"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/icons.tsx",
+                                        "installTarget":  "components/agent-elements/icons.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "5deb63b538acb93562895f40eeaa1d367657d8f99956d52ca47ab6ba6f067aa6"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/format-tool.ts",
+                                        "installTarget":  "components/agent-elements/utils/format-tool.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "f65ef6ca216936846142e66f616595a1b1a3be11f5c032980ad0ed5291695e5b"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "d643dc0b27b51ee7de81bedaafb662fcb01352e34276cb157764401385a59cde",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "agent",
+                                   "tool",
+                                   "tasks",
+                                   "progress"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "plan-tool",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "@tabler/icons-react",
+                                           "clsx",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+                                                   "https://agent-elements.21st.dev/r/markdown.json"
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/plan-tool.tsx",
+                                        "installTarget":  "components/agent-elements/tools/plan-tool.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "81565457066c7c5c6f13452fcf1a1eba85f56425b3a321db4fa4183ae34da358"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/icons.tsx",
+                                        "installTarget":  "components/agent-elements/icons.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "5deb63b538acb93562895f40eeaa1d367657d8f99956d52ca47ab6ba6f067aa6"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/format-tool.ts",
+                                        "installTarget":  "components/agent-elements/utils/format-tool.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "f65ef6ca216936846142e66f616595a1b1a3be11f5c032980ad0ed5291695e5b"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "95478a15012ecb8cb3d0ced1b812391f4cc7182b83e567c2e22e6e6d43a62913",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "agent",
+                                   "tool",
+                                   "plan",
+                                   "approval",
+                                   "markdown"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "tool-group",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "@base-ui/react",
+                                           "@tabler/icons-react",
+                                           "clsx",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+                                                   "https://agent-elements.21st.dev/r/generic-tool.json",
+                                                   "https://agent-elements.21st.dev/r/text-shimmer.json"
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/tool-group.tsx",
+                                        "installTarget":  "components/agent-elements/tools/tool-group.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "73349250873dad695ffb337e4d23fbacdc26bcab22f3845b66df019ba627e451"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/tool-registry.ts",
+                                        "installTarget":  "components/agent-elements/tools/tool-registry.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "75a9146afa108008b869d3ab0d2b2842c2cdb02845a86560902f1ccac4d3e2fa"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/format-tool.ts",
+                                        "installTarget":  "components/agent-elements/utils/format-tool.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "f65ef6ca216936846142e66f616595a1b1a3be11f5c032980ad0ed5291695e5b"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/tool-row-base.tsx",
+                                        "installTarget":  "components/agent-elements/tools/tool-row-base.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "f049928325d2a323b2d158c318737333bed40c5ed22190798c6f7d7b8684ac57"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/types/timeline.ts",
+                                        "installTarget":  "components/agent-elements/types/timeline.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "473a2eee0935a7095af87ce5906fb13b3ee8f102bf7e09cfe5811d4c0711faf7"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/hooks/use-tool-complete.ts",
+                                        "installTarget":  "components/agent-elements/hooks/use-tool-complete.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "8ebcacc22b933095ce04a8ca71c2954d758f2a6955ef09fcb1241a924f011da7"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "f8c6ffc3d19e06df080d93dd149ad87b2336c8381c06f31f41c00298b08c6759",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "agent",
+                                   "tool",
+                                   "activity",
+                                   "delegation",
+                                   "progress"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "subagent-tool",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "@base-ui/react",
+                                           "@tabler/icons-react",
+                                           "clsx",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+                                                   "https://agent-elements.21st.dev/r/generic-tool.json",
+                                                   "https://agent-elements.21st.dev/r/text-shimmer.json"
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/subagent-tool.tsx",
+                                        "installTarget":  "components/agent-elements/tools/subagent-tool.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "9eca12231030c2e29c1a8bb14631249783258d3bd88afc8b4edea88e732319fc"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/tool-registry.ts",
+                                        "installTarget":  "components/agent-elements/tools/tool-registry.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "75a9146afa108008b869d3ab0d2b2842c2cdb02845a86560902f1ccac4d3e2fa"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/format-tool.ts",
+                                        "installTarget":  "components/agent-elements/utils/format-tool.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "f65ef6ca216936846142e66f616595a1b1a3be11f5c032980ad0ed5291695e5b"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/tool-row-base.tsx",
+                                        "installTarget":  "components/agent-elements/tools/tool-row-base.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "f049928325d2a323b2d158c318737333bed40c5ed22190798c6f7d7b8684ac57"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/types/timeline.ts",
+                                        "installTarget":  "components/agent-elements/types/timeline.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "473a2eee0935a7095af87ce5906fb13b3ee8f102bf7e09cfe5811d4c0711faf7"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/hooks/use-tool-complete.ts",
+                                        "installTarget":  "components/agent-elements/hooks/use-tool-complete.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "8ebcacc22b933095ce04a8ca71c2954d758f2a6955ef09fcb1241a924f011da7"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "8f1c6abd245127cf8d762f7aa4d0ac1782a1cb12fc2a36b09f44b79fa1361afa",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "agent",
+                                   "tool",
+                                   "delegation",
+                                   "activity"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "question-tool",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "@tabler/icons-react",
+                                           "clsx",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/question/question-tool.tsx",
+                                        "installTarget":  "components/agent-elements/question/question-tool.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "0470fab65b84711e2513b0c2cfb2f4cf8529af43b0633f4dfb6004742caf5f92"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/question/question-prompt.tsx",
+                                        "installTarget":  "components/agent-elements/question/question-prompt.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "0d5a337ff3f06c3ff2bfafea118f5d5d54b88bd51eeed605cac60b3525f46f37"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "e7e5d8290cd4353471f7ed41f68a8ae7244abada99b1d45618a791bb55df460e",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "agent",
+                                   "tool",
+                                   "questions",
+                                   "onboarding",
+                                   "form"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "mcp-tool",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "@base-ui/react",
+                                           "@streamdown/code",
+                                           "@tabler/icons-react",
+                                           "clsx",
+                                           "streamdown",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+                                                   "https://agent-elements.21st.dev/r/text-shimmer.json"
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/mcp-tool.tsx",
+                                        "installTarget":  "components/agent-elements/tools/mcp-tool.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "1ceeacf1c057b65bf70daf2b7b97edcd314a1de4e5da235290ceed40815c99d7"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/format-tool.ts",
+                                        "installTarget":  "components/agent-elements/utils/format-tool.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "f65ef6ca216936846142e66f616595a1b1a3be11f5c032980ad0ed5291695e5b"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/tool-registry.ts",
+                                        "installTarget":  "components/agent-elements/tools/tool-registry.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "75a9146afa108008b869d3ab0d2b2842c2cdb02845a86560902f1ccac4d3e2fa"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/tool-row-base.tsx",
+                                        "installTarget":  "components/agent-elements/tools/tool-row-base.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "f049928325d2a323b2d158c318737333bed40c5ed22190798c6f7d7b8684ac57"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "157cf5acd2ca523528eb3f53164d3e65ea6f7e17ae9677dc8a8ca6063737a379",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "agent",
+                                   "tool",
+                                   "mcp",
+                                   "results"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "thinking-tool",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "@base-ui/react",
+                                           "@tabler/icons-react",
+                                           "clsx",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+                                                   "https://agent-elements.21st.dev/r/text-shimmer.json"
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/thinking-tool.tsx",
+                                        "installTarget":  "components/agent-elements/tools/thinking-tool.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "df1cff0df392f458d9dba901e39a49f7b8de157b56d1285a0e4e2e5ad78183b5"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/types/timeline.ts",
+                                        "installTarget":  "components/agent-elements/types/timeline.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "473a2eee0935a7095af87ce5906fb13b3ee8f102bf7e09cfe5811d4c0711faf7"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/hooks/use-tool-complete.ts",
+                                        "installTarget":  "components/agent-elements/hooks/use-tool-complete.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "8ebcacc22b933095ce04a8ca71c2954d758f2a6955ef09fcb1241a924f011da7"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/tool-row-base.tsx",
+                                        "installTarget":  "components/agent-elements/tools/tool-row-base.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "f049928325d2a323b2d158c318737333bed40c5ed22190798c6f7d7b8684ac57"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/tool-adapters.ts",
+                                        "installTarget":  "components/agent-elements/utils/tool-adapters.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "1f3a748c20aed59deb3f12cb1b640b8a9c4110f63202041ddd2b8b31d45451c1"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "f73873bb1c1f4d95384cd3a86a0adc44307dac720181d3945b2362923a846e6c",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "agent",
+                                   "tool",
+                                   "status",
+                                   "reasoning"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  },
+                  {
+                      "name":  "generic-tool",
+                      "type":  "registry:ui",
+                      "description":  null,
+                      "dependencies":  [
+                                           "@base-ui/react",
+                                           "@tabler/icons-react",
+                                           "clsx",
+                                           "tailwind-merge"
+                                       ],
+                      "registryDependencies":  [
+                                                   "https://agent-elements.21st.dev/r/text-shimmer.json"
+                                               ],
+                      "files":  [
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/generic-tool.tsx",
+                                        "installTarget":  "components/agent-elements/tools/generic-tool.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "a2202fbc49df12b2a3239dce43636879b980d0f67e2e5621396739bea0989390"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/types/timeline.ts",
+                                        "installTarget":  "components/agent-elements/types/timeline.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "473a2eee0935a7095af87ce5906fb13b3ee8f102bf7e09cfe5811d4c0711faf7"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/hooks/use-tool-complete.ts",
+                                        "installTarget":  "components/agent-elements/hooks/use-tool-complete.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "8ebcacc22b933095ce04a8ca71c2954d758f2a6955ef09fcb1241a924f011da7"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/components/tools/tool-row-base.tsx",
+                                        "installTarget":  "components/agent-elements/tools/tool-row-base.tsx",
+                                        "type":  "registry:ui",
+                                        "sha256":  "f049928325d2a323b2d158c318737333bed40c5ed22190798c6f7d7b8684ac57"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/utils/cn.ts",
+                                        "installTarget":  "components/agent-elements/utils/cn.ts",
+                                        "type":  "registry:lib",
+                                        "sha256":  "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+                                    },
+                                    {
+                                        "registryPath":  "registry/agent-elements/agent-ui.css",
+                                        "installTarget":  "components/agent-elements/agent-ui.css",
+                                        "type":  "registry:style",
+                                        "sha256":  "ea6acc823e2dde38cadcd8978867e87d4ec354bc053d9b8e08bffa3c78f4dce1"
+                                    }
+                                ],
+                      "endpointSha256":  "b4f83a970e261058432b00053286c0a4c48153a9e358f177610c1050545050da",
+                      "sourceReviewed":  true,
+                      "status":  "source-reviewed",
+                      "tags":  [
+                                   "agent",
+                                   "tool",
+                                   "status",
+                                   "fallback"
+                               ],
+                      "variantReview":  "All props and source-defined states reviewed; no separate flavor endpoints exist in the pinned registry."
+                  }
+              ]
+}

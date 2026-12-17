@@ -1,0 +1,142 @@
+﻿{
+    "library":  "PrebuiltUI",
+    "officialSite":  "https://prebuiltui.com/",
+    "sourceRepository":  "https://github.com/prebuiltui/prebuiltui",
+    "sourceRevision":  "e6bf1133d86dd677eff542791be8574a6aae62d6",
+    "repositoryLicense":  "MIT",
+    "siteLicense":  "Free-site snippets licensed for end products, with standalone redistribution and competing-library restrictions; https://prebuiltui.com/policies/template-license",
+    "retrievedAt":  "2026-10-30",
+    "status":  "source-partial",
+    "scope":  {
+                  "officialSiteClaim":  "435+ components",
+                  "repoSupportedComponents":  2,
+                  "repositoryComponentFiles":  4,
+                  "sourceMissingForAdvertisedInventory":  "Exact website inventory/free-paid split and code not present in pinned repo. Dynamic View Code is not exposed through available retrieval tools.",
+                  "liveVerified":  0
+              },
+    "counts":  {
+                   "repoComponents":  2,
+                   "repoFlavors":  4,
+                   "sourceReviewed":  2,
+                   "siteAdvertisedAtLeast":  435,
+                   "websiteCodeUnavailable":  "unknown",
+                   "liveVerified":  0
+               },
+    "licenseEvidence":  {
+                            "path":  "LICENSE.md",
+                            "sha256":  "30ec72f331f37e38caa1fc087f62fe4763f255984518fe66178e1006819ef6fd",
+                            "bytes":  1086
+                        },
+    "readmeEvidence":  {
+                           "path":  "README.md",
+                           "sha256":  "7f4b0dc8c6035d2a4ca717c5a82a90f26b78a8ce12b0835a2630de14da93020d",
+                           "bytes":  1488
+                       },
+    "components":  [
+                       {
+                           "id":  "glowing-button-with-hover-effect",
+                           "name":  "Glowing Button with Hover Effect",
+                           "availability":  "free source in MIT repository",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Compact dark rounded button inside translucent padded frame; blurred white circle below rises slightly on hover. Frame scales 1.05 (300ms); glow moves (200ms).",
+                           "behavior":  "Pure Tailwind CSS hover effect; no props or state. Button has no type, link, or handler. JSX/HTML equivalent.",
+                           "triggers":  "Pointer hover only; no supplied touch or keyboard-focused visual state.",
+                           "propsDefaults":  "No props; hardcoded size/label. Semantic button with no action.",
+                           "dependencies":  [
+                                                "Tailwind; standalone HTML loads CDN"
+                                            ],
+                           "assets":  [
+                                          "No media; CSS blur"
+                                      ],
+                           "limitations":  "Hover-only, no focus-visible/reduced motion; demo does nothing; hardcoded dark palette.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Visual reference for restrained dark CTA glow after real action and focus treatment.",
+                           "tags":  [
+                                        "button",
+                                        "hover",
+                                        "glow",
+                                        "cta",
+                                        "tailwind",
+                                        "decorative-animation"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "React JSX",
+                                               "difference":  "Pinned standalone component implementation."
+                                           },
+                                           {
+                                               "name":  "HTML",
+                                               "difference":  "Equivalent static HTML/Tailwind version."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "components/buttons/glowing-button-with-hover-effect/button.html",
+                                               "sha256":  "9fd56c636fc28fcf1ffb77b9e14cf4bc123531b80649762edf4bd3ed84ce802d",
+                                               "bytes":  850
+                                           },
+                                           {
+                                               "path":  "components/buttons/glowing-button-with-hover-effect/button.jsx",
+                                               "sha256":  "4b59535e986ab32ab883e7100d84f7baa31c819d28941e7902c9cb62144d2d22",
+                                               "bytes":  625
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "blog-card-component",
+                           "name":  "Blog Card Component",
+                           "availability":  "free source in MIT repository",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Three horizontal editorial cards below centered heading/copy. Rounded remote photos, title/category; hover lifts slightly.",
+                           "behavior":  "Static three-card layout, no props/data/link/handler; duplicate titles. JSX/HTML equivalent.",
+                           "triggers":  "Hover translation only; cards are noninteractive divs.",
+                           "propsDefaults":  "No props; fixed content. Image alt is empty; Poppins is injected globally.",
+                           "dependencies":  [
+                                                "Tailwind",
+                                                "Google Fonts Poppins",
+                                                "Remote Unsplash"
+                                            ],
+                           "assets":  [
+                                          "3 Unsplash URLs",
+                                          "Google Fonts Poppins"
+                                      ],
+                           "limitations":  "No responsive breakpoints/wrapping; may compress or overflow. Duplicate titles, empty alt, external assets, global font reset.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Editorial card reference; adapt as responsive grid with unique copy, appropriate alt and link semantics.",
+                           "tags":  [
+                                        "blog-card",
+                                        "editorial",
+                                        "image-card",
+                                        "hover-lift",
+                                        "content-grid",
+                                        "tailwind"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "React JSX",
+                                               "difference":  "Pinned standalone component implementation."
+                                           },
+                                           {
+                                               "name":  "HTML",
+                                               "difference":  "Equivalent static HTML/Tailwind version."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "components/card/blog-card-component/card.html",
+                                               "sha256":  "1b64548b05b945e19ab1d3a839a3b78fe925b584c491da5920173aa916aeb776",
+                                               "bytes":  2403
+                                           },
+                                           {
+                                               "path":  "components/card/blog-card-component/card.jsx",
+                                               "sha256":  "3c5c42275f9d72d1dd5d9055799154ec56bc84c33f5f436cee380be44f95e12f",
+                                               "bytes":  2488
+                                           }
+                                       ]
+                       }
+                   ]
+}

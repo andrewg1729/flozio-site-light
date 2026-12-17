@@ -1,0 +1,700 @@
+﻿{
+    "library":  "Forge UI",
+    "officialSite":  "https://forgeui.in/",
+    "repository":  "https://github.com/AmanShakya0018/forgeui",
+    "repositoryRevision":  "8f6bb842c4353cff3afa7ad32a993b31909f6173",
+    "retrievedAt":  "2026-10-31",
+    "license":  {
+                    "type":  "custom, all rights reserved",
+                    "source":  "LICENSE",
+                    "sha256":  "7e5b0201c313bcb2f1471798388f87ba797d846030a33aecfc8896e41754b753",
+                    "summary":  "Personal/commercial project use and client work permitted; redistribution, resale, or uploading source/derivatives as a library, collection, template, starter, or distribution artifact prohibited."
+                },
+    "currentRegistry":  {
+                            "url":  "https://forgeui.in/r/registry.json",
+                            "sha256":  "a4a96192ec17d237aab6343550acfed66d396d011fe966b8a7cb741294715f51",
+                            "entries":  24,
+                            "currentNoTokenItems":  24,
+                            "sourceReviewed":  24,
+                            "liveVerified":  0,
+                            "agreement":  "Current served manifest differs from repository manifest; current served payload source is the analyzed source."
+                        },
+    "items":  [
+                  {
+                      "variants":  1,
+                      "description":  "Animated form mimicking account creation with progressive name/password animation and completion checkmarks.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/animated-form.json",
+                      "fit":  "reject",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/animatedform/animatedform.tsx",
+                                              "sha256":  "4832120923e5f4b9aba896b6ca4fb20d632eb53648db13b1df3abe9f6b7a380d",
+                                              "bytes":  11411,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "animated-form",
+                      "status":  "source-reviewed",
+                      "title":  "Animated Form"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "Animated OTP input with glowing digit transitions, inspired by Clerkâs authentication UI and rebuilt with custom behavior.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/animated-otp.json",
+                      "fit":  "conditional",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/animatedotp/animatedotp.tsx",
+                                              "sha256":  "eed4353742a5dfd5a2d54f344babea8f491c35887ff6bbd1a5961e1ee6909065",
+                                              "bytes":  5040,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "animated-otp",
+                      "status":  "source-reviewed",
+                      "title":  "Animated OTP"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "Switch tabs smoothly with motion-based underline or highlight effects.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/animated-tabs.json",
+                      "fit":  "candidate",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/animatedtabs/animatedtabs.tsx",
+                                              "sha256":  "09f09648071d0f6c15a8270fd2ce8e8734ce8a0fec495eca8c8ba8ba7040a2c2",
+                                              "bytes":  2844,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "animated-tabs",
+                      "status":  "source-reviewed",
+                      "title":  "Animated Tabs"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "A WebGL-powered animated background featuring layered simplex noise, glowing light effects, vignette, and subtle film grain for a dramatic ambiance.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/auralis.json",
+                      "fit":  "conditional",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/auralis/auralis.tsx",
+                                              "sha256":  "859a22ca1d11fd4efc9394566802aee34a9dfef963999cb646e6b16dd242d032",
+                                              "bytes":  5393,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "auralis",
+                      "status":  "source-reviewed",
+                      "title":  "Auralis"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "Animated radar-style component that simulates real-time bot detection using glowing pulses and scanning motion.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/bot-detection.json",
+                      "fit":  "reject",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/botdetection/botdetection.tsx",
+                                              "sha256":  "e5b5a10d4a47fd1e8cb9f5d984ea1c55d3b165952a371947e10d80866af97dbe",
+                                              "bytes":  5180,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "bot-detection",
+                      "status":  "source-reviewed",
+                      "title":  "Bot Detection"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "A WebGL-powered animated fluid effect featuring procedural noise, chromatic glint highlights, and dynamic lighting with film grain.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/chromatic-fluid.json",
+                      "fit":  "conditional",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/chromaticfluid/chromaticfluid.tsx",
+                                              "sha256":  "7a51cbb6cdd1b49dd28ab0fce05c662b08610a16078226969da9fd75fe1d2d38",
+                                              "bytes":  6033,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "chromatic-fluid",
+                      "status":  "source-reviewed",
+                      "title":  "Chromatic Fluid"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "A WebGL-powered animated cloud gradient that creates a soft, flowing sky-like background using layered noise and color blending.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/cloudscape.json",
+                      "fit":  "conditional",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/cloudscape/cloudscape.tsx",
+                                              "sha256":  "5954f4834b699cf921dee9b16955a8e51e9cac34e22a2f5cedd0bb3f42d91fdb",
+                                              "bytes":  8466,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "cloudscape",
+                      "status":  "source-reviewed",
+                      "title":  "Cloudscape"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "A WebGL-powered animated cosmic background featuring a procedural starfield with twinkling effects and flowing nebula-like wave distortions, rendered in real time using shaders.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/cosmicrift.json",
+                      "fit":  "conditional",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/cosmicrift/cosmicrift.tsx",
+                                              "sha256":  "20e5a4a8e13ddd7aff3f540ec68b0da63d414a80cea876836b302764c7d35d2c",
+                                              "bytes":  6940,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "cosmicrift",
+                      "status":  "source-reviewed",
+                      "title":  "Cosmic Rift"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "Visually demonstrates cross-framework adaptability using animated stack icons and a glowing pipeline effect.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/framework-agnostic.json",
+                      "fit":  "reject",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/frameworkagnostic/frameworkagnostic.tsx",
+                                              "sha256":  "793e4620508be0305fdad013d98ebca1a8a03884254576db0df27801ec282045",
+                                              "bytes":  11943,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "framework-agnostic",
+                      "status":  "source-reviewed",
+                      "title":  "Framework Agnostic"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "A security alert card inspired by Clerk\u0027s landing page, showcasing blocked emails with smooth hover animations.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/fraud-card.json",
+                      "fit":  "conditional",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/fraudcard/fraudcard.tsx",
+                                              "sha256":  "84e9358ca9c3c5ceddf3bf95c97dbb5f031f198924516213810096fadfa9e850",
+                                              "bytes":  7856,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "fraud-card",
+                      "status":  "source-reviewed",
+                      "title":  "Fraud Card"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "A WebGL-powered animated gradient that produces smooth, flowing light patterns using procedural noise and color blending.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/lumadrift.json",
+                      "fit":  "conditional",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/lumadrift/lumadrift.tsx",
+                                              "sha256":  "10a741771cddad148ce1181586cea4e2586ae2239ee600e552707394f1d6e9cc",
+                                              "bytes":  5252,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "lumadrift",
+                      "status":  "source-reviewed",
+                      "title":  "Luma Drift"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "A WebGL-powered nocturnal glow background with layered simplex noise, soft violet blooms, and a gentle drifting warp.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/noctylis.json",
+                      "fit":  "conditional",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/noctylis/noctylis.tsx",
+                                              "sha256":  "336ae32f29c44adae3d2d84a0385f143244cad9d07c4c59cf336f7dcbb07de30",
+                                              "bytes":  5787,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "noctylis",
+                      "status":  "source-reviewed",
+                      "title":  "Noctylis"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "Beautifully animated mobile UI inspired by Clerkâs product design, showcasing notifications with hover-triggered transitions and customizable content blocks.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/notification-center.json",
+                      "fit":  "reject",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/notificationcenter/notificationcenter.tsx",
+                                              "sha256":  "4df17ff9a95cf94b0c84e9a42949ceeeab487551e62040eb7f4cc243a43fcb2b",
+                                              "bytes":  9817,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "notification-center",
+                      "status":  "source-reviewed",
+                      "title":  "Notification Center"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "Animated onboarding progress card showing three steps with visual loaders, transitions, and completion indicators.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/progress-stack.json",
+                      "fit":  "candidate",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/progressstack/progressstack.tsx",
+                                              "sha256":  "962737679878d1dc5f610f162cd94f029cecb2dbcc22a6ccc9d50cadd408e01b",
+                                              "bytes":  3598,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "progress-stack",
+                      "status":  "source-reviewed",
+                      "title":  "Progress Stack"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "Dynamic security identity card with animated verification, glowing avatar outline, and infinite character scramble stream, inspired by Clerkâs product design.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/security-card.json",
+                      "fit":  "reject",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/securitycard/securitycard.tsx",
+                                              "sha256":  "edbc819059b9d1a763029ab05f3fba4fc6432a71c101f41ee9e9b46a0964be30",
+                                              "bytes":  9818,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "security-card",
+                      "status":  "source-reviewed",
+                      "title":  "Security Card"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "Interactive spectrum switcher with animated gradients, smooth dropdown transitions, and selectable themed color palettes.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/spectrum-switcher.json",
+                      "fit":  "candidate",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/spectrumswitcher/spectrumswitcher.tsx",
+                                              "sha256":  "e54fcc4c9da17648d85e655851e0e2dc66bdeb6bb6cc9afc98911ecad107b8cf",
+                                              "bytes":  7579,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "spectrum-switcher",
+                      "status":  "source-reviewed",
+                      "title":  "Spectrum Switcher"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "Animated stacked notification cards ripple open with smooth transitions, showing messages, signups, and billing reminders.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/stack-ripple.json",
+                      "fit":  "conditional",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/stackripple/stackripple.tsx",
+                                              "sha256":  "a5a799d461e30650438a1176527cf040b8eeeb9c2aea8c68c9a2b7e993ac3e25",
+                                              "bytes":  7937,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "stack-ripple",
+                      "status":  "source-reviewed",
+                      "title":  "Stack Ripple"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "A dynamic stats card comparing two individuals with avatars, data points, and animated background graph.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/stats-card.json",
+                      "fit":  "conditional",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/statscard/statscard.tsx",
+                                              "sha256":  "8477cdf36f19f6ce57c4bc4214e9f28d8e7ef4b2f9b350d3cfa7fc377c4207ac",
+                                              "bytes":  6790,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "stats-card",
+                      "status":  "source-reviewed",
+                      "title":  "Stats Card"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "A React component that animates rotating text characters using Motion, customizable by words, interval, styling, and animation timing.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/text-morph.json",
+                      "fit":  "conditional",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/textmorph/textmorph.tsx",
+                                              "sha256":  "0c6d485ac9d01ff4df4235e7381a803a3bac7ee75da0164cb556a739ade14a61",
+                                              "bytes":  2022,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "text-morph",
+                      "status":  "source-reviewed",
+                      "title":  "Text Morph"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "A stylish effect that sequentially fades in text on page load, creating a dynamic reveal.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/text-reveal.json",
+                      "fit":  "conditional",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/textreveal/textreveal.tsx",
+                                              "sha256":  "ba6d949b813f9c02a4a2b000cddf863ac3ad992234bf8a3908d6a283ab526c7a",
+                                              "bytes":  1557,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "text-reveal",
+                      "status":  "source-reviewed",
+                      "title":  "Text Reveal"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "A React component that creates an animated text shimmer effect using Motion, customizable by tag, duration, spread, delay, and repeat delay.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/text-shimmer.json",
+                      "fit":  "conditional",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/textshimmer/textshimmer.tsx",
+                                              "sha256":  "10a374b6d7e4a755795785f977fd2aecb822c77cc7ea89b0ee8f7555f3cd0517",
+                                              "bytes":  1855,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "text-shimmer",
+                      "status":  "source-reviewed",
+                      "title":  "Text Shimmer"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "Animated vault showcasing secure password input with motion effects and interactive hover-based unlock behavior, inspired by Clerkâs product design.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/vault-lock.json",
+                      "fit":  "reject",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/vaultlock/vaultlock.tsx",
+                                              "sha256":  "47b70838211ee5ee17d28841c0abe534a216c6df846b9c8ceb21884f03bad2c7",
+                                              "bytes":  6516,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "vault-lock",
+                      "status":  "source-reviewed",
+                      "title":  "Vault Lock"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "A WebGL-powered animated background featuring layered simplex noise, multi-color blending, vignette glow, and subtle film grain effects.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/velaris.json",
+                      "fit":  "conditional",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/velaris/velaris.tsx",
+                                              "sha256":  "11fb98edbff037caa2b9e14fd1ea2a10cebde26b46fb65451320dcd4a1a0a200",
+                                              "bytes":  5771,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "velaris",
+                      "status":  "source-reviewed",
+                      "title":  "Velaris"
+                  },
+                  {
+                      "variants":  1,
+                      "description":  "A WebGL-powered animated radial light effect featuring swirling color streaks, 3D noise-based flow, and dynamic color transitions with film grain.",
+                      "kind":  "registry:ui",
+                      "sourceEndpoint":  "https://forgeui.in/r/velora.json",
+                      "fit":  "conditional",
+                      "tags":  [
+
+                               ],
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/components/velora/velora.tsx",
+                                              "sha256":  "97f4bd52ec9d77265b13d718e3819ee6a997c7b400e0e579d09b674107e82596",
+                                              "bytes":  6943,
+                                              "type":  "registry:ui"
+                                          }
+                                      ],
+                      "name":  "velora",
+                      "status":  "source-reviewed",
+                      "title":  "Velora"
+                  }
+              ],
+    "payloadHashes":  [
+                          {
+                              "sha256":  "8a9a5cdd1f7a09b7ce2a78ccb26eda3219d9b9e390f0acea02645accbde2d2b6",
+                              "item":  "animated-form",
+                              "bytes":  12400
+                          },
+                          {
+                              "sha256":  "22dfcb2200f6f016b0f22165f075c013757c3bd30ceec01bdac547e3fc7fbb8e",
+                              "item":  "animated-otp",
+                              "bytes":  5772
+                          },
+                          {
+                              "sha256":  "a6bd5600b55205458ec55ca10e8d4f0783295c6b1dfb9e081126d24319c6b5b6",
+                              "item":  "animated-tabs",
+                              "bytes":  3443
+                          },
+                          {
+                              "sha256":  "cbc600a3154aa783c49ea3f09fece21c7a280897d03925bbe4196d07c843f1cf",
+                              "item":  "auralis",
+                              "bytes":  6117
+                          },
+                          {
+                              "sha256":  "f020821fde0d43e7a062c68af06f6d9b97ced1772a9ab6fb7d322a04b29ccac5",
+                              "item":  "bot-detection",
+                              "bytes":  5918
+                          },
+                          {
+                              "sha256":  "485d1b8ddd71f5962b56cd71a045c82cda5e0c2f8c3e67ad94f68bcf6b6c0ff9",
+                              "item":  "chromatic-fluid",
+                              "bytes":  6797
+                          },
+                          {
+                              "sha256":  "6146cd1fd2cf8155b1ea8750e9ccb8f60beb17ec229bdb3d7636ef55e3201701",
+                              "item":  "cloudscape",
+                              "bytes":  9336
+                          },
+                          {
+                              "sha256":  "c23172f7ecad4e0fc51f8233af94157a6e480abf4a319fb44dee0a27e45dc83e",
+                              "item":  "cosmicrift",
+                              "bytes":  7765
+                          },
+                          {
+                              "sha256":  "8a72fe2cdc26018fb1b17cf7e1364dcdcdbed59394dae9cb53cb81dcd7508156",
+                              "item":  "framework-agnostic",
+                              "bytes":  12935
+                          },
+                          {
+                              "sha256":  "d753d61bd0a640e9cfa3d241b363b5cfbd758d0440a2342edc21acb015327e83",
+                              "item":  "fraud-card",
+                              "bytes":  8743
+                          },
+                          {
+                              "sha256":  "82bad4fb79b88239076abe83ba4cf7fb9c3504723a1c6dd81c81a33290d643d6",
+                              "item":  "lumadrift",
+                              "bytes":  5946
+                          },
+                          {
+                              "sha256":  "c2ff557c345ff740dd7ee9168f56b26bbf56a91c597bc0e53828435d4a8ba2c3",
+                              "item":  "noctylis",
+                              "bytes":  6496
+                          },
+                          {
+                              "sha256":  "25aabfbd628b0c5ee65f83f17a587589d996692ef227cad041a5fc596e91dd99",
+                              "item":  "notification-center",
+                              "bytes":  10824
+                          },
+                          {
+                              "sha256":  "505c2a3d1626c93073ba0233d380ab44c95af098350abdfb69d4b8b84f24afcf",
+                              "item":  "progress-stack",
+                              "bytes":  4248
+                          },
+                          {
+                              "sha256":  "42e2acae9e9969c88d35b6632c36037a85266d1ac8b5270a10480a7150725598",
+                              "item":  "security-card",
+                              "bytes":  10731
+                          },
+                          {
+                              "sha256":  "69681d4efb98e7538dc814e13ab562f6fce21a2e1f09066bc672e4f4946b5a10",
+                              "item":  "spectrum-switcher",
+                              "bytes":  8457
+                          },
+                          {
+                              "sha256":  "416a3b5a74a625508e227163e19ea42d5c50fb067b76337fb5f49c51844dc675",
+                              "item":  "stack-ripple",
+                              "bytes":  8879
+                          },
+                          {
+                              "sha256":  "cbecfb74bb0cdf48edc9f58a455889e4cf36993d79c14467eb5a2c463cb73d53",
+                              "item":  "stats-card",
+                              "bytes":  7559
+                          },
+                          {
+                              "sha256":  "5f8bd21b23bfdb32c09258c0281d1f71c1487068d6316df3de1fa97a5aa854ef",
+                              "item":  "text-morph",
+                              "bytes":  2623
+                          },
+                          {
+                              "sha256":  "e6b566da6359d1ecc78fa1bfd17182bf63277b8b0fef69bcb1f064d01532c4c8",
+                              "item":  "text-reveal",
+                              "bytes":  2104
+                          },
+                          {
+                              "sha256":  "cdf7675cdb446d9b6487c533c8e491b87c8a74c1af2e28a6cb5dc7eff598c85a",
+                              "item":  "text-shimmer",
+                              "bytes":  2456
+                          },
+                          {
+                              "sha256":  "6f07487300b2aac7116f9142e7a44c78c303c3892a8704f47dfdfa021fc1f905",
+                              "item":  "vault-lock",
+                              "bytes":  7354
+                          },
+                          {
+                              "sha256":  "132b8a2558eda6518c94b70ea40cc9a408e30017841adc4f601b5b00719bcb7f",
+                              "item":  "velaris",
+                              "bytes":  6505
+                          },
+                          {
+                              "sha256":  "90e6cd72e8320b1184c61e0cb37fc393bff7ee1708a2f0186c5133dd290b5ffe",
+                              "item":  "velora",
+                              "bytes":  7722
+                          }
+                      ],
+    "repoOnly":  [
+                     {
+                         "status":  "stale-repo-only",
+                         "name":  "expandable-card",
+                         "reason":  "Present in pinned repository manifest but absent from current public no-token manifest.",
+                         "sourceSha256":  "f5e9e907810f04564f59551f192ec6d5fdbe16dc7feb8577b2ca0836ff123fc7",
+                         "sourcePath":  "registry/forgeui/expandable-card.tsx"
+                     },
+                     {
+                         "status":  "stale-repo-only",
+                         "name":  "notification-panel",
+                         "reason":  "Present in pinned repository manifest but absent from current public no-token manifest.",
+                         "sourceSha256":  "21236fc372cbb81d2efeb3ea2c0893fd42018529e8a69708ce0cfad2b3c0de7d",
+                         "sourcePath":  "registry/forgeui/notification-panel.tsx"
+                     },
+                     {
+                         "status":  "stale-repo-only",
+                         "name":  "onboard-card",
+                         "reason":  "Present in pinned repository manifest but absent from current public no-token manifest.",
+                         "sourceSha256":  "98bb764a8e7b7508bc473214c36742fce0cdbb48899a4244f600e1e0fc56ba74",
+                         "sourcePath":  "registry/forgeui/onboard-card.tsx"
+                     },
+                     {
+                         "status":  "stale-repo-only",
+                         "name":  "social-card",
+                         "reason":  "Present in pinned repository manifest but absent from current public no-token manifest.",
+                         "sourceSha256":  "8b8f12fef02360e58bc9e4549495fecb5e740f0c0d5b7a2dc54d06cb17fd43ba",
+                         "sourcePath":  "registry/forgeui/social-card.tsx"
+                     },
+                     {
+                         "status":  "stale-repo-only",
+                         "name":  "nebulore",
+                         "reason":  "Present in pinned repository manifest but absent from current public no-token manifest.",
+                         "sourceSha256":  "927ab3f4e38b2cf74acb41fec3db04e8138491a76875fa356f123c181ca0575a",
+                         "sourcePath":  "registry/forgeui/nebulore.tsx"
+                     }
+                 ],
+    "broaderScope":  {
+                         "docsSidebarPreviouslyEnumerated":  68,
+                         "marketingClaim":  "250+ premium UI components, blocks, and illustrations",
+                         "status":  "unreconciled",
+                         "reason":  "No single current public free/paid source inventory was retrievable for the larger docs/premium surface; excluded from reviewed free denominator."
+                     },
+    "counts":  {
+                   "currentRegistry":  24,
+                   "sourceReviewed":  24,
+                   "liveVerified":  0,
+                   "sourceFiles":  24,
+                   "oldRepoOnly":  5
+               }
+}

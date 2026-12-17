@@ -1,0 +1,25 @@
+﻿{
+    "library":  "Eldora UI",
+    "officialSite":  "https://www.eldoraui.site/",
+    "checkedAt":  "2026-10-28",
+    "status":  "queued",
+    "license":  null,
+    "sourceRevision":  null,
+    "scope":  {
+                  "inventoryStatus":  "not-started",
+                  "freeRecords":  null,
+                  "paidRecords":  null,
+                  "sourceMissingRecords":  null
+              },
+    "counts":  {
+                   "records":  0,
+                   "sourceReviewed":  0,
+                   "liveVerified":  0
+               },
+    "cursor":  {
+                   "phase":  "inventory",
+                   "nextIndex":  0,
+                   "nextItem":  null,
+                   "status":  "not-started"
+               }
+}

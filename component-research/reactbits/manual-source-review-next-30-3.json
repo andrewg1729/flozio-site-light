@@ -1,0 +1,632 @@
+[
+  {
+    "id": "reactbits/Micro/SquishSwitch",
+    "description": "Binary switch with spring-tracked thumb that stretches with movement velocity and changes track/thumb colors on state; supports tap and drag-to-toggle.",
+    "interaction": "Native button with switch role/aria-checked and optional associated visible label or ariaLabel; controlled/default state with onChange. Pointer tap toggles; drag starts after 4px mouse/8px touch and crosses midpoint to commit. Pointer cancellation/Escape restores the press-time value. Disabled is aria-disabled rather than native disabled, so it remains in keyboard focus order, though click/pointer state change is guarded. Touch uses pan-y.",
+    "motion": "Thumb x-position springs to either endpoint; useMotionValue velocity drives inverse scaleX/scaleY squash/stretch, hover swell, and CSS track/thumb color fades. Reduced motion sets stretch gain to zero, jumps x to endpoint, and reduces color transition to 1ms. It retains the animated state model without visual bounce.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A named binary preference such as enabling a real product option.",
+      "limits": "Not a generic action button. Provide visible label or meaningful ariaLabel. Disabled uses aria-disabled, not native disabled. Controlled parent must reflect onChange; drag chooses state at midpoint and cancellation restores initial state."
+    },
+    "searchTags": [
+      "switch",
+      "binary-preference",
+      "drag-toggle",
+      "velocity-squash",
+      "controlled-state",
+      "accessible-control"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, motion and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Backgrounds/GradientASCII",
+    "description": "WebGL2 ASCII-art field that rasterizes a moving abstract horizon/pinch/rise/eclipse into colored character glyphs, with configurable character/font atlas, glow and grain.",
+    "interaction": "Canvas is aria-hidden decorative output. Optional global pointer movement leaves a short glyph-scramble trail; pointerdown adds up to four decaying click waves/bursts. Props select shape, colors, character set, cell size, density, gradient/glyph opacity, flow/scale/softness, variation, light mode and DPR. ResizeObserver resizes offscreen field/halo targets; IntersectionObserver and visibilitychange pause/resume work.",
+    "motion": "Four WebGL2 passes: field shader shapes/noise and interaction auxiliary data; glyph shader maps luminance to a generated canvas glyph atlas; optional downsampled halo plus two-pass blur; composite adds gradient/glow/grain. Time drives shape flow and glyph flicker; intro reveals by shape depth over 2.4s. Reduced motion is captured once at mount: it skips intro, pointer trail/click input, glyph flicker and time evolution, but still renders continuously because frame loop condition treats reduced mode as busy. WebGL2/context/program failure has no visible fallback.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Atmospheric hero or section backdrop for a developer/creative tool when text contrast and content remain DOM-rendered above it.",
+      "limits": "High-cost WebGL2 shader pipeline with multiple framebuffer passes and generated glyph texture. Provide constrained canvas size/DPR and readable foreground; it is aria-hidden and does not provide text content. Reduced-motion mode still runs render RAF continuously, so avoid large always-visible surfaces."
+    },
+    "searchTags": [
+      "webgl2",
+      "ascii-art",
+      "shader-background",
+      "glyph-atlas",
+      "ambient-hero",
+      "pointer-scramble",
+      "glow-grain"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Backgrounds/FluxLines",
+    "description": "WebGL2 canvas of flowing paired noise contours rendered as luminous fluid filaments; palette, direction, turbulence, rim, shimmer, glow, opacity and light/dark output are configurable.",
+    "interaction": "Decorative aria-hidden canvas. Optional global pointer movement bends the field toward a damped mouse magnet; pointerdown adds a decaying local swirl if clickSwirl is enabled. ResizeObserver scales canvas up to DPR 2; IntersectionObserver and document visibility pause rendering offscreen/hidden. `paused` freezes time while allowing input/reveal effects to settle.",
+    "motion": "A fragment shader builds two animated value-noise fields, smoothly unions them, derives a narrow rim from field gradients, and adds shimmer, core line, glow and palette interpolation. Direction maps up/down/left/right. Intro reveal takes 1.8s. Frame loop sleeps once motion, magnet relaxation, reveal and swirl settle; reduced motion is sampled on mount, freezes field time, suppresses intro and click swirl, but pointer magnet interpolation can still animate. Requires WebGL2 and has no fallback.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Large abstract backdrop behind product-led content where luminous flowing lines support a technology or network story.",
+      "limits": "Keep copy and interactive content in DOM; canvas itself is aria-hidden. WebGL2-only and shader-intensive. Mouse interaction is global pointer tracking; disable it when the background should be static. Reduced motion freezes drift but still allows eased pointer response."
+    },
+    "searchTags": [
+      "webgl2",
+      "flowing-lines",
+      "noise-field",
+      "shader-background",
+      "mouse-magnet",
+      "click-swirl",
+      "ambient-hero"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Backgrounds/PatternWaves",
+    "description": "OGL/WebGL2 field of halftone marks mapped onto a lit, draped wave surface. Dot, square, plus, line, and glyph marks are available; six presets alter the wave, density, direction, and defaults.",
+    "interaction": "The decorative canvas has aria-hidden=true. When interactive, global pointermove tracks coordinates but only wakes/ripples when the pointer is within this container; pointerdown inside emits a burst. Pointer movement injects into a low-resolution, double-buffered ripple field only when EXT_color_buffer_float is available. Props control preset or individual pattern/wave/spacing/mark size/depth/light/shine/contrast/speed/scale/direction, colors/background/opacity/fade, glyph characters, cursor size/strength, intro, interaction, and pause. The host is full-size and overflow-hidden; it has no intrinsic height, so its parent must supply one.",
+    "motion": "A field pass evaluates silk/swell/ripple deformation and lighting into a grid texture, then a mark pass draws halftone shapes; glyph mode builds a canvas atlas from the configured character string. The silk default is dots at 9px spacing, speed 0.35, depth 0.95, direction 20 degrees, with a 2-second intro. The renderer caps DPR at 2 and at a 4.5-million-pixel budget. Automatic travel runs only when speed is nonzero, not paused, and reduced motion is off; frame scheduling stops when settled and restarts on prop changes, resize, pointer input, or visibility. ResizeObserver rebuilds size-dependent targets; IntersectionObserver stops offscreen frames; cleanup disconnects listeners/observers, disposes GPU targets and deliberately loses the WebGL context. Reduced motion is sampled once on mount: it skips the intro and disables ripple input and time evolution, then sleeps after a static redraw. Without WebGL2 there is no visual fallback; without float color targets, static waves still render but the fluid cursor ripple path is unavailable.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A contained atmospheric surface behind a short, DOM-rendered headline when a tactile halftone or terminal texture directly supports the section concept.",
+      "limits": "The canvas communicates no semantic content and may obscure copy through dense marks or animated highlights. The full-size parent must have a defined height. It requires WebGL2; pointer ripples also require EXT_color_buffer_float. Keep a CSS/solid-color fallback, preserve a quiet text zone, and avoid using the decorative pointer response as though it were a real product interaction."
+    },
+    "searchTags": [
+      "webgl2",
+      "ogl",
+      "halftone",
+      "wave-surface",
+      "glyph-atlas",
+      "shader-background",
+      "pointer-ripple",
+      "reduced-motion-static"
+    ],
+    "method": "Direct inspection of the pinned default TypeScript-Tailwind component implementation and paired CSS-equivalent utility styling, tracing preset/default values, props, shader passes, pointer input, ripple capability gating, render scheduling, resize/intersection lifecycle, cleanup, and reduced-motion behavior. Findings are source-derived, not live observations; the three other source flavors have recorded hashes but their implementation parity is not claimed."
+  },
+  {
+    "id": "reactbits/Backgrounds/MicroSlats",
+    "description": "Perspective field of rounded horizontal slats whose wave crests catch a white glint; four presets vary speed, chop, stretch and perspective.",
+    "interaction": "Decorative OGL canvas. Container-local pointer movement injects velocity/color splats into a GPU fluid field; click produces a three-jet splash. Cursor size/strength, trail, swirl and lean tune it. Defaults: swell, purple slats, 10×25px, 3px gap, interactive, 1.5s intro. The host fills a parent and has no intrinsic height.",
+    "motion": "The shader maps a perspective slat grid over a traveling directional wave. A separate fluid pipeline runs splat, optional vorticity, divergence, 16 pressure iterations, projection and advection; it is rendered into the slat field and can stop after its trail clears. DPR is capped at 2 and 4.5M output pixels; fluid target is only 96×96. Reduced motion is sampled at mount, freezes time, completes the intro immediately, and rejects pointer input; frame loop then sleeps once fluid settles. WebGL2 is required with no drawn fallback; float color-buffer support gates fluid interaction.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A restrained abstract hero texture for a product section that benefits from a wave or signal metaphor.",
+      "limits": "High motion/highlight and GPU shader cost can fight with text. The canvas is decorative and needs a sized parent, text contrast and static fallback. WebGL2 is required; fluid ripples additionally depend on float render targets. Reduced motion stops new input but is only read at mount."
+    },
+    "searchTags": [
+      "webgl2",
+      "ogl",
+      "perspective-slats",
+      "fluid-splat",
+      "pointer-splash",
+      "wave-background",
+      "reduced-motion-static"
+    ],
+    "method": "Direct inspection of pinned TS-TW implementation, including preset values, shader setup, multipass fluid solver, pointer queues, reduced-motion gate, pixel budget, visibility lifecycle and GPU capability checks; paired utility-based host styles reviewed. Source-derived, not live-observed; other flavor parity is pending."
+  },
+  {
+    "id": "reactbits/Backgrounds/ShapeWaves",
+    "description": "WebGPU/VGPU field of mixed geometric marks or selected squares/circles/triangles, shaped by a generated text mask and moving noise field.",
+    "interaction": "Canvas and wrapper are aria-hidden and pointer-events-none. The `text` prop becomes a canvas mask, not semantic DOM text. Pointer speed inside the host seeds CPU height-field splashes; scroll only invalidates cached bounds. Props set mask typography, shape, grid size, colors, flow/direction, glow, intro and pause. Defaults include blank mask, mixed shapes, 10px cell, 1.6s intro. The wrapper fills a parent.",
+    "motion": "WGSL noise drives GPU mark placement; a CPU ripple-height simulation is uploaded through a storage buffer, with mask texture and optional half-resolution glow/blur/composite passes. Intersection/document visibility, ResizeObserver and live prefers-reduced-motion changes govern scheduling. Reduced motion stops ambient drift and suppresses intro/replay, but pointer-generated splashes still animate and settle. GPU initialization/render errors dispose resources, hide the canvas and call onError; no fallback artwork is rendered.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A contained typographic or geometric accent when the displayed word is repeated as real accessible HTML nearby.",
+      "limits": "GPU text is rasterized into an aria-hidden mask, so it cannot carry the page’s actual heading or required copy. Pointer motion still creates ripples with reduced motion enabled. Requires WebGPU via vgpu and offers no visual fallback; source calls onError. Keep glow and labels separate from functional content."
+    },
+    "searchTags": [
+      "webgpu",
+      "vgpu",
+      "text-mask",
+      "geometric-field",
+      "pointer-ripple",
+      "glow-composite",
+      "canvas-decoration"
+    ],
+    "method": "Direct inspection of pinned TS-TW component, WGSL shader parameters, text-mask texture creation, storage-buffer ripple solver, input/scroll handlers, dynamic reduced-motion handling, observer lifecycle, and explicit GPU error path. Source-derived, not live-observed; other flavor parity is pending."
+  },
+  {
+    "id": "reactbits/Backgrounds/AeroShards",
+    "description": "Thousands of translucent or chrome-like 3D shards travel along layered procedural ribbons, with depth of field, glow, grain and vignette.",
+    "interaction": "WebGPU (`navigator.gpu` plus vgpu) canvas. Defaults to 1,300 glass shards, full composition, 2x DPR, intro, pointer parallax, click pulse, and press-and-hold gather. Pointerdown is ignored on common interactive HTML controls; holding >180ms gathers nearby shards, release kicks gathered shards, short release can add one of four fading rings. Count clamps to 100–6,000. Placement/material/colors/lighting and simulation parameters are configurable.",
+    "motion": "Deterministic seeded shard geometry is simulated, projected, depth-sorted and drawn through the vgpu pipeline. Traveling ribbon layers, roll, twist, drift, pointer lean and intro pause under reduced motion; pointer response and hold-gather are also disabled. Placement interpolation can still settle. RAF continues scheduling but returns early offscreen/hidden. WebGPU startup/render failure calls onError and removes the canvas, with no fallback; cleanup disposes GPU. This is unusually GPU- and fill-rate-heavy, especially at the 1,300 default and up to 6,000.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A single high-impact hero illustration for a creative or spatial product story, with real headline and CTA in DOM above it.",
+      "limits": "The composition is decorative and expensive; 1,300 default instances plus depth, glow and grain can compete with product copy. Requires WebGPU and has no fallback beyond onError. Keep count/DPR restrained and provide a static poster/color fallback. Click and hold are decorative global-pointer interactions, not product state."
+    },
+    "searchTags": [
+      "webgpu",
+      "vgpu",
+      "3d-shards",
+      "ribbon-field",
+      "press-and-hold-gather",
+      "pointer-parallax",
+      "gpu-intensive"
+    ],
+    "method": "Direct inspection of pinned TS-TW API/defaults, WebGPU initialization/failure handling, seeded geometry, simulation, render ordering, reduced-motion gates, pointer/hold/click lifecycle, visibility observer and cleanup. Source-derived, not live-observed; other flavor parity is pending."
+  },
+  {
+    "id": "reactbits/Backgrounds/GhostFibers",
+    "description": "Instanced 3D ribbons of glowing fiber dots/lines with layered wave/twist geometry, depth-of-field, sparkle and multilevel bloom; optional hover focus/parting and click pulse.",
+    "interaction": "Decorative aria-hidden WebGL2 canvas. Global pointer movement drives hover presence, focus depth, camera look and optional local parting. Pointerdown near the nearest sampled ribbon emits a traveling pulse unless reduced motion or interactive foreground target. Fiber count, density, layers (1?3), waves/twist, style (dots/dashes/lines), colors/gradient, depth-of-field, particles, sparkle and effects are tunable. ResizeObserver caps longest render dimension at 2400px; IntersectionObserver/page visibility pause.",
+    "motion": "Instanced vertex shader builds 24-unit parametric ribbons and beads (up to 180 threads ? ~260 beads ? 3 layers) plus separate dust particles; per-point effects include flow, tip, pulse, sparkle, fold highlights and hover parting. Bright-pass, five downsample bloom levels, upsample chain, and composite follow. Intro reveals over 2.6s. Reduced motion/paused freezes time, completes intro, disables active hover/pulse input and lets hover/pulse settle; RAF sleeps at rest. WebGL2 required, but float render target falls back to RGBA8.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A carefully bounded abstract fiber/ribbon visual for a product about creative systems or networks, where the geometry has metaphorical support.",
+      "limits": "High instance counts plus multi-pass five-level bloom. Cap render dimension and use conservative threads/density/layers/particles. Click pulse is suppressed for common interactive controls. Canvas is aria-hidden; all meaning must come from DOM. Ensure the fiber motif actually supports the section story."
+    },
+    "searchTags": [
+      "webgl2",
+      "instanced-ribbons",
+      "glowing-fibers",
+      "depth-of-field",
+      "bloom-chain",
+      "hover-parting",
+      "click-pulse"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Backgrounds/CRTWarp",
+    "description": "WebGL2 CRT/VHS-style warped scan field with feedback persistence, scanlines, mask aperture, bloom, RGB shift, noise/static/interference, vignette and optional pointer magnet/click channel flip.",
+    "interaction": "Decorative canvas. Global pointer position is spring-tracked as a local magnet when enabled. Global left pointerdown can trigger a timed channel/color flip unless the target is a common interactive element; under reduced motion it changes the channel immediately. ResizeObserver and IntersectionObserver/page visibility control redraw. FPS is capped by an explicit frame interval; columns/levels, mask, scanline strength, persistence, curvature, color, noise, flicker, interference, bloom and DPR are configurable.",
+    "motion": "Four WebGL2 programs draw a grid-content feedback buffer, glow extraction, two-axis blur and CRT display composite. Display adds curved screen, rounded corners, aperture mask, scanlines, RGB offset, animated noise/flicker, timed tear/roll/static channel flip, and mouse magnet. Intro warms/focuses/reveals over 1.8s. Reduced motion freezes field time, removes feedback persistence, flicker, intro and pointer response; click still changes channel instantly. Loop sleeps after transition/intro/magnet and a quiet window. Requires WebGL2, no fallback.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A deliberate retro terminal/device frame or nostalgic campaign visual where the CRT treatment supports real product content.",
+      "limits": "Four-pass feedback and bloom pipeline; control FPS, DPR, columns and surface size. Canvas is decorative. Click flip is global, but common interactive children are excluded. Reduced motion still permits instant channel change. Do not use the CRT effect to style ordinary product UI globally."
+    },
+    "searchTags": [
+      "webgl2",
+      "crt-warp",
+      "scanlines",
+      "feedback-buffer",
+      "vhs-glitch",
+      "aperture-mask",
+      "retro-terminal"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Backgrounds/MoltenMetal",
+    "description": "WebGL2 procedural molten-metal/ember/frost field built from layered warped trigonometric noise, with palette/core, glow, grain, reveal, pointer heat trails and click flares.",
+    "interaction": "Decorative canvas. Global pointer movement samples an up-to-16-point heat trail while inside when mouseInteraction/strength are enabled; left click creates up to eight flares unless it originated on common interactive DOM controls. ResizeObserver resizes; IntersectionObserver pauses offscreen. Props tune color mode, detail, fold/turbulence, thickness/glow/haze, rotation/offset, drift, intro, flare and DPR.",
+    "motion": "Fragment shader iterates up to eight folded warp/noise layers and derives palette brightness, transparency/light mode, heat and flare modulation. Intro reveal lasts 2.4s; cursor trail points fade over 0.9s and click flares over 1.8s. RAF continues continuously in this implementation even while paused/reduced because tick schedules the next frame before its quiet cutoff. Reduced motion freezes field time and drift and disables click flares, but `updateTrail` still accepts pointer heat and the continuous RAF remains. Requires WebGL2, no fallback.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Bold abstract hero backdrop when the product concept benefits from metallic liquid color and there is no need for direct canvas interaction.",
+      "limits": "Continuously renders even when paused/reduced; high-detail layered shader plus default DPR 2 can be costly across a large surface. Reduced motion still allows pointer heat trails. Keep copy in DOM and use one bounded canvas."
+    },
+    "searchTags": [
+      "webgl2",
+      "molten-metal",
+      "procedural-noise",
+      "shader-background",
+      "cursor-heat-trail",
+      "click-flare",
+      "ambient-hero"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Backgrounds/GradientWaves",
+    "description": "Ray-marched WebGL2 water surface with configurable horizon/wave/crest palette, lighting relief, fog, sheen and perspective; optional pointer parallax and click-triggered traveling swells.",
+    "interaction": "Decorative canvas inside a container. Global pointer movement steers camera/look and light direction while within the element. Left click creates up to four traveling surface swells, except clicks originating inside common interactive DOM controls. ResizeObserver measures surface; IntersectionObserver and document visibility pause/wake rendering. Props tune wave scale/ratio, amplitude, swell/turbulence, tilt/zoom/height, fog, quality steps, colors/light, intro, parallax, swell and DPR.",
+    "motion": "Fragment shader ray-marches the analytic wave surface (56/84/120 quality steps), estimates surface normals for lighting, applies fog, crest sheen, grain and alpha. Click swells are damped Gaussian bumps traveling across the surface for 3.2s; intro reveals over 2.6s. Reduced motion is queried on each tick: freezes animated wave time, skips intro and click swells, and centers pointer influence. RAF settles after a few quiet ticks when paused/reduced. Requires WebGL2 and has no fallback.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Hero/section atmosphere for fluid, creative or motion-oriented product messaging, with product UI kept as DOM.",
+      "limits": "Ray marching cost scales with canvas pixel count and selected quality. Cap DPR (default 2), avoid stacking large surfaces, and retain DOM contrast/content. Reduced motion suppresses major motion but source does not add a static poster/fallback for missing WebGL2."
+    },
+    "searchTags": [
+      "webgl2",
+      "ray-marched-water",
+      "wave-surface",
+      "pointer-parallax",
+      "click-ripple",
+      "ambient-hero",
+      "shader"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Backgrounds/WebThreads",
+    "description": "A WebGL2 shader draws tapered, layered luminous threads that converge at configurable pinch points, with color gradients, glow and optional surges.",
+    "interaction": "Decorative canvas, host fills a sized parent. Defaults: six threads, two violet/pink colors, 0.2 speed, mirrored, optional intro and pointer focus. Pointer movement focuses the closest thread; left pointerdown inside sends one of up to three timed surges, except when target is a common link/form/button control. Count caps at 24 and palette at six colors. No keyboard interaction.",
+    "motion": "Custom WebGL2 fragment shader computes the thread geometry, nodes/pinch, taper, palette and effects. ResizeObserver and IntersectionObserver manage sizing/visibility. Reduced motion is checked on each frame; it freezes travel, intro, shimmer and click surges, but pointer tracking/focus easing remains possible. RAF runs while moving or transient effects are active, then stops after several quiet ticks. WebGL2/program failure has no rendered fallback.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A sparse abstract connection motif behind a section whose real content explains the corresponding workflow.",
+      "limits": "Thread surges are generated decoration, not network telemetry. Canvas is aria-hidden and has no keyboard equivalent. Reduced motion does not disable direct pointer focus easing. Requires WebGL2 and a sized container; protect foreground contrast."
+    },
+    "searchTags": [
+      "webgl2",
+      "thread-field",
+      "pinch-point",
+      "pointer-focus",
+      "click-surge",
+      "abstract-network",
+      "shader-background"
+    ],
+    "method": "Direct inspection of pinned TS-TW API and normalization, custom WebGL2 shader, frame scheduler, reduced-motion behavior, pointer/foreground-control filtering, observers, and cleanup. Source-derived, not live-observed; other flavor parity is pending."
+  },
+  {
+    "id": "reactbits/Backgrounds/Topography",
+    "description": "Perspective 3D procedural terrain rendered as glowing topographic contour lines, relief, optional markers, fog/depth, animated camera travel/morph and hover lift/trace/light with click pulse or sculpt peak.",
+    "interaction": "Decorative aria-hidden canvas. Pointer ray-marches/ray-picks the actual procedural terrain; hover mode can lift/illuminate/trace, adjust camera parallax and depth-of-field focus. Click can add up to four traveling pulses or persistent sculpted peak when float-color target support exists. Global pointerdown is not filtered for foreground controls. ResizeObserver, IntersectionObserver and hidden-page pause; render cell field capped near 200k. WebGL2 required; float target optional, sculpt feature only when EXT_color_buffer_float exists. Context restoration rebuilds.",
+    "motion": "Terrain is generated from deterministic lattice noise, warped multiscale relief and detail; contour field and marker passes render against perspective terrain, then four bloom levels composite. Intro rises over 2.8s; travel/direction and morph animate terrain, optional glitch bands flicker. Reduced motion completes intro, freezes travel/morph/glitch and disables camera parallax; pointer hover interaction remains active, and click pulse/peak still triggers because click handler has no reduced-motion guard. RAF sleeps after transients settle unless continuous marker animation is enabled.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Topographic terrain graphic for a mapping, geospatial, infrastructure or planning story when the contour motif has contextual meaning.",
+      "limits": "Highly elaborate shader plus terrain picking/CPU relief calculations and bloom; bound canvas/DPR/line/marker counts. Click pulses are decorative and pointerdown may occur over controls. Reduced motion still permits hover and click animation. Sculpted peak needs float color-buffer extension; otherwise only that feature is unavailable. Keep meaning in DOM."
+    },
+    "searchTags": [
+      "webgl2",
+      "topographic-terrain",
+      "procedural-relief",
+      "contour-lines",
+      "hover-lift",
+      "click-pulse",
+      "terrain-sculpt",
+      "geospatial-visual"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing terrain generation/picking, pointer/click effects, render lifecycle, reduced-motion behavior and optional float-target sculpt path. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Backgrounds/LightTunnel",
+    "description": "WebGL2 perspective cable tunnel with animated colored pulse packets along curved fibers, configurable tunnel body, pulse density/colors, bend, sway, glow and fade.",
+    "interaction": "Decorative aria-hidden canvas. Pointer motion magnetically steers tunnel bend; pointerdown restarts a traveling surge if clickSurge is enabled (no foreground-control exclusion). Flow can run inward or outward. ResizeObserver and IntersectionObserver plus page visibility control render/wake. DPR capped at 2.",
+    "motion": "Fragment shader bends coordinates by depth, draws up to seven neighboring cable strands with randomized spacing/waviness and traveling probability-gated pulses, then builds glow/body/fade/light grading. Intro reveal lasts 1.8s; surge lasts up to 2.4s. Reduced motion sampled once freezes tunnel time/drift, skips intro, pointer steering and click surge; surge age still advances until settled, then RAF sleeps. No fallback on WebGL2 failure.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A contained perspective tunnel for a deliberate ?moving through a system? or data-flow visual in a product section.",
+      "limits": "Visual pulses are procedural decoration, not real data. Large canvases incur shader cost. Click surge listens globally and may trigger over foreground controls. Keep copy/UI in DOM; reduced motion suppresses major movement."
+    },
+    "searchTags": [
+      "webgl2",
+      "light-tunnel",
+      "cable-pulses",
+      "data-flow-visual",
+      "perspective",
+      "pointer-steering",
+      "shader-background"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Backgrounds/SlicedWaves",
+    "description": "Depth-stacked rows of glowing horizontal bars form curved, separated ribbons with a configurable three-color palette and post-processed bloom/grain.",
+    "interaction": "Decorative WebGL2 canvas within a full-size host. Defaults: three ribbons, warm/pink/blue colors, 1x speed, glow, grain, intro and pointer interaction. Pointer position picks the nearest projected bar and shifts its depth-of-field focus; there is no click action. Props control perspective, curve, slices, spacing, bars, ribbons, rotation, blur, fade and opacity.",
+    "motion": "CPU layout projects bar instances along depth; vertex/fragment shaders shade the slices and composite glow, exposure, grain and fade. Reduced motion is sampled once at mount, sets the intro complete, freezes time and disables pointer focus; observer-driven render sleeps at rest and offscreen, waking on resize/pointer/visibility. Render dimension caps at 2560px; absent float color-buffer support lowers light scale to 0.25. WebGL2 or shader setup failure returns without a fallback.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A contained decorative ribbon behind a concise heading or visual transition.",
+      "limits": "Bright bars and blur can compete with copy; keep a stable text region and static fallback. Requires WebGL2. Reduced-motion preference changes after mount are not observed. Pointer motion only moves depth focus, not a semantic control."
+    },
+    "searchTags": [
+      "webgl2",
+      "sliced-ribbons",
+      "depth-of-field",
+      "pointer-focus",
+      "glow-composite",
+      "grain",
+      "motion-reduced-static"
+    ],
+    "method": "Direct inspection of pinned TS-TW API/defaults, projected bar layout, WebGL2 shader/composite passes, reduced-motion snapshot, visibility/resize/pointer wake lifecycle, render-size cap, and float-target fallback behavior. Source-derived, not live-observed; other flavor parity is pending."
+  },
+  {
+    "id": "reactbits/Backgrounds/AcidSquares",
+    "description": "3D grid of soft-edged, glossy acid-colored tiles that bulge and pulse in traveling waves, with split-color lighting, camera perspective, hover press/lift and ripples.",
+    "interaction": "Decorative aria-hidden WebGL2 surface. Pointer ray-unprojects to ground plane to drive hover press/lift and camera look; pointerdown emits local ground ripple unless target is a common interactive control. Auto pulse ripples can originate at center or random positions. Props tune tile/gap/roundness/softness/bulge/rotation, wave, pulse, color/lighting/gloss, hover, camera, grain/fade, mesh detail low=150/medium=210/high=280, DPR and pause. ResizeObserver/IntersectionObserver and hidden-page pause. No fallback if WebGL2 unavailable.",
+    "motion": "Indexed tessellated grid mesh (150?280 cells per side) evaluated in vertex shader for rounded tile geometry, procedural wave deformation, pulse ripples, click ripple and hover displacement, with depth-tested lighting/gloss. Intro reveals over 3s and settles over 2.6s; ambient pulse ripples recur. Reduced motion completes intro, freezes wave/light clocks, disables hover and click effects; RAF sleeps after settling. However moving is `!paused && !reduced` independent of speed, so speed=0 still continuously renders. No preference-change listener.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Tactile playful backdrop for a creative/product section where glossy modular tiles reinforce the product visual language.",
+      "limits": "High tessellation (up to 280? cells) plus fragment lighting; cap area and detail. Canvas is decorative. It continually renders when unpaused even at speed=0. Reduced motion suppresses hover/click response. Click ripple excludes common UI controls."
+    },
+    "searchTags": [
+      "webgl2",
+      "3d-tiles",
+      "acid-gradient",
+      "procedural-waves",
+      "click-ripple",
+      "hover-press",
+      "glossy-grid"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing the mesh shader, ray-ground pointer effects, render lifecycle, reduced-motion behavior and click filtering. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Backgrounds/Scanner",
+    "description": "WebGL2 animated field of scanning spectral contour lines. A traveling sweep brightens and color-splits noisy wave contours; optional pointer lens and click pings bend/highlight the field.",
+    "interaction": "Decorative aria-hidden canvas. Global pointer movement tracks local coordinates for a smooth magnifying lens that can attract or repel the line field; pointerdown adds a ping if enabled (including when an underlying control is clicked; unlike some sibling shaders there is no interactive-target exclusion). Up to six pings animate. ResizeObserver and IntersectionObserver/visibility pause rendering. Controls cover sweep direction/reversal/width/trail, wave frequency/ripple, line density/width, RGB spread, scanlines/grain, color/light mode, intro, mouse radius/strength and DPR.",
+    "motion": "Shader combines four sinusoidal signal waves, periodic contour coverage, moving sweep/head/tail, local pointer lens and expanding decaying ping rings; optional scanline/vignette/grain grading. Intro reveals over 2s. Reduced motion is sampled once: freezes wave and sweep, blocks click pings, skips intro, but mouse lens/presence can still ease; RAF sleeps once presence and pings settle. No WebGL fallback or preference-change listener.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A stylized scan/diagnostic backdrop for security, observability or technical product sections when it does not imply actual telemetry.",
+      "limits": "The drawing is decorative simulation, not live scan data. Canvas is aria-hidden. Pointerdown pings can trigger when clicking foreground controls, so overlay placement/input routing matters. Reduced motion retains cursor lens response."
+    },
+    "searchTags": [
+      "webgl2",
+      "scanner-lines",
+      "contour-field",
+      "sweep-animation",
+      "pointer-lens",
+      "click-ping",
+      "security-visual"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Backgrounds/Ferrofluid",
+    "description": "A ray-marched glossy magnetic-fluid mound develops spikes and a crown around a moving cursor, with selectable flow, color, tilt and surface turbulence.",
+    "interaction": "Decorative WebGL2 canvas in an existing full-size host. Defaults to three white lights, down-flow, speed 0.5, mouse magnetism, 0.22-radius cursor, intro and click pulse. Pointer position is mapped onto the simulated ground; click inside injects a traveling pulse, except under reduced motion. Colors, transparency, opacity and mix-blend mode are configurable; extra div props pass to the host.",
+    "motion": "GPU simulation updates a texture state and a coarser bound field before ray-marched rendering. DPR and state-grid size are bounded by source logic; ResizeObserver/IntersectionObserver and visibility changes wake it. Reduced motion is sampled once: it freezes ambient wander and completes intro, but pointer magnet response remains live and RAF is unconditional while visible. WebGL2 and shader compilation are required; failure leaves no alternate rendering.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A contained, high-impact tactile visual for a real interaction/exploration story.",
+      "limits": "Dense peaks and glossy highlights can overpower text. The pointer effect is decorative and is still active with reduced motion. Requires WebGL2 and a sized host; provide a static fallback and never frame it as a measurement of real fluid or a product state."
+    },
+    "searchTags": [
+      "webgl2",
+      "ray-marched-fluid",
+      "magnetic-mound",
+      "cursor-magnet",
+      "click-pulse",
+      "shader-background",
+      "reduced-motion-pointer-exception"
+    ],
+    "method": "Direct inspection of pinned TS-TW props/defaults, WebGL2 simulation/state and bound passes, pointer/click mapping, reduced-motion branch, render loop, observer/visibility lifecycle, and host attributes. Source-derived, not live-observed; other flavor parity is pending."
+  },
+  {
+    "id": "reactbits/Backgrounds/Lightfall",
+    "description": "WebGL2 perspective lightfall scene: seeded bright streaks/orbs move along a warped spherical surface toward viewer, with color palette, twinkle, lens response, bloom and optional hold-to-warp acceleration.",
+    "interaction": "Decorative aria-hidden canvas. Pointer movement creates a damped local lens and magnetic boost; pointer down/up holds warp while within surface if enabled. Coordinates update from global pointer listeners; pointercancel/leave ends hold. ResizeObserver caps DPR at 2, IntersectionObserver and document visibility suspend work. Up to 8 colors, 1?16 streak layers, width/length/density/twinkle/head glow/depth, bloom/background glow, mouse radius/damping, lens, intro, fade and pause are adjustable. WebGL context restoration rebuilds renderer.",
+    "motion": "Streak shader ray-intersects a sphere-like surface then projects seeded streak trails, glints, ring frequencies and lens boost; four downsample/bloom levels blur and composite. Intro lasts 2.6s and adds acceleration while unfolding; hold-to-warp adds another acceleration. Reduced motion freezes travel, skips intro acceleration and hold warp and disables mouse engagement; it then renders transient settling only and RAF sleeps. Float targets fall back to RGBA8; WebGL2 required.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A cinematic contained light/signal motif in a hero or transition where the ?falling signal? idea supports real product content.",
+      "limits": "Procedural streaks are not real events/data. Canvas is decorative; provide DOM content and static fallback at integration if needed. Use conservative dimensions, DPR and bloom. Pointerdown holding applies only inside canvas; reduced motion suppresses major animated travel."
+    },
+    "searchTags": [
+      "webgl2",
+      "light-streaks",
+      "ray-surface",
+      "bloom-pipeline",
+      "pointer-lens",
+      "hold-to-warp",
+      "ambient-hero"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Backgrounds/LiquidEther",
+    "description": "Interactive 2D fluid dye simulation with cursor strokes and optional click bursts, palette-colored display, persistence, viscosity and edge bounce; idle mode can generate a pointer-wandering demonstration.",
+    "interaction": "Canvas is aria-hidden. Global pointer movement adds velocity splats into a grid fluid field; clickBurst injects a short directional impulse. After `autoResumeDelay` with no pointer inside, autoDemo wanders and applies simulated strokes; intro draws a scripted sweep. ResizeObserver limits backing pixels and simulation cells. Parameters control colors/intensity/mouse force/cursor size/persistence/viscosity/resolution/wall bounce/demo pace and DPR. WebGL context restoration rebuilds. Initialization returns without rendering if WebGL2 or float/half-float color-buffer extensions are unavailable.",
+    "motion": "GPU Navier?Stokes-style pipeline: splat velocity, optional viscosity smoothing, divergence, fixed pressure iterations, project divergence-free velocity, advect with persistence, then palette display. Reduced motion is sampled once: disables scripted intro and autoDemo and suppresses click burst, but direct pointer movement still injects flow. Offscreen and hidden page pause; render loop runs while autoDemo is enabled, fluid energy decays, or input remains. High DPR is capped by a 2.4M pixel budget and simulation grid capped at 1024 per dimension.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A hands-on creative surface or interactive art backdrop where fluid response itself is the point.",
+      "limits": "Requires WebGL2 plus EXT_color_buffer_float or EXT_color_buffer_half_float; no fallback. Fluid solver remains active on direct pointer input under reduced motion. AutoDemo is on by default and can look like fake live activity; turn it off for product sections. Canvas is decorative; do not present procedural flow as data."
+    },
+    "searchTags": [
+      "webgl2",
+      "fluid-simulation",
+      "gpu-advection",
+      "pointer-splat",
+      "click-burst",
+      "auto-demo",
+      "interactive-background"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Backgrounds/Prism",
+    "description": "WebGL2 ray-marched animated triangular prism/pyramid with looping spectral bands or custom palette, glow and optional pointer-driven rotation.",
+    "interaction": "Decorative aria-hidden canvas. `animationType` supports rotate, 3drotate, hover, static; mouse interaction and hover strength set pointer pose. WebGL2 fragment loop ray-marches up to 100 steps against pyramid distance field; optional 64-sample repeating palette texture is built from up to eight colors. ResizeObserver/IntersectionObserver and document visibility drive redraw. Resolution scales rendered canvas below CSS size.",
+    "motion": "Rotate modes animate orientation; hover mode only follows pointer with inertia; static has no spin. Intro ramps glow over 1.4s. Reduced motion sampled on mount freezes time, skips intro and disables pointer aim; loop sleeps after intro/settling. Noise can still cause additional redraw cycles only outside reduced path. No fallback for unavailable WebGL2.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A distinctive prism-shaped ambient hero visual for a polished creative/technical product.",
+      "limits": "Fragment shader ray-marches many samples per pixel. Lower resolution/DPR and constrain size. Canvas is decorative only. Reduced-motion is captured at mount (no preference-change listener), and no static fallback exists if WebGL2 fails."
+    },
+    "searchTags": [
+      "webgl2",
+      "ray-marched-prism",
+      "spectral-gradient",
+      "hover-tilt",
+      "shader-background",
+      "ambient-hero"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Backgrounds/DarkVeil",
+    "description": "Procedural dark flowing color veil rendered by a WebGL2 field pass and composite pass; a compiled-in CPPN network generates the base visual, then warp, grain, sheen, glow, fade and a selected tint grade it.",
+    "interaction": "Decorative aria-hidden canvas. Optional pointer tracking changes shader distortion/light position and creates drag inertia. A bounded reduced-resolution field buffer (`quality`, with a 900,000-pixel cap) is mipmapped then composited for glow/sheens. ResizeObserver/IntersectionObserver and visibility pause/wake. Props set color, scale, rotation, flow, warp/variation, brightness, sheen/glow/grain, quality, pointer strength, intro/fade/opacity/light mode and pause.",
+    "motion": "Field pass evaluates a fixed CPPN with matrix activations; composite samples the mipmapped field for sheen/bloom. Intro takes 1.8s. Reduced motion freezes field clock, skips intro, and disables intended pointer touch influence; however pointer position and drag inertia are still updated and can continue to perturb the field. RAF otherwise settles while paused/reduced. WebGL2 is required; float target extension is optional and RGBA8 fallback is used.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A contained atmospheric color veil in a hero where the product requires a dark, abstract visual field.",
+      "limits": "Decorative only. Cap quality and canvas area. Reduced-motion pointer drift remains due to pointer state/drag updates despite disabled touch influence. No DOM/static fallback; requires WebGL2. Keep text contrast and content outside shader."
+    },
+    "searchTags": [
+      "webgl2",
+      "cppn-shader",
+      "dark-veil",
+      "procedural-gradient",
+      "pointer-distortion",
+      "bloom",
+      "ambient-hero"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Backgrounds/LightPillar",
+    "description": "A ray-marched vertical light column grows through an intro reveal, rotates with layered flow and receives bloom/noise, with top-to-bottom color control.",
+    "interaction": "Decorative WebGL2 canvas fills a parent. Defaults: purple-to-pink, 0.3 rotation speed, interactive lean, click pulse, high quality, screen blend. Pointer movement leans/offsets the pillar; click adds up to three traveling axis pulses. Quality or explicit resolution controls render scale, with a runtime governor reducing scale after sustained slow frames. WebGL context loss is prevented and restoration remounts renderer.",
+    "motion": "March shader draws the column and composite pass applies bloom/glow and color. Reduced motion is sampled once; it skips intro, freezes rotation and blocks click pulse, while pointer tracking still wakes the renderer but interaction lean is gated. Visible/document observers stop/restart work; it sleeps once pulses and easing settle. WebGL2/program failure returns without a fallback; EXT_color_buffer_float enables full float targets, otherwise bloom scale is reduced.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A narrow luminous accent beside one short hero statement or as a section transition.",
+      "limits": "The column and bloom consume contrast and may crop depending on its parent aspect. Keep copy outside its bright axis and offer a still fallback. Requires WebGL2; reduced-motion is only read at mount."
+    },
+    "searchTags": [
+      "webgl2",
+      "ray-marched-light",
+      "vertical-pillar",
+      "bloom",
+      "pointer-lean",
+      "click-pulse",
+      "context-restore"
+    ],
+    "method": "Direct inspection of pinned TS-TW API/defaults, ray-march and composite shader pipeline, frame/reduced-motion and adaptive-quality branches, pointer and click pulse logic, visibility/context restoration, and cleanup. Source-derived, not live-observed; other flavor parity is pending."
+  },
+  {
+    "id": "reactbits/Backgrounds/Antigravity",
+    "description": "A seeded instanced field of 1,500 particles magnetizes into an orbiting ring around a cursor, with selectable particle shapes, colors, depth and ambient drift.",
+    "interaction": "WebGL2 canvas with optional continuous idle animation, mouse magnet, and press/release burst. Left pointer interaction only; pointerdown inside charges when clickBurst is enabled, release kicks particles outward. Defaults include capsules, three violet/pink/lilac colors, auto animation and 2.4M pixel budget; particle count can reach 20,000. Context loss cancels rendering and restoration rebuilds; there is no non-WebGL fallback.",
+    "motion": "CPU particle integration follows eased magnet/ring positions while instanced shader draws the field and generated OKLab palette. Reduced motion is sampled once: it skips intro and autoAnimate, suppresses click burst, and slows residual rotation to 30%, but direct pointer magnet movement remains enabled. The RAF loop continues every visible frame even when paused/reduced. Source supports context restoration and visibility/page gating.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Interactive decorative hero accent where a deliberate pointer response supports a creative-tool story.",
+      "limits": "It is visual particle theater, not gravitational data or a real orbit. Default 1,500 and maximum 20,000 instances can be costly; constrain count and DPR. Pointer motion remains active under reduced motion, and there is no WebGL2 fallback."
+    },
+    "searchTags": [
+      "webgl2",
+      "instanced-particles",
+      "magnetic-ring",
+      "click-burst",
+      "pointer-interaction",
+      "ambient-field",
+      "high-particle-count"
+    ],
+    "method": "Direct inspection of pinned TS-TW defaults/limits, seeded particle field, palette generation, simulation, reduced-motion and auto-animation logic, pointer charge/release burst, context restoration, visibility lifecycle, and canvas semantics. Source-derived, not live-observed; other flavor parity is pending."
+  },
+  {
+    "id": "reactbits/Backgrounds/Silk",
+    "description": "WebGL2 shaded silk/fabric field from a folded sinusoidal pattern, with configurable color, relief, sheen, glow, grain and optional pointer lighting/bend and click ripple rings.",
+    "interaction": "Decorative aria-hidden canvas. Global pointer tracking adjusts local contact/bend and light direction; pointerdown adds up to four expanding ripple rings when clickRipple enabled. ResizeObserver and IntersectionObserver/document visibility suspend offscreen/hidden work; DPR capped at 2. Props control scale/rotation, wave/ripple/fold, variation shift, interaction strength, sheen/depth/glow, fade/light mode and pause.",
+    "motion": "Field pass computes warped silk pattern and writes a quarter-resolution luminance target; composite derives neighboring gradients for normals, directional relief/specular highlights, optional mipmapped glow and faded edge mask. Intro unfolds over 2.2s with temporary speed rush; ripple rings decay over 1.6s. Reduced motion freezes flow, completes intro, disables pointer engagement and click ripples, then RAF settles. Does not watch preference changes. Requires WebGL2; no fallback.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Soft textile-like texture behind a section where a warm tactile material supports the story.",
+      "limits": "Can read as arbitrary fabric decoration; use only where that metaphor fits. Canvas is aria-hidden. Keep surface/DPR bounded; glow pass uses mipmaps and low-resolution field. Reduced motion still allows settling but removes ongoing motion."
+    },
+    "searchTags": [
+      "webgl2",
+      "silk-texture",
+      "fabric-shader",
+      "specular-relief",
+      "pointer-light",
+      "click-ripple",
+      "ambient-background"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Backgrounds/FloatingLines",
+    "description": "Three configurable perspective sine-wave line fields (top/middle/bottom) with palette, bend/hover/parallax, variable solid/dotted/dashed strokes, edge fade and glow.",
+    "interaction": "Decorative aria-hidden WebGL2 canvas. Global pointer movement smoothly warps line field, can bend near pointer and parallax; pointerdown adds up to three animated local click swirls if enabled. Per-wave positions, counts/distance, gradient, animation speed/amplitude, stroke width/style, glow, depth focus, edge fade, mouse damping and background/light mode are props. ResizeObserver and IntersectionObserver/page visibility are wired.",
+    "motion": "Shader analytically generates up to three sets of 24 line curves per wave using sine/cosine phase and logarithmic coordinate warp; optional click swirls rotate local coordinates, pointer response bends field, and glow is composited directly. Intro reveals over 1.8s. Reduced motion is sampled at mount, freezes time, skips intro and suppresses click swirls; pointer influence eases to zero. Notably frame always schedules another RAF, even after motion has stopped or while offscreen is false (offscreen callback exits, intersection reawakens); it does not sleep at rest. WebGL2 required, no fallback.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A soft, multi-line atmospheric treatment behind a creative/product hero when the layered waves echo the product story.",
+      "limits": "Always-running RAF makes static/reduced-motion use still consume render work while visible. Shader can become dense with three waves ? 24 lines. Decorative canvas only; keep copy in DOM and limit density/glow/area. No WebGL fallback."
+    },
+    "searchTags": [
+      "webgl2",
+      "floating-lines",
+      "sine-wave-field",
+      "pointer-bend",
+      "click-swirl",
+      "parallax",
+      "ambient-hero"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Backgrounds/SideRays",
+    "description": "WebGL2 source-side light fan with two color layers, soft glow, animated noise shafts and optional dust motes; source origin can be a corner or side.",
+    "interaction": "Decorative aria-hidden canvas. Optional global pointer tracking aims the fan and boosts an angular focus; mouse influence/followMouse control it. Origin controls flips/side geometry. ResizeObserver caps total canvas pixels at 2.4 million, maxRatio also limits DPR; IntersectionObserver and page visibility pause RAF. Handles WebGL context loss by stopping, then reconstructs renderer on context restoration.",
+    "motion": "Shader fans use angular noise for moving shafts, animated motes, radial reach/falloff, color blending, light/dark compositing and 1.6s reveal. Reduced motion is sampled once, still advances time at 30% speed during the short reveal, disables pointer aim and shaft sway, then normally settles/stops the RAF; preference changes are not observed. No fallback on WebGL2 initialization failure.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Edge/corner light wash to frame a hero or product visual without competing with copy.",
+      "limits": "Decorative and pointer-events:none. The per-canvas pixel budget helps control cost, but shader and moving motes still render at high visual detail. Do not rely on pointer focus as information; reduced motion keeps limited reveal-time movement."
+    },
+    "searchTags": [
+      "webgl2",
+      "light-rays",
+      "noise-shafts",
+      "edge-light",
+      "ambient-hero",
+      "pointer-aim",
+      "dust-motes"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Backgrounds/LightRays",
+    "description": "A procedural ray shader casts a configurable fan of atmospheric light from eight edge/corner origins, with haze, glow, color, distortion and optional pulses.",
+    "interaction": "Decorative WebGL2 canvas. Default origin top-center, white rays, speed 1, mouse-follow and cursor shadow enabled, click pulses enabled; up to four pulses. Pointer movement steers the fan and its nearby shadow; pointerdown inside adds a pulse unless reduced motion is requested. Context loss/restoration is handled; DPR/pixel budget are capped at 2.4M.",
+    "motion": "Shader time animates rays and atmosphere; frame sleeps only after speed, intro, pointer easing and pulses settle, and observers gate offscreen/page-hidden work. Reduced motion is sampled once: intro and cursor shadow/click pulses are suppressed, but ray time continues at 35% speed and mouse aim still eases. WebGL2/shader failure returns without a fallback.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Directional soft lighting behind a short headline where an edge-origin beam supports the composition.",
+      "limits": "The effect still moves at reduced speed under reduced-motion preference; it is not fully static. Bright rays can wash out copy. Requires WebGL2, and click pulses can be triggered anywhere inside the host, including atop foreground UI."
+    },
+    "searchTags": [
+      "webgl2",
+      "light-rays",
+      "procedural-shader",
+      "pointer-steering",
+      "click-pulse",
+      "edge-origin",
+      "reduced-motion-slowed"
+    ],
+    "method": "Direct inspection of pinned TS-TW defaults/origin map, shader inputs and ray composition, render scheduler, mount-time reduced-motion branches, pointer/pulse handlers, context restoration, pixel cap and observers. Source-derived, not live-observed; other flavor parity is pending."
+  },
+  {
+    "id": "reactbits/Backgrounds/PixelBlast",
+    "description": "A perspective pixel-art field of configurable square/circle/triangle/diamond/cross/ring marks, with ordered dithering, colored glow, texture/noise and cursor reveal/grow effects.",
+    "interaction": "Decorative WebGL2 canvas; default 3px squares, purple, reveal-on-hover, ripples, 2x DPR, intro and 0.5 speed. Pointer proximity animates a smoothed hover field; pointerdown inside adds a ripple. Up to ten click histories are encoded. Pattern scale/density, pixel jitter, edge fade, tilt, auto-ripple and palette control the field. Parent must set height.",
+    "motion": "A cell pass derives the packed shape/pattern field; a second shader adds pixel geometry, Bayer dithering, glow and compositing. DPR/targets are capped, ResizeObserver updates buffers, IntersectionObserver can pause offscreen by default, and frame scheduling sleeps after idle. Reduced motion is sampled at mount and freezes time/drift/auto-ripple, sets intro complete and blocks new click ripples; pointer hover/reveal easing remains active. WebGL2 or shader failure has no fallback.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A contained branded texture or deliberate pixel/retro section, with semantic content layered in HTML.",
+      "limits": "Pixel patterns and glow are decoration, not readable labels; pointer response remains active under reduced motion. High pattern density can obscure foreground copy. Requires WebGL2 and a defined-size parent; use a still fallback."
+    },
+    "searchTags": [
+      "webgl2",
+      "pixel-art",
+      "ordered-dither",
+      "hover-reveal",
+      "pointer-ripple",
+      "perspective-grid",
+      "reduced-motion-pointer-exception"
+    ],
+    "method": "Direct inspection of pinned TS-TW API/defaults, packed cell texture and main shader, DPR/offscreen lifecycle, pointer/ripple logic, reduced-motion branch and sleeping frame scheduler. Source-derived, not live-observed; other flavor parity is pending."
+  },
+  {
+    "id": "reactbits/Backgrounds/ColorBends",
+    "description": "Three.js full-surface shader of warped, folded color bands with custom palette, transparency, rotation/auto-rotation, noise and pointer distortion/parallax.",
+    "interaction": "Decorative WebGL canvas appended into a container. Pointer movement updates shader target locally; target is eased each animation frame. Props control colors (up to eight hex values), scale/frequency/warp iterations, mouse influence, parallax, intensity/band width, rotation, auto-rotation and transparency. ResizeObserver resizes or falls back to window resize.",
+    "motion": "Fragment shader repeatedly warps a normalized plane then accumulates bands from each color; speed changes shader time. A Three.js render loop runs continuously via requestAnimationFrame regardless of speed, reduced-motion preference, visibility or pointer. No reduced-motion handling and no canvas context-loss/reduced-motion fallback. Effect recreates renderer when core shader props change; other props sync uniforms.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Abstract color wash behind a creative product hero where custom palette and soft movement are desired.",
+      "limits": "Unconditionally continuous Three.js/WebGL render loop; no reduced-motion or offscreen pause. Limit to a small number/area, and plan a static fallback at integration level if motion or WebGL is unavailable. The container is decorative and should not carry meaning."
+    },
+    "searchTags": [
+      "threejs",
+      "webgl-shader",
+      "color-bands",
+      "warped-gradient",
+      "pointer-parallax",
+      "continuous-render",
+      "ambient-background"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  }
+]

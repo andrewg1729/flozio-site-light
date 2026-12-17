@@ -1,0 +1,222 @@
+﻿{
+    "description":  "External dependency source evidence for Kibo UI records; cache checkouts are gitignored and not redistributed.",
+    "retrievedAt":  "2026-10-29",
+    "dependencies":  [
+                         {
+                             "package":  "react-fast-marquee",
+                             "version":  "1.6.5",
+                             "license":  "MIT",
+                             "repository":  "https://github.com/justin-chu/react-fast-marquee",
+                             "sourceCheckout":  ".component-lab-cache/react-fast-marquee-source",
+                             "sourceRevision":  "65ba5bf04b4ed0df5030487397627f13ebec0e9b",
+                             "lockfileIntegrity":  "sha512-swDnPqrT2XISAih0o74zQVE2wQJFMvkx+9VZXYYNSLb/CUcAzU9pNj637Ar2+hyRw6b4tP6xh4GQZip2ZCpQpg==",
+                             "sourceNote":  "Exact source commit is version commit 1.6.5; Kibo lockfile pins package 1.6.5 with the recorded npm integrity.",
+                             "sourceFiles":  [
+                                                 {
+                                                     "path":  "LICENSE",
+                                                     "sha256":  "1fd8bab9c0e03c21b5f702165557af6bbe6a5c33406621868e427b4c00c57a2b",
+                                                     "bytes":  1088,
+                                                     "url":  "https://github.com/justin-chu/react-fast-marquee/blob/65ba5bf04b4ed0df5030487397627f13ebec0e9b/LICENSE"
+                                                 },
+                                                 {
+                                                     "path":  "package.json",
+                                                     "sha256":  "c220fd2e397c751a3cc55a128b8b3b723433e35ad88fb0522bd0738616d6a515",
+                                                     "bytes":  3130,
+                                                     "url":  "https://github.com/justin-chu/react-fast-marquee/blob/65ba5bf04b4ed0df5030487397627f13ebec0e9b/package.json"
+                                                 },
+                                                 {
+                                                     "path":  "src/components/Marquee.tsx",
+                                                     "sha256":  "2c328e95b7e72e3650755b916a03b17cb0379d0ea293ec5761f724606a96d5cc",
+                                                     "bytes":  9381,
+                                                     "url":  "https://github.com/justin-chu/react-fast-marquee/blob/65ba5bf04b4ed0df5030487397627f13ebec0e9b/src/components/Marquee.tsx"
+                                                 },
+                                                 {
+                                                     "path":  "src/components/Marquee.scss",
+                                                     "sha256":  "376913f0a3b8b2db3964931da6cd1745750f91eb5863c40a248f1e3712749fea",
+                                                     "bytes":  1551,
+                                                     "url":  "https://github.com/justin-chu/react-fast-marquee/blob/65ba5bf04b4ed0df5030487397627f13ebec0e9b/src/components/Marquee.scss"
+                                                 }
+                                             ]
+                         },
+                         {
+                             "package":  "@codesandbox/sandpack-react",
+                             "version":  "2.20.0",
+                             "license":  "Apache-2.0",
+                             "repository":  "https://github.com/codesandbox/sandpack",
+                             "sourceCheckout":  ".component-lab-cache/sandpack-source",
+                             "sourceRevision":  "7d60a4334980eef304d53b1c3df371ed6dbcf491",
+                             "lockfileIntegrity":  "",
+                             "sourceNote":  "Exact upstream v2.20.0 tag/commit. Preview execution uses the versioned hosted Sandpack bundler iframe; the remote runtime is an operational dependency.",
+                             "sourceFiles":  [
+                                                 {
+                                                     "path":  "LICENSE",
+                                                     "sha256":  "9a32a2f630ee4ee7b7e4a62fb2412c1fb3760eed329dd6af508d86bf739d7176",
+                                                     "bytes":  11079,
+                                                     "url":  "https://github.com/codesandbox/sandpack/blob/7d60a4334980eef304d53b1c3df371ed6dbcf491/LICENSE"
+                                                 },
+                                                 {
+                                                     "path":  "sandpack-react/package.json",
+                                                     "sha256":  "e79fd7ac849cf763b89e076d6e5f3ec4970c07c15eb4219b3c2c53be74c09b22",
+                                                     "bytes":  2939,
+                                                     "url":  "https://github.com/codesandbox/sandpack/blob/7d60a4334980eef304d53b1c3df371ed6dbcf491/sandpack-react/package.json"
+                                                 },
+                                                 {
+                                                     "path":  "sandpack-react/src/presets/Sandpack.tsx",
+                                                     "sha256":  "5d57491fe8464c9b0e03c1f7701a76fc19a8d649f41b48ff2f9b91ca2ec2781f",
+                                                     "bytes":  11246,
+                                                     "url":  "https://github.com/codesandbox/sandpack/blob/7d60a4334980eef304d53b1c3df371ed6dbcf491/sandpack-react/src/presets/Sandpack.tsx"
+                                                 },
+                                                 {
+                                                     "path":  "sandpack-react/src/contexts/sandpackContext.tsx",
+                                                     "sha256":  "7fc9ae3369dbb774f18171a5f9d83369faf432703a44e0a1c45feb69b3749292",
+                                                     "bytes":  1780,
+                                                     "url":  "https://github.com/codesandbox/sandpack/blob/7d60a4334980eef304d53b1c3df371ed6dbcf491/sandpack-react/src/contexts/sandpackContext.tsx"
+                                                 },
+                                                 {
+                                                     "path":  "sandpack-react/src/contexts/utils/useClient.ts",
+                                                     "sha256":  "906dd9eb8443b30e941e808e1495e0b70e0e524ed0a396547e79af7b88cc15e5",
+                                                     "bytes":  19526,
+                                                     "url":  "https://github.com/codesandbox/sandpack/blob/7d60a4334980eef304d53b1c3df371ed6dbcf491/sandpack-react/src/contexts/utils/useClient.ts"
+                                                 },
+                                                 {
+                                                     "path":  "sandpack-react/src/components/CodeEditor/index.tsx",
+                                                     "sha256":  "eb6602b2842e8b23687c007450b3ad80b4f01831db60c13b4521385bb24a2a2a",
+                                                     "bytes":  4573,
+                                                     "url":  "https://github.com/codesandbox/sandpack/blob/7d60a4334980eef304d53b1c3df371ed6dbcf491/sandpack-react/src/components/CodeEditor/index.tsx"
+                                                 },
+                                                 {
+                                                     "path":  "sandpack-react/src/components/CodeEditor/CodeMirror.tsx",
+                                                     "sha256":  "842bfab62e05dacfe681a6e6dfb3f01b07644c407ddf0fb557852723f276d4ce",
+                                                     "bytes":  14794,
+                                                     "url":  "https://github.com/codesandbox/sandpack/blob/7d60a4334980eef304d53b1c3df371ed6dbcf491/sandpack-react/src/components/CodeEditor/CodeMirror.tsx"
+                                                 },
+                                                 {
+                                                     "path":  "sandpack-react/src/components/Preview/index.tsx",
+                                                     "sha256":  "91752c1a224750131c13aec966cd0fee6ab9f00e4d637be0e69b5107b8b9047a",
+                                                     "bytes":  6303,
+                                                     "url":  "https://github.com/codesandbox/sandpack/blob/7d60a4334980eef304d53b1c3df371ed6dbcf491/sandpack-react/src/components/Preview/index.tsx"
+                                                 },
+                                                 {
+                                                     "path":  "sandpack-react/src/components/Console/SandpackConsole.tsx",
+                                                     "sha256":  "1e9184e1971d7f1d4755de12d814e8a9c90f411c7d927a4e0c567bde1c793a22",
+                                                     "bytes":  5736,
+                                                     "url":  "https://github.com/codesandbox/sandpack/blob/7d60a4334980eef304d53b1c3df371ed6dbcf491/sandpack-react/src/components/Console/SandpackConsole.tsx"
+                                                 },
+                                                 {
+                                                     "path":  "sandpack-react/src/components/FileExplorer/index.tsx",
+                                                     "sha256":  "21d2fc6abd07eca41db027281270331f775e99cf36e9fd44b59ee14acb5bcc07",
+                                                     "bytes":  2381,
+                                                     "url":  "https://github.com/codesandbox/sandpack/blob/7d60a4334980eef304d53b1c3df371ed6dbcf491/sandpack-react/src/components/FileExplorer/index.tsx"
+                                                 },
+                                                 {
+                                                     "path":  "sandpack-client/src/clients/runtime/index.ts",
+                                                     "sha256":  "6037caf2e96e63fb9430741fde3a80a1258f8d9c0508bd85e828c13d5100c8ed",
+                                                     "bytes":  14598,
+                                                     "url":  "https://github.com/codesandbox/sandpack/blob/7d60a4334980eef304d53b1c3df371ed6dbcf491/sandpack-client/src/clients/runtime/index.ts"
+                                                 }
+                                             ]
+                         },
+                         {
+                             "package":  "media-chrome",
+                             "version":  "4.14.0",
+                             "license":  "MIT",
+                             "repository":  "https://github.com/muxinc/media-chrome",
+                             "sourceCheckout":  ".component-lab-cache/media-chrome-source",
+                             "sourceRevision":  "133a4c7037103665eb17624a234872db145ca04e",
+                             "lockfileIntegrity":  "sha512-IEdFb4blyF15vLvQzLIn6USJBv7Kf2ne+TfLQKBYI5Z0f9VEBVZz5MKy4Uhi0iA9lStl2S9ENIujJRuJIa5OiA==",
+                             "sourceNote":  "Exact upstream v4.14.0 tag/commit; Kibo lockfile resolves the same version and records the npm integrity.",
+                             "sourceFiles":  [
+                                                 {
+                                                     "path":  "LICENSE",
+                                                     "sha256":  "24d3f27c193524e8ddfb3c3218e8982673a34d439b81fb10a7da880aa3dd5d97",
+                                                     "bytes":  1072,
+                                                     "url":  "https://github.com/muxinc/media-chrome/blob/133a4c7037103665eb17624a234872db145ca04e/LICENSE"
+                                                 },
+                                                 {
+                                                     "path":  "package.json",
+                                                     "sha256":  "73963569914389f2e794fffc31ea8dacdac50a313f1b86477768fa784e2da5c1",
+                                                     "bytes":  5782,
+                                                     "url":  "https://github.com/muxinc/media-chrome/blob/133a4c7037103665eb17624a234872db145ca04e/package.json"
+                                                 },
+                                                 {
+                                                     "path":  "src/js/media-controller.ts",
+                                                     "sha256":  "80b4aa9f9ce17f6f2b762d8098be584d2efbc20aecb92ec8f87360535b37e340",
+                                                     "bytes":  34576,
+                                                     "url":  "https://github.com/muxinc/media-chrome/blob/133a4c7037103665eb17624a234872db145ca04e/src/js/media-controller.ts"
+                                                 },
+                                                 {
+                                                     "path":  "src/js/media-container.ts",
+                                                     "sha256":  "70df758be261d90dd4355e1292b21dc747853550851f0c7c8d0903d75787d757",
+                                                     "bytes":  24364,
+                                                     "url":  "https://github.com/muxinc/media-chrome/blob/133a4c7037103665eb17624a234872db145ca04e/src/js/media-container.ts"
+                                                 },
+                                                 {
+                                                     "path":  "src/js/media-control-bar.ts",
+                                                     "sha256":  "dddb882e3aea30e2efb0e7b6e938f2759b05964f1bf0e9f78647dea8d7b5534d",
+                                                     "bytes":  3710,
+                                                     "url":  "https://github.com/muxinc/media-chrome/blob/133a4c7037103665eb17624a234872db145ca04e/src/js/media-control-bar.ts"
+                                                 },
+                                                 {
+                                                     "path":  "src/js/media-chrome-button.ts",
+                                                     "sha256":  "b7634756d7058de9a2700dd652dfad6196e4b6d64e009c58401a70a97c23280d",
+                                                     "bytes":  12985,
+                                                     "url":  "https://github.com/muxinc/media-chrome/blob/133a4c7037103665eb17624a234872db145ca04e/src/js/media-chrome-button.ts"
+                                                 },
+                                                 {
+                                                     "path":  "src/js/media-play-button.ts",
+                                                     "sha256":  "c4d87c00e9f061b2b0e98f7bf955caaf4668d6f26f0c6389a934ed46f8596a1a",
+                                                     "bytes":  3517,
+                                                     "url":  "https://github.com/muxinc/media-chrome/blob/133a4c7037103665eb17624a234872db145ca04e/src/js/media-play-button.ts"
+                                                 },
+                                                 {
+                                                     "path":  "src/js/media-seek-backward-button.ts",
+                                                     "sha256":  "5fca8c0f26cd9e602b745b2d5d16a5babd293dde7008e5345966baca55a4395c",
+                                                     "bytes":  3798,
+                                                     "url":  "https://github.com/muxinc/media-chrome/blob/133a4c7037103665eb17624a234872db145ca04e/src/js/media-seek-backward-button.ts"
+                                                 },
+                                                 {
+                                                     "path":  "src/js/media-seek-forward-button.ts",
+                                                     "sha256":  "4cb0103491a7dddf3c696efdd18c40449f46b06e951d5c4129bfc633600c7b88",
+                                                     "bytes":  3774,
+                                                     "url":  "https://github.com/muxinc/media-chrome/blob/133a4c7037103665eb17624a234872db145ca04e/src/js/media-seek-forward-button.ts"
+                                                 },
+                                                 {
+                                                     "path":  "src/js/media-mute-button.ts",
+                                                     "sha256":  "14af857407248630cf602dd4c74bd0cf96d4277b175a0d9d49daa75b5aea7de8",
+                                                     "bytes":  4844,
+                                                     "url":  "https://github.com/muxinc/media-chrome/blob/133a4c7037103665eb17624a234872db145ca04e/src/js/media-mute-button.ts"
+                                                 },
+                                                 {
+                                                     "path":  "src/js/media-time-display.ts",
+                                                     "sha256":  "e145f21e07368895dc9f8f8a2e50a36351ab16e28a6ce64c8b3d8f764f3aa453",
+                                                     "bytes":  8549,
+                                                     "url":  "https://github.com/muxinc/media-chrome/blob/133a4c7037103665eb17624a234872db145ca04e/src/js/media-time-display.ts"
+                                                 },
+                                                 {
+                                                     "path":  "src/js/media-time-range.ts",
+                                                     "sha256":  "4211f9ad0cbf09b03a24513e693af669b9bbd983f5996da0f3330f249cffae2b",
+                                                     "bytes":  34206,
+                                                     "url":  "https://github.com/muxinc/media-chrome/blob/133a4c7037103665eb17624a234872db145ca04e/src/js/media-time-range.ts"
+                                                 },
+                                                 {
+                                                     "path":  "src/js/media-volume-range.ts",
+                                                     "sha256":  "b0c157c909b712c02662046b8ad0a585db171c2f808d2e37f94129a03ed21051",
+                                                     "bytes":  3305,
+                                                     "url":  "https://github.com/muxinc/media-chrome/blob/133a4c7037103665eb17624a234872db145ca04e/src/js/media-volume-range.ts"
+                                                 },
+                                                 {
+                                                     "path":  "src/js/media-chrome-range.ts",
+                                                     "sha256":  "3a2a3ebbbff28e8e61fb1a483ccae760eedb3e670559f7aa8b7fa332328a83e1",
+                                                     "bytes":  22557,
+                                                     "url":  "https://github.com/muxinc/media-chrome/blob/133a4c7037103665eb17624a234872db145ca04e/src/js/media-chrome-range.ts"
+                                                 },
+                                                 {
+                                                     "path":  "src/js/media-store/media-store.ts",
+                                                     "sha256":  "2b4f44764d33aab88d5f2321bd4c8de285ec3d8ceb6bde914ba709cf0d6ca3c4",
+                                                     "bytes":  24480,
+                                                     "url":  "https://github.com/muxinc/media-chrome/blob/133a4c7037103665eb17624a234872db145ca04e/src/js/media-store/media-store.ts"
+                                                 }
+                                             ]
+                         }
+                     ]
+}

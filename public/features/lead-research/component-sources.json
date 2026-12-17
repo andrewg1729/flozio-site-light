@@ -1,0 +1,35 @@
+{
+  "page": "Flozio lead research — feature-page revision",
+  "reference": "https://clickup.com/teams/sales",
+  "referenceCss": "https://clickup.com/_next/static/css/a38250de86c615bd.css",
+  "sources": [
+    {
+      "path": "component-previews\\lead-research\\revision-entry.tsx",
+      "sha256": "908c2b5cbbff539e3d3d0c6f9e384d6672fd4b159523e1b448efaba71f58df86"
+    },
+    {
+      "path": ".component-lab-cache\\motiq-source\\packages\\registry\\registry\\ai\\source-citation-rail.tsx",
+      "sha256": "5330898897875f6332c8093cdfd771c52fc3df021b44997f267fffa11a9e85c0"
+    },
+    {
+      "path": ".component-lab-cache\\motiq-source\\apps\\docs\\app\\_previews\\catalog\\source-citation-rail.tsx",
+      "sha256": "750cb63afe8607062d38a79e0fdc2834bd09662c78d7f619836676f898103e82"
+    },
+    {
+      "path": ".component-lab-cache\\uaiblocks-git\\src\\registry\\uai\\blocks\\research-session.tsx",
+      "sha256": "47e1e372ed70335877bd60616fa3b80a6a0d85ef107df3053fc24d6cc6011f82"
+    },
+    {
+      "path": ".component-lab-cache\\uaiblocks-git\\src\\components\\registry\\ai-blocks\\research-session-preview.tsx",
+      "sha256": "1f5a9af9e544b3cb2b7aaaf349735281696ca7e066f3bf22e47de066b102a125"
+    },
+    {
+      "path": ".component-lab-cache\\lead-research\\revision\\research-example.tsx",
+      "sha256": "d0f85c4e3d55c83987aad6167f9bf89be49a6147e7befb24366347d5402c7cdc"
+    },
+    {
+      "path": ".component-lab-cache\\lead-research\\revision\\rail-example.tsx",
+      "sha256": "e75b3e27e4ad6c9630c007edff1d0b469d3e7dbefcb0e297af728eda7ea46159"
+    }
+  ]
+}

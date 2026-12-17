@@ -1,0 +1,53 @@
+{
+  "library": "Delta Components",
+  "officialSite": "https://www.deltacomponents.dev/",
+  "repository": "https://github.com/pprunty/deltacomponents.dev",
+  "retrievedAt": "2026-10-31",
+  "revision": null,
+  "license": {
+    "name": "MIT",
+    "evidence": "Official public GitHub repository landing page links an MIT license.",
+    "url": "https://github.com/pprunty/deltacomponents.dev/blob/main/LICENSE.md"
+  },
+  "status": "skipped-user-direction-source-unavailable",
+  "sourceAccess": {
+    "repositoryVisibility": "public",
+    "workspaceGit": "failed: could not connect to github.com:443",
+    "webRepositoryRoot": "readable",
+    "webSourceTree": "registry subtree returned cache miss",
+    "officialRegistryPayload": "not retrievable with available tools",
+    "sourceReviewedCount": 0,
+    "liveVerifiedCount": 0
+  },
+  "inventory": {
+    "status": "unreconciled",
+    "homepageVisibleNamedEntries": 9,
+    "docsNavigationCount": 11,
+    "discrepancy": "Official homepage and docs navigation counts differ; registry metadata could not be fetched.",
+    "namesVisibleOnHomepage": [
+      "Code",
+      "Button",
+      "Tooltip",
+      "Product Card",
+      "Tabs",
+      "Editor",
+      "Alert",
+      "Embed",
+      "Image"
+    ]
+  },
+  "records": [],
+  "evidence": [
+    {
+      "type": "official-docs",
+      "url": "https://www.deltacomponents.dev/docs",
+      "supports": "Registry and installation overview only; not direct component source review."
+    },
+    {
+      "type": "official-repository",
+      "url": "https://github.com/pprunty/deltacomponents.dev",
+      "supports": "Public repository, project description, and MIT license link. Exact revision unavailable."
+    }
+  ],
+  "nextCursor": "HeroUI"
+}

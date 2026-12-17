@@ -1,0 +1,1540 @@
+﻿{
+  "library": "Fumadocs",
+  "officialSite": "https://www.fumadocs.dev/",
+  "officialRepository": "https://github.com/fuma-nama/fumadocs",
+  "checkedAt": "2026-10-29",
+  "status": "Source-goal complete for documented UI inventory: 25/25 records reviewed at pinned revision. No live verification.",
+  "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+  "repositoryLicense": "MIT",
+  "scope": {
+    "description": "Documented free Fumadocs UI components, default MDX component family, search UI and layouts/configuration presented under the official UI documentation. Framework/core integrations outside the UI docs are not counted as visual components.",
+    "inventoryStatus": "source-review-complete",
+    "freeRecords": 25,
+    "paidRecords": null,
+    "sourceMissingRecords": null,
+    "sourceAccess": "Pinned repository cloned into isolated .component-lab-cache/fumadocs-source; all files remain local for research.",
+    "liveVerification": "Not performed."
+  },
+  "counts": {
+    "records": 25,
+    "sourceReviewed": 25,
+    "documentationReviewed": 25,
+    "liveVerified": 0
+  },
+  "cursor": {
+    "phase": "direct-source-review",
+    "nextIndex": 25,
+    "nextItem": null,
+    "status": "25/25 inventory records source-reviewed."
+  },
+  "records": [
+    {
+      "id": "accordion",
+      "title": "Accordion",
+      "recordType": "component",
+      "description": "Expandable FAQ/disclosure group built on Base UI; the docs mention a Radix UI package variant. Supports single/multiple, orientation, focus looping, keepMounted, deep-link opening by id.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/components/accordion",
+      "license": "MIT (pinned repository LICENSE; package-specific file not found in the reviewed source paths)",
+      "dependencies": [
+        "fumadocs-core",
+        "react"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/components/accordion.tsx",
+          "sha256": "f68705f1516b58d0925b044dd81b12693e2cfabb0a3e539c3f92e3792e49bf32",
+          "bytes": 3164,
+          "lines": 111
+        },
+        {
+          "path": "packages/radix-ui/src/components/accordion.tsx",
+          "sha256": "8a9a2724f9904bc743d3f2ed07e069cf5613890307e51e14e3044e3e235992b7",
+          "bytes": 3245,
+          "lines": 113
+        },
+        {
+          "path": "packages/base-ui/src/components/ui/accordion.tsx",
+          "sha256": "7d20ed859f3287640bd00ea40849a586c76d33e43e9b3e3e2b47f839192af033",
+          "bytes": 2357,
+          "lines": 86
+        },
+        {
+          "path": "packages/radix-ui/src/components/ui/accordion.tsx",
+          "sha256": "c6a9be2befb18410b394ab91316e308bf2dd0aa152369688bc24e61f8d50b302",
+          "bytes": 2098,
+          "lines": 86
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/accordion.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/accordion.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/ui/accordion.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/ui/accordion.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Base UI and Radix flavors share the same API-level purpose, card framing, deep-link behavior and copy-link button. Base UI forwards `defaultValue` but then controls Root through its own value state initialized once; Radix explicitly handles `type` single/multiple and initializes state to matching string/array shape. Panel hiddenUntilFound is Base-only. Underlying primitives and keyboard behavior come from their respective primitive packages.",
+      "flozioFit": "Could adapt as FAQ or grouped help answers. It is semantically useful, but keep the Fumadocs theme classes and copy-link behavior only if they fit the site.",
+      "tags": [
+        "faq-disclosure",
+        "compound-accordion",
+        "hash-deep-link",
+        "copy-link-action",
+        "base-ui-and-radix-flavors",
+        "hidden-until-found-base-only"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Compound FAQ disclosure group: Accordions applies the card/border treatment, supports title/value and deep-link open by hash, copies a shareable hash link, and wraps each panel in a content region. Base UI implementation holds the current selection in local state and uses `hiddenUntilFound`; Radix uses a string-or-array value, single mode is collapsible, and panel has no hiddenUntilFound prop."
+    },
+    {
+      "id": "auto-type-table",
+      "title": "Auto Type Table",
+      "recordType": "component",
+      "description": "Server-only generated TypeScript API table using fumadocs-typescript; accepts file path/name or inline type and compiler generator options.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/components/auto-type-table",
+      "license": "MIT (pinned repository LICENSE; package-specific file not found in the reviewed source paths)",
+      "dependencies": [
+        "fumadocs-core",
+        "react"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/typescript/src/ui/auto-type-table.tsx",
+          "sha256": "d58845dee702b9230ab5f397cf7e1f6ba8ea19a865cc8db4fc37adecffdcaf19",
+          "bytes": 3015,
+          "lines": 87
+        },
+        {
+          "path": "packages/typescript/src/lib/type-table.ts",
+          "sha256": "efa6daefb533238f33a6ff617f09af218fd2d51e3d4a95c46e2b6c29919d3eaf",
+          "bytes": 1884,
+          "lines": 79
+        },
+        {
+          "path": "packages/base-ui/src/components/type-table.tsx",
+          "sha256": "9e790106ce90a04a56c2e4c2a33d05ebcff75938eb23bcc13d1afb93f99105b4",
+          "bytes": 5393,
+          "lines": 184
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/typescript/src/ui/auto-type-table.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/typescript/src/lib/type-table.ts",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/type-table.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Two input routes are documented: source-file path+export name, or inline type expression (multiline requires name/export syntax). Renderers/highlighter can override defaults. This is a build/server-side API reference generator, not a runtime browser widget; it renders an array of tables from generated outputs.",
+      "flozioFit": "Useful for an internal developer portal that documents a real Flozio SDK/API. It has little value in customer-facing marketing pages.",
+      "tags": [
+        "api-reference-table",
+        "typescript-compiler",
+        "server-component",
+        "source-file-or-inline-type",
+        "custom-renderer",
+        "build-time-filesystem-dependency"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Async server component calls a configured TypeScript generator to extract object properties, renders simplified/full types and JSDoc tags into TypeTable rows, and delegates markdown/type formatting to customizable async renderers. It supports path/name, inline type, generator options and custom Shiki/highlighter render paths."
+    },
+    {
+      "id": "banner",
+      "title": "Banner",
+      "recordType": "component",
+      "description": "Top-of-layout announcement bar with default/rainbow variant, optional custom rainbow colors, Fumadocs layout adjustment toggle, and dismiss persistence when given id.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/components/banner",
+      "license": "MIT (pinned repository LICENSE; package-specific file not found in the reviewed source paths)",
+      "dependencies": [
+        "fumadocs-core",
+        "react"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/components/banner.tsx",
+          "sha256": "9705d13522ae854d3b92b17cd35755fd8b2de815942649e802619b14dde331a7",
+          "bytes": 4372,
+          "lines": 168
+        },
+        {
+          "path": "packages/radix-ui/src/components/banner.tsx",
+          "sha256": "bc7110eb7d41697508b809bb02d246cfeb5fce35ad0630c8b9460a08ce52fad9",
+          "bytes": 4445,
+          "lines": 170
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/banner.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/banner.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Base UI and Radix source share the visual behavior, props and persistence strategy; only imports/component styling utilities differ. `variant` is normal/rainbow; rainbowColors is customizable; `changeLayout` defaults true; `height` defaults 3rem. With no id there is no close control or persisted state.",
+      "flozioFit": "Potentially useful for Flozio product announcements or an in-app notice, after removing Fumadocs CSS coupling and reviewing CSP/storage behavior.",
+      "tags": [
+        "sticky-announcement-strip",
+        "rainbow-gradient-motion",
+        "dismissible-with-id",
+        "localstorage-persistence",
+        "layout-height-offset",
+        "theme-coupled-css"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Sticky top announcement strip with normal secondary surface or a 20-second animated rainbow-gradient treatment, optional layout-height CSS update, and an optional close action when id is supplied. A base32 id scopes localStorage persistence; a tiny inline script applies a root class before hydration to hide an already-dismissed banner."
+    },
+    {
+      "id": "codeblock",
+      "title": "Code Block",
+      "recordType": "component",
+      "description": "MDX/Shiki pre wrapper for build-time syntax highlighting; docs show copy button, title/icon, keepBackground and custom icon configuration. Requires rehype-code integration.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/components/codeblock",
+      "license": "MIT (pinned repository LICENSE; package-specific file not found in the reviewed source paths)",
+      "dependencies": [
+        "fumadocs-core",
+        "react"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/components/codeblock.tsx",
+          "sha256": "3ffc080964a50a4bb5cd64ef71cbaf30872c80a6919ccf1fdf1e888abeef4187",
+          "bytes": 7330,
+          "lines": 267
+        },
+        {
+          "path": "packages/base-ui/src/components/codeblock.rsc.tsx",
+          "sha256": "a0ca96aa870c4f403bd9018e81a1daec1e32497217fdda67d54a111a6960b513",
+          "bytes": 1634,
+          "lines": 57
+        },
+        {
+          "path": "packages/radix-ui/src/components/codeblock.tsx",
+          "sha256": "8e2e756bafd90a96f163e8ee1e025158153801de489b91522e173f66e96e326b",
+          "bytes": 7071,
+          "lines": 253
+        },
+        {
+          "path": "packages/radix-ui/src/components/codeblock.rsc.tsx",
+          "sha256": "a0ca96aa870c4f403bd9018e81a1daec1e32497217fdda67d54a111a6960b513",
+          "bytes": 1634,
+          "lines": 57
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/codeblock.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/codeblock.rsc.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/codeblock.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/codeblock.rsc.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Two independent primitive flavors (Base UI and Radix UI) plus client and server code rendering entrypoints. Build-time MDX/Shiki remains the intended path; `keepBackground`, title, icon, line numbers, custom action slot, and copy enable/disable alter presentation. A string icon is interpreted as raw HTML and inserted with dangerouslySetInnerHTML, so do not pass untrusted strings.",
+      "flozioFit": "Useful in Flozio developer documentation/tutorials, not as a decorative site block. Keep code copy and syntax semantics; replace Fumadocs-specific tokens and inspect any raw icon input.",
+      "tags": [
+        "syntax-highlighted-code",
+        "copy-action",
+        "title-and-icon",
+        "line-numbers",
+        "tabbed-code-examples",
+        "client-and-rsc-entrypoints",
+        "raw-html-icon-trust-boundary"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Figure-like syntax-highlighted code shell with optional title/icon, copy action, tab grouping, scrollable pre viewport, line-number styling and customizable Actions. Copy reads rendered pre text, replaces `.nd-copy-ignore` nodes with newlines, then writes to clipboard. The RSC helper highlights code to HAST and converts it to JSX; the client wrapper provides toolbar behavior."
+    },
+    {
+      "id": "dynamic-codeblock",
+      "title": "Code Block (Dynamic)",
+      "recordType": "component",
+      "description": "Client component for Shiki highlighting code strings outside MDX; lazy browser language/theme loading and React 19 Suspense, with server pre-render; RSC equivalent also documented.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/components/dynamic-codeblock",
+      "license": "MIT (pinned repository LICENSE; package-specific file not found in the reviewed source paths)",
+      "dependencies": [
+        "fumadocs-core",
+        "react"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/components/dynamic-codeblock.tsx",
+          "sha256": "6e07b8418399189665aaf95b7c74c2179ba1686357b84eb5cc6cf597c46c5d74",
+          "bytes": 578,
+          "lines": 18
+        },
+        {
+          "path": "packages/base-ui/src/components/dynamic-codeblock.core.tsx",
+          "sha256": "f0011b7aeb0adb93d802907ea5b0fdb6cf8b4b6dcc7da15fbbfde26006ad6d29",
+          "bytes": 4437,
+          "lines": 154
+        },
+        {
+          "path": "packages/radix-ui/src/components/dynamic-codeblock.tsx",
+          "sha256": "6e07b8418399189665aaf95b7c74c2179ba1686357b84eb5cc6cf597c46c5d74",
+          "bytes": 578,
+          "lines": 18
+        },
+        {
+          "path": "packages/radix-ui/src/components/dynamic-codeblock.core.tsx",
+          "sha256": "f0011b7aeb0adb93d802907ea5b0fdb6cf8b4b6dcc7da15fbbfde26006ad6d29",
+          "bytes": 4437,
+          "lines": 154
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/dynamic-codeblock.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/dynamic-codeblock.core.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/dynamic-codeblock.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/dynamic-codeblock.core.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Base UI and Radix flavors share the dynamic core but render through their matching codeblock primitives. The package wrapper supplies default GitHub light/dark themes; consumers can inject highlighter/options, codeblock props, own pre/code renderers and control suspense wrapping. Language loading is memoized per highlighter/language; initial highlighter/options are captured once in a ref.",
+      "flozioFit": "Useful for a real interactive code sample in Flozio developer docs. Avoid on content pages that do not need client-side highlighting.",
+      "tags": [
+        "runtime-syntax-highlight",
+        "shiki-language-lazy-load",
+        "suspense-fallback",
+        "client-and-server-options",
+        "custom-renderers",
+        "base-ui-and-radix-flavors"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Client component accepts code/lang and a Shiki highlighter, lazily loads a language, converts highlighted HAST to React elements and wraps output in CodeBlock. It uses React Suspense, can emit a plain code placeholder while language loads, supports custom render components, and has a server-codeblock counterpart."
+    },
+    {
+      "id": "files",
+      "title": "Files",
+      "recordType": "component",
+      "description": "Nested file/folder tree for docs, with folders expandable/defaultOpen/disabled and optional file icons; MDX remark plugin can parse fenced files syntax.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/components/files",
+      "license": "MIT (pinned repository LICENSE; package-specific file not found in the reviewed source paths)",
+      "dependencies": [
+        "fumadocs-core",
+        "react"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/components/files.tsx",
+          "sha256": "6f06ef9ea869543faec99ce8cc01914794056cf1603820b79ebcda270eae558e",
+          "bytes": 1907,
+          "lines": 68
+        },
+        {
+          "path": "packages/radix-ui/src/components/files.tsx",
+          "sha256": "6f06ef9ea869543faec99ce8cc01914794056cf1603820b79ebcda270eae558e",
+          "bytes": 1907,
+          "lines": 68
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/files.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/files.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Base UI and Radix wrappers use equivalent component shape and rely on the matching Collapsible primitive. Folder starts from defaultOpen only; no controlled `open` or persistence prop is exposed. Fenced `files` syntax comes from a separate remark plugin, not this React tree component.",
+      "flozioFit": "Good for source layout, setup steps, or showing where a Flozio integration lives; does not browse a real filesystem.",
+      "tags": [
+        "file-tree-visual",
+        "nested-folder-disclosure",
+        "default-open",
+        "custom-file-icon",
+        "not-real-filesystem",
+        "base-ui-and-radix-flavors"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Nested file/folder tree: Files is a bordered card, File draws an icon/name row, Folder is a controlled-by-local-state disclosure with open/closed icons and indented children. Folder accepts defaultOpen and disabled; File supports a custom icon. Styling is static apart from open/close state."
+    },
+    {
+      "id": "github-info",
+      "title": "GitHub Info",
+      "recordType": "component",
+      "description": "Repository information card/summary configured with owner/repo and optional token, commonly placed in docs layout links.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/components/github-info",
+      "license": "MIT (pinned repository LICENSE; package-specific file not found in the reviewed source paths)",
+      "dependencies": [
+        "fumadocs-core",
+        "react"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/components/github-info.tsx",
+          "sha256": "20b513e8f847bb79b2ce9342aa05e991a3ec0d5f43d7933988d7726467709096",
+          "bytes": 3813,
+          "lines": 119
+        },
+        {
+          "path": "packages/radix-ui/src/components/github-info.tsx",
+          "sha256": "20b513e8f847bb79b2ce9342aa05e991a3ec0d5f43d7933988d7726467709096",
+          "bytes": 3813,
+          "lines": 119
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/github-info.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/github-info.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Base UI and Radix source are visually/functionally equivalent; dependency styling differs. The data is live remote API state, token is optional, and consumers can change baseUrl or request options. Rejected fetch promises remain in the module cache until process restart; GitHub rate limits/auth and stale 60-second cache matter.",
+      "flozioFit": "A developer docs repository badge can help show source/project metadata, but it is not suitable as customer proof or an unverified Flozio metric.",
+      "tags": [
+        "github-repository-card",
+        "live-api-fetch",
+        "star-fork-counts",
+        "optional-token",
+        "sixty-second-revalidate",
+        "module-promise-cache",
+        "not-customer-proof"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Server component fetches GitHub repo metadata (`stargazers_count`, `forks_count`) and renders an external owner/repo link with GitHub mark, compact star/fork counts and optional locale formatting. Supports token, baseUrl and fetchOptions; default Next fetch revalidation is 60 seconds. A module-level promise cache deduplicates identical option sets during process lifetime."
+    },
+    {
+      "id": "graph-view",
+      "title": "Graph View",
+      "recordType": "component",
+      "description": "Visualization of links among all docs pages; requires extracted link references and a built graph supplied to the component.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/components/graph-view",
+      "license": "MIT (pinned repository LICENSE; package-specific file not found in the reviewed source paths)",
+      "dependencies": [
+        "fumadocs-core",
+        "react"
+      ],
+      "sourceFiles": [
+        {
+          "path": "apps/docs/components/graph-view.tsx",
+          "sha256": "b55e66aefb7d63478e11ac9a8569cd5b4e527fadb0d7f7efccbdff289aeb6e26",
+          "bytes": 5313,
+          "lines": 185
+        },
+        {
+          "path": "packages/core/src/page-tree/definitions.ts",
+          "sha256": "3f6c8044209fab9d1b4cb4491df0a10bcf1faaf1b7eb4fe0418d977da01e52c0",
+          "bytes": 1679,
+          "lines": 77
+        },
+        {
+          "path": "packages/core/src/toc.tsx",
+          "sha256": "c40d4da47a882ee945731526f91247e9acec7c60942d7fb051c069d6e41cdac1",
+          "bytes": 8944,
+          "lines": 324
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/apps/docs/components/graph-view.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/core/src/page-tree/definitions.ts",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/core/src/toc.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "One documented flavor in the docs app, not a Base/Radix package component. Caller must build `{nodes,links}` with url/text and optional description; there are no style/height controls. It is DOM-canvas navigation, not an animated marketing chart.",
+      "flozioFit": "Potentially useful for a complex Flozio docs/help knowledge graph, but the fixed 600px height and force layout make it inappropriate for simple landing sections.",
+      "tags": [
+        "force-directed-page-graph",
+        "canvas-rendering",
+        "hover-neighbor-highlight",
+        "tooltip",
+        "click-navigation",
+        "drag-and-zoom",
+        "fixed-six-hundred-pixel-height"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Client force-directed 2D graph in a fixed 600px bordered canvas region. Nodes render as canvas circles with text; hover highlights node/neighbors/links and shows a description tooltip, click navigates to node URL, drag repositions nodes and wheel/gesture zoom is enabled. It clones graph data and derives neighbor arrays, with lazy-loaded react-force-graph-2d and d3 forces."
+    },
+    {
+      "id": "zoomable-image",
+      "title": "Zoomable Image",
+      "recordType": "component",
+      "description": "Image affordance for zoom-in inside documentation; detailed interactions/props pending source review.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/components/zoomable-image",
+      "license": "MIT (pinned repository LICENSE; package-specific file not found in the reviewed source paths)",
+      "dependencies": [
+        "fumadocs-core",
+        "react"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/components/image-zoom.tsx",
+          "sha256": "f595e9f5704b547684e4b5e04e668eaa2e56f567d413303d7a0e8e0adc19d2c7",
+          "bytes": 10811,
+          "lines": 332
+        },
+        {
+          "path": "packages/base-ui/src/components/image-zoom.css",
+          "sha256": "612bdaa8da2a2ec268b7c97af3e27faaed424c19cb609474c4af273aecd35c5d",
+          "bytes": 1468,
+          "lines": 84
+        },
+        {
+          "path": "packages/radix-ui/src/components/image-zoom.tsx",
+          "sha256": "f595e9f5704b547684e4b5e04e668eaa2e56f567d413303d7a0e8e0adc19d2c7",
+          "bytes": 10811,
+          "lines": 332
+        },
+        {
+          "path": "packages/radix-ui/src/components/image-zoom.css",
+          "sha256": "612bdaa8da2a2ec268b7c97af3e27faaed424c19cb609474c4af273aecd35c5d",
+          "bytes": 1468,
+          "lines": 84
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/image-zoom.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/image-zoom.css",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/image-zoom.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/image-zoom.css"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Two primitive package variants share the gallery logic. Single-image default uses react-medium-image-zoom with rmiz options; Lightbox context switches to registered multi-image gallery. Custom children, zoomInProps, caption, and rmiz are exposed. Gallery collects only currently visible images and sorts by document order; no carousel arrows are rendered on narrow viewports, while swipe/snap remains.",
+      "flozioFit": "Useful in product documentation for detailed screenshots, diagrams or asset previews; captions and full-screen focus behavior are valuable for a real image gallery.",
+      "tags": [
+        "image-zoom",
+        "modal-lightbox-gallery",
+        "multi-image-snap-scroll",
+        "keyboard-arrow-navigation",
+        "caption-and-counter",
+        "reduced-motion-view-transition",
+        "base-ui-and-radix-flavors"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "ImageZoom wraps the framework Image with zoom affordance and optional caption. Inside Lightbox, registered images open in a modal dialog gallery with image counter, horizontal snap scrolling, keyboard arrows, close button, caption, focus restoration and view-transition morph; outside Lightbox it delegates to react-medium-image-zoom. Reduced-motion preference skips view transitions."
+    },
+    {
+      "id": "inline-toc",
+      "title": "Inline TOC",
+      "recordType": "component",
+      "description": "Expandable inline table of contents from supplied items; can render in MDX or DocsPage; exposes open/defaultOpen/onOpenChange/disabled/render controls.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/components/inline-toc",
+      "license": "MIT (pinned repository LICENSE; package-specific file not found in the reviewed source paths)",
+      "dependencies": [
+        "fumadocs-core",
+        "react"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/components/inline-toc.tsx",
+          "sha256": "f809dd3abb36dd183dac6757ea8389664954195c2f96552c90e5a4ce8945cca1",
+          "bytes": 1726,
+          "lines": 50
+        },
+        {
+          "path": "packages/radix-ui/src/components/inline-toc.tsx",
+          "sha256": "eafe7353181cf9333517cc4c7c8387cc4bd4bb1afdc16523c4ebccb2bc7ff73d",
+          "bytes": 1650,
+          "lines": 48
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/inline-toc.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/inline-toc.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Base UI and Radix use their respective Collapsible primitive with the same public items, open/defaultOpen/disabled props. It is useful inside MDX or DocsPage. It does not derive TOC headings on its own.",
+      "flozioFit": "Useful for long Flozio help articles or technical guides; avoid on short sales pages where the extra control adds noise.",
+      "tags": [
+        "collapsible-table-of-contents",
+        "heading-depth-indentation",
+        "supplied-toc-data",
+        "base-ui-and-radix-flavors",
+        "mdx-or-page-composition"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "A bordered collapsible table-of-contents card. It displays child label or translated fallback, chevron rotates on open, and nested anchor rows indent by heading depth. Items must be supplied from a Fumadocs TOC; links use each item URL."
+    },
+    {
+      "id": "steps",
+      "title": "Steps",
+      "recordType": "component",
+      "description": "Sequential instructional content with Steps/Step wrappers or Fumadocs Tailwind utility classes applied to headings.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/components/steps",
+      "license": "MIT (pinned repository LICENSE; package-specific file not found in the reviewed source paths)",
+      "dependencies": [
+        "fumadocs-core",
+        "react"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/components/steps.tsx",
+          "sha256": "4f6c7fdae64335ac3d911a3a9255ce9f317d4fe8a035c6f84f680284aedf4572",
+          "bytes": 285,
+          "lines": 10
+        },
+        {
+          "path": "packages/radix-ui/src/components/steps.tsx",
+          "sha256": "4f6c7fdae64335ac3d911a3a9255ce9f317d4fe8a035c6f84f680284aedf4572",
+          "bytes": 285,
+          "lines": 10
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/steps.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/steps.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Base UI and Radix package versions are identical simple wrappers with no interactive state or props beyond children. Source also supports utility-only composition; in that flavor only class markup is needed.",
+      "flozioFit": "A good structure for setup/onboarding instructions or a chronological Flozio workflow; numbered styling should be adapted to Flozio tokens.",
+      "tags": [
+        "numbered-instruction-sequence",
+        "css-driven-numbering",
+        "static-wrapper",
+        "children-only-api",
+        "utility-class-alternative"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Two thin wrappers add `fd-steps` and `fd-step` classes around instructional content. Numbering, connector line and visual marker are supplied by Fumadocs CSS rather than runtime JS; the equivalent class utilities can be applied directly to containers/headings."
+    },
+    {
+      "id": "tabs",
+      "title": "Tabs",
+      "recordType": "component",
+      "description": "Base UI tabs with labeled items, persistent/shared value feature and MDX components; uncontrolled index detection is possible but docs warn it can fail across changing children.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/components/tabs",
+      "license": "MIT (pinned repository LICENSE; package-specific file not found in the reviewed source paths)",
+      "dependencies": [
+        "fumadocs-core",
+        "react"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/components/tabs.tsx",
+          "sha256": "c7bdf76b85538be4046591fda4867542f0285732d113f059fb663cdc670802c5",
+          "bytes": 5252,
+          "lines": 195
+        },
+        {
+          "path": "packages/base-ui/src/components/ui/tabs.tsx",
+          "sha256": "1aab50dcea34abb248bb1eb86564306c2da17eadc3f25223a03877f3ab210fbc",
+          "bytes": 5583,
+          "lines": 207
+        },
+        {
+          "path": "packages/radix-ui/src/components/tabs.tsx",
+          "sha256": "c9cf842daf30b98653cc5437a8801af483a9cc62a56b8b4d1dd3b26f0da7b7a5",
+          "bytes": 4923,
+          "lines": 184
+        },
+        {
+          "path": "packages/radix-ui/src/components/ui/tabs.tsx",
+          "sha256": "59f1d1d9ce82e612eab43aac15df3b96e0204ff11ba187e21bc2bf46a083b12c",
+          "bytes": 5587,
+          "lines": 213
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/tabs.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/ui/tabs.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/tabs.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/ui/tabs.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Both package flavors expose shared value/persist/updateAnchor and equivalent docs composition; Base UI uses `@base-ui/react/tabs`, Radix package uses Radix Tabs. When using `items`, missing Tab values are derived from child registration order; explicit stable values are safer when children can change. Whitespace value normalization lowercases and replaces only the first whitespace occurrence.",
+      "flozioFit": "Useful for side-by-side plans, code languages, workflows or feature variants where comparison is real. Keep keyboard semantics and stable values; avoid tabs used only to hide important page content.",
+      "tags": [
+        "compound-tabs",
+        "keyboard-primitive",
+        "shared-value-group",
+        "session-and-local-persistence",
+        "url-hash-deep-link",
+        "keep-mounted-panel-deep-link",
+        "base-ui-and-radix-flavors"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Compound tab system with horizontal scrollable list, active underline, MDX-friendly `items`+Tab mode, optional label, default index, shared-value group, session/local persistence, URL hash sync, deep-link-to-panel handling, and optional keep-mounted panels inherited from primitive. Click/keyboard switching uses Base UI or Radix Tabs primitive."
+    },
+    {
+      "id": "type-table",
+      "title": "Type Table",
+      "recordType": "component",
+      "description": "Structured API prop table from a Record of rows with description, type, default, required/deprecated, parameters and returns.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/components/type-table",
+      "license": "MIT (pinned repository LICENSE; package-specific file not found in the reviewed source paths)",
+      "dependencies": [
+        "fumadocs-core",
+        "react"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/components/type-table.tsx",
+          "sha256": "9e790106ce90a04a56c2e4c2a33d05ebcff75938eb23bcc13d1afb93f99105b4",
+          "bytes": 5393,
+          "lines": 184
+        },
+        {
+          "path": "packages/radix-ui/src/components/type-table.tsx",
+          "sha256": "88bab763e961402eb41c17271dc16fae43740ef04afa66a9f49df0d8310d33e7",
+          "bytes": 5395,
+          "lines": 184
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/type-table.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/type-table.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Base UI and Radix variants use their corresponding Collapsible primitive and maintain the same table content model. Optional row metadata disappears when undefined; deprecated props strike through. The display is intended for API docs and does not infer schema itself; AutoTypeTable is a separate generator that feeds it.",
+      "flozioFit": "Useful in a real Flozio SDK/API reference or technical configuration guide; not a customer-facing pricing table.",
+      "tags": [
+        "expandable-api-reference-table",
+        "prop-description-default-and-type",
+        "parameters-and-returns",
+        "hash-linked-rows",
+        "responsive-columns",
+        "manual-schema-input"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Expandable API reference table: compact rows show prop name/required marker and type; each row expands into description, full type, default, parameter list and return value. Optional id adds a deep-link target that automatically opens that row on hash load; open updates the URL hash. Responsive container hides the type column below the configured breakpoint."
+    },
+    {
+      "id": "layout-links",
+      "title": "Layout Links",
+      "recordType": "layout-support",
+      "description": "Shared navigation-link configuration used across layouts.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/layouts/links",
+      "license": "MIT (pinned package manifest/repository license)",
+      "dependencies": [
+        "fumadocs-core",
+        "react",
+        "@fumadocs/base-ui",
+        "@fumadocs/radix-ui"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/layouts/shared/index.tsx",
+          "sha256": "81e70bddc13b7c224d9749e2c6d708cfa7701c4a8716b096ee059649eee1427b",
+          "bytes": 8296,
+          "lines": 327
+        },
+        {
+          "path": "packages/radix-ui/src/layouts/shared/index.tsx",
+          "sha256": "5697c1667895c3c29c3e8817c459122656be4f2e679d068562d31c1b4457fd7b",
+          "bytes": 8140,
+          "lines": 320
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/layouts/shared/index.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/layouts/shared/index.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Base UI and Radix exports provide parallel layout config APIs. Visual primitives differ by underlying package; links and route matching are shared concepts. Link types are data/config, not a rendered standalone nav bar.",
+      "flozioFit": "Useful as a data model for a Flozio docs/product navigation with explicit nav-vs-menu grouping; adapt names, layout and link rules.",
+      "tags": [
+        "navigation-configuration",
+        "main-icon-button-menu-custom-links",
+        "nav-menu-placement",
+        "active-route-matching",
+        "github-shortcut",
+        "base-ui-and-radix-flavors"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Shared layout navigation model supports main, icon, button, menu and custom link rows, with menu/nav visibility, external links and active matching. `githubUrl` adds a default GitHub icon link. `useLinkItems` divides items into nav and menu groups and shared options feed nav title, theme switch, search trigger, language selector and custom slots."
+    },
+    {
+      "id": "navbar",
+      "title": "Navbar",
+      "recordType": "layout-support",
+      "description": "Shared navigation/header configuration used across layouts.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/layouts/navbar",
+      "license": "MIT (pinned package manifest/repository license)",
+      "dependencies": [
+        "fumadocs-core",
+        "react",
+        "@fumadocs/base-ui",
+        "@fumadocs/radix-ui"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/layouts/home/navbar.tsx",
+          "sha256": "5653065f4bdff19d4d0e6f317894c950a2619d84c80e4c294497107255c0dee9",
+          "bytes": 2423,
+          "lines": 85
+        },
+        {
+          "path": "packages/radix-ui/src/layouts/home/navbar.tsx",
+          "sha256": "4a60bcb80a09295fbd935efc6a9852b0390e6ddfaca57421de2f98267a1ee867",
+          "bytes": 1437,
+          "lines": 53
+        },
+        {
+          "path": "packages/base-ui/src/layouts/home/slots/header.tsx",
+          "sha256": "7d66422ed9f9bc61fc3d2ac68999426b44c2ca911da101aac4f145dc86e73f22",
+          "bytes": 14002,
+          "lines": 383
+        },
+        {
+          "path": "packages/radix-ui/src/layouts/home/slots/header.tsx",
+          "sha256": "d46aecbc1c52b6e0059625dab6a3ebcdb1577c359aaa7b774f0e324afff67596",
+          "bytes": 10618,
+          "lines": 311
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/layouts/home/navbar.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/layouts/home/navbar.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/layouts/home/slots/header.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/layouts/home/slots/header.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Base UI uses `@base-ui/react/navigation-menu`; Radix uses `@radix-ui/react-navigation-menu` and state selectors differ. Both implement the same menu/card idea. This is a set of composable menu parts, not a complete independent header; requires the matching HomeLayout context/styles.",
+      "flozioFit": "A strong reference for a docs/product mega-menu with grouped link cards. Extract only if Flozio needs this information architecture, and replace Fumadocs class tokens.",
+      "tags": [
+        "navigation-menu",
+        "animated-mega-menu-panel",
+        "link-card-grid",
+        "layout-context-dependent",
+        "base-ui-and-radix-flavors"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Home layout navigation primitives: menu item, animated menu content panel with adaptive anchor width and directional slide/fade, trigger styled as a nav item, and link cards. Header supplies mobile navigation and shared theme/search controls. Source ties these components to Fumadocs link data and fixed theme tokens."
+    },
+    {
+      "id": "docs-layout",
+      "title": "Docs Layout",
+      "recordType": "layout",
+      "description": "Documentation layout with page tree/sidebar, navigation and docs-specific slots; broad configuration and replaceable sidebar components.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/layouts/docs",
+      "license": "MIT (pinned package manifest/repository license)",
+      "dependencies": [
+        "fumadocs-core",
+        "react",
+        "@fumadocs/base-ui",
+        "@fumadocs/radix-ui"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/layouts/docs/index.tsx",
+          "sha256": "d803c40e5b435aa1974dad8e62950b33bb1e6d41acf3989c4210f71f49586069",
+          "bytes": 1885,
+          "lines": 68
+        },
+        {
+          "path": "packages/base-ui/src/layouts/docs/client.tsx",
+          "sha256": "cfdf8f6a0a3cb018c5cb9386598732654bd18630bd75484959be8e70097da44d",
+          "bytes": 5749,
+          "lines": 190
+        },
+        {
+          "path": "packages/radix-ui/src/layouts/docs/index.tsx",
+          "sha256": "d803c40e5b435aa1974dad8e62950b33bb1e6d41acf3989c4210f71f49586069",
+          "bytes": 1885,
+          "lines": 68
+        },
+        {
+          "path": "packages/radix-ui/src/layouts/docs/client.tsx",
+          "sha256": "91c97c364a0f60af2865ccfb3a1838ae6d2399b18767af2b100e17bdd7bb8b93",
+          "bytes": 5693,
+          "lines": 189
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/layouts/docs/index.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/layouts/docs/client.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/layouts/docs/index.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/layouts/docs/client.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Base UI and Radix implementations offer equivalent docs hierarchy and layout slots, while sidebar/dialog primitives and data attributes differ. Tab positions/modes and sidebar props are configurable; default tabs derive from root folders. This is an application shell with many dependencies and CSS variables, not a drop-in landing-page section.",
+      "flozioFit": "Useful as the structural reference for a Flozio help center or developer docs. Avoid importing the whole shell into the marketing homepage.",
+      "tags": [
+        "documentation-shell",
+        "sidebar-page-tree",
+        "section-tabs",
+        "custom-layout-slots",
+        "optional-ai-chat-panel",
+        "responsive-docked-chat",
+        "base-ui-and-radix-flavors"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Full documentation shell driven by a PageTree: configurable navbar, sidebar/tree, nested page navigation, section tabs, header/content containers, optional slots and optional AI chat. Source composes link items and page tree with sidebar provider and shared slots; AI chat mounts on first open and docks at wide widths/floats on smaller widths."
+    },
+    {
+      "id": "flux-layout",
+      "title": "Flux Layout",
+      "recordType": "layout",
+      "description": "Aggressively minimal documentation layout.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/layouts/flux",
+      "license": "MIT (pinned package manifest/repository license)",
+      "dependencies": [
+        "fumadocs-core",
+        "react",
+        "@fumadocs/base-ui",
+        "@fumadocs/radix-ui"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/layouts/flux/index.tsx",
+          "sha256": "679748b0d3593678333bc3b4db904ef6bf74de552acb308fbed5aaa529c19412",
+          "bytes": 8648,
+          "lines": 289
+        },
+        {
+          "path": "packages/radix-ui/src/layouts/flux/index.tsx",
+          "sha256": "e9f3cfa0f68decc3b372e100ae3392c6df2a7a67bf607a4c20d07372f5706b64",
+          "bytes": 8546,
+          "lines": 289
+        },
+        {
+          "path": "packages/base-ui/src/layouts/flux/slots/container.tsx",
+          "sha256": "ad6abb903f7a6744147928e793d7e0cd3fcdb95165e014b04558791a49e31fcf",
+          "bytes": 333,
+          "lines": 15
+        },
+        {
+          "path": "packages/radix-ui/src/layouts/flux/slots/container.tsx",
+          "sha256": "ad6abb903f7a6744147928e793d7e0cd3fcdb95165e014b04558791a49e31fcf",
+          "bytes": 333,
+          "lines": 15
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/layouts/flux/index.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/layouts/flux/index.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/layouts/flux/slots/container.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/layouts/flux/slots/container.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Base UI and Radix have corresponding layout implementations and same broad slot model. Primitive menu/sidebar internals differ; visual minimalism is the flavor distinction from the fuller Docs shell, not a simpler standalone component.",
+      "flozioFit": "Good reference for a focused technical knowledge base or support area. Its minimal treatment could inform Flozio documentation, not product marketing.",
+      "tags": [
+        "minimal-documentation-layout",
+        "page-tree-required",
+        "replaceable-slots",
+        "compact-sidebar-navigation",
+        "base-ui-and-radix-flavors"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Minimal docs shell built from shared navigation configuration, page-tree context, sidebar/provider and a compact content container. It exposes replaceable slots and nav/link controls while minimizing header/sidebar visual density; source still requires a docs PageTree."
+    },
+    {
+      "id": "glass-layout",
+      "title": "Glass Layout",
+      "recordType": "layout",
+      "description": "Documentation layout with floating translucent sidebar and header.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/layouts/glass",
+      "license": "MIT (pinned package manifest/repository license)",
+      "dependencies": [
+        "fumadocs-core",
+        "react",
+        "@fumadocs/base-ui",
+        "@fumadocs/radix-ui"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/layouts/glass/index.tsx",
+          "sha256": "fdb7ff11be7772dc211865513eb5f8409c38e6f539102b04a03cdf5394918b61",
+          "bytes": 4413,
+          "lines": 146
+        },
+        {
+          "path": "packages/radix-ui/src/layouts/glass/index.tsx",
+          "sha256": "30c4001c53062cc202a3cca828d475cf79053f964dba1df2f4f24f827f62ecbf",
+          "bytes": 4285,
+          "lines": 142
+        },
+        {
+          "path": "packages/base-ui/src/layouts/glass/layout-tabs.tsx",
+          "sha256": "80b61116f38ed7b42228f67d40837f6d4c69d801188ebf4286f0f0c53be6c36e",
+          "bytes": 3159,
+          "lines": 88
+        },
+        {
+          "path": "packages/radix-ui/src/layouts/glass/layout-tabs.tsx",
+          "sha256": "ff5a3abd3d2133dedce36133370c9c6b0ab3c652e32789501f364594297cf4ba",
+          "bytes": 3171,
+          "lines": 90
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/layouts/glass/index.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/layouts/glass/index.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/layouts/glass/layout-tabs.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/layouts/glass/layout-tabs.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Base UI and Radix versions retain the same floating glass layout concept and replaceable slots while using their own drawer, focus and menu primitives. The docs page still has a dedicated content wrapper; glass styling is layout-specific.",
+      "flozioFit": "Use as a visual reference for a documentation surface with contextual rails. Avoid translucency over complex Flozio product screens if it reduces readability.",
+      "tags": [
+        "floating-translucent-docs-shell",
+        "sidebar-drawer",
+        "main-and-rail-grid",
+        "section-tabs",
+        "optional-ai-chat",
+        "base-ui-and-radix-flavors"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Docs shell with floating/translucent header and sidebar over a grid that reserves main and side columns. It provides drawer behavior, tabs, shared nav, page-tree context, optional AI chat, and replaceable header/sidebar slots. The fixed main width and CSS custom properties organize left/right rails."
+    },
+    {
+      "id": "home-layout",
+      "title": "Home Layout",
+      "recordType": "layout",
+      "description": "Shared layout for non-documentation pages, with shared navigation/configuration options.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/layouts/home",
+      "license": "MIT (pinned package manifest/repository license)",
+      "dependencies": [
+        "fumadocs-core",
+        "react",
+        "@fumadocs/base-ui",
+        "@fumadocs/radix-ui"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/layouts/home/index.tsx",
+          "sha256": "426652850b105e49e144e4474468edf33f190d6c91bb9974e27765866e35f00a",
+          "bytes": 2355,
+          "lines": 88
+        },
+        {
+          "path": "packages/base-ui/src/layouts/home/navbar.tsx",
+          "sha256": "5653065f4bdff19d4d0e6f317894c950a2619d84c80e4c294497107255c0dee9",
+          "bytes": 2423,
+          "lines": 85
+        },
+        {
+          "path": "packages/radix-ui/src/layouts/home/index.tsx",
+          "sha256": "b2a9664c823ee9f22a5df88a4f51b312873f121d56fc2bd741d520ade9fda019",
+          "bytes": 2166,
+          "lines": 82
+        },
+        {
+          "path": "packages/radix-ui/src/layouts/home/navbar.tsx",
+          "sha256": "4a60bcb80a09295fbd935efc6a9852b0390e6ddfaca57421de2f98267a1ee867",
+          "bytes": 1437,
+          "lines": 53
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/layouts/home/index.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/layouts/home/navbar.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/layouts/home/index.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/layouts/home/navbar.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Base UI and Radix home shells share layout slots, route-aware links and menu design, but use matching primitive packages. This is the shared top-level layout for non-doc pages; NavbarMenu parts are separate exports.",
+      "flozioFit": "Could inform a Flozio documentation home or product subsite that shares docs navigation. Treat as a page shell rather than a copyable hero section.",
+      "tags": [
+        "non-documentation-shell",
+        "shared-header-and-container",
+        "custom-slots",
+        "optional-navigation",
+        "hover-to-open-mobile-menu",
+        "base-ui-and-radix-flavors"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Shared non-doc page shell that composes a replaceable container and header/navigation, with links, title, search/theme slots and optional hover-to-open mobile navigation. Navigation can be disabled or custom-rendered. It forwards remaining props to the main container."
+    },
+    {
+      "id": "notebook-layout",
+      "title": "Notebook Layout",
+      "recordType": "layout",
+      "description": "Compact documentation layout variant.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/layouts/notebook",
+      "license": "MIT (pinned package manifest/repository license)",
+      "dependencies": [
+        "fumadocs-core",
+        "react",
+        "@fumadocs/base-ui",
+        "@fumadocs/radix-ui"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/layouts/notebook/index.tsx",
+          "sha256": "27a7f7f56a189203881a6804ac4c2aebdcd51d419db07dfc2578919bb7549706",
+          "bytes": 1710,
+          "lines": 61
+        },
+        {
+          "path": "packages/base-ui/src/layouts/notebook/client.tsx",
+          "sha256": "f1c46c5b93efd48c9215eb55993900090fd049fa017f504dba0ae9ed532c4ce1",
+          "bytes": 4193,
+          "lines": 141
+        },
+        {
+          "path": "packages/radix-ui/src/layouts/notebook/index.tsx",
+          "sha256": "3676aa71d37dd23f189041fa9f4738f0c3f97d27af17ea7b32f7caac69d396d6",
+          "bytes": 1717,
+          "lines": 61
+        },
+        {
+          "path": "packages/radix-ui/src/layouts/notebook/client.tsx",
+          "sha256": "f1c46c5b93efd48c9215eb55993900090fd049fa017f504dba0ae9ed532c4ce1",
+          "bytes": 4193,
+          "lines": 141
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/layouts/notebook/index.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/layouts/notebook/client.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/layouts/notebook/index.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/layouts/notebook/client.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Base UI and Radix versions share the compact layout objective and configurable tabs/slots but differ in primitive internals. Compare with Docs (more conventional) and Spacious (more breathing room); all require the framework PageTree and package styles.",
+      "flozioFit": "Useful reference for dense Flozio product documentation where readers need persistent navigation and high content density.",
+      "tags": [
+        "compact-documentation-layout",
+        "sidebar-and-page-tree",
+        "section-tabs",
+        "responsive-slots",
+        "compare-docs-and-spacious",
+        "base-ui-and-radix-flavors"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Compact docs shell variant with page-tree navigation, section tabs, shared layout options and replaceable header/sidebar/container/page slots. Source positions navigation in a tighter notebook-like treatment and includes responsive sidebar handling."
+    },
+    {
+      "id": "spacious-layout",
+      "title": "Spacious Layout",
+      "recordType": "layout",
+      "description": "Less compact documentation layout variant.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/layouts/spacious",
+      "license": "MIT (pinned package manifest/repository license)",
+      "dependencies": [
+        "fumadocs-core",
+        "react",
+        "@fumadocs/base-ui",
+        "@fumadocs/radix-ui"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/layouts/spacious/index.tsx",
+          "sha256": "a1906ddbe4d8e7ee7f8207eeb7809764bcccc007e299f6ee5e1f4e343f2bf040",
+          "bytes": 4599,
+          "lines": 133
+        },
+        {
+          "path": "packages/base-ui/src/layouts/spacious/slots/actions.tsx",
+          "sha256": "e38af14682310e88d156c545a42e4aa069c9206077b8a4e7f12b5eaaf851bf72",
+          "bytes": 10360,
+          "lines": 266
+        },
+        {
+          "path": "packages/radix-ui/src/layouts/docs/index.tsx",
+          "sha256": "d803c40e5b435aa1974dad8e62950b33bb1e6d41acf3989c4210f71f49586069",
+          "bytes": 1885,
+          "lines": 68
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/layouts/spacious/index.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/layouts/spacious/slots/actions.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/layouts/docs/index.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Only the Base UI package exports Spacious at this pinned revision; no Radix counterpart is present in the package source. Compared with Notebook (compact) and Docs (conventional), this provides more content/side-action space.",
+      "flozioFit": "Reference for long-form Flozio help and technical content where readable line lengths and side actions matter.",
+      "tags": [
+        "spacious-documentation-layout",
+        "page-action-slot",
+        "sidebar-page-tree",
+        "optional-ai-chat",
+        "compare-notebook-density",
+        "base-ui-and-radix-flavors",
+        "base-ui-only-at-pinned-revision"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Roomier docs shell with page tree, header, sidebar and dedicated page action slot; CSS grid gives more space to document content and action rail. It can add AI chat and customize shared slots/tabs."
+    },
+    {
+      "id": "docs-page",
+      "title": "Docs Page",
+      "recordType": "layout",
+      "description": "Page-level docs content wrapper used to compose document body and slots such as inline TOC.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/layouts/docs/page",
+      "license": "MIT (pinned package manifest/repository license)",
+      "dependencies": [
+        "fumadocs-core",
+        "react",
+        "@fumadocs/base-ui",
+        "@fumadocs/radix-ui"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/layouts/docs/page/index.tsx",
+          "sha256": "dec7ff89d8d997c3bcf498d3114c3058b056f63714977220a11029e2b2681a01",
+          "bytes": 6121,
+          "lines": 227
+        },
+        {
+          "path": "packages/base-ui/src/layouts/docs/page/slots/container.tsx",
+          "sha256": "8f5fc650409888bfc6fe593e2769b5ff5d67f05779b7ef8459a46364926c101e",
+          "bytes": 829,
+          "lines": 29
+        },
+        {
+          "path": "packages/radix-ui/src/layouts/docs/page/index.tsx",
+          "sha256": "dec7ff89d8d997c3bcf498d3114c3058b056f63714977220a11029e2b2681a01",
+          "bytes": 6121,
+          "lines": 227
+        },
+        {
+          "path": "packages/radix-ui/src/layouts/docs/page/slots/container.tsx",
+          "sha256": "8f5fc650409888bfc6fe593e2769b5ff5d67f05779b7ef8459a46364926c101e",
+          "bytes": 829,
+          "lines": 29
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/layouts/docs/page/index.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/layouts/docs/page/slots/container.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/layouts/docs/page/index.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/layouts/docs/page/slots/container.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Base UI and Radix pages share semantic composition/options, with package-specific TOC popover and styling internals. The wrapper is intended under DocsLayout/related layout; individual slots can replace defaults or disable breadcrumb/footer/TOC.",
+      "flozioFit": "Useful as a source model for a structured Flozio guide article with breadcrumb, content and TOC. Avoid its docs-specific CSS variables outside a matching shell.",
+      "tags": [
+        "article-page-wrapper",
+        "breadcrumb-footer-toc-slots",
+        "full-width-option",
+        "semantic-article",
+        "requires-matching-layout-context",
+        "base-ui-and-radix-flavors"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Article-level wrapper for a docs page, not the overall layout. It composes a semantic article/container with optional breadcrumb, footer, inline TOC and TOC popover slots; `full` expands content to available space. TOC context coordinates current heading state with table-of-contents controls."
+    },
+    {
+      "id": "root-provider",
+      "title": "Root Provider",
+      "recordType": "layout",
+      "description": "Root context provider for framework integration, theme via next-themes and search dialog; supports disabling/configuring theme and search.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/layouts/root-provider",
+      "license": "MIT (pinned package manifest/repository license)",
+      "dependencies": [
+        "fumadocs-core",
+        "react",
+        "@fumadocs/base-ui",
+        "@fumadocs/radix-ui"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/provider/base.tsx",
+          "sha256": "cac328e78653445c799d406b1353ca8fa96c4053ff85af9c01cf6cd29bf5ea3d",
+          "bytes": 3272,
+          "lines": 132
+        },
+        {
+          "path": "packages/base-ui/src/provider/next.tsx",
+          "sha256": "0f4956ee18a986a1eb8f225fb5ca127c3c8bfc18bc5d24deef0f71cc0c1e4318",
+          "bytes": 754,
+          "lines": 24
+        },
+        {
+          "path": "packages/radix-ui/src/provider/base.tsx",
+          "sha256": "f63141e004f3ee703e2c7ee6647019e51dba6e3d96eb7ec2d7cf10675191f4f8",
+          "bytes": 3259,
+          "lines": 132
+        },
+        {
+          "path": "packages/radix-ui/src/provider/next.tsx",
+          "sha256": "0f4956ee18a986a1eb8f225fb5ca127c3c8bfc18bc5d24deef0f71cc0c1e4318",
+          "bytes": 754,
+          "lines": 24
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/provider/base.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/provider/next.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/provider/base.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/provider/next.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Base UI and Radix variants swap direction/dialog primitive providers and keep the same broad options. Framework-specific wrappers exist for Next/Astro/Vite adapters; Astro wrapper preserves theme across client route swaps. Theme and search can be disabled; custom SearchDialog and hotkey options are exposed.",
+      "flozioFit": "Only relevant if Flozio adopts Fumadocs UI in a separate developer/help site. It is infrastructure context, not a site visual element.",
+      "tags": [
+        "root-context-provider",
+        "theme-and-system-mode",
+        "search-hotkey",
+        "direction-and-i18n",
+        "framework-link-image-overrides",
+        "base-ui-and-radix-flavors"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Framework root context wrapper for direction, optional next-themes provider, i18n provider and lazy search provider. Theme defaults to system and supports light/dark hotkey (default d) with reduced interruption while typing/dialog open and a View Transition when supported. Search defaults enabled and defaults to Ctrl/Cmd+K; Next provider injects framework Link/Image overrides."
+    },
+    {
+      "id": "search-ui",
+      "title": "Search UI",
+      "recordType": "component-family",
+      "description": "Search dialog and search provider/configuration. Separate subsystem with framework integrations; detailed inventory pending.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/search",
+      "license": "MIT (pinned package manifest/repository license)",
+      "dependencies": [
+        "fumadocs-core",
+        "react",
+        "@fumadocs/base-ui",
+        "@fumadocs/radix-ui"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/contexts/search.tsx",
+          "sha256": "8ebab681e4678b9b1a7e7d48bac9de28ab65c48d6a0f0da424830783a48222eb",
+          "bytes": 4103,
+          "lines": 176
+        },
+        {
+          "path": "packages/base-ui/src/components/dialog/search.tsx",
+          "sha256": "e2fcd1e86b1d333375ece64244ce722b7530114c98b72b33c8b34a5ada9ce6ca",
+          "bytes": 23064,
+          "lines": 758
+        },
+        {
+          "path": "packages/base-ui/src/components/dialog/search-default.tsx",
+          "sha256": "d42f880e2c29230e8e5bebeabce24a0e3cb0b75e4292ff74df75b6944e56e498",
+          "bytes": 3231,
+          "lines": 128
+        },
+        {
+          "path": "packages/base-ui/src/components/dialog/search-algolia.tsx",
+          "sha256": "b52d4990a832d99ea40baae054ff24c2746f3b0b56734df2004c8ff940515344",
+          "bytes": 2952,
+          "lines": 122
+        },
+        {
+          "path": "packages/base-ui/src/components/dialog/search-orama.tsx",
+          "sha256": "96f82589248e73d98ed51b8452574ee6fdabbe15fa8509d51e13d0b57aff1929",
+          "bytes": 3107,
+          "lines": 133
+        },
+        {
+          "path": "packages/radix-ui/src/contexts/search.tsx",
+          "sha256": "bd3609f1ecd69b85fa7ecf12081cde54c21aff02c385dd6fb368b3b5ead74424",
+          "bytes": 3774,
+          "lines": 164
+        },
+        {
+          "path": "packages/radix-ui/src/components/dialog/search.tsx",
+          "sha256": "d4d25b24c74b068f9d06ec38f69e622521ce0182925b82d1a55b4e4aa90aaf7e",
+          "bytes": 22048,
+          "lines": 723
+        },
+        {
+          "path": "packages/radix-ui/src/components/dialog/search-default.tsx",
+          "sha256": "76f4901f888f8e6b4d190c3ef95ad4febcf91c6d5e8a7e60547f9e517b3384f9",
+          "bytes": 3229,
+          "lines": 127
+        },
+        {
+          "path": "packages/radix-ui/src/components/dialog/search-algolia.tsx",
+          "sha256": "b52d4990a832d99ea40baae054ff24c2746f3b0b56734df2004c8ff940515344",
+          "bytes": 2952,
+          "lines": 122
+        },
+        {
+          "path": "packages/radix-ui/src/components/dialog/search-orama.tsx",
+          "sha256": "96f82589248e73d98ed51b8452574ee6fdabbe15fa8509d51e13d0b57aff1929",
+          "bytes": 3107,
+          "lines": 133
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/contexts/search.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/dialog/search.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/dialog/search-default.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/dialog/search-algolia.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/dialog/search-orama.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/contexts/search.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/dialog/search.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/dialog/search-default.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/dialog/search-algolia.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/dialog/search-orama.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Backend flavors are fetch/default, legacy static, Algolia, Orama Cloud, or custom SearchDialog. The Base UI and Radix packages have parallel dialog implementations using different primitive packages. Search data/indexing is external to the view; API credentials, backend and locale must be supplied appropriately.",
+      "flozioFit": "A polished search dialog could serve Flozio docs/help with a large knowledge base. Not suitable without actual indexed Flozio content and a selected backend.",
+      "tags": [
+        "search-command-dialog",
+        "keyboard-shortcut",
+        "search-backend-flavors",
+        "algolia-orama-fetch-custom",
+        "tag-filters",
+        "keyboard-result-selection",
+        "base-ui-and-radix-flavors"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Search subsystem is provider + trigger + modal dialog + backend adapter. The shared dialog handles query input, highlighted results, active item, keyboard selection, tags, custom action rows and navigation; default adapter uses Fumadocs search endpoint (or a legacy static Orama client), with Algolia and Orama Cloud adapters also exported. Provider supplies Ctrl/Cmd+K, quick links, custom SearchDialog and options."
+    },
+    {
+      "id": "default-mdx-components",
+      "title": "Default MDX Components",
+      "recordType": "component-family",
+      "description": "Default Cards, Callouts, Code Blocks and Headings exported by fumadocs-ui/mdx. Individual variants and source boundaries pending.",
+      "officialDocumentation": "https://www.fumadocs.dev/docs/ui/components",
+      "license": "MIT (pinned package manifest/repository license)",
+      "dependencies": [
+        "fumadocs-core",
+        "react",
+        "@fumadocs/base-ui",
+        "@fumadocs/radix-ui"
+      ],
+      "sourceFiles": [
+        {
+          "path": "packages/base-ui/src/mdx.tsx",
+          "sha256": "9d007d5c9be846aa3851f27fe40b82db789677699eff4628fc50e1d72be82f3a",
+          "bytes": 2721,
+          "lines": 88
+        },
+        {
+          "path": "packages/base-ui/src/mdx.server.tsx",
+          "sha256": "c7dbf0b03f603045d70d6b66eb8d25c29a2e9bb6958207d413a5e08ce3da24fa",
+          "bytes": 814,
+          "lines": 23
+        },
+        {
+          "path": "packages/base-ui/src/components/card.tsx",
+          "sha256": "e6c0025ab2a48b78a67c6ecb4a79614b5d9eea577642799b9a370383b73da49c",
+          "bytes": 1459,
+          "lines": 48
+        },
+        {
+          "path": "packages/base-ui/src/components/callout.tsx",
+          "sha256": "168e9423da26ec74d9e8b08ada5d6f328cddb992578af4ef780ff1537386f779",
+          "bytes": 2594,
+          "lines": 96
+        },
+        {
+          "path": "packages/base-ui/src/components/heading.tsx",
+          "sha256": "fe779edabeafd67e6ebba7f91b82ab7b92db5b97f5c05ae7d53f4425bb2d4b2d",
+          "bytes": 1777,
+          "lines": 56
+        },
+        {
+          "path": "packages/base-ui/src/components/codeblock.tsx",
+          "sha256": "3ffc080964a50a4bb5cd64ef71cbaf30872c80a6919ccf1fdf1e888abeef4187",
+          "bytes": 7330,
+          "lines": 267
+        },
+        {
+          "path": "packages/radix-ui/src/mdx.tsx",
+          "sha256": "9d007d5c9be846aa3851f27fe40b82db789677699eff4628fc50e1d72be82f3a",
+          "bytes": 2721,
+          "lines": 88
+        },
+        {
+          "path": "packages/radix-ui/src/mdx.server.tsx",
+          "sha256": "c7dbf0b03f603045d70d6b66eb8d25c29a2e9bb6958207d413a5e08ce3da24fa",
+          "bytes": 814,
+          "lines": 23
+        },
+        {
+          "path": "packages/radix-ui/src/components/card.tsx",
+          "sha256": "e6c0025ab2a48b78a67c6ecb4a79614b5d9eea577642799b9a370383b73da49c",
+          "bytes": 1459,
+          "lines": 48
+        },
+        {
+          "path": "packages/radix-ui/src/components/callout.tsx",
+          "sha256": "92a593b990240f9593a7dbd83322bac2ab7133979bbb11858e6f1088636f759c",
+          "bytes": 2650,
+          "lines": 98
+        },
+        {
+          "path": "packages/radix-ui/src/components/heading.tsx",
+          "sha256": "fe779edabeafd67e6ebba7f91b82ab7b92db5b97f5c05ae7d53f4425bb2d4b2d",
+          "bytes": 1777,
+          "lines": 56
+        },
+        {
+          "path": "packages/radix-ui/src/components/codeblock.tsx",
+          "sha256": "8e2e756bafd90a96f163e8ee1e025158153801de489b91522e173f66e96e326b",
+          "bytes": 7071,
+          "lines": 253
+        }
+      ],
+      "sourceLinks": [
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/mdx.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/mdx.server.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/card.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/callout.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/heading.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/base-ui/src/components/codeblock.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/mdx.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/mdx.server.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/card.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/callout.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/heading.tsx",
+        "https://github.com/fuma-nama/fumadocs/blob/c308d523f3e20e9f07aa14ae48ab00ef9e610b9d/packages/radix-ui/src/components/codeblock.tsx"
+      ],
+      "sourceHashes": [],
+      "sourceReviewed": true,
+      "documentationReviewed": true,
+      "variantComparison": "Base UI and Radix versions expose equivalent default mapping and visual roles with different primitives. Server MDX helper adds createRelativeLink to resolve page-relative hrefs; client export intentionally throws for that server-only helper. Callout `warn` aliases warning; MDX defaults do not load Tabs unless consumer adds their tab components.",
+      "flozioFit": "These are practical building blocks for Flozio developer/support content. Card and callout patterns may transfer selectively; retain heading anchors and meaningful callout semantics.",
+      "tags": [
+        "mdx-default-renderer",
+        "linked-card-grid",
+        "semantic-callout-variants",
+        "copyable-heading-anchors",
+        "responsive-images",
+        "scrollable-tables",
+        "server-relative-links"
+      ],
+      "liveVerified": false,
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "sourceReviewSummary": "Default MDX renderer maps native tags to Fumadocs components: internal Link, responsive framework Image, scrollable table wrapper, anchor-copy headings, Cards/Card, Callout variants and CodeBlock/Pre with code tabs. Card can be a link or static tile; Callout supports info/warning/error/success/idea styles, optional icon/title; headings show copy-anchor control on hover when id exists."
+    }
+  ]
+}

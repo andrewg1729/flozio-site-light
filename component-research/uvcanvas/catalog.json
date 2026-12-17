@@ -1,0 +1,768 @@
+{
+  "schemaVersion": 1,
+  "library": "UVCanvas",
+  "officialSite": "https://uvcanvas.com/",
+  "sourceRepository": "https://github.com/latentcat/uvcanvas",
+  "reviewDate": "2026-11-01",
+  "inventoryStatus": "source-reviewed-inventory-reconciled",
+  "sourceRevision": "e0ab64089c33ef0251932e2dafc99f82c5feff1b",
+  "license": "MIT (core/package.json and repository README); retain shader upstream credits when adapting shader source.",
+  "records": [
+    {
+      "name": "Lumiflex",
+      "kind": "canvas shader",
+      "docs": "Shader from OGL example",
+      "docsUrl": "https://uvcanvas.com/docs/components/lumiflex",
+      "sourceReviewed": true,
+      "sourceStatus": "pinned source-reviewed; live verification not performed",
+      "sourceRevision": "e0ab64089c33ef0251932e2dafc99f82c5feff1b",
+      "sourceFiles": [
+        "core/lib/components/lumiflex/index.tsx",
+        "core/lib/components/lumiflex/vert.glsl",
+        "core/lib/components/lumiflex/frag.glsl",
+        "core/lib/components/lumiflex/styles.module.css",
+        "site/src/app/docs/components/lumiflex/page.mdx"
+      ],
+      "sourceHashes": {
+        "core/lib/components/lumiflex/index.tsx": "292f0af75d13fcdd03661979a8ce89586e2ddf4e149b448f22b0ae8d056cf545",
+        "core/lib/components/lumiflex/vert.glsl": "59dc5a5a4aef8126c129768f75026d7a04e8e4ce2a568679abcdde9b20c8897e",
+        "core/lib/components/lumiflex/frag.glsl": "193ca4c80a4c8864abc4e0e6b0e7cb0c8f95f916387cc61c49dbd51f3339ee66",
+        "core/lib/components/lumiflex/styles.module.css": "02a513d15608f894c912a4e415ea07a0879d64b49c38a330e948c272bc08a609",
+        "site/src/app/docs/components/lumiflex/page.mdx": "1d956b1fea4b6301d84446f407fb4eeb4efa95c445108103985db161e3f21560"
+      },
+      "appearanceAndBehavior": "Animated cosine color field with spatial RGB modulation and optional color tint.",
+      "propsDefaults": {
+        "color": [
+          0.3,
+          0.2,
+          0.5
+        ],
+        "time": "RAF default",
+        "speed": 1,
+        "paused": "declared but ignored",
+        "onReady": "declared but never called"
+      },
+      "flozioFit": "candidate: restrained contained gradient behind a real product preview.",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/tree/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/lumiflex/index.tsx",
+      "type": "canvas-shader",
+      "limitations": "Browser WebGL/OGL canvas with continuous RAF, no reduced-motion/visibility pause, window-resize listener only. Props are captured at mount; color fields generally do not sync after mount.",
+      "dependencies": [
+        "react",
+        "react-dom",
+        "ogl"
+      ],
+      "tags": [
+        "canvas",
+        "shader",
+        "animated",
+        "webgl",
+        "background"
+      ]
+    },
+    {
+      "name": "Zenitho",
+      "kind": "canvas shader",
+      "docs": "Stripe website gradient animation",
+      "docsUrl": "https://uvcanvas.com/docs/components/zenitho",
+      "sourceReviewed": true,
+      "sourceStatus": "pinned source-reviewed; live verification not performed",
+      "sourceRevision": "e0ab64089c33ef0251932e2dafc99f82c5feff1b",
+      "sourceFiles": [
+        "core/lib/components/zenitho/index.tsx",
+        "core/lib/components/zenitho/Gradient.js",
+        "core/lib/components/zenitho/Gradient.d.ts",
+        "site/src/app/docs/components/zenitho/page.mdx"
+      ],
+      "sourceHashes": {
+        "core/lib/components/zenitho/index.tsx": "ab6c9c2925e29fb5a3d8adc620edfe8aa572c36dab48a3fbfef2469d3ddd5584",
+        "core/lib/components/zenitho/Gradient.js": "6c03fe0010c11d0f781fa5299a600f1461d0c36dc132f6a73262099cfab258ea",
+        "core/lib/components/zenitho/Gradient.d.ts": "8f70a2c24c0ef0da079d7ee33bd47b98f2d69dec23c859ee336bc0f0dfadc9ad",
+        "site/src/app/docs/components/zenitho/page.mdx": "3c3bd66aaa0f4805a6e4e215cfef86dc0b92ca95b665f94a7cc773b65f72a3c4"
+      },
+      "appearanceAndBehavior": "Four-stop magenta/cyan/violet/gold Stripe-style gradient with deforming wave layers and shaded crests.",
+      "propsDefaults": {
+        "gradientColors": [
+          "#ef008f",
+          "#6ec3f4",
+          "#7038ff",
+          "#ffba27"
+        ]
+      },
+      "flozioFit": "conditional: high-color hero/launch background when palette fits.",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/tree/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/zenitho/index.tsx",
+      "type": "canvas-shader",
+      "limitations": "Browser WebGL/OGL canvas with continuous RAF, no reduced-motion/visibility pause, window-resize listener only. Props are captured at mount; color fields generally do not sync after mount.",
+      "dependencies": [
+        "react",
+        "react-dom",
+        "ogl"
+      ],
+      "tags": [
+        "canvas",
+        "shader",
+        "animated",
+        "webgl",
+        "background"
+      ]
+    },
+    {
+      "name": "Novatrix",
+      "kind": "canvas shader",
+      "docs": "Original implementation credited to Glossy Gradients on Shadertoy",
+      "docsUrl": "https://uvcanvas.com/docs/components/novatrix",
+      "sourceReviewed": true,
+      "sourceStatus": "pinned source-reviewed; live verification not performed",
+      "sourceRevision": "e0ab64089c33ef0251932e2dafc99f82c5feff1b",
+      "sourceFiles": [
+        "core/lib/components/novatrix/index.tsx",
+        "core/lib/components/novatrix/vert.glsl",
+        "core/lib/components/novatrix/frag.glsl",
+        "core/lib/components/novatrix/styles.module.css",
+        "site/src/app/docs/components/novatrix/page.mdx"
+      ],
+      "sourceHashes": {
+        "core/lib/components/novatrix/index.tsx": "100e0504d2439155da880dac533694999786c1b72cf3a474334be276e73ea9b0",
+        "core/lib/components/novatrix/vert.glsl": "59dc5a5a4aef8126c129768f75026d7a04e8e4ce2a568679abcdde9b20c8897e",
+        "core/lib/components/novatrix/frag.glsl": "a1e84c6180ab1e282fec9b5f15933b03fe73de3ecff9c47360022587fab929ba",
+        "core/lib/components/novatrix/styles.module.css": "02a513d15608f894c912a4e415ea07a0879d64b49c38a330e948c272bc08a609",
+        "site/src/app/docs/components/novatrix/page.mdx": "998c3d4bb4bdf45806735a7396361f772b257b031378e0229d487e6cc05a5802"
+      },
+      "appearanceAndBehavior": "Eight-iteration oscillating cosine shader forms nested fluid/moire color bands.",
+      "propsDefaults": {
+        "color": [
+          0.3,
+          0.2,
+          0.5
+        ]
+      },
+      "flozioFit": "conditional: atmospheric hero backdrop; motion may compete with UI.",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/tree/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/novatrix/index.tsx",
+      "type": "canvas-shader",
+      "limitations": "Browser WebGL/OGL canvas with continuous RAF, no reduced-motion/visibility pause, window-resize listener only. Props are captured at mount; color fields generally do not sync after mount.",
+      "dependencies": [
+        "react",
+        "react-dom",
+        "ogl"
+      ],
+      "tags": [
+        "canvas",
+        "shader",
+        "animated",
+        "webgl",
+        "background"
+      ]
+    },
+    {
+      "name": "Velustro",
+      "kind": "canvas shader",
+      "docs": "Listed as a Shadertoy fork",
+      "docsUrl": "https://uvcanvas.com/docs/components/velustro",
+      "sourceReviewed": true,
+      "sourceStatus": "pinned source-reviewed; live verification not performed",
+      "sourceRevision": "e0ab64089c33ef0251932e2dafc99f82c5feff1b",
+      "sourceFiles": [
+        "core/lib/components/velustro/index.tsx",
+        "core/lib/components/velustro/vert.glsl",
+        "core/lib/components/velustro/frag.glsl",
+        "core/lib/components/velustro/styles.module.css",
+        "site/src/app/docs/components/velustro/page.mdx"
+      ],
+      "sourceHashes": {
+        "core/lib/components/velustro/index.tsx": "ffb90c07bfe53d77e4b53993a29d69c2d9294a3f706702518dd0e0edfa9efe28",
+        "core/lib/components/velustro/vert.glsl": "59dc5a5a4aef8126c129768f75026d7a04e8e4ce2a568679abcdde9b20c8897e",
+        "core/lib/components/velustro/frag.glsl": "7a7a4902dd2ddb5b406be5a6f458f325f07b79753e529eed8f4668008db777bb",
+        "core/lib/components/velustro/styles.module.css": "02a513d15608f894c912a4e415ea07a0879d64b49c38a330e948c272bc08a609",
+        "site/src/app/docs/components/velustro/page.mdx": "c15ba23dbb0ff33cbc993872d3f12838bdbefaed3eae3ef91ead449acac1b839"
+      },
+      "appearanceAndBehavior": "Procedural moving vector field colored by velocity, producing current/ribbon regions; arrow helpers are unused in final fragment.",
+      "propsDefaults": {
+        "uColor": [
+          0.3,
+          0.2,
+          0.5
+        ],
+        "divProps": "HTML div attrs"
+      },
+      "flozioFit": "conditional: technical motion backdrop; compute-heavy; uColor unused.",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/tree/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/velustro/index.tsx",
+      "type": "canvas-shader",
+      "limitations": "Browser WebGL/OGL canvas with continuous RAF, no reduced-motion/visibility pause, window-resize listener only. Props are captured at mount; color fields generally do not sync after mount.",
+      "dependencies": [
+        "react",
+        "react-dom",
+        "ogl"
+      ],
+      "tags": [
+        "canvas",
+        "shader",
+        "animated",
+        "webgl",
+        "background"
+      ]
+    },
+    {
+      "name": "Tranquiluxe",
+      "kind": "canvas shader",
+      "docs": "Listed as a Shadertoy fork",
+      "docsUrl": "https://uvcanvas.com/docs/components/tranquiluxe",
+      "sourceReviewed": true,
+      "sourceStatus": "pinned source-reviewed; live verification not performed",
+      "sourceRevision": "e0ab64089c33ef0251932e2dafc99f82c5feff1b",
+      "sourceFiles": [
+        "core/lib/components/tranquiluxe/index.tsx",
+        "core/lib/components/tranquiluxe/vert.glsl",
+        "core/lib/components/tranquiluxe/frag.glsl",
+        "core/lib/components/tranquiluxe/styles.module.css",
+        "site/src/app/docs/components/tranquiluxe/page.mdx"
+      ],
+      "sourceHashes": {
+        "core/lib/components/tranquiluxe/index.tsx": "893b226a59a6568389d68ac5ed72efa17effdebefbf6bff55cf19c43abd135d5",
+        "core/lib/components/tranquiluxe/vert.glsl": "59dc5a5a4aef8126c129768f75026d7a04e8e4ce2a568679abcdde9b20c8897e",
+        "core/lib/components/tranquiluxe/frag.glsl": "e05d613ffec3dcfad03b3e149147340f55d6cfc2594b86e16271140669cd5429",
+        "core/lib/components/tranquiluxe/styles.module.css": "02a513d15608f894c912a4e415ea07a0879d64b49c38a330e948c272bc08a609",
+        "site/src/app/docs/components/tranquiluxe/page.mdx": "e46f8e9dea9ebcd4407eec0f42b4f3f63ec036a7a219994fb06425c2a6bc00f2"
+      },
+      "appearanceAndBehavior": "Nested FBM over smooth value noise and a piecewise color map makes flowing cloud/plasma forms.",
+      "propsDefaults": {
+        "color": [
+          0.3,
+          0.2,
+          0.5
+        ]
+      },
+      "flozioFit": "candidate: soft preview backdrop or section transition if contrast is preserved.",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/tree/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/tranquiluxe/index.tsx",
+      "type": "canvas-shader",
+      "limitations": "Browser WebGL/OGL canvas with continuous RAF, no reduced-motion/visibility pause, window-resize listener only. Props are captured at mount; color fields generally do not sync after mount.",
+      "dependencies": [
+        "react",
+        "react-dom",
+        "ogl"
+      ],
+      "tags": [
+        "canvas",
+        "shader",
+        "animated",
+        "webgl",
+        "background"
+      ]
+    },
+    {
+      "name": "Opulento",
+      "kind": "canvas shader",
+      "docs": "Listed as a Shadertoy fork",
+      "docsUrl": "https://uvcanvas.com/docs/components/opulento",
+      "sourceReviewed": true,
+      "sourceStatus": "pinned source-reviewed; live verification not performed",
+      "sourceRevision": "e0ab64089c33ef0251932e2dafc99f82c5feff1b",
+      "sourceFiles": [
+        "core/lib/components/opulento/index.tsx",
+        "core/lib/components/opulento/vert.glsl",
+        "core/lib/components/opulento/frag.glsl",
+        "core/lib/components/opulento/styles.module.css",
+        "site/src/app/docs/components/opulento/page.mdx"
+      ],
+      "sourceHashes": {
+        "core/lib/components/opulento/index.tsx": "b426cf50f6e101d353414969743fd260a76ca14d9741f79f8513743973becada",
+        "core/lib/components/opulento/vert.glsl": "59dc5a5a4aef8126c129768f75026d7a04e8e4ce2a568679abcdde9b20c8897e",
+        "core/lib/components/opulento/frag.glsl": "516453e79c4596a5c9dfc6c90dc3edcd2936d80df6bde67812e36a79fd9ed165",
+        "core/lib/components/opulento/styles.module.css": "02a513d15608f894c912a4e415ea07a0879d64b49c38a330e948c272bc08a609",
+        "site/src/app/docs/components/opulento/page.mdx": "3d980aa5f8b70bf16d5b31fd5534c6f63561d74cff08e4d97d125bffb52a81a7"
+      },
+      "appearanceAndBehavior": "Animated triangular-grid topographic contours, isolines, shaded cells and pencil-grain; slow diagonal drift, rotation and vignette.",
+      "propsDefaults": {
+        "color": [
+          0.3,
+          0.2,
+          0.5
+        ]
+      },
+      "flozioFit": "candidate: editorial/technical background for a process story; texture can crowd copy.",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/tree/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/opulento/index.tsx",
+      "type": "canvas-shader",
+      "limitations": "Browser WebGL/OGL canvas with continuous RAF, no reduced-motion/visibility pause, window-resize listener only. Props are captured at mount; color fields generally do not sync after mount.",
+      "dependencies": [
+        "react",
+        "react-dom",
+        "ogl"
+      ],
+      "tags": [
+        "canvas",
+        "shader",
+        "animated",
+        "webgl",
+        "background"
+      ]
+    },
+    {
+      "name": "Xenon",
+      "kind": "canvas shader",
+      "docs": "Credits @Sidd5arth",
+      "docsUrl": "https://uvcanvas.com/docs/components/xenon",
+      "sourceReviewed": true,
+      "sourceStatus": "pinned source-reviewed; live verification not performed",
+      "sourceRevision": "e0ab64089c33ef0251932e2dafc99f82c5feff1b",
+      "sourceFiles": [
+        "core/lib/components/xenon/index.tsx",
+        "core/lib/components/xenon/vert.glsl",
+        "core/lib/components/xenon/frag.glsl",
+        "core/lib/components/xenon/style.module.css",
+        "site/src/app/docs/components/xenon/page.mdx"
+      ],
+      "sourceHashes": {
+        "core/lib/components/xenon/index.tsx": "10c4135fb7b92b6693145d48b693c5a9da3a787c9b23d5681fed2c19a0c2f39c",
+        "core/lib/components/xenon/vert.glsl": "daf8a0442ddfa5b3197b6b7ad51f7d21907b63b0ac956ac6a244b8bc0705b31c",
+        "core/lib/components/xenon/frag.glsl": "a7e259c0162f5d86fbab2659d0d93516dd4a98b8830aa9dd648c6fd263acdde5",
+        "core/lib/components/xenon/style.module.css": "02a513d15608f894c912a4e415ea07a0879d64b49c38a330e948c272bc08a609",
+        "site/src/app/docs/components/xenon/page.mdx": "a84a66ec21a1df44c0a4234135addef59c4c9e2e4de0415113fc230edf3c1b32"
+      },
+      "appearanceAndBehavior": "Green/turquoise/blue vertical ramp with animated horizontal sine scanlines, brighter toward top.",
+      "propsDefaults": {},
+      "flozioFit": "conditional: technical/retro data background; scanlines are a deliberate style choice.",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/tree/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/xenon/index.tsx",
+      "type": "canvas-shader",
+      "limitations": "Browser WebGL/OGL canvas with continuous RAF, no reduced-motion/visibility pause, window-resize listener only. Props are captured at mount; color fields generally do not sync after mount.",
+      "dependencies": [
+        "react",
+        "react-dom",
+        "ogl"
+      ],
+      "tags": [
+        "canvas",
+        "shader",
+        "animated",
+        "webgl",
+        "background"
+      ]
+    },
+    {
+      "name": "Slides (beta)",
+      "kind": "slide presentation component",
+      "docs": "Docs explicitly label unfinished; describes MDX slide sequencing, keyboard navigation and fullscreen toggle",
+      "docsUrl": "https://uvcanvas.com/docs/components/slides",
+      "sourceReviewed": true,
+      "sourceStatus": "pinned source-reviewed; live verification not performed",
+      "sourceRevision": "e0ab64089c33ef0251932e2dafc99f82c5feff1b",
+      "sourceFiles": [
+        "core/lib/components/slides/index.tsx",
+        "core/lib/components/slides/state.ts",
+        "core/lib/components/slides/slice.ts",
+        "core/lib/components/slides/action_button/index.tsx",
+        "core/lib/components/slides/default_components/index.tsx",
+        "core/lib/components/slides/default_components/styles.module.less",
+        "site/src/app/docs/components/slides/page.mdx",
+        "site/src/app/docs/components/slides/slides.tsx"
+      ],
+      "sourceHashes": {
+        "core/lib/components/slides/index.tsx": "2a58eaca0d2df39237041d482ac271c73c601b67f8207f2a9ad3d98725e9deef",
+        "core/lib/components/slides/state.ts": "9af8ad8f67806151d2fe737bfd32278685b4b420489aa58b5ce05355d376a5aa",
+        "core/lib/components/slides/slice.ts": "142cea536faf1f992ddac91e716dbd074d4ca6cb0dd81f4bfda5b2325366bf94",
+        "core/lib/components/slides/action_button/index.tsx": "2b49b1ec227c7c4066060ca95d5c500ecd5d9d0c8345438b518a59cb3e552349",
+        "core/lib/components/slides/default_components/index.tsx": "8c5395264a40b63bf469e61d57dfe7ad488d46970327be837fa7a93fd48f3748",
+        "core/lib/components/slides/default_components/styles.module.less": "05be6f36f7307f2e3aa8ea86ef2d102f663c040bc3a8b18532756b4e8e3cc94c",
+        "site/src/app/docs/components/slides/page.mdx": "d05cfa85781ecba9136ea76c94f59f79e747bb0e99609898063751b83720baa9",
+        "site/src/app/docs/components/slides/slides.tsx": "c3712203440186f9e053f07c2286d2ffd55b7cb82b0d3d05ee7dcce601f620ab"
+      },
+      "appearanceAndBehavior": "Unfinished/beta headless 16:9 MDX deck stage with per-slide metadata steps, caller components, keyboard navigation and fullscreen.",
+      "propsDefaults": {
+        "mdx": "MDXModule[] required",
+        "components": "MDXComponents required",
+        "children": "optional controls",
+        "HTML div attrs": "forwarded"
+      },
+      "flozioFit": "conditional: internal pitch/deck authoring only while API remains unfinished.",
+      "liveVerified": false,
+      "status": "beta-source-reviewed",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/tree/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/slides/index.tsx",
+      "type": "beta-presentation",
+      "limitations": "Official docs label unfinished. No touch navigation/focus management; left/right/F hotkeys and double-click fullscreen; clickable-div controls lack keyboard semantics; assumes nonempty MDX and does not handle fullscreen promise failures.",
+      "dependencies": [
+        "react",
+        "react-dom",
+        "@mdx-js/mdx",
+        "jotai",
+        "react-hotkeys-hook",
+        "react-resize-detector",
+        "@radix-ui/react-aspect-ratio"
+      ],
+      "tags": [
+        "slides",
+        "mdx",
+        "presentation",
+        "keyboard-navigation",
+        "fullscreen"
+      ]
+    },
+    {
+      "sourceReviewed": true,
+      "sourceRevision": "e0ab64089c33ef0251932e2dafc99f82c5feff1b",
+      "sourceFiles": [
+        "core/lib/components/venturo/index.tsx",
+        "core/lib/components/venturo/vert.glsl",
+        "core/lib/components/venturo/frag.glsl",
+        "core/lib/components/venturo/styles.module.css",
+        "site/src/app/docs/components/venturo/page.mdx"
+      ],
+      "sourceHashes": {
+        "core/lib/components/venturo/index.tsx": "d5f4c4d5ee59c6b2f54f1e8d0e5acc789569adb73b484c5ccf7e1a5c4dff1182",
+        "core/lib/components/venturo/vert.glsl": "69cc6cd4d4c0630e1d631f058c835e5e308be2e1f4b53240917283183ba363b2",
+        "core/lib/components/venturo/frag.glsl": "0db556d94a2108dcbbde3b3dc3cde012eb4dabc92968af25a4ae9bb1629096c6",
+        "core/lib/components/venturo/styles.module.css": "02a513d15608f894c912a4e415ea07a0879d64b49c38a330e948c272bc08a609",
+        "site/src/app/docs/components/venturo/page.mdx": "9f621336f6f0af8e47bb7622d3974dbecc5e3999c8a91d53aea37c44153387dd"
+      },
+      "appearanceAndBehavior": "Three-stop violet/pink/coral ramp modulated by moving simplex-noise height for an undulating wave.",
+      "propsDefaults": {
+        "time": "RAF default",
+        "speed": 1,
+        "paused": "declared but ignored",
+        "onReady": "declared but never called"
+      },
+      "flozioFit": "conditional: launch/hero wash when palette supports product content.",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/tree/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/venturo/index.tsx",
+      "type": "canvas-shader",
+      "limitations": "Browser WebGL/OGL canvas with continuous RAF, no reduced-motion/visibility pause, window-resize listener only. Props are captured at mount; color fields generally do not sync after mount.",
+      "dependencies": [
+        "react",
+        "react-dom",
+        "ogl"
+      ],
+      "tags": [
+        "canvas",
+        "shader",
+        "animated",
+        "webgl",
+        "background"
+      ],
+      "name": "Venturo",
+      "docs": "Shader from OGL example; not included in active gallery",
+      "docsUrl": "https://uvcanvas.com/docs/components/venturo",
+      "sourceStatus": "pinned source-reviewed; live verification not performed"
+    }
+  ],
+  "excludedRecords": [],
+  "completion": {
+    "sourceReviewed": 9,
+    "sourceTotal": 9,
+    "docsInventoried": 8,
+    "liveVerified": 0,
+    "sourceGoalStatus": "8/8 package-exported canvas shaders and public beta Slides reviewed at pinned MIT revision. Active canvas docs gallery lists 7; exported Venturo has a page but is omitted from gallery. Slides explicitly unfinished; five other docs pages are placeholders not exported."
+  },
+  "accessNotes": "Pinned official source at e0ab64089c33ef0251932e2dafc99f82c5feff1b; component/shader/style/export/docs/package/license and support files hash-recorded. Source inference only; live verification 0.",
+  "inventory": {
+    "activeCanvasDocs": 7,
+    "publishedCanvasExports": 8,
+    "betaPresentationExports": 1,
+    "placeholderDocsNotExported": [
+      "Luminastra",
+      "Grandeurio",
+      "Artiflexa",
+      "Serenex",
+      "Quilluxe"
+    ],
+    "sourceReviewed": 9,
+    "liveVerified": 0
+  },
+  "sharedSourceFiles": [
+    {
+      "path": "core/lib/index.ts",
+      "sha256": "8153d5881fd8ce4d69aaeb248dfdf439e338f6c0f0b287852d4f48241b7e92c0",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/index.ts"
+    },
+    {
+      "path": "core/lib/types/CommonProps.ts",
+      "sha256": "213bb28202504fef3d27e2e27cde936dfad9fd894026840f77aa730f9819ba75",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/types/CommonProps.ts"
+    },
+    {
+      "path": "core/lib/types/index.d.ts",
+      "sha256": "872205776fbbad8abf1e4444b2decd3921bb33c730dfa679bcab8aeed9f10e62",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/types/index.d.ts"
+    },
+    {
+      "path": "core/package.json",
+      "sha256": "06be60b71c9a89d1252dfb0929162102c391c42b7d425a9453f2dbbd53a6a644",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/package.json"
+    },
+    {
+      "path": "core/yarn.lock",
+      "sha256": "698d1b08ff10e2a0222761c9ac2e612d8f5d6aaefa77f3065e6b812676a8ee30",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/yarn.lock"
+    },
+    {
+      "path": "core/README.md",
+      "sha256": "87a63909d754266e0c957cee4e0f0000998d34fc172d475f24126a34ea990f95",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/README.md"
+    },
+    {
+      "path": "core/rollup.config.ts",
+      "sha256": "b07d3d1b2266c5351388b133b6eaa29522597e2040563880fa37c54410fba49f",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/rollup.config.ts"
+    },
+    {
+      "path": "README.md",
+      "sha256": "a521a91dc6a226c3fcb03c4450ffc22a6f1744af62833e590cd81ce2db40c4ad",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/README.md"
+    },
+    {
+      "path": "site/src/lib/docs-navigation.ts",
+      "sha256": "42cdcca6ef44ffd12933b8c34c879a24ede0b698491c985aed6a7a5cb879319e",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/site/src/lib/docs-navigation.ts"
+    },
+    {
+      "path": "site/src/app/docs/components/page.mdx",
+      "sha256": "2d8116ca58a1b54f1bf801d0f3b2c6a3b74ddff384efab87ab4066bb6cdefb1f",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/site/src/app/docs/components/page.mdx"
+    },
+    {
+      "path": "core/lib/components/lumiflex/index.tsx",
+      "sha256": "292f0af75d13fcdd03661979a8ce89586e2ddf4e149b448f22b0ae8d056cf545",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/lumiflex/index.tsx"
+    },
+    {
+      "path": "core/lib/components/lumiflex/vert.glsl",
+      "sha256": "59dc5a5a4aef8126c129768f75026d7a04e8e4ce2a568679abcdde9b20c8897e",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/lumiflex/vert.glsl"
+    },
+    {
+      "path": "core/lib/components/lumiflex/frag.glsl",
+      "sha256": "193ca4c80a4c8864abc4e0e6b0e7cb0c8f95f916387cc61c49dbd51f3339ee66",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/lumiflex/frag.glsl"
+    },
+    {
+      "path": "core/lib/components/lumiflex/styles.module.css",
+      "sha256": "02a513d15608f894c912a4e415ea07a0879d64b49c38a330e948c272bc08a609",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/lumiflex/styles.module.css"
+    },
+    {
+      "path": "site/src/app/docs/components/lumiflex/page.mdx",
+      "sha256": "1d956b1fea4b6301d84446f407fb4eeb4efa95c445108103985db161e3f21560",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/site/src/app/docs/components/lumiflex/page.mdx"
+    },
+    {
+      "path": "core/lib/components/zenitho/index.tsx",
+      "sha256": "ab6c9c2925e29fb5a3d8adc620edfe8aa572c36dab48a3fbfef2469d3ddd5584",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/zenitho/index.tsx"
+    },
+    {
+      "path": "core/lib/components/zenitho/Gradient.js",
+      "sha256": "6c03fe0010c11d0f781fa5299a600f1461d0c36dc132f6a73262099cfab258ea",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/zenitho/Gradient.js"
+    },
+    {
+      "path": "core/lib/components/zenitho/Gradient.d.ts",
+      "sha256": "8f70a2c24c0ef0da079d7ee33bd47b98f2d69dec23c859ee336bc0f0dfadc9ad",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/zenitho/Gradient.d.ts"
+    },
+    {
+      "path": "site/src/app/docs/components/zenitho/page.mdx",
+      "sha256": "3c3bd66aaa0f4805a6e4e215cfef86dc0b92ca95b665f94a7cc773b65f72a3c4",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/site/src/app/docs/components/zenitho/page.mdx"
+    },
+    {
+      "path": "core/lib/components/novatrix/index.tsx",
+      "sha256": "100e0504d2439155da880dac533694999786c1b72cf3a474334be276e73ea9b0",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/novatrix/index.tsx"
+    },
+    {
+      "path": "core/lib/components/novatrix/vert.glsl",
+      "sha256": "59dc5a5a4aef8126c129768f75026d7a04e8e4ce2a568679abcdde9b20c8897e",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/novatrix/vert.glsl"
+    },
+    {
+      "path": "core/lib/components/novatrix/frag.glsl",
+      "sha256": "a1e84c6180ab1e282fec9b5f15933b03fe73de3ecff9c47360022587fab929ba",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/novatrix/frag.glsl"
+    },
+    {
+      "path": "core/lib/components/novatrix/styles.module.css",
+      "sha256": "02a513d15608f894c912a4e415ea07a0879d64b49c38a330e948c272bc08a609",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/novatrix/styles.module.css"
+    },
+    {
+      "path": "site/src/app/docs/components/novatrix/page.mdx",
+      "sha256": "998c3d4bb4bdf45806735a7396361f772b257b031378e0229d487e6cc05a5802",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/site/src/app/docs/components/novatrix/page.mdx"
+    },
+    {
+      "path": "core/lib/components/velustro/index.tsx",
+      "sha256": "ffb90c07bfe53d77e4b53993a29d69c2d9294a3f706702518dd0e0edfa9efe28",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/velustro/index.tsx"
+    },
+    {
+      "path": "core/lib/components/velustro/vert.glsl",
+      "sha256": "59dc5a5a4aef8126c129768f75026d7a04e8e4ce2a568679abcdde9b20c8897e",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/velustro/vert.glsl"
+    },
+    {
+      "path": "core/lib/components/velustro/frag.glsl",
+      "sha256": "7a7a4902dd2ddb5b406be5a6f458f325f07b79753e529eed8f4668008db777bb",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/velustro/frag.glsl"
+    },
+    {
+      "path": "core/lib/components/velustro/styles.module.css",
+      "sha256": "02a513d15608f894c912a4e415ea07a0879d64b49c38a330e948c272bc08a609",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/velustro/styles.module.css"
+    },
+    {
+      "path": "site/src/app/docs/components/velustro/page.mdx",
+      "sha256": "c15ba23dbb0ff33cbc993872d3f12838bdbefaed3eae3ef91ead449acac1b839",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/site/src/app/docs/components/velustro/page.mdx"
+    },
+    {
+      "path": "core/lib/components/tranquiluxe/index.tsx",
+      "sha256": "893b226a59a6568389d68ac5ed72efa17effdebefbf6bff55cf19c43abd135d5",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/tranquiluxe/index.tsx"
+    },
+    {
+      "path": "core/lib/components/tranquiluxe/vert.glsl",
+      "sha256": "59dc5a5a4aef8126c129768f75026d7a04e8e4ce2a568679abcdde9b20c8897e",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/tranquiluxe/vert.glsl"
+    },
+    {
+      "path": "core/lib/components/tranquiluxe/frag.glsl",
+      "sha256": "e05d613ffec3dcfad03b3e149147340f55d6cfc2594b86e16271140669cd5429",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/tranquiluxe/frag.glsl"
+    },
+    {
+      "path": "core/lib/components/tranquiluxe/styles.module.css",
+      "sha256": "02a513d15608f894c912a4e415ea07a0879d64b49c38a330e948c272bc08a609",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/tranquiluxe/styles.module.css"
+    },
+    {
+      "path": "site/src/app/docs/components/tranquiluxe/page.mdx",
+      "sha256": "e46f8e9dea9ebcd4407eec0f42b4f3f63ec036a7a219994fb06425c2a6bc00f2",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/site/src/app/docs/components/tranquiluxe/page.mdx"
+    },
+    {
+      "path": "core/lib/components/opulento/index.tsx",
+      "sha256": "b426cf50f6e101d353414969743fd260a76ca14d9741f79f8513743973becada",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/opulento/index.tsx"
+    },
+    {
+      "path": "core/lib/components/opulento/vert.glsl",
+      "sha256": "59dc5a5a4aef8126c129768f75026d7a04e8e4ce2a568679abcdde9b20c8897e",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/opulento/vert.glsl"
+    },
+    {
+      "path": "core/lib/components/opulento/frag.glsl",
+      "sha256": "516453e79c4596a5c9dfc6c90dc3edcd2936d80df6bde67812e36a79fd9ed165",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/opulento/frag.glsl"
+    },
+    {
+      "path": "core/lib/components/opulento/styles.module.css",
+      "sha256": "02a513d15608f894c912a4e415ea07a0879d64b49c38a330e948c272bc08a609",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/opulento/styles.module.css"
+    },
+    {
+      "path": "site/src/app/docs/components/opulento/page.mdx",
+      "sha256": "3d980aa5f8b70bf16d5b31fd5534c6f63561d74cff08e4d97d125bffb52a81a7",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/site/src/app/docs/components/opulento/page.mdx"
+    },
+    {
+      "path": "core/lib/components/venturo/index.tsx",
+      "sha256": "d5f4c4d5ee59c6b2f54f1e8d0e5acc789569adb73b484c5ccf7e1a5c4dff1182",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/venturo/index.tsx"
+    },
+    {
+      "path": "core/lib/components/venturo/vert.glsl",
+      "sha256": "69cc6cd4d4c0630e1d631f058c835e5e308be2e1f4b53240917283183ba363b2",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/venturo/vert.glsl"
+    },
+    {
+      "path": "core/lib/components/venturo/frag.glsl",
+      "sha256": "0db556d94a2108dcbbde3b3dc3cde012eb4dabc92968af25a4ae9bb1629096c6",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/venturo/frag.glsl"
+    },
+    {
+      "path": "core/lib/components/venturo/styles.module.css",
+      "sha256": "02a513d15608f894c912a4e415ea07a0879d64b49c38a330e948c272bc08a609",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/venturo/styles.module.css"
+    },
+    {
+      "path": "site/src/app/docs/components/venturo/page.mdx",
+      "sha256": "9f621336f6f0af8e47bb7622d3974dbecc5e3999c8a91d53aea37c44153387dd",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/site/src/app/docs/components/venturo/page.mdx"
+    },
+    {
+      "path": "core/lib/components/xenon/index.tsx",
+      "sha256": "10c4135fb7b92b6693145d48b693c5a9da3a787c9b23d5681fed2c19a0c2f39c",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/xenon/index.tsx"
+    },
+    {
+      "path": "core/lib/components/xenon/vert.glsl",
+      "sha256": "daf8a0442ddfa5b3197b6b7ad51f7d21907b63b0ac956ac6a244b8bc0705b31c",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/xenon/vert.glsl"
+    },
+    {
+      "path": "core/lib/components/xenon/frag.glsl",
+      "sha256": "a7e259c0162f5d86fbab2659d0d93516dd4a98b8830aa9dd648c6fd263acdde5",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/xenon/frag.glsl"
+    },
+    {
+      "path": "core/lib/components/xenon/style.module.css",
+      "sha256": "02a513d15608f894c912a4e415ea07a0879d64b49c38a330e948c272bc08a609",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/xenon/style.module.css"
+    },
+    {
+      "path": "site/src/app/docs/components/xenon/page.mdx",
+      "sha256": "a84a66ec21a1df44c0a4234135addef59c4c9e2e4de0415113fc230edf3c1b32",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/site/src/app/docs/components/xenon/page.mdx"
+    },
+    {
+      "path": "core/lib/components/slides/index.tsx",
+      "sha256": "2a58eaca0d2df39237041d482ac271c73c601b67f8207f2a9ad3d98725e9deef",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/slides/index.tsx"
+    },
+    {
+      "path": "core/lib/components/slides/state.ts",
+      "sha256": "9af8ad8f67806151d2fe737bfd32278685b4b420489aa58b5ce05355d376a5aa",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/slides/state.ts"
+    },
+    {
+      "path": "core/lib/components/slides/slice.ts",
+      "sha256": "142cea536faf1f992ddac91e716dbd074d4ca6cb0dd81f4bfda5b2325366bf94",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/slides/slice.ts"
+    },
+    {
+      "path": "core/lib/components/slides/action_button/index.tsx",
+      "sha256": "2b49b1ec227c7c4066060ca95d5c500ecd5d9d0c8345438b518a59cb3e552349",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/slides/action_button/index.tsx"
+    },
+    {
+      "path": "core/lib/components/slides/default_components/index.tsx",
+      "sha256": "8c5395264a40b63bf469e61d57dfe7ad488d46970327be837fa7a93fd48f3748",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/slides/default_components/index.tsx"
+    },
+    {
+      "path": "core/lib/components/slides/default_components/styles.module.less",
+      "sha256": "05be6f36f7307f2e3aa8ea86ef2d102f663c040bc3a8b18532756b4e8e3cc94c",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/core/lib/components/slides/default_components/styles.module.less"
+    },
+    {
+      "path": "site/src/app/docs/components/slides/page.mdx",
+      "sha256": "d05cfa85781ecba9136ea76c94f59f79e747bb0e99609898063751b83720baa9",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/site/src/app/docs/components/slides/page.mdx"
+    },
+    {
+      "path": "site/src/app/docs/components/slides/slides.tsx",
+      "sha256": "c3712203440186f9e053f07c2286d2ffd55b7cb82b0d3d05ee7dcce601f620ab",
+      "sourceUrl": "https://github.com/latentcat/uvcanvas/blob/e0ab64089c33ef0251932e2dafc99f82c5feff1b/site/src/app/docs/components/slides/slides.tsx"
+    }
+  ]
+}

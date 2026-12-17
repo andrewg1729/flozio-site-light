@@ -1,0 +1,610 @@
+﻿{
+    "schemaVersion":  1,
+    "library":  "AICSS",
+    "sourceRepository":  "https://github.com/kvnkld/aicss",
+    "sourceRevision":  "7f9dc408ec1137db52e0b1753e72b49b2363d947",
+    "sourceCommitDate":  "2026-10-28",
+    "package":  "@aicss/react@0.1.31",
+    "license":  "MIT",
+    "reviewMethod":  "source-reviewed",
+    "liveVerified":  false,
+    "completion":  {
+                       "currentPublicPackageFamilies":  12,
+                       "sourceReviewedFamilies":  12,
+                       "explicitNamedVariantsReviewed":  30,
+                       "websiteIndexedFamilyCount":  18,
+                       "websiteIndexedVariantCount":  51,
+                       "websiteOnlySourceUnavailable":  8,
+                       "packageOnlyComparedWithIndexedSite":  2,
+                       "siteAndPackageOverlap":  10,
+                       "liveVerifiedComponents":  0,
+                       "sourceGoalStatus":  "complete for pinned public React package; site-only source gap explicitly excluded"
+                   },
+    "sourceEvidence":  [
+                           {
+                               "path":  "packages/react/src/ai-bot-avatar/AiBotAvatar.module.css",
+                               "sha256":  "8760bebc41c9d4b1fc4f67c9588d3d926cebbd302fba35d542bdd91251739106",
+                               "bytes":  1460
+                           },
+                           {
+                               "path":  "packages/react/src/ai-bot-avatar/AiBotAvatar.tsx",
+                               "sha256":  "34c423e52579425207e3dec6fc41588aad26e0d597a2ff64b70277c350687e5b",
+                               "bytes":  5549
+                           },
+                           {
+                               "path":  "packages/react/src/ai-bot-avatar/engine.ts",
+                               "sha256":  "5224a71069f89f5c5db960e9918a1843b8328bfc44b4d76559c71eed6dbd505f",
+                               "bytes":  42715
+                           },
+                           {
+                               "path":  "packages/react/src/ai-bot-avatar/index.ts",
+                               "sha256":  "ccfc6ee7d5d019decbf2f0a10ae74cc306a954df224d438d519b18b3fe8cad69",
+                               "bytes":  204
+                           },
+                           {
+                               "path":  "packages/react/src/code-block/CodeBlock.module.css",
+                               "sha256":  "02ba29b7b75eac695a88a8bc9beb5d1913f314a004f23a1c1cfff5165907aca4",
+                               "bytes":  2894
+                           },
+                           {
+                               "path":  "packages/react/src/code-block/CodeBlock.tsx",
+                               "sha256":  "9a7e6e4f2087ea67d1f265b63e32df4cb400e14db204ba19d6253a363bd67624",
+                               "bytes":  1996
+                           },
+                           {
+                               "path":  "packages/react/src/code-block/index.ts",
+                               "sha256":  "0bc97647727a4983a5e1f126f877a4a4a5c460a0e1288535f4b0abd14a8f7c50",
+                               "bytes":  30
+                           },
+                           {
+                               "path":  "packages/react/src/data-table/DataTable.module.css",
+                               "sha256":  "1875f7c73b669a931b6d1fe78bc154151af736a353c5794afe55dc785b895002",
+                               "bytes":  2394
+                           },
+                           {
+                               "path":  "packages/react/src/data-table/DataTable.tsx",
+                               "sha256":  "21fbec74b0c3dec3b964e8fa10810676b7bd403c515e96360748631e291f21bd",
+                               "bytes":  4815
+                           },
+                           {
+                               "path":  "packages/react/src/data-table/index.ts",
+                               "sha256":  "069db7df32574bdf5b688f53191eb85f2b7f7eabb3e39e0f0231230162578354",
+                               "bytes":  30
+                           },
+                           {
+                               "path":  "packages/react/src/message-actions/emojis.ts",
+                               "sha256":  "fe590934cea2912a9c45473d906274d43ab25c4c02698f9c4104326b33791cac",
+                               "bytes":  137082
+                           },
+                           {
+                               "path":  "packages/react/src/message-actions/icons.tsx",
+                               "sha256":  "bca95bc8bc4b627857d32827590e48d16944cfe91b3f51c8084733bc5d9b2215",
+                               "bytes":  5896
+                           },
+                           {
+                               "path":  "packages/react/src/message-actions/index.ts",
+                               "sha256":  "b486d582ce94eae5d82a604fb5e975a76f5635514dd4e9cc2f14aabfe64d70d8",
+                               "bytes":  208
+                           },
+                           {
+                               "path":  "packages/react/src/message-actions/MessageActions.module.css",
+                               "sha256":  "2d38764bbaca03c794fcfa455ea4ebf53821e28db5363eb1bed0d0985141f205",
+                               "bytes":  13047
+                           },
+                           {
+                               "path":  "packages/react/src/message-actions/MessageActions.tsx",
+                               "sha256":  "9c94805f3abda95cc0e4370e2a2093f3dce60a4a8def72c2319eb3b10292972c",
+                               "bytes":  23426
+                           },
+                           {
+                               "path":  "packages/react/src/orbs/index.ts",
+                               "sha256":  "082fbd9d44f9e31ac637476c48311293c0e4b27db588cf7745066b1bd00e3402",
+                               "bytes":  24
+                           },
+                           {
+                               "path":  "packages/react/src/orbs/Orb.module.css",
+                               "sha256":  "d9ab22731a8d33a254ca4de1db99c77f4472aa927d5f622bac0fffa9a3540500",
+                               "bytes":  25207
+                           },
+                           {
+                               "path":  "packages/react/src/orbs/Orb.tsx",
+                               "sha256":  "27303d0d4b52d5a4d9c4bd083fd1de95229faeacbcba564eb0a70f6a14dad32d",
+                               "bytes":  20346
+                           },
+                           {
+                               "path":  "packages/react/src/reasoning-effort/index.ts",
+                               "sha256":  "dd1626d199707fb837fef96e5a063537b6afe7fcc3a33a0fad3aa06d3d471603",
+                               "bytes":  36
+                           },
+                           {
+                               "path":  "packages/react/src/reasoning-effort/ReasoningEffort.module.css",
+                               "sha256":  "396d731bedd25b0c8444fc8625bddc4ade968ac710f71e0b8fa4f2d85b8ba4bc",
+                               "bytes":  2588
+                           },
+                           {
+                               "path":  "packages/react/src/reasoning-effort/ReasoningEffort.tsx",
+                               "sha256":  "e4f7ce981e2a74aca500f2c6f04552d47996145c07d3895ce96041904504d51e",
+                               "bytes":  15634
+                           },
+                           {
+                               "path":  "packages/react/src/secure-input/index.ts",
+                               "sha256":  "75cd71786fe399be2e25ecb74d00baa810fcd73e564f3dea5802e343cf953b93",
+                               "bytes":  194
+                           },
+                           {
+                               "path":  "packages/react/src/secure-input/SecureInput.module.css",
+                               "sha256":  "125327170b0a1c7f8416345c4594935d251b3b47a7eb4656c0be0c44d2245c55",
+                               "bytes":  8375
+                           },
+                           {
+                               "path":  "packages/react/src/secure-input/SecureInput.tsx",
+                               "sha256":  "06512d2cc5f61c9b3eb72991c35658b24addd8c2b5fdc90be2e140e1dad8227a",
+                               "bytes":  18492
+                           },
+                           {
+                               "path":  "packages/react/src/streaming-text/index.ts",
+                               "sha256":  "c5cf0f9d222cfbb9fbc201c4d41d967975078486b408421e2fe454e14f841015",
+                               "bytes":  34
+                           },
+                           {
+                               "path":  "packages/react/src/streaming-text/StreamingText.module.css",
+                               "sha256":  "9dc4537cda5fd789bab799a104937194fd3a4532112c94405f60bbf02e6858de",
+                               "bytes":  1045
+                           },
+                           {
+                               "path":  "packages/react/src/streaming-text/StreamingText.tsx",
+                               "sha256":  "c841e189e0497560747c03b0dab28622f20b46940bd16008aaf1d4a312f7d89e",
+                               "bytes":  678
+                           },
+                           {
+                               "path":  "packages/react/src/text-response/index.ts",
+                               "sha256":  "9fbd6b6a2b687d691c10833509efe2a1754581ca3d49998f8aca8e6c3d4cabba",
+                               "bytes":  33
+                           },
+                           {
+                               "path":  "packages/react/src/text-response/TextResponse.module.css",
+                               "sha256":  "e7053820082e784ba61e01b18e8a3e60f0dbe5223bbceec850da60daded9f91b",
+                               "bytes":  835
+                           },
+                           {
+                               "path":  "packages/react/src/text-response/TextResponse.tsx",
+                               "sha256":  "806701765ab3647c6a0294d4e69a76a56ee4c73eca988cb024e10195595d119a",
+                               "bytes":  242
+                           },
+                           {
+                               "path":  "packages/react/src/thinking-reasoning/index.ts",
+                               "sha256":  "1999efe20e84930337556a689b3dd7af2ee45592842f3990a7a0c76cecd906e0",
+                               "bytes":  38
+                           },
+                           {
+                               "path":  "packages/react/src/thinking-reasoning/ThinkingReasoning.module.css",
+                               "sha256":  "ee2770675704533580475b3b0b1dfbc49040e5bd14500d3ee9bdc26c5432dd0d",
+                               "bytes":  3974
+                           },
+                           {
+                               "path":  "packages/react/src/thinking-reasoning/ThinkingReasoning.tsx",
+                               "sha256":  "aa6ad390adb6d629813d892dd3fdcd9911c44241ba9cd267bc7156651c9980c8",
+                               "bytes":  5202
+                           },
+                           {
+                               "path":  "packages/react/src/thinking-state/index.ts",
+                               "sha256":  "d6f90d3722ac21ff3bee77486ee374e151de8c31d9da6f02e05fc5e36c3f555f",
+                               "bytes":  34
+                           },
+                           {
+                               "path":  "packages/react/src/thinking-state/ThinkingState.module.css",
+                               "sha256":  "9e2d067820d2ad81a37562efe438c9476f6176ece5223e4896a0100d6e4d2a53",
+                               "bytes":  893
+                           },
+                           {
+                               "path":  "packages/react/src/thinking-state/ThinkingState.tsx",
+                               "sha256":  "0ecb5ae99c361b534aa64495b70d486f24689b9deec4178ed1983a324567f3f1",
+                               "bytes":  167
+                           },
+                           {
+                               "path":  "packages/react/src/voice-chat/index.ts",
+                               "sha256":  "9d38b5d6340106861468089334a59a802fe6f1c7d447944ad31d9b3b1bfdeef7",
+                               "bytes":  414
+                           },
+                           {
+                               "path":  "packages/react/src/voice-chat/VoiceChat.module.css",
+                               "sha256":  "add7918a53a74369134e3f29694d6f23b1a17d99aa433472d35fb63ecf5d3425",
+                               "bytes":  29281
+                           },
+                           {
+                               "path":  "packages/react/src/voice-chat/VoiceChat.tsx",
+                               "sha256":  "1987d6e64d4f60616bbaf8c8ba7960a752b5458d100e3128dae60e3b3588cbfe",
+                               "bytes":  71124
+                           }
+                       ],
+    "packageEvidence":  [
+                            {
+                                "path":  "README.md",
+                                "sha256":  "a15ffdc286af7575dff74e1290f5a3f2fe7be9179f0c0ef1e255e3ce7362c931",
+                                "bytes":  926
+                            },
+                            {
+                                "path":  "LICENSE",
+                                "sha256":  "656b9918e12ef153921722446ae978a8f49285bc3031b1bd9d7034123972089c",
+                                "bytes":  1083
+                            },
+                            {
+                                "path":  "packages/react/package.json",
+                                "sha256":  "29ab571b381b33260df4415ca79ceeb89a4d88d537f1a1e94b5be0b9376b3bc7",
+                                "bytes":  1521
+                            },
+                            {
+                                "path":  "packages/react/src/index.ts",
+                                "sha256":  "15e9438fd597c596e3ccd0ee96fb1e739e984fcdd8cc860af8ebe638d454c250",
+                                "bytes":  401
+                            }
+                        ],
+    "components":  [
+                       {
+                           "name":  "Orb",
+                           "export":  "Orb",
+                           "sourceReviewed":  true,
+                           "default":  "variant=S1; size=20",
+                           "namedVariants":  [
+                                                 "S1",
+                                                 "S2",
+                                                 "S3",
+                                                 "S4",
+                                                 "S5",
+                                                 "B1",
+                                                 "B2",
+                                                 "B3",
+                                                 "B4",
+                                                 "B5",
+                                                 "C1",
+                                                 "C2",
+                                                 "C3",
+                                                 "C4",
+                                                 "C5",
+                                                 "G1",
+                                                 "G2",
+                                                 "G3",
+                                                 "G4",
+                                                 "G5",
+                                                 "M1",
+                                                 "M2",
+                                                 "M3",
+                                                 "M4",
+                                                 "M5"
+                                             ],
+                           "summary":  "CSS-driven SVG status dots across lattice, lens, ring, helix, and morph motion families.",
+                           "sourceDiscrepancies":  [
+                                                       "C5 TypeScript phase duration is 2200ms while CSS animation is 1.8s."
+                                                   ],
+                           "flozioFit":  "Strong only for explicitly illustrative compact agent/task status, wired to truthful state.",
+                           "tags":  [
+                                        "status",
+                                        "agent",
+                                        "loading",
+                                        "CSS-animation",
+                                        "SVG",
+                                        "25-variants"
+                                    ]
+                       },
+                       {
+                           "name":  "ThinkingState",
+                           "export":  "ThinkingState",
+                           "sourceReviewed":  true,
+                           "variants":  [
+
+                                        ],
+                           "summary":  "Static label with a 2.25s CSS sheen loop; no props or interaction.",
+                           "limitations":  [
+                                               "No reduced-motion override.",
+                                               "No explicit data-theme handling."
+                                           ],
+                           "flozioFit":  "Only when reflecting an actual wait state.",
+                           "tags":  [
+                                        "status",
+                                        "thinking",
+                                        "shimmer"
+                                    ]
+                       },
+                       {
+                           "name":  "ThinkingReasoning",
+                           "export":  "ThinkingReasoning",
+                           "sourceReviewed":  true,
+                           "variants":  [
+
+                                        ],
+                           "summary":  "Fixed six-sentence timed reasoning demo; reveals for 4.95s, then collapses after a 360ms beat.",
+                           "limitations":  [
+                                               "Fixture reasoning text; replace with real task events.",
+                                               "Maximum 180px viewport; fixed maximum width 360px."
+                                           ],
+                           "flozioFit":  "Presentational pattern only, with truthful content substituted.",
+                           "tags":  [
+                                        "activity-log",
+                                        "disclosure",
+                                        "timed-demo",
+                                        "reduced-motion"
+                                    ]
+                       },
+                       {
+                           "name":  "TextResponse",
+                           "export":  "TextResponse",
+                           "sourceReviewed":  true,
+                           "variants":  [
+
+                                        ],
+                           "summary":  "Theme-aware prose wrapper for caller-provided React children.",
+                           "limitations":  [
+                                               "Not a Markdown parser or syntax highlighter."
+                                           ],
+                           "flozioFit":  "Useful as a small response-content wrapper.",
+                           "tags":  [
+                                        "prose",
+                                        "content-wrapper",
+                                        "theme-aware"
+                                    ]
+                       },
+                       {
+                           "name":  "StreamingText",
+                           "export":  "StreamingText",
+                           "sourceReviewed":  true,
+                           "default":  "text required",
+                           "variants":  [
+
+                                        ],
+                           "summary":  "Reveals two characters every 9ms; caret blinks after completion.",
+                           "limitations":  [
+                                               "Simulated reveal, not a token stream.",
+                                               "Reduced motion disables only caret blinking, not JS reveal."
+                                           ],
+                           "flozioFit":  "Only for intentional scripted reveal; real output should use actual stream data.",
+                           "tags":  [
+                                        "typing-effect",
+                                        "text",
+                                        "interval",
+                                        "reduced-motion-partial"
+                                    ]
+                       },
+                       {
+                           "name":  "CodeBlock",
+                           "export":  "CodeBlock",
+                           "sourceReviewed":  true,
+                           "default":  "lang and code required",
+                           "variants":  [
+
+                                        ],
+                           "summary":  "Line-numbered, horizontally scrollable plain monospace code card with copy action.",
+                           "limitations":  [
+                                               "No syntax highlighting.",
+                                               "Clipboard rejection is not caught and timer is not cleared on unmount."
+                                           ],
+                           "flozioFit":  "Static documentation or illustrative snippets only.",
+                           "tags":  [
+                                        "code",
+                                        "copy",
+                                        "documentation",
+                                        "no-syntax-highlight"
+                                    ]
+                       },
+                       {
+                           "name":  "DataTable",
+                           "export":  "DataTable",
+                           "sourceReviewed":  true,
+                           "default":  "three example model/context/price rows",
+                           "variants":  [
+
+                                        ],
+                           "summary":  "Static, theme-aware three-column flex/div comparison with inline SVG brand marks.",
+                           "limitations":  [
+                                               "Not semantic table markup.",
+                                               "No sorting or pagination.",
+                                               "Cells truncate on narrow widths."
+                                           ],
+                           "flozioFit":  "Only for comparisons based on validated data; sample prices must not be represented as Flozio facts.",
+                           "tags":  [
+                                        "comparison",
+                                        "data-display",
+                                        "static-demo",
+                                        "not-semantic-table"
+                                    ]
+                       },
+                       {
+                           "name":  "ReasoningEffort",
+                           "export":  "ReasoningEffort",
+                           "sourceReviewed":  true,
+                           "default":  "model label 4.7; Low selected",
+                           "namedVariants":  [
+                                                 "Low",
+                                                 "Medium",
+                                                 "High",
+                                                 "Extra High"
+                                             ],
+                           "summary":  "Self-contained pointer/keyboard accessible slider demo with animated label bubble.",
+                           "limitations":  [
+                                               "No public props or change callback.",
+                                               "Model and labels are fixed demo values."
+                                           ],
+                           "flozioFit":  "Not a real or configurable Flozio model setting.",
+                           "tags":  [
+                                        "slider",
+                                        "reasoning-effort",
+                                        "interaction-demo"
+                                    ]
+                       },
+                       {
+                           "name":  "MessageActions",
+                           "export":  "MessageActions",
+                           "sourceReviewed":  true,
+                           "variants":  [
+                                            "up/down vote",
+                                            "copy",
+                                            "reaction and emoji search",
+                                            "reply",
+                                            "overflow"
+                                        ],
+                           "summary":  "Assistant-message toolbar with local voting/reactions, copy, callbacks, relative time, and portaled emoji search.",
+                           "limitations":  [
+                                               "Some overflow actions are preview-only/no-op.",
+                                               "No explicit focus restoration when popover closes.",
+                                               "Includes about 137KB bundled emoji data."
+                                           ],
+                           "flozioFit":  "Only for a real assistant-message surface with integrated actions.",
+                           "tags":  [
+                                        "message-toolbar",
+                                        "feedback",
+                                        "emoji-picker",
+                                        "portal",
+                                        "callbacks"
+                                    ]
+                       },
+                       {
+                           "name":  "SecureInput",
+                           "export":  "SecureInput",
+                           "sourceReviewed":  true,
+                           "default":  "login",
+                           "namedVariants":  [
+                                                 "secret",
+                                                 "login",
+                                                 "otp",
+                                                 "card",
+                                                 "pin"
+                                             ],
+                           "summary":  "Five preset local credential/OTP/card input demonstrations with basic client-side checks and simulated submit.",
+                           "limitations":  [
+                                               "No secure transport/storage or authentication integration.",
+                                               "Validation is basic and not card/provider-grade."
+                                           ],
+                           "flozioFit":  "Reject for real credential entry until replaced/connected to vetted auth.",
+                           "tags":  [
+                                        "form",
+                                        "auth-demo",
+                                        "five-presets",
+                                        "security-integration-required"
+                                    ]
+                       },
+                       {
+                           "name":  "VoiceChat",
+                           "export":  "VoiceChat",
+                           "sourceReviewed":  true,
+                           "namedVariants":  [
+                                                 "solid",
+                                                 "glass"
+                                             ],
+                           "configurableOptions":  {
+                                                       "voiceSamples":  4,
+                                                       "languages":  6,
+                                                       "inputLabels":  3,
+                                                       "speeds":  [
+                                                                      1,
+                                                                      1.25,
+                                                                      1.5,
+                                                                      2
+                                                                  ],
+                                                       "effortLevels":  [
+                                                                            "low",
+                                                                            "medium",
+                                                                            "high",
+                                                                            "extra high"
+                                                                        ]
+                                                   },
+                           "summary":  "Scripted voice-call UI with procedural face/waveform, transcript/settings, WAAPI morphs, and browser speech-synthesis voice previews.",
+                           "limitations":  [
+                                               "No microphone capture, recording, or speech recognition.",
+                                               "Main conversation is scripted.",
+                                               "Most settings are local-only; only mute, effort, and end callbacks are exposed."
+                                           ],
+                           "flozioFit":  "Good illustrative concept if Flozio develops voice; not an audio SDK or working call integration.",
+                           "tags":  [
+                                        "voice-ui",
+                                        "scripted-demo",
+                                        "speech-synthesis-preview",
+                                        "no-microphone",
+                                        "WAAPI"
+                                    ]
+                       },
+                       {
+                           "name":  "AiBotAvatar",
+                           "export":  "AiBotAvatar",
+                           "sourceReviewed":  true,
+                           "default":  "size=120",
+                           "optionAxes":  {
+                                              "emotions":  9,
+                                              "motions":  {
+                                                              "jump":  950,
+                                                              "spin":  600,
+                                                              "bounce":  1200,
+                                                              "wiggle":  800,
+                                                              "float":  2200
+                                                          },
+                                              "activities":  [
+                                                                 "idle",
+                                                                 "speaking",
+                                                                 "listening"
+                                                             ],
+                                              "shapes":  5
+                                          },
+                           "summary":  "Procedurally animated SVG mascot with 96-point body path, face/activity signals, cursor gaze, hover giggle, and one-shot motions.",
+                           "limitations":  [
+                                               "Speaking is procedural facial motion, not audio.",
+                                               "Independent option axes are not 675 separately named component designs."
+                                           ],
+                           "flozioFit":  "Reject for current primary Flozio surfaces unless brand direction adopts a mascot.",
+                           "tags":  [
+                                        "mascot",
+                                        "SVG",
+                                        "procedural-animation",
+                                        "emotion",
+                                        "reduced-motion"
+                                    ]
+                       }
+                   ],
+    "excludedSiteOnlyItems":  [
+                                  {
+                                      "name":  "Audio Waves",
+                                      "sourceAvailable":  false,
+                                      "tier":  "unresolved",
+                                      "status":  "skipped at user direction; not in pinned public React package"
+                                  },
+                                  {
+                                      "name":  "File Diff",
+                                      "sourceAvailable":  false,
+                                      "tier":  "unresolved",
+                                      "status":  "skipped at user direction; not in pinned public React package"
+                                  },
+                                  {
+                                      "name":  "Image Processing",
+                                      "sourceAvailable":  false,
+                                      "tier":  "unresolved",
+                                      "status":  "skipped at user direction; not in pinned public React package"
+                                  },
+                                  {
+                                      "name":  "Inline Citations",
+                                      "sourceAvailable":  false,
+                                      "tier":  "unresolved",
+                                      "status":  "skipped at user direction; not in pinned public React package"
+                                  },
+                                  {
+                                      "name":  "To-do List",
+                                      "sourceAvailable":  false,
+                                      "tier":  "unresolved",
+                                      "status":  "skipped at user direction; not in pinned public React package"
+                                  },
+                                  {
+                                      "name":  "Comparison Table",
+                                      "sourceAvailable":  false,
+                                      "tier":  "unresolved",
+                                      "status":  "skipped at user direction; not in pinned public React package"
+                                  },
+                                  {
+                                      "name":  "AI Agent Input",
+                                      "sourceAvailable":  false,
+                                      "tier":  "unresolved",
+                                      "status":  "skipped at user direction; not in pinned public React package"
+                                  },
+                                  {
+                                      "name":  "Approval Card",
+                                      "sourceAvailable":  false,
+                                      "tier":  "unresolved",
+                                      "status":  "skipped at user direction; not in pinned public React package"
+                                  }
+                              ]
+}

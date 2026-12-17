@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "library": "Path to Resilience",
+  "officialSite": "https://www.pathtoresilience.nl/",
+  "sourceRepository": null,
+  "reviewDate": "2026-11-01",
+  "inventoryStatus": "reviewed-excluded",
+  "sourceRevision": null,
+  "license": null,
+  "records": [],
+  "excludedRecords": [
+    {
+      "name": "Path to Resilience",
+      "status": "excluded-not-a-component-library",
+      "reason": "The owner's official project ecosystem describes it as a founder resilience program/site and positioning project, not a reusable UI component catalog. The official URL did not load during review; no public component inventory or source repository was found.",
+      "evidence": [
+        "https://www.jasonmohabali.nl/ecosystem"
+      ]
+    }
+  ],
+  "completion": {
+    "sourceReviewed": 0,
+    "sourceTotal": 0,
+    "liveVerified": 0,
+    "sourceGoalStatus": "reviewed-excluded"
+  }
+}

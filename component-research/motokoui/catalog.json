@@ -1,0 +1,1365 @@
+﻿{
+    "library":  "Motoko UI",
+    "officialSite":  "https://www.motokoui.com/",
+    "sourceRepository":  "https://github.com/motoko-ui/motokoui",
+    "sourceRevision":  "be95b4e59d600c0052751f41b92a359127663fb9",
+    "retrievedAt":  "2026-10-30",
+    "license":  {
+                    "spdx":  "MIT",
+                    "path":  "LICENSE",
+                    "noticeRequired":  true
+                },
+    "status":  "source-goal-complete",
+    "scopeStatus":  "source-goal-complete-all-public-registry-ui",
+    "scope":  {
+                  "registryItems":  18,
+                  "publicRegistryComponents":  18,
+                  "sourceReviewed":  18,
+                  "publishedDemos":  18,
+                  "demosReviewed":  18,
+                  "componentDocsPages":  13,
+                  "docsFilesReviewed":  14,
+                  "missingIndividualDocsPages":  [
+                                                     "ai-model-selector",
+                                                     "ai-prompt-input",
+                                                     "letter-morph",
+                                                     "text-shimmer",
+                                                     "waves-shader"
+                                                 ],
+                  "liveVerified":  0
+              },
+    "counts":  {
+                   "components":  18,
+                   "sourceReviewed":  18,
+                   "pending":  0,
+                   "publishedDemos":  18,
+                   "demosCompared":  18,
+                   "liveVerified":  0
+               },
+    "cursor":  {
+                   "nextIndex":  18,
+                   "nextItem":  "complete",
+                   "lastCompleted":  "waves-shader"
+               },
+    "sourceEvidence":  [
+                           {
+                               "path":  "LICENSE",
+                               "sha256":  "a625abf0f497e1dd11e74c6be1032b22759e16d7a1cb28b5cc28094d5c99f7fd",
+                               "bytes":  1066
+                           },
+                           {
+                               "path":  "README.md",
+                               "sha256":  "57481a0d2e9810610934b587681538fc8545a0e5e9e72c7b9fe25fddf4e4c3f5",
+                               "bytes":  4691
+                           },
+                           {
+                               "path":  "apps/www/package.json",
+                               "sha256":  "206cbecdb4e1f3166132ca34d9cd6ca74b5315e0051ec2c6bf3514c2696cbe7e",
+                               "bytes":  2782
+                           },
+                           {
+                               "path":  "apps/www/registry.json",
+                               "sha256":  "2034f91f65a4253047cc2a75f6187e74b1969b33c51670d4c0e0ccf6283fed3f",
+                               "bytes":  9463
+                           },
+                           {
+                               "path":  "registry.json",
+                               "sha256":  "026fa467ecb75b2e6fdde0ed0c0bf44736412a71b9da650e94117a96724d833a",
+                               "bytes":  163
+                           },
+                           {
+                               "path":  "apps/www/public/r/registry.json",
+                               "sha256":  "2034f91f65a4253047cc2a75f6187e74b1969b33c51670d4c0e0ccf6283fed3f",
+                               "bytes":  9463
+                           }
+                       ],
+    "scopeNotes":  [
+                       "Isolated shallow public-source checkout pinned to the recorded commit.",
+                       "All 18 public registry entries reconcile an implementation file, generated registry payload, and demo; per-file SHA-256 hashes and byte lengths are recorded.",
+                       "13 component MDX pages were reviewed; five components have no individual MDX page but their implementation, registry payload, and demo were reviewed.",
+                       "No live visual verification; appearance and transition descriptions are source-inferred.",
+                       "The items are React/Tailwind shadcn copy-source, not an independently versioned packaged UI library."
+                   ],
+    "components":  [
+                       {
+                           "id":  "button",
+                           "name":  "Button",
+                           "description":  "A polished button with primary, secondary, and semantic variants.",
+                           "kind":  "registry:ui",
+                           "tier":  "free-source-under-MIT",
+                           "availability":  "public-registry",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearanceAndMotion":  "Inset-lit beveled button; seven variant keys (primary/default alias, secondary, outline, ghost, destructive, link), four sizes (sm/default/lg/icon); active scale .99. Radix Slot supports asChild.",
+                           "triggersAndStateChanges":  "Native button activation; hover/focus/press feedback. Demo compares variants, sizes, disabled and icon.",
+                           "propsDefaults":  "variant=primary; size=default; asChild=false; isDisabled=false.",
+                           "dependencies":  [
+                                                "@radix-ui/react-slot",
+                                                "class-variance-authority"
+                                            ],
+                           "registryDependencies":  [
+                                                        "utils"
+                                                    ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  null,
+                           "flozioFit":  "candidate",
+                           "fitRationale":  null,
+                           "tags":  [
+                                        "button",
+                                        "a",
+                                        "polished",
+                                        "with",
+                                        "primary",
+                                        "secondary",
+                                        "and",
+                                        "semantic",
+                                        "variants"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "published demo",
+                                               "path":  "apps/www/registry/example/button-demo.tsx",
+                                               "comparison":  "Default official demo reviewed; all exposed component variants, props, and demo states compared in source."
+                                           }
+                                       ],
+                           "documentation":  "source-reviewed",
+                           "sources":  [
+                                           {
+                                               "path":  "apps/www/registry/motokoui/button.tsx",
+                                               "sha256":  "77bb22f2ebf5b69441c808eb0873bb574a02ce8785a3dc8737f43f5a5f92bae6",
+                                               "bytes":  7254
+                                           },
+                                           {
+                                               "path":  "apps/www/registry/example/button-demo.tsx",
+                                               "sha256":  "af0902f14417f772ccd47991869e3df912b877bb3b860b31d7ab816d2bdf24a8",
+                                               "bytes":  1044
+                                           },
+                                           {
+                                               "path":  "apps/www/public/r/button.json",
+                                               "sha256":  "333b2bcbe15897e7939a045d041309015e609e523e16f85bc2bfd5797ae26b67",
+                                               "bytes":  8100
+                                           },
+                                           {
+                                               "path":  "apps/www/content/docs/components/button.mdx",
+                                               "sha256":  "5dbc88fcce73ec040efe766649fbdc3034f73a3eec71c2d2e205e27595cfdc6e",
+                                               "bytes":  1845
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "badge",
+                           "name":  "Badge",
+                           "description":  "Compact status and label pills with Motoko surface tokens.",
+                           "kind":  "registry:ui",
+                           "tier":  "free-source-under-MIT",
+                           "availability":  "public-registry",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearanceAndMotion":  "Compact full-pill status label; default, secondary, success, warning, destructive, outline; icons inherit compact sizing.",
+                           "triggersAndStateChanges":  "Static span; no interaction; 200ms color transition.",
+                           "propsDefaults":  "variant=default; six visual variants.",
+                           "dependencies":  [
+                                                "class-variance-authority"
+                                            ],
+                           "registryDependencies":  [
+                                                        "utils"
+                                                    ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  null,
+                           "flozioFit":  "candidate",
+                           "fitRationale":  null,
+                           "tags":  [
+                                        "badge",
+                                        "compact",
+                                        "status",
+                                        "and",
+                                        "label",
+                                        "pills",
+                                        "with",
+                                        "motoko",
+                                        "surface",
+                                        "tokens"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "published demo",
+                                               "path":  "apps/www/registry/example/badge-demo.tsx",
+                                               "comparison":  "Default official demo reviewed; all exposed component variants, props, and demo states compared in source."
+                                           }
+                                       ],
+                           "documentation":  "source-reviewed",
+                           "sources":  [
+                                           {
+                                               "path":  "apps/www/registry/motokoui/badge.tsx",
+                                               "sha256":  "07a6a3e0946fea6da9d7bcae0d84f736025c960901e7899d2aa41856db763ecb",
+                                               "bytes":  1651
+                                           },
+                                           {
+                                               "path":  "apps/www/registry/example/badge-demo.tsx",
+                                               "sha256":  "dcc17fabfca9e9f04ede5f291ae55946957348fbc4dcc70de55e725f13246c12",
+                                               "bytes":  864
+                                           },
+                                           {
+                                               "path":  "apps/www/public/r/badge.json",
+                                               "sha256":  "9c3cc9c81a766a5e5a47ffac0aff476e1467a468b024e658f8b3c4dfdc1cf06d",
+                                               "bytes":  2218
+                                           },
+                                           {
+                                               "path":  "apps/www/content/docs/components/badge.mdx",
+                                               "sha256":  "743aedb9bdb81ee623a39e2fe99754b19d514307749906a04158a4229bbb2885",
+                                               "bytes":  1231
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "rainbow-button",
+                           "name":  "Rainbow Button",
+                           "description":  "A black (white in dark mode) button with an animated rainbow border.",
+                           "kind":  "registry:ui",
+                           "tier":  "free-source-under-MIT",
+                           "availability":  "public-registry",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearanceAndMotion":  "Charcoal/white button with continuously scrolling five-color border and blurred glow, 2s linear loop; four sizes; CSS colors and speed configurable.",
+                           "triggersAndStateChanges":  "Native button/Slot activation; hover and pressed feedback; always-running CSS keyframes.",
+                           "propsDefaults":  "size=default; asChild=false; isDisabled=false; rainbow-speed=2s.",
+                           "dependencies":  [
+                                                "@radix-ui/react-slot",
+                                                "class-variance-authority"
+                                            ],
+                           "registryDependencies":  [
+                                                        "utils"
+                                                    ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  null,
+                           "flozioFit":  "caution",
+                           "fitRationale":  null,
+                           "tags":  [
+                                        "rainbow",
+                                        "button",
+                                        "a",
+                                        "black",
+                                        "white",
+                                        "in",
+                                        "dark",
+                                        "mode",
+                                        "with",
+                                        "an",
+                                        "animated",
+                                        "border"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "published demo",
+                                               "path":  "apps/www/registry/example/rainbow-button-demo.tsx",
+                                               "comparison":  "Default official demo reviewed; all exposed component variants, props, and demo states compared in source."
+                                           }
+                                       ],
+                           "documentation":  "source-reviewed",
+                           "sources":  [
+                                           {
+                                               "path":  "apps/www/registry/motokoui/rainbow-button.tsx",
+                                               "sha256":  "bdf277656ee15c09f0117f6fb95469ab81677156875b157b4825f58cef059cae",
+                                               "bytes":  3369
+                                           },
+                                           {
+                                               "path":  "apps/www/registry/example/rainbow-button-demo.tsx",
+                                               "sha256":  "76d461551847b9d277fb1e7ee0231d9851a9b9dc46b86ec7ebe06f3a41bc78db",
+                                               "bytes":  788
+                                           },
+                                           {
+                                               "path":  "apps/www/public/r/rainbow-button.json",
+                                               "sha256":  "6e3f2c565ee3f688d113e40b5643d8034393f556815473da24cd854667d9d320",
+                                               "bytes":  4864
+                                           },
+                                           {
+                                               "path":  "apps/www/content/docs/components/rainbow-button.mdx",
+                                               "sha256":  "a93585feab29e6eb8dc0062345f4bb76dd1388ad8b9c78d4dab2723f94b311ce",
+                                               "bytes":  960
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "input",
+                           "name":  "Input",
+                           "description":  "A text field with Motoko surface styles, hover and focus borders.",
+                           "kind":  "registry:ui",
+                           "tier":  "free-source-under-MIT",
+                           "availability":  "public-registry",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearanceAndMotion":  "Raised text field with 2px border, optional icon/label and hover/focus highlight; hardcoded type=text and narrow native-prop subset.",
+                           "triggersAndStateChanges":  "Controlled typing/change; useId associates label.",
+                           "propsDefaults":  "icon,label,minLength,maxLength,value,placeholder,disabled,name,className,classNameInput,classNameLabel,onChange; no defaultValue.",
+                           "dependencies":  [
+                                                null
+                                            ],
+                           "registryDependencies":  [
+                                                        "utils"
+                                                    ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  null,
+                           "flozioFit":  "candidate",
+                           "fitRationale":  null,
+                           "tags":  [
+                                        "input",
+                                        "a",
+                                        "text",
+                                        "field",
+                                        "with",
+                                        "motoko",
+                                        "surface",
+                                        "styles",
+                                        "hover",
+                                        "and",
+                                        "focus",
+                                        "borders"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "published demo",
+                                               "path":  "apps/www/registry/example/input-demo.tsx",
+                                               "comparison":  "Default official demo reviewed; all exposed component variants, props, and demo states compared in source."
+                                           }
+                                       ],
+                           "documentation":  "source-reviewed",
+                           "sources":  [
+                                           {
+                                               "path":  "apps/www/registry/motokoui/input.tsx",
+                                               "sha256":  "9464484546a12973d35e00256cdba8de6851f8a422d6e166901d3609d2a3ee9e",
+                                               "bytes":  2797
+                                           },
+                                           {
+                                               "path":  "apps/www/registry/example/input-demo.tsx",
+                                               "sha256":  "c67a6dbd1c606aeb313a23b24194095854508ec744bc5419a01bbcb743d34ab1",
+                                               "bytes":  283
+                                           },
+                                           {
+                                               "path":  "apps/www/public/r/input.json",
+                                               "sha256":  "ce5b1ee3f79a1ce7f9308f47bae14d03c2abe39803e632690ca4383e09548939",
+                                               "bytes":  3347
+                                           },
+                                           {
+                                               "path":  "apps/www/content/docs/components/input.mdx",
+                                               "sha256":  "fdca8d19cc4c122f2698e0c5ea5653e5553e26b4d24aea13e9d10818c3c0309e",
+                                               "bytes":  1966
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "select",
+                           "name":  "Select",
+                           "description":  "A compound dropdown with Motoko surface styles and a simple options kit.",
+                           "kind":  "registry:ui",
+                           "tier":  "free-source-under-MIT",
+                           "availability":  "public-registry",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearanceAndMotion":  "Raised trigger opens portaled panel docked below; selected dot and chevron; 300px max height. Compound API plus flat SelectKit; sizes default/sm.",
+                           "triggersAndStateChanges":  "Click selects/closes; outside pointer closes; Escape returns focus. Repositions on resize/scroll. Custom listbox item is div with Enter/Space only: no arrow key, focus/highlight model; no viewport collision flip.",
+                           "propsDefaults":  "value/defaultValue/onValueChange, placeholder,disabled; item value required; kit options [{value,label}].",
+                           "dependencies":  [
+                                                "lucide-react"
+                                            ],
+                           "registryDependencies":  [
+                                                        "utils"
+                                                    ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  null,
+                           "flozioFit":  "candidate",
+                           "fitRationale":  null,
+                           "tags":  [
+                                        "select",
+                                        "a",
+                                        "compound",
+                                        "dropdown",
+                                        "with",
+                                        "motoko",
+                                        "surface",
+                                        "styles",
+                                        "and",
+                                        "simple",
+                                        "options",
+                                        "kit"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "published demo",
+                                               "path":  "apps/www/registry/example/select-demo.tsx",
+                                               "comparison":  "Default official demo reviewed; all exposed component variants, props, and demo states compared in source."
+                                           }
+                                       ],
+                           "documentation":  "source-reviewed",
+                           "sources":  [
+                                           {
+                                               "path":  "apps/www/registry/motokoui/select.tsx",
+                                               "sha256":  "7ccb064905d95dd52e6f10f0eb9b460e34ee42afed96c7fca0e11d92005be1d3",
+                                               "bytes":  16914
+                                           },
+                                           {
+                                               "path":  "apps/www/registry/example/select-demo.tsx",
+                                               "sha256":  "b1b7682885fa90da5c816087e530d60d9eb0294ba816711e669d199712470c01",
+                                               "bytes":  1052
+                                           },
+                                           {
+                                               "path":  "apps/www/public/r/select.json",
+                                               "sha256":  "0ba61f3b31fe3c582cbbdb4b6c4ab7c2b96488f56a1aaa18d2e541a362e7a8ab",
+                                               "bytes":  18103
+                                           },
+                                           {
+                                               "path":  "apps/www/content/docs/components/select.mdx",
+                                               "sha256":  "97536897a2148c10645abfaecae72a8ac7a95f2596b801d617247ebb50ff2c9b",
+                                               "bytes":  3107
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "modal",
+                           "name":  "Modal",
+                           "description":  "A centered dialog with soft Motoko motion â€” blur, scale, and spring settle.",
+                           "kind":  "registry:ui",
+                           "tier":  "free-source-under-MIT",
+                           "availability":  "public-registry",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearanceAndMotion":  "Centered max-w-md dialog; blurred dark scrim; content enters y12/scale.97/blur4, exits y8/scale.98; includes Header/Footer/Title/Description/Trigger/Portal/Close; X shown by default.",
+                           "triggersAndStateChanges":  "Radix Dialog handles focus/Escape/outside/semantics; controlled or uncontrolled; overlay fade .2s, content spring .35s; footer reverses actions on narrow screens.",
+                           "propsDefaults":  "open/defaultOpen/onOpenChange; showCloseButton=true; content max-w-md.",
+                           "dependencies":  [
+                                                "@radix-ui/react-dialog",
+                                                "lucide-react",
+                                                "motion"
+                                            ],
+                           "registryDependencies":  [
+                                                        "utils"
+                                                    ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  null,
+                           "flozioFit":  "candidate",
+                           "fitRationale":  null,
+                           "tags":  [
+                                        "modal",
+                                        "a",
+                                        "centered",
+                                        "dialog",
+                                        "with",
+                                        "soft",
+                                        "motoko",
+                                        "motion",
+                                        "blur",
+                                        "scale",
+                                        "and",
+                                        "spring",
+                                        "settle"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "published demo",
+                                               "path":  "apps/www/registry/example/modal-demo.tsx",
+                                               "comparison":  "Default official demo reviewed; all exposed component variants, props, and demo states compared in source."
+                                           }
+                                       ],
+                           "documentation":  "source-reviewed",
+                           "sources":  [
+                                           {
+                                               "path":  "apps/www/registry/motokoui/modal.tsx",
+                                               "sha256":  "b50b901f07db15962f1c0315014d4a8411830bc99509d48b1a8133ccc5a169f1",
+                                               "bytes":  7007
+                                           },
+                                           {
+                                               "path":  "apps/www/registry/example/modal-demo.tsx",
+                                               "sha256":  "6fd81093f10afb36b025b4f7eaba322ab0407154932b699a386456b5cc5722da",
+                                               "bytes":  1042
+                                           },
+                                           {
+                                               "path":  "apps/www/public/r/modal.json",
+                                               "sha256":  "32aa01f653e4b4dbb646bc5c548de2e93c76ebd98b7135e060c2bd36d6b9859c",
+                                               "bytes":  7864
+                                           },
+                                           {
+                                               "path":  "apps/www/content/docs/components/modal.mdx",
+                                               "sha256":  "37f864e9d8b4760be8b327772c74c3cd5fe17ae40a0c7d69ac3f9700fc2aea14",
+                                               "bytes":  1809
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "tabs",
+                           "name":  "Tabs",
+                           "description":  "Animated pill tabs with the same soft motion used in Preview/Code.",
+                           "kind":  "registry:ui",
+                           "tier":  "free-source-under-MIT",
+                           "availability":  "public-registry",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearanceAndMotion":  "Horizontal pill rail with spring-moving active background; selected panel fades and rises 6px over .2s. Inactive panel unmounts unless forceMount.",
+                           "triggersAndStateChanges":  "Click changes value; custom tablist supports arrow keys/Home/End, wrapping and disabled skipping. disableAnimation disables panel entrance but not active pill spring.",
+                           "propsDefaults":  "value/defaultValue=\u0027\u0027,onValueChange,disableAnimation=false; trigger/content require value; forceMount=false.",
+                           "dependencies":  [
+                                                "motion"
+                                            ],
+                           "registryDependencies":  [
+                                                        "utils"
+                                                    ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  null,
+                           "flozioFit":  "candidate",
+                           "fitRationale":  null,
+                           "tags":  [
+                                        "tabs",
+                                        "animated",
+                                        "pill",
+                                        "with",
+                                        "the",
+                                        "same",
+                                        "soft",
+                                        "motion",
+                                        "used",
+                                        "in",
+                                        "preview",
+                                        "code"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "published demo",
+                                               "path":  "apps/www/registry/example/tabs-demo.tsx",
+                                               "comparison":  "Default official demo reviewed; all exposed component variants, props, and demo states compared in source."
+                                           }
+                                       ],
+                           "documentation":  "source-reviewed",
+                           "sources":  [
+                                           {
+                                               "path":  "apps/www/registry/motokoui/tabs.tsx",
+                                               "sha256":  "6223e39253e77a16ddfe58516b4bddeadee09b94906c5e3be01f23218deed6e3",
+                                               "bytes":  6945
+                                           },
+                                           {
+                                               "path":  "apps/www/registry/example/tabs-demo.tsx",
+                                               "sha256":  "8bf65574d73fbd125df988f60bbdc3913cdb56ffd59b74f5f42dd6ed2c3af9fd",
+                                               "bytes":  1048
+                                           },
+                                           {
+                                               "path":  "apps/www/public/r/tabs.json",
+                                               "sha256":  "eee16e611f096dd5a49e21d96fa8b3718ad839e630f760303848942ed224ce6c",
+                                               "bytes":  7768
+                                           },
+                                           {
+                                               "path":  "apps/www/content/docs/components/tabs.mdx",
+                                               "sha256":  "31990a817c694f04b2cce2d33e55040db0b31570932db2c545cc944ee413de42",
+                                               "bytes":  1597
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "accordion",
+                           "name":  "Accordion",
+                           "description":  "Soft Motoko disclosure panels â€” smooth height settle, content fade, and a rotating chevron.",
+                           "kind":  "registry:ui",
+                           "tier":  "free-source-under-MIT",
+                           "availability":  "public-registry",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearanceAndMotion":  "Divided disclosure rows; chevron rotates. Height/opacity open-close (.28/.2s), inner text fades/slides 6px and blur2; closed content inert.",
+                           "triggersAndStateChanges":  "Radix provides single/multiple, collapsible, keyboard and semantics; controlled/uncontrolled. disableAnimation uses non-motion content.",
+                           "propsDefaults":  "type single|multiple required; collapsible=false; value/defaultValue/onValueChange; disableAnimation=false.",
+                           "dependencies":  [
+                                                "@radix-ui/react-accordion",
+                                                "lucide-react",
+                                                "motion"
+                                            ],
+                           "registryDependencies":  [
+                                                        "utils"
+                                                    ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  null,
+                           "flozioFit":  "candidate",
+                           "fitRationale":  null,
+                           "tags":  [
+                                        "accordion",
+                                        "soft",
+                                        "motoko",
+                                        "disclosure",
+                                        "panels",
+                                        "smooth",
+                                        "height",
+                                        "settle",
+                                        "content",
+                                        "fade",
+                                        "and",
+                                        "a",
+                                        "rotating",
+                                        "chevron"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "published demo",
+                                               "path":  "apps/www/registry/example/accordion-demo.tsx",
+                                               "comparison":  "Default official demo reviewed; all exposed component variants, props, and demo states compared in source."
+                                           }
+                                       ],
+                           "documentation":  "source-reviewed",
+                           "sources":  [
+                                           {
+                                               "path":  "apps/www/registry/motokoui/accordion.tsx",
+                                               "sha256":  "bffb9398ff41394075a4667cec608c85aac088c124296f6f32658f788b68c343",
+                                               "bytes":  7015
+                                           },
+                                           {
+                                               "path":  "apps/www/registry/example/accordion-demo.tsx",
+                                               "sha256":  "f68036614219a3230a36176aa3ff4e0e9fce220f08e2d0dcbe969379d1a8f6ea",
+                                               "bytes":  1491
+                                           },
+                                           {
+                                               "path":  "apps/www/public/r/accordion.json",
+                                               "sha256":  "828d7464aa8052e6bcce43671f009f6035e3829c73805b8a63718376554384da",
+                                               "bytes":  7909
+                                           },
+                                           {
+                                               "path":  "apps/www/content/docs/components/accordion.mdx",
+                                               "sha256":  "ac044eb00196c753223d5fdb459125019f9e41f6e4393f995fef1f412078c40e",
+                                               "bytes":  2356
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "tooltip",
+                           "name":  "Tooltip",
+                           "description":  "A compact Motoko hint that appears on hover or focus.",
+                           "kind":  "registry:ui",
+                           "tier":  "free-source-under-MIT",
+                           "availability":  "public-registry",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearanceAndMotion":  "Small dark floating hint with arrow, white type, shadow; fade/zoom/directional slide; portal; top/right/bottom/left.",
+                           "triggersAndStateChanges":  "Radix hover/focus behavior; provider delay 200ms, skip delay100; content sideOffset8; accepts primitive placement props.",
+                           "propsDefaults":  "delayDuration=200ms; skipDelayDuration=100ms; sideOffset=8.",
+                           "dependencies":  [
+                                                "@radix-ui/react-tooltip"
+                                            ],
+                           "registryDependencies":  [
+                                                        "utils"
+                                                    ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  null,
+                           "flozioFit":  "candidate",
+                           "fitRationale":  null,
+                           "tags":  [
+                                        "tooltip",
+                                        "a",
+                                        "compact",
+                                        "motoko",
+                                        "hint",
+                                        "that",
+                                        "appears",
+                                        "on",
+                                        "hover",
+                                        "or",
+                                        "focus"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "published demo",
+                                               "path":  "apps/www/registry/example/tooltip-demo.tsx",
+                                               "comparison":  "Default official demo reviewed; all exposed component variants, props, and demo states compared in source."
+                                           }
+                                       ],
+                           "documentation":  "source-reviewed",
+                           "sources":  [
+                                           {
+                                               "path":  "apps/www/registry/motokoui/tooltip.tsx",
+                                               "sha256":  "0f04d6c3bcc6c4f8909e2e314e80b4b4895008e02d3923a32fc3543f7f36824e",
+                                               "bytes":  2728
+                                           },
+                                           {
+                                               "path":  "apps/www/registry/example/tooltip-demo.tsx",
+                                               "sha256":  "c58045c9e337f363bf859b090e964a382f91be1f657976bf4412b86b93a431c9",
+                                               "bytes":  1147
+                                           },
+                                           {
+                                               "path":  "apps/www/public/r/tooltip.json",
+                                               "sha256":  "e5df4ffadc9b59fdd9979eac4ad614fd0372c20aae6268fb558551c7a0a1e4bc",
+                                               "bytes":  3330
+                                           },
+                                           {
+                                               "path":  "apps/www/content/docs/components/tooltip.mdx",
+                                               "sha256":  "4facb68856495cd1968fc72cd927d8892f4e6e07b3901736d1e471ccfa72267a",
+                                               "bytes":  1486
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "notch",
+                           "name":  "Notch",
+                           "description":  "A morphing black toolbar â€” the shell expands into options with staggered motion.",
+                           "kind":  "registry:ui",
+                           "tier":  "free-source-under-MIT",
+                           "availability":  "public-registry",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearanceAndMotion":  "Dark pill toolbar; closed row of icon option groups, selected value and dividers; group opens staggered list and shell layout spring. top/bottom/inline; safe-area padding; edge reveal/blur.",
+                           "triggersAndStateChanges":  "Choose group then option; supports controlled/local selection and callbacks; close on select; outside pointerdown/Escape close. role listbox/options and buttons, but trigger aria-expanded hardcoded false; no roving keyboard.",
+                           "propsDefaults":  "items required; position=bottom,align=center,closeOnSelect=true,showSelectedValue=true,showDividers=true,offset=24,reveal=true.",
+                           "dependencies":  [
+                                                "motion"
+                                            ],
+                           "registryDependencies":  [
+                                                        "utils"
+                                                    ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  null,
+                           "flozioFit":  "candidate",
+                           "fitRationale":  null,
+                           "tags":  [
+                                        "notch",
+                                        "a",
+                                        "morphing",
+                                        "black",
+                                        "toolbar",
+                                        "the",
+                                        "shell",
+                                        "expands",
+                                        "into",
+                                        "options",
+                                        "with",
+                                        "staggered",
+                                        "motion"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "published demo",
+                                               "path":  "apps/www/registry/example/notch-demo.tsx",
+                                               "comparison":  "Default official demo reviewed; all exposed component variants, props, and demo states compared in source."
+                                           }
+                                       ],
+                           "documentation":  "source-reviewed",
+                           "sources":  [
+                                           {
+                                               "path":  "apps/www/registry/motokoui/notch.tsx",
+                                               "sha256":  "5214ee2ff136970d149e2faf99d643028dcc6486874fd4867e3431bb967f8567",
+                                               "bytes":  9885
+                                           },
+                                           {
+                                               "path":  "apps/www/registry/example/notch-demo.tsx",
+                                               "sha256":  "67018b7b95f24e5f59730613f5a772825d9f06a0a6ff32b54d7bdd525228b2f6",
+                                               "bytes":  1256
+                                           },
+                                           {
+                                               "path":  "apps/www/public/r/notch.json",
+                                               "sha256":  "459875c5fe04128624f75486953ea080bb2ad8479125651982bb1d2e50e167fa",
+                                               "bytes":  10818
+                                           },
+                                           {
+                                               "path":  "apps/www/content/docs/components/notch.mdx",
+                                               "sha256":  "940ddb7f8418bba17dab95bbbef08212920ba26ad28a53cd2b8645b31ead150f",
+                                               "bytes":  2971
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "github-sky",
+                           "name":  "GitHub Sky",
+                           "description":  "An interactive night-sky card â€” find the real star, then star the project on GitHub.",
+                           "kind":  "registry:ui",
+                           "tier":  "free-source-under-MIT",
+                           "availability":  "public-registry",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearanceAndMotion":  "Dark glass card with 150-300 twinkling stars (default220), one amber star, parallax/glow, discovery ripple, revealed CTA; star flies to GitHub icon then navigates.",
+                           "triggersAndStateChanges":  "Seeded positions default42. Pointer proximity discovers; focus/click reveal; resize observer plus per-frame DOM update. .95s flight; reduced-motion reveals immediately/skips sky loop; onStar callback first.",
+                           "propsDefaults":  "href required; starCount=220 clamped150..300; seed=42; initiallyRevealed=false; openInNewTab=true; headline/button/hint defaults.",
+                           "dependencies":  [
+                                                "motion",
+                                                "lucide-react"
+                                            ],
+                           "registryDependencies":  [
+                                                        "utils"
+                                                    ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  null,
+                           "flozioFit":  "caution",
+                           "fitRationale":  null,
+                           "tags":  [
+                                        "github",
+                                        "sky",
+                                        "an",
+                                        "interactive",
+                                        "night",
+                                        "card",
+                                        "find",
+                                        "the",
+                                        "real",
+                                        "star",
+                                        "then",
+                                        "project",
+                                        "on"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "published demo",
+                                               "path":  "apps/www/registry/example/github-sky-demo.tsx",
+                                               "comparison":  "Default official demo reviewed; all exposed component variants, props, and demo states compared in source."
+                                           }
+                                       ],
+                           "documentation":  "source-reviewed",
+                           "sources":  [
+                                           {
+                                               "path":  "apps/www/registry/motokoui/github-sky.tsx",
+                                               "sha256":  "573723f9bb30e0554819fd55d55969502a643943eef5daa9a820b0f275c28bd5",
+                                               "bytes":  27425
+                                           },
+                                           {
+                                               "path":  "apps/www/registry/example/github-sky-demo.tsx",
+                                               "sha256":  "78525e2ed3ed5d0ffac03c9f48fabd189015a4762c264452a780e6eab4adfdfe",
+                                               "bytes":  255
+                                           },
+                                           {
+                                               "path":  "apps/www/public/r/github-sky.json",
+                                               "sha256":  "2df66bd2516ecbf592f6d626d67d076ddc8052152d278621021fc6407a359a63",
+                                               "bytes":  29074
+                                           },
+                                           {
+                                               "path":  "apps/www/content/docs/components/github-sky.mdx",
+                                               "sha256":  "3dab7d36f274c975f78312166232d0ce594a903b51f19e665e45c71170048dfe",
+                                               "bytes":  1866
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "morph-floating-menu",
+                           "name":  "Morph Floating Menu",
+                           "description":  "A compact floating pill that morphs into a navigation menu with staggered motion.",
+                           "kind":  "registry:ui",
+                           "tier":  "free-source-under-MIT",
+                           "availability":  "public-registry",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearanceAndMotion":  "Pill morphs to rounded nav panel with header, close X, icon links/actions and staggered y-10/blur4 entries; top/bottom/inline and safe-area support.",
+                           "triggersAndStateChanges":  "Controlled/default open; trigger opens; Escape/outside closes; callbacks, links navigate; closeOnSelect. role=menu/menuitem; no keyboard arrows, focus transfer/trap; trigger aria-expanded hardcoded false; no reduced-motion.",
+                           "propsDefaults":  "items required; position=bottom,align=center,defaultOpen=false,closeOnSelect=true,triggerLabel=Menu,triggerIcon=Menu,label=Navigation,offset=24,reveal=true.",
+                           "dependencies":  [
+                                                "motion",
+                                                "lucide-react"
+                                            ],
+                           "registryDependencies":  [
+                                                        "utils"
+                                                    ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  null,
+                           "flozioFit":  "candidate",
+                           "fitRationale":  null,
+                           "tags":  [
+                                        "morph",
+                                        "floating",
+                                        "menu",
+                                        "a",
+                                        "compact",
+                                        "pill",
+                                        "that",
+                                        "morphs",
+                                        "into",
+                                        "navigation",
+                                        "with",
+                                        "staggered",
+                                        "motion"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "published demo",
+                                               "path":  "apps/www/registry/example/morph-floating-menu-demo.tsx",
+                                               "comparison":  "Default official demo reviewed; all exposed component variants, props, and demo states compared in source."
+                                           }
+                                       ],
+                           "documentation":  "source-reviewed",
+                           "sources":  [
+                                           {
+                                               "path":  "apps/www/registry/motokoui/morph-floating-menu.tsx",
+                                               "sha256":  "153d5af33ad154f5671a3db56450a1b22c33eebabad5b21966560cac05a5c1e8",
+                                               "bytes":  10091
+                                           },
+                                           {
+                                               "path":  "apps/www/registry/example/morph-floating-menu-demo.tsx",
+                                               "sha256":  "a012aefee53bf4be7a3e5a6167ed81139d30cb71e5a397f34f81502bf1c3d2db",
+                                               "bytes":  961
+                                           },
+                                           {
+                                               "path":  "apps/www/public/r/morph-floating-menu.json",
+                                               "sha256":  "e8907b6e6d869be7ba74e8f3ec27b6a235055c7b36d3d381e5e9771695a33a1a",
+                                               "bytes":  11138
+                                           },
+                                           {
+                                               "path":  "apps/www/content/docs/components/morph-floating-menu.mdx",
+                                               "sha256":  "582f365b4d961ce43ca6109d90a4675005fe86575e5fcbf829478e403a24f3e3",
+                                               "bytes":  2610
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "theme-switcher",
+                           "name":  "Theme Switcher",
+                           "description":  "Lightweight light/dark control â€” icon, toggle, and segmented variants with smooth CSS motion.",
+                           "kind":  "registry:ui",
+                           "tier":  "free-source-under-MIT",
+                           "availability":  "public-registry",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearanceAndMotion":  "Icon sun/moon, sliding light/dark toggle, or segmented light/dark/system; 3 sizes; CSS transitions; hydration-safe skeleton.",
+                           "triggersAndStateChanges":  "next-themes integration; cycles or controlled value/defaultValue; onThemeChange; optional labels; disableAnimation.",
+                           "propsDefaults":  "variant=icon,size=default; default themes light/dark; segmented light/dark/system; showLabels=false; disableAnimation=false.",
+                           "dependencies":  [
+                                                "next-themes",
+                                                "lucide-react"
+                                            ],
+                           "registryDependencies":  [
+                                                        "utils"
+                                                    ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  null,
+                           "flozioFit":  "candidate",
+                           "fitRationale":  null,
+                           "tags":  [
+                                        "theme",
+                                        "switcher",
+                                        "lightweight",
+                                        "light",
+                                        "dark",
+                                        "control",
+                                        "icon",
+                                        "toggle",
+                                        "and",
+                                        "segmented",
+                                        "variants",
+                                        "with",
+                                        "smooth",
+                                        "css",
+                                        "motion"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "published demo",
+                                               "path":  "apps/www/registry/example/theme-switcher-demo.tsx",
+                                               "comparison":  "Default official demo reviewed; all exposed component variants, props, and demo states compared in source."
+                                           }
+                                       ],
+                           "documentation":  "source-reviewed",
+                           "sources":  [
+                                           {
+                                               "path":  "apps/www/registry/motokoui/theme-switcher.tsx",
+                                               "sha256":  "f4c82a2d0a02570c0ab2b9c48ed790c9efc6461975746bc4dc5ed4928104ba18",
+                                               "bytes":  12307
+                                           },
+                                           {
+                                               "path":  "apps/www/registry/example/theme-switcher-demo.tsx",
+                                               "sha256":  "85cb8a492ebdba021551a5b050d865ab117ca84180b11338ffb6bac30ba4ca60",
+                                               "bytes":  892
+                                           },
+                                           {
+                                               "path":  "apps/www/public/r/theme-switcher.json",
+                                               "sha256":  "126febe6dda708f4e9c191fb6b9db8bed92d933a5c1fa4ba2dabf23523b42ac1",
+                                               "bytes":  13567
+                                           },
+                                           {
+                                               "path":  "apps/www/content/docs/components/theme-switcher.mdx",
+                                               "sha256":  "da815db4de31777575c1d5cc4d46355fbc191427fb84a482ba62e202b0a346a6",
+                                               "bytes":  4115
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "waves-shader",
+                           "name":  "Waves Shader",
+                           "description":  "Soft animated waves â€” a zero-dependency WebGL canvas background.",
+                           "kind":  "registry:ui",
+                           "tier":  "free-source-under-MIT",
+                           "availability":  "public-registry",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearanceAndMotion":  "Fullscreen WebGL canvas with layered procedural color waves, noise, shading/grain, cursor distortion; 5-octave fbm; no image assets.",
+                           "triggersAndStateChanges":  "WebGL setup; DPR\u003c=2, \u003c=2M pixels; Resize/Intersection/visibility listeners pause when hidden/out of view; releases context on cleanup. No shader error fallback, no reduced-motion; time animates continuously.",
+                           "propsDefaults":  "className only; palette/speed/uniforms internal.",
+                           "dependencies":  [
+                                                null
+                                            ],
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  null,
+                           "flozioFit":  "caution",
+                           "fitRationale":  null,
+                           "tags":  [
+                                        "waves",
+                                        "shader",
+                                        "soft",
+                                        "animated",
+                                        "a",
+                                        "zero",
+                                        "dependency",
+                                        "webgl",
+                                        "canvas",
+                                        "background"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "published demo",
+                                               "path":  "apps/www/registry/example/waves-shader-demo.tsx",
+                                               "comparison":  "Default official demo reviewed; all exposed component variants, props, and demo states compared in source."
+                                           }
+                                       ],
+                           "documentation":  "no-individual-doc-page; registry+demo+implementation reviewed",
+                           "sources":  [
+                                           {
+                                               "path":  "apps/www/registry/motokoui/waves-shader.tsx",
+                                               "sha256":  "26a7a4a06a0f4865dd8427bf17b9f2e0016bce465ced43a73b0d70946311e3b1",
+                                               "bytes":  19838
+                                           },
+                                           {
+                                               "path":  "apps/www/registry/example/waves-shader-demo.tsx",
+                                               "sha256":  "b8dd99f4cc90fbf0f18ade02f20c7d1456976e2cd8337485718a05b3e7b29bc6",
+                                               "bytes":  263
+                                           },
+                                           {
+                                               "path":  "apps/www/public/r/waves-shader.json",
+                                               "sha256":  "1172472d2a04b888d9a349c83e9d4fbbfa5ff4a185ac4e8dc11b3e5bbf28f5a5",
+                                               "bytes":  20920
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "text-shimmer",
+                           "name":  "Text Shimmer",
+                           "description":  "Metallic gradient sweep across text â€” a white shimmer like light on brushed metal.",
+                           "kind":  "registry:ui",
+                           "tier":  "free-source-under-MIT",
+                           "availability":  "public-registry",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearanceAndMotion":  "Text-clipped metallic gray/white gradient with narrow specular stripe sweeping across; dark mode adjusts gradient.",
+                           "triggersAndStateChanges":  "Motion frame loop moves gradient; duration sets sweep and delay start; reduced-motion freezes offset though frame callback remains subscribed.",
+                           "propsDefaults":  "children required; duration=2.2s; delay=0; span props sans motion handlers.",
+                           "dependencies":  [
+                                                "motion"
+                                            ],
+                           "registryDependencies":  [
+                                                        "utils"
+                                                    ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  null,
+                           "flozioFit":  "caution",
+                           "fitRationale":  null,
+                           "tags":  [
+                                        "text",
+                                        "shimmer",
+                                        "metallic",
+                                        "gradient",
+                                        "sweep",
+                                        "across",
+                                        "a",
+                                        "white",
+                                        "like",
+                                        "light",
+                                        "on",
+                                        "brushed",
+                                        "metal"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "published demo",
+                                               "path":  "apps/www/registry/example/text-shimmer-demo.tsx",
+                                               "comparison":  "Default official demo reviewed; all exposed component variants, props, and demo states compared in source."
+                                           }
+                                       ],
+                           "documentation":  "no-individual-doc-page; registry+demo+implementation reviewed",
+                           "sources":  [
+                                           {
+                                               "path":  "apps/www/registry/motokoui/text-shimmer.tsx",
+                                               "sha256":  "ce216a18969d221f503c4a1e4b8e9f185f5bfabe75704bfd4dcdb0ff5871d88b",
+                                               "bytes":  3032
+                                           },
+                                           {
+                                               "path":  "apps/www/registry/example/text-shimmer-demo.tsx",
+                                               "sha256":  "6af52d1583360719c550c6d458ed23c443eb3232b9e2cde61c7c8a8a92d198d6",
+                                               "bytes":  345
+                                           },
+                                           {
+                                               "path":  "apps/www/public/r/text-shimmer.json",
+                                               "sha256":  "95ebae2ce3d750e453df1d231f576f8cf65befd18c58b0b2819521c58ebc5cea",
+                                               "bytes":  3689
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "letter-morph",
+                           "name":  "Letter Morph",
+                           "description":  "Words gooey-morph into each other â€” blur fused by an SVG threshold filter.",
+                           "kind":  "registry:ui",
+                           "tier":  "free-source-under-MIT",
+                           "availability":  "public-registry",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearanceAndMotion":  "Two text layers fuse/crossfade via SVG alpha-threshold goo filter: whole words, not letters; width reserves longest word; demo BUILD/CREATE/SHIP.",
+                           "triggersAndStateChanges":  "RAF cycle: morph1.2s, cooldown1.5s; blur/opacity max100px. Unique useId filter; empty list yields null. Reduced motion removes morph but still changes announced label periodically.",
+                           "propsDefaults":  "words required; morphTime=1.2s; cooldownTime=1.5s; textClassName.",
+                           "dependencies":  [
+                                                null
+                                            ],
+                           "registryDependencies":  [
+                                                        "utils"
+                                                    ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  null,
+                           "flozioFit":  "candidate",
+                           "fitRationale":  null,
+                           "tags":  [
+                                        "letter",
+                                        "morph",
+                                        "words",
+                                        "gooey",
+                                        "into",
+                                        "each",
+                                        "other",
+                                        "blur",
+                                        "fused",
+                                        "by",
+                                        "an",
+                                        "svg",
+                                        "threshold",
+                                        "filter"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "published demo",
+                                               "path":  "apps/www/registry/example/letter-morph-demo.tsx",
+                                               "comparison":  "Default official demo reviewed; all exposed component variants, props, and demo states compared in source."
+                                           }
+                                       ],
+                           "documentation":  "no-individual-doc-page; registry+demo+implementation reviewed",
+                           "sources":  [
+                                           {
+                                               "path":  "apps/www/registry/motokoui/letter-morph.tsx",
+                                               "sha256":  "e865dcf67cbae983c4c2e12e9321d23ebcdad6eaaf00658fe00a9b66273ce47e",
+                                               "bytes":  7402
+                                           },
+                                           {
+                                               "path":  "apps/www/registry/example/letter-morph-demo.tsx",
+                                               "sha256":  "55ea64435d83da9b10343ee9026166967e772cdca96d165e865c17d17a47939c",
+                                               "bytes":  341
+                                           },
+                                           {
+                                               "path":  "apps/www/public/r/letter-morph.json",
+                                               "sha256":  "dddd0c301140d879df69b1bcb6d7ebbe2116aef34a08b755f7abf30b5324e05a",
+                                               "bytes":  8214
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "ai-prompt-input",
+                           "name":  "AI Prompt Input",
+                           "description":  "A premium AI prompt composer with rotating placeholders, floating toolbar, and animated model selector.",
+                           "kind":  "registry:ui",
+                           "tier":  "free-source-under-MIT",
+                           "availability":  "public-registry",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearanceAndMotion":  "Layered rounded auto-growing composer (1-8 rows); rotating prompt; tool chips, plus menu, model picker, mic/voice and animated send/loading/success. Demo fakes 1.4s loading then success/clear.",
+                           "triggersAndStateChanges":  "Controlled/uncontrolled prompt/model/research/search; Enter submits trimmed except shift/IME; six placeholder examples at3.2s. Tools/uploads/connectors callbacks are affordances. Mic is simulated: after1.1s inserts callback/default canned transcript, no speech API; no backend/model request. Voice state visual only.",
+                           "propsDefaults":  "defaultValue=\u0027\u0027; placeholders 6; interval=3200ms; maxLength=4000; minRows=1,maxRows=8; toolbar/actions/modelSelector=true; status=idle; research/search=false.",
+                           "dependencies":  [
+                                                "motion",
+                                                "lucide-react"
+                                            ],
+                           "registryDependencies":  [
+                                                        "utils",
+                                                        "ai-model-selector"
+                                                    ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  null,
+                           "flozioFit":  "candidate",
+                           "fitRationale":  null,
+                           "tags":  [
+                                        "ai",
+                                        "prompt",
+                                        "input",
+                                        "a",
+                                        "premium",
+                                        "composer",
+                                        "with",
+                                        "rotating",
+                                        "placeholders",
+                                        "floating",
+                                        "toolbar",
+                                        "and",
+                                        "animated",
+                                        "model",
+                                        "selector"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "published demo",
+                                               "path":  "apps/www/registry/example/ai-prompt-input-demo.tsx",
+                                               "comparison":  "Default official demo reviewed; all exposed component variants, props, and demo states compared in source."
+                                           }
+                                       ],
+                           "documentation":  "no-individual-doc-page; registry+demo+implementation reviewed",
+                           "sources":  [
+                                           {
+                                               "path":  "apps/www/registry/motokoui/ai-prompt-input.tsx",
+                                               "sha256":  "e22f3f360891981a85ad5da0123cb41957b81c5f12e0407e88f304344f37be02",
+                                               "bytes":  44974
+                                           },
+                                           {
+                                               "path":  "apps/www/registry/example/ai-prompt-input-demo.tsx",
+                                               "sha256":  "582ae9f61041de3781ca130cfe3deab0943b861718f5c8b4d30869e306904861",
+                                               "bytes":  1354
+                                           },
+                                           {
+                                               "path":  "apps/www/public/r/ai-prompt-input.json",
+                                               "sha256":  "2eaafc5079fef61785684608b31f761de7c60575719330b2a2c84cb91570bdba",
+                                               "bytes":  47525
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "ai-model-selector",
+                           "name":  "AI Model Selector",
+                           "description":  "A Cursor-style AI model picker with Effort / Context / Fast / Thinking and an edit flyout.",
+                           "kind":  "registry:ui",
+                           "tier":  "free-source-under-MIT",
+                           "availability":  "public-registry",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearanceAndMotion":  "Cursor-like model trigger and list, active highlight, stagger entry, hover details panel, pencil editor for effort/context/Fast/Thinking. Four hardcoded samples: Opus4.5, Cursor Grok4.5, GPT-5, Gemini2.5.",
+                           "triggersAndStateChanges":  "Controlled/uncontrolled selection/open; per-model config cache; click selects/closes/refocuses; arrows/Home/End/Enter/Space/Escape; outside closes. Side panel details/edit; reduced-motion for major transitions. top/bottom placement does not collision-flip; edit-chip press remains animated. Models/capabilities are sample data.",
+                           "propsDefaults":  "models=DEFAULT_AI_MODELS; value/defaultValue selection; open=false; disabled=false; side=top; selection id/effort/context/fast/thinking; ModelSelectorKit.",
+                           "dependencies":  [
+                                                "motion",
+                                                "lucide-react"
+                                            ],
+                           "registryDependencies":  [
+                                                        "utils"
+                                                    ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  null,
+                           "flozioFit":  "candidate",
+                           "fitRationale":  null,
+                           "tags":  [
+                                        "ai",
+                                        "model",
+                                        "selector",
+                                        "a",
+                                        "cursor",
+                                        "style",
+                                        "picker",
+                                        "with",
+                                        "effort",
+                                        "context",
+                                        "fast",
+                                        "thinking",
+                                        "and",
+                                        "an",
+                                        "edit",
+                                        "flyout"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "published demo",
+                                               "path":  "apps/www/registry/example/ai-model-selector-demo.tsx",
+                                               "comparison":  "Default official demo reviewed; all exposed component variants, props, and demo states compared in source."
+                                           }
+                                       ],
+                           "documentation":  "no-individual-doc-page; registry+demo+implementation reviewed",
+                           "sources":  [
+                                           {
+                                               "path":  "apps/www/registry/motokoui/ai-model-selector.tsx",
+                                               "sha256":  "42bd637cd3eee4113847027dcbcbcd9c874504e879e38a65da7ac1505fcd6a2a",
+                                               "bytes":  40595
+                                           },
+                                           {
+                                               "path":  "apps/www/registry/example/ai-model-selector-demo.tsx",
+                                               "sha256":  "63d3cc96c7ba7250f70722e227d9d0aeaab14559c584cf4a496e0905ce4ad95a",
+                                               "bytes":  1166
+                                           },
+                                           {
+                                               "path":  "apps/www/public/r/ai-model-selector.json",
+                                               "sha256":  "aa34015af93799bd154b86a3685a78f13769cb41ccb0bd6317b4a6340e697a54",
+                                               "bytes":  43207
+                                           }
+                                       ]
+                       }
+                   ],
+    "scopeExceptions":  [
+                            {
+                                "id":  "docs-page-missing",
+                                "items":  [
+                                              "ai-model-selector",
+                                              "ai-prompt-input",
+                                              "letter-morph",
+                                              "text-shimmer",
+                                              "waves-shader"
+                                          ],
+                                "status":  "source-reviewed-from-registry-and-demo",
+                                "note":  "No dedicated component MDX; implementation, registry payload, and demo were source-reviewed and hashed."
+                            },
+                            {
+                                "id":  "registry-support",
+                                "items":  [
+                                              "utils"
+                                          ],
+                                "status":  "dependency-only",
+                                "note":  "Shared class-name utility is a shadcn registry dependency, not a visual component."
+                            }
+                        ]
+}

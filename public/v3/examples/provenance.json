@@ -1,0 +1,87 @@
+{
+  "description": "Complete published examples; content fixtures adapted only. Local preview interactions, no backend. Transcript playback is simulated.",
+  "sources": [
+    {
+      "path": ".component-lab-cache/uaiblocks-git/src/components/registry/operations-blocks/approval-queue-preview.tsx",
+      "sha256": "e341858927e78b3391eacc3264afb72e83dd5eee10129bc9e76ff9a1a89e3998"
+    },
+    {
+      "path": ".component-lab-cache/uaiblocks-git/src/registry/uai/blocks/approval-queue.tsx",
+      "sha256": "c176e7c17768f9df03f4bbd37dbe9e367643dadd896c8f6011f4ca82b9637bfc"
+    },
+    {
+      "path": ".component-lab-cache/kokonutui-source/components/kokonutui/synced-transcript.tsx",
+      "sha256": "819e2918fff0017bc4adadac0bfc5c97d249984bcb5eaf3c30cf0bdf3c40016d"
+    },
+    {
+      "path": ".component-lab-cache/uaiblocks-git/src/registry/uai/components/approval-card.tsx",
+      "sha256": "a684518afe743facaf427d648ca6c7ecd55ff4c51dfc696ec04fd7ceac1d6cd5"
+    },
+    {
+      "path": ".component-lab-cache/uaiblocks-git/src/registry/uai/components/empty-state.tsx",
+      "sha256": "d1e5fa2cab2fe57f390cf5c97399e0a030cb84a0e3f6d3cda813a8f455442652"
+    },
+    {
+      "path": ".component-lab-cache/uaiblocks-git/src/registry/uai/components/filter-bar.tsx",
+      "sha256": "7ba7f729341f091764cc8072862f4ee64a87ce20671bcbcfb48a7c644b444201"
+    },
+    {
+      "path": ".component-lab-cache/uaiblocks-git/src/registry/uai/components/metric-card.tsx",
+      "sha256": "ea59ad3251e0531dbdee49937ec0b760cf2ceb24f7f348e4f58c0264ae4bf536"
+    },
+    {
+      "path": ".component-lab-cache/uaiblocks-git/src/registry/uai/uai-theme.json",
+      "sha256": "9f5d48bf04a80ea17a303b86f565f4fa3999e9124343946addaa1d9d93c80e04"
+    },
+    {
+      "path": ".component-lab-cache/kokonutui-source/lib/utils.ts",
+      "sha256": "9e45d6d21e0d57bf85930ba2bf6fdd9f5f0175d1129844356081a6050975deb1"
+    },
+    {
+      "path": ".component-lab-cache/uaiblocks-git/src/lib/uai-utils.ts",
+      "sha256": "9e45d6d21e0d57bf85930ba2bf6fdd9f5f0175d1129844356081a6050975deb1"
+    },
+    {
+      "path": ".component-lab-cache/uaiblocks-git/src/components/ui/button.tsx",
+      "sha256": "8c05abcf01219dbc543a78fa2cc2ed10c5247557d369dbcb053f495dd82c6c17"
+    },
+    {
+      "path": ".component-lab-cache/uaiblocks-git/src/components/ui/label.tsx",
+      "sha256": "05ec278daa3422364dd76cf5a80fb3a8139b4752042ec05495cff6dd5fed6752"
+    },
+    {
+      "path": ".component-lab-cache/uaiblocks-git/src/components/ui/radio-group.tsx",
+      "sha256": "5690531db3f2b4eefea2e04f93fb66deabd7629fdce90a2f96f936b9dd7c8351"
+    },
+    {
+      "path": ".component-lab-cache/uaiblocks-git/src/components/ui/input.tsx",
+      "sha256": "dfbe63348636d6742739e3a33315f2691bd62bdfd5033b4fea5119dd981c5840"
+    },
+    {
+      "path": ".component-lab-cache/uaiblocks-git/src/components/ui/badge.tsx",
+      "sha256": "5e4e12e7cc93cda3e3f978d05083b98c57d48d19a133d7931dae336f46d5013c"
+    },
+    {
+      "path": ".component-lab-cache/uaiblocks-git/src/registry/uai/lib/uai-number-tick.tsx",
+      "sha256": "b1048261e676ecad0c1eb6ea8f43cc72b99b8cefb54057b62d5719827c8a629d"
+    },
+    {
+      "path": ".component-lab-cache/uaiblocks-git/src/lib/uai-number-tick.tsx",
+      "sha256": "552a61564b46dc46a275dcd6f3481bcabe4c984bdd257d31dfb8ced74778bc2c"
+    }
+  ],
+  "publishedSources": {
+    "transcript": "https://kokonutui.com/docs/media/synced-transcript",
+    "approval": "https://uaiblocks.dev/components/approval-queue"
+  },
+  "fixtures": [
+    {
+      "path": "component-previews/homepage-v3/examples-entry.tsx",
+      "sha256": "2f47101325611a0ccf378af7a3ce3d807d6e0a205b6efe5b3c8d075f047aa0bb"
+    },
+    {
+      "path": "component-previews/homepage-v3/approval-fixture.tsx",
+      "sha256": "b4f808f07b12b64aca93bc0568d752745aa1392d2308ef3a0192a1afb52938e8"
+    }
+  ]
+}

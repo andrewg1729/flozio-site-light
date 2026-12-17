@@ -1,0 +1,912 @@
+{
+  "library": "LukaCho UI",
+  "slug": "ui-lukacho",
+  "officialSite": "https://ui.lukacho.com",
+  "officialRepository": null,
+  "checkedAt": "2026-10-29",
+  "sourceRevision": null,
+  "licenseStatus": "Official pages call components open source; no explicit software license found in accessible docs or terms. Do not redistribute source until the code license is confirmed.",
+  "status": "All 21/21 free component implementations source-reviewed from official unversioned docs. Revision/hash and named license remain unavailable; live verification 0.",
+  "scope": {
+    "inventoryStatus": "official component index reconciled",
+    "freeComponents": 21,
+    "paidRecords": 1,
+    "sourceMissing": 0,
+    "templates": 1,
+    "componentsIndex": "https://ui.lukacho.com/components",
+    "templatesIndex": "https://ui.lukacho.com/templates",
+    "sourceWorkspace": null
+  },
+  "counts": {
+    "records": 22,
+    "freeComponents": 21,
+    "paidRecords": 1,
+    "sourceReviewed": 21,
+    "sourceMissing": 0,
+    "liveVerified": 0
+  },
+  "cursor": {
+    "phase": "direct-source-review",
+    "nextItem": null,
+    "nextIndex": 21,
+    "status": "21/21 free components source-reviewed; no unresolved implementation pages. License/revision verification remains open."
+  },
+  "records": [
+    {
+      "id": "accordion",
+      "title": "Accordion",
+      "recordType": "component",
+      "category": "free-public-component",
+      "officialPage": "https://ui.lukacho.com/components/accordion",
+      "license": "Unspecified: official page describes components as open source, but no code license was found in the official terms/docs; source redistribution not authorized by this catalog.",
+      "availability": "free-code-public-license-unclear",
+      "dependencies": [
+        "framer-motion",
+        "@tabler/icons-react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "description": "FAQ disclosure group with stacked question rows, a chevron that turns on open, and content that animates its height. Each Tab owns local open state, so rows operate independently.",
+      "behavior": "Click trigger toggles each row; Framer Motion transitions height to fit-content/0 over 0.2s and layout animates.",
+      "propsDefaults": "Composition children/className; each Tab initializes closed. Trigger is a button with aria-expanded, but content sets aria-hidden={isOpen}, which appears inverted.",
+      "variantComparison": "No separate flavor is listed for this component on the official index; theme light/dark classes are included where documented. This is a docs-snapshot comparison; live variants not reviewed.",
+      "flozioFit": "FAQ disclosure for feature, policy, or onboarding questions; useful structure and 200ms reveal.",
+      "limitations": "No single-open accordion state; keyboard works through native button, but no arrow-key roving; aria-hidden logic appears inverted; docs use demo copy unsuitable for Flozio.",
+      "tags": [
+        "visual",
+        "accordion",
+        "motion",
+        "interaction",
+        "faq",
+        "onboarding",
+        "component",
+        "source-reviewed"
+      ],
+      "sourceReviewed": true,
+      "sourceStatus": "source-reviewed",
+      "documentationReviewed": true,
+      "sourceRevision": null,
+      "sourceHash": null,
+      "sourceEvidence": "Official component documentation installation/source snippet and example; docs are unversioned.",
+      "sourceLinks": [
+        "https://ui.lukacho.com/components/accordion"
+      ],
+      "sourceReviewedAt": "2026-10-29",
+      "liveVerified": false
+    },
+    {
+      "id": "account",
+      "title": "Account",
+      "recordType": "component",
+      "category": "free-public-component",
+      "officialPage": "https://ui.lukacho.com/components/account",
+      "license": "Unspecified: official page describes components as open source, but no code license was found in the official terms/docs; source redistribution not authorized by this catalog.",
+      "availability": "free-code-public-license-unclear",
+      "dependencies": [
+        "framer-motion",
+        "@tabler/icons-react"
+      ],
+      "description": "Two-tab sign-in/sign-up switcher: pill track slides beneath two labels above a bordered content panel. Only the selected panel is rendered.",
+      "behavior": "Button click changes local tab; Framer Motion indicator translates across half-width over 0.15s easeInOut.",
+      "propsDefaults": "defaultTab?: 0|1 defaults 0; firstTab and secondTab are required React nodes.",
+      "variantComparison": "No separate flavor is listed for this component on the official index; theme light/dark classes are included where documented. This is a docs-snapshot comparison; live variants not reviewed.",
+      "flozioFit": "A polished two-mode form selector if Flozio needs a real sign-in/sign-up flow.",
+      "limitations": "Demo form and Google continuation are illustrative only; active panel unmounts on switch; controls lack tablist/aria-selected semantics; motion honors no explicit reduced-motion branch.",
+      "tags": [
+        "visual",
+        "account",
+        "motion",
+        "interaction",
+        "form",
+        "component",
+        "source-reviewed"
+      ],
+      "sourceReviewed": true,
+      "sourceStatus": "source-reviewed",
+      "documentationReviewed": true,
+      "sourceRevision": null,
+      "sourceHash": null,
+      "sourceEvidence": "Official component documentation installation/source snippet and example; docs are unversioned.",
+      "sourceLinks": [
+        "https://ui.lukacho.com/components/account"
+      ],
+      "sourceReviewedAt": "2026-10-29",
+      "liveVerified": false
+    },
+    {
+      "id": "animated-chart",
+      "title": "Animated SVG Chart",
+      "recordType": "component",
+      "category": "free-public-component",
+      "officialPage": "https://ui.lukacho.com/components/animated-chart",
+      "license": "Unspecified: official page describes components as open source, but no code license was found in the official terms/docs; source redistribution not authorized by this catalog.",
+      "availability": "free-code-public-license-unclear",
+      "dependencies": [
+        "framer-motion",
+        "mini-svg-data-uri",
+        "Tailwind grid utility"
+      ],
+      "description": "Single metric card with a circular SVG progress stroke, large +300% count, and grid-textured surface.",
+      "behavior": "Framer Motion values animate from 0 to 100 in 0.9s; ring dash length follows a spring-smoothed value.",
+      "propsDefaults": "No public props in the documented implementation; score and label are hardcoded.",
+      "variantComparison": "No separate flavor is listed for this component on the official index; theme light/dark classes are included where documented. This is a docs-snapshot comparison; live variants not reviewed.",
+      "flozioFit": "A progress or headline KPI treatment when the displayed figure and scale are real.",
+      "limitations": "Hardcoded +300% is demo copy; needs truthful value/range and likely ARIA text; no reduced-motion behavior documented.",
+      "tags": [
+        "visual",
+        "animated",
+        "chart",
+        "motion",
+        "component",
+        "source-reviewed"
+      ],
+      "sourceReviewed": true,
+      "sourceStatus": "source-reviewed",
+      "documentationReviewed": true,
+      "sourceRevision": null,
+      "sourceHash": null,
+      "sourceEvidence": "Official component documentation installation/source snippet and example; docs are unversioned.",
+      "sourceLinks": [
+        "https://ui.lukacho.com/components/animated-chart"
+      ],
+      "sourceReviewedAt": "2026-10-29",
+      "liveVerified": false
+    },
+    {
+      "id": "animated-grid-background",
+      "title": "Animated Grid Background",
+      "recordType": "component",
+      "category": "free-public-component",
+      "officialPage": "https://ui.lukacho.com/components/animated-grid-background",
+      "license": "Unspecified: official page describes components as open source, but no code license was found in the official terms/docs; source redistribution not authorized by this catalog.",
+      "availability": "free-code-public-license-unclear",
+      "dependencies": [
+        "framer-motion",
+        "clsx",
+        "tailwind-merge",
+        "--tile theme variable"
+      ],
+      "description": "Dense tiled grid fills its parent; cells turn theme-colored while individually hovered. Defaults create 100 row groups x 10 cells.",
+      "behavior": "Framer Motion whileHover changes each cell background immediately; on pointer exit it returns to its prior style.",
+      "propsDefaults": "className?; rows? defaults 100; cols? defaults 10.",
+      "variantComparison": "No separate flavor is listed for this component on the official index; theme light/dark classes are included where documented. This is a docs-snapshot comparison; live variants not reviewed.",
+      "flozioFit": "Quietly interactive backdrop for a contained hero or pricing section.",
+      "limitations": "Up to 1,000 motion elements by default; high DOM/event cost; hover-only behavior has no touch equivalent; no reduced-motion branch.",
+      "tags": [
+        "visual",
+        "animated",
+        "grid",
+        "background",
+        "motion",
+        "interaction",
+        "hero",
+        "pricing",
+        "component",
+        "source-reviewed"
+      ],
+      "sourceReviewed": true,
+      "sourceStatus": "source-reviewed",
+      "documentationReviewed": true,
+      "sourceRevision": null,
+      "sourceHash": null,
+      "sourceEvidence": "Official component documentation installation/source snippet and example; docs are unversioned.",
+      "sourceLinks": [
+        "https://ui.lukacho.com/components/animated-grid-background"
+      ],
+      "sourceReviewedAt": "2026-10-29",
+      "liveVerified": false
+    },
+    {
+      "id": "animated-pricing-component",
+      "title": "Animated Pricing Component",
+      "recordType": "component",
+      "category": "free-public-component",
+      "officialPage": "https://ui.lukacho.com/components/animated-pricing-component",
+      "license": "Unspecified: official page describes components as open source, but no code license was found in the official terms/docs; source redistribution not authorized by this catalog.",
+      "availability": "free-code-public-license-unclear",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge",
+        "Next Link",
+        "global .waves keyframes"
+      ],
+      "description": "Neo-brutalist pricing card with a colored panel, large price, contact button, and decorative oversized SVGs. PricingWrapper offers waves and crosses flavors; docs show component and website cards.",
+      "behavior": "Default waves flavor translates oversized wave SVGs upward by 170px on a 1.5s linear infinite CSS loop. Crosses flavor spins three SVG crosses continuously every 5s.",
+      "propsDefaults": "PricingWrapper requires children/contactHref; type? defaults waves and accepts crosses; className?. Heading, Price, Paragraph accept children/className.",
+      "variantComparison": "Published flavor comparison: `type=\"waves\"` is default and uses vertical wave artwork; `type=\"crosses\"` replaces it with three rotating cross SVGs. Both repeat indefinitely, use the same card content, and have no reduced-motion branch.",
+      "flozioFit": "A pricing surface can inspire Flozio subscription presentation if real plans/prices are approved.",
+      "limitations": "The animated price and wave treatment can distract; height utility classes conflict (min-h 300px, h 600px, max-h 500px); hardcoded vendor demo prices and claims must not be reused.",
+      "tags": [
+        "visual",
+        "animated",
+        "pricing",
+        "component",
+        "motion",
+        "source-reviewed"
+      ],
+      "sourceReviewed": true,
+      "sourceStatus": "source-reviewed",
+      "documentationReviewed": true,
+      "sourceRevision": null,
+      "sourceHash": null,
+      "sourceEvidence": "Official component documentation installation/source snippet and example; docs are unversioned.",
+      "sourceLinks": [
+        "https://ui.lukacho.com/components/animated-pricing-component"
+      ],
+      "sourceReviewedAt": "2026-10-29",
+      "liveVerified": false
+    },
+    {
+      "id": "background-grid-beam",
+      "title": "Background Grid Beam",
+      "recordType": "component",
+      "category": "free-public-component",
+      "officialPage": "https://ui.lukacho.com/components/background-grid-beam",
+      "license": "Unspecified: official page describes components as open source, but no code license was found in the official terms/docs; source redistribution not authorized by this catalog.",
+      "availability": "free-code-public-license-unclear",
+      "dependencies": [
+        "framer-motion",
+        "clsx",
+        "tailwind-merge",
+        "mini-svg-data-uri",
+        "Tailwind bg-grid utility"
+      ],
+      "description": "Thin rectangular grid lines with a cyan-violet beam moving through the upper-left of a full-size content wrapper.",
+      "behavior": "SVG linearGradient endpoints animate between initial and animate positions over 1.8s, linear, loops forever with 2s repeat delay.",
+      "propsDefaults": "GridBeam accepts children and className; Beam has no props.",
+      "variantComparison": "No separate flavor is listed for this component on the official index; theme light/dark classes are included where documented. This is a docs-snapshot comparison; live variants not reviewed.",
+      "flozioFit": "Contained hero or product-preview backdrop where a single branded energy line supports the content.",
+      "limitations": "Beam position is fixed with offsets and fixed SVG dimensions; continuous motion; no reduced-motion branch; source credits reverse engineering from Aceternity, so compare provenance before reuse.",
+      "tags": [
+        "visual",
+        "background",
+        "grid",
+        "beam",
+        "motion",
+        "hero",
+        "content",
+        "product",
+        "component",
+        "source-reviewed"
+      ],
+      "sourceReviewed": true,
+      "sourceStatus": "source-reviewed",
+      "documentationReviewed": true,
+      "sourceRevision": null,
+      "sourceHash": null,
+      "sourceEvidence": "Official component documentation installation/source snippet and example; docs are unversioned.",
+      "sourceLinks": [
+        "https://ui.lukacho.com/components/background-grid-beam"
+      ],
+      "sourceReviewedAt": "2026-10-29",
+      "liveVerified": false
+    },
+    {
+      "id": "background-lights",
+      "title": "Background Lights",
+      "recordType": "component",
+      "category": "free-public-component",
+      "officialPage": "https://ui.lukacho.com/components/background-lights",
+      "license": "Unspecified: official page describes components as open source, but no code license was found in the official terms/docs; source redistribution not authorized by this catalog.",
+      "availability": "free-code-public-license-unclear",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge",
+        "mini-svg-data-uri",
+        "Tailwind color-variable and bg-grid plugins"
+      ],
+      "description": "Hero composition with a glowing accent, prominent headline, social-proof line, and two navigation actions over a color/grid background.",
+      "behavior": "Tailwind keyframes moveUp (1.4s) and appear (1s delay) reveal content; source docs show entrance movement, no recurring motion.",
+      "propsDefaults": "No configurable props shown in documented implementation; content is hardcoded in page example.",
+      "variantComparison": "No separate flavor is listed for this component on the official index; theme light/dark classes are included where documented. This is a docs-snapshot comparison; live variants not reviewed.",
+      "flozioFit": "A contained hero backdrop could add depth behind a truthful product statement.",
+      "limitations": "Avoid importing the sample social-proof claims; light effect should not obscure Flozio copy.",
+      "tags": [
+        "visual",
+        "background",
+        "lights",
+        "motion",
+        "hero",
+        "product",
+        "component",
+        "source-reviewed"
+      ],
+      "sourceReviewed": true,
+      "sourceStatus": "source-reviewed",
+      "documentationReviewed": true,
+      "sourceRevision": null,
+      "sourceHash": null,
+      "sourceEvidence": "Official component documentation installation/source snippet and example; docs are unversioned.",
+      "sourceLinks": [
+        "https://ui.lukacho.com/components/background-lights"
+      ],
+      "sourceReviewedAt": "2026-10-29",
+      "liveVerified": false
+    },
+    {
+      "id": "copy-to-clipboard",
+      "title": "Copy to Clipboard",
+      "recordType": "component",
+      "category": "free-public-component",
+      "officialPage": "https://ui.lukacho.com/components/copy-to-clipboard",
+      "license": "Unspecified: official page describes components as open source, but no code license was found in the official terms/docs; source redistribution not authorized by this catalog.",
+      "availability": "free-code-public-license-unclear",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "description": "String content renders with a copy button positioned at the host’s upper-right; icon changes from clipboard to checkmark after copying.",
+      "behavior": "Click calls navigator.clipboard.writeText(children), sets copied, and resets after 1s; additional clicks are ignored while copied.",
+      "propsDefaults": "children: string required; className?; host must be position:relative or absolute.",
+      "variantComparison": "No separate flavor is listed for this component on the official index; theme light/dark classes are included where documented. This is a docs-snapshot comparison; live variants not reviewed.",
+      "flozioFit": "Could support copying a real shareable ID, link, or token.",
+      "limitations": "Clipboard promise is not awaited/caught; requires browser clipboard support/secure context; parent positioning is required; no accessible button label or live success announcement shown.",
+      "tags": [
+        "visual",
+        "copy",
+        "clipboard",
+        "static",
+        "interaction",
+        "share",
+        "component",
+        "source-reviewed"
+      ],
+      "sourceReviewed": true,
+      "sourceStatus": "source-reviewed",
+      "documentationReviewed": true,
+      "sourceRevision": null,
+      "sourceHash": null,
+      "sourceEvidence": "Official component documentation installation/source snippet and example; docs are unversioned.",
+      "sourceLinks": [
+        "https://ui.lukacho.com/components/copy-to-clipboard"
+      ],
+      "sourceReviewedAt": "2026-10-29",
+      "liveVerified": false
+    },
+    {
+      "id": "custom-cursor",
+      "title": "Custom Cursor",
+      "recordType": "component",
+      "category": "free-public-component",
+      "officialPage": "https://ui.lukacho.com/components/custom-cursor",
+      "license": "Unspecified: official page describes components as open source, but no code license was found in the official terms/docs; source redistribution not authorized by this catalog.",
+      "availability": "free-code-public-license-unclear",
+      "dependencies": [
+        "framer-motion",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "description": "Hover illustration hides the native cursor and overlays a named follower label at the pointer position.",
+      "behavior": "Pointer component uses Framer Motion values set from mouse coordinates; overlay mounts on mouse enter and exits on leave.",
+      "propsDefaults": "Pointer accepts children, className?, required name. Bounding rect is measured once on mount.",
+      "variantComparison": "No separate flavor is listed for this component on the official index; theme light/dark classes are included where documented. This is a docs-snapshot comparison; live variants not reviewed.",
+      "flozioFit": "A contained illustration or collaboration scene where a labeled pointer is meaningful.",
+      "limitations": "Mouse-only handlers; hidden native cursor; fixed initial rect can drift after resize/scroll/layout changes; no touch/keyboard/reduced-motion alternative.",
+      "tags": [
+        "visual",
+        "custom",
+        "cursor",
+        "motion",
+        "interaction",
+        "collaboration",
+        "component",
+        "source-reviewed"
+      ],
+      "sourceReviewed": true,
+      "sourceStatus": "source-reviewed",
+      "documentationReviewed": true,
+      "sourceRevision": null,
+      "sourceHash": null,
+      "sourceEvidence": "Official component documentation installation/source snippet and example; docs are unversioned.",
+      "sourceLinks": [
+        "https://ui.lukacho.com/components/custom-cursor"
+      ],
+      "sourceReviewedAt": "2026-10-29",
+      "liveVerified": false
+    },
+    {
+      "id": "dropdown-menu",
+      "title": "Dropdown Menu",
+      "recordType": "component",
+      "category": "free-public-component",
+      "officialPage": "https://ui.lukacho.com/components/dropdown-menu",
+      "license": "Unspecified: official page describes components as open source, but no code license was found in the official terms/docs; source redistribution not authorized by this catalog.",
+      "availability": "free-code-public-license-unclear",
+      "dependencies": [
+        "framer-motion",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "description": "Horizontal trigger group with an animated shared panel; panel direction depends on which neighboring trigger was entered.",
+      "behavior": "Mouse enter/click sets active index and ltr/rtl direction; outer mouse leave closes; AnimatePresence transitions panel content.",
+      "propsDefaults": "Dropdown and trigger/content wrapper components use children; currentTab starts null.",
+      "variantComparison": "No separate flavor is listed for this component on the official index; theme light/dark classes are included where documented. This is a docs-snapshot comparison; live variants not reviewed.",
+      "flozioFit": "Marketing navigation with a small set of related destinations.",
+      "limitations": "Hover-centric interaction; no keyboard navigation, focus handling, Escape/outside click, or touch-specific path shown; adapt semantics before use.",
+      "tags": [
+        "visual",
+        "dropdown",
+        "menu",
+        "motion",
+        "interaction",
+        "navigation",
+        "component",
+        "source-reviewed"
+      ],
+      "sourceReviewed": true,
+      "sourceStatus": "source-reviewed",
+      "documentationReviewed": true,
+      "sourceRevision": null,
+      "sourceHash": null,
+      "sourceEvidence": "Official component documentation installation/source snippet and example; docs are unversioned.",
+      "sourceLinks": [
+        "https://ui.lukacho.com/components/dropdown-menu"
+      ],
+      "sourceReviewedAt": "2026-10-29",
+      "liveVerified": false
+    },
+    {
+      "id": "feedback",
+      "title": "Feedback",
+      "recordType": "component",
+      "category": "free-public-component",
+      "officialPage": "https://ui.lukacho.com/components/feedback",
+      "license": "Unspecified: official page describes components as open source, but no code license was found in the official terms/docs; source redistribution not authorized by this catalog.",
+      "availability": "free-code-public-license-unclear",
+      "dependencies": [
+        "framer-motion",
+        "lucide-react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "description": "Expandable feedback card starts as a compact prompt with four mood buttons, then grows to a 330x195 textarea and submit state.",
+      "behavior": "Selecting a mood expands radius/layout over 0.3s; mock submit waits 1s; success confirmation staggers over 0.2s, then resets rating/text after 2s and confirmation after 2.2s.",
+      "propsDefaults": "No public props; four fixed ratings; textarea optional content; submit uses local fake API.",
+      "variantComparison": "No separate flavor is listed for this component on the official index; theme light/dark classes are included where documented. This is a docs-snapshot comparison; live variants not reviewed.",
+      "flozioFit": "Could inspire a genuine feedback workflow only after replacing its fake API with a real submission service.",
+      "limitations": "As published, submit is a fake one-second promise, failure path is not realistic, error is not rendered, and button/textarea have incomplete form semantics.",
+      "tags": [
+        "visual",
+        "feedback",
+        "static",
+        "component",
+        "source-reviewed"
+      ],
+      "sourceReviewed": true,
+      "sourceStatus": "source-reviewed",
+      "documentationReviewed": true,
+      "sourceRevision": null,
+      "sourceHash": null,
+      "sourceEvidence": "Official component documentation installation/source snippet and example; docs are unversioned.",
+      "sourceLinks": [
+        "https://ui.lukacho.com/components/feedback"
+      ],
+      "sourceReviewedAt": "2026-10-29",
+      "liveVerified": false
+    },
+    {
+      "id": "figma-cursor",
+      "title": "Animated Cursor",
+      "recordType": "component",
+      "category": "free-public-component",
+      "officialPage": "https://ui.lukacho.com/components/figma-cursor",
+      "license": "Unspecified: official page describes components as open source, but no code license was found in the official terms/docs; source redistribution not authorized by this catalog.",
+      "availability": "free-code-public-license-unclear",
+      "dependencies": [
+        "framer-motion",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "description": "A blue SVG pointer sits beside a rounded name tag; presented as a collaborator cursor illustration.",
+      "behavior": "Framer Motion loops cursor group between x 0/20px and y 0/40px for 4s with bounce enabled.",
+      "propsDefaults": "AnimatedCursor accepts className? and required text; cursor graphic has no props.",
+      "variantComparison": "No separate flavor is listed for this component on the official index; theme light/dark classes are included where documented. This is a docs-snapshot comparison; live variants not reviewed.",
+      "flozioFit": "Illustrative team-work scene or collaboration explainer.",
+      "limitations": "It is a decorative cursor animation, not a pointer-following cursor; indefinite loop has no reduced-motion branch.",
+      "tags": [
+        "visual",
+        "figma",
+        "cursor",
+        "motion",
+        "collaboration",
+        "team",
+        "component",
+        "source-reviewed"
+      ],
+      "sourceReviewed": true,
+      "sourceStatus": "source-reviewed",
+      "documentationReviewed": true,
+      "sourceRevision": null,
+      "sourceHash": null,
+      "sourceEvidence": "Official component documentation installation/source snippet and example; docs are unversioned.",
+      "sourceLinks": [
+        "https://ui.lukacho.com/components/figma-cursor"
+      ],
+      "sourceReviewedAt": "2026-10-29",
+      "liveVerified": false
+    },
+    {
+      "id": "image-swiper",
+      "title": "Image Swiper",
+      "recordType": "component",
+      "category": "free-public-component",
+      "officialPage": "https://ui.lukacho.com/components/image-swiper",
+      "license": "Unspecified: official page describes components as open source, but no code license was found in the official terms/docs; source redistribution not authorized by this catalog.",
+      "availability": "free-code-public-license-unclear",
+      "dependencies": [
+        "framer-motion",
+        "@tabler/icons-react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "description": "Square, clipped image card with overlaid previous/next buttons, image count, and real-estate location/price metadata in the example.",
+      "behavior": "Drag end reads x: <=-10 advances, >=10 goes back; buttons also change index; index clamps at first/last.",
+      "propsDefaults": "images: string[] required; className?; index starts 0.",
+      "variantComparison": "No separate flavor is listed for this component on the official index; theme light/dark classes are included where documented. This is a docs-snapshot comparison; live variants not reviewed.",
+      "flozioFit": "Property, place, or portfolio imagery when Flozio has truthful user-provided images.",
+      "limitations": "Requires nonempty image list and meaningful alt text; buttons fade in on hover, no keyboard drag path, and no loop at endpoints.",
+      "tags": [
+        "visual",
+        "image",
+        "swiper",
+        "static",
+        "interaction",
+        "portfolio",
+        "property",
+        "component",
+        "source-reviewed"
+      ],
+      "sourceReviewed": true,
+      "sourceStatus": "source-reviewed",
+      "documentationReviewed": true,
+      "sourceRevision": null,
+      "sourceHash": null,
+      "sourceEvidence": "Official component documentation installation/source snippet and example; docs are unversioned.",
+      "sourceLinks": [
+        "https://ui.lukacho.com/components/image-swiper"
+      ],
+      "sourceReviewedAt": "2026-10-29",
+      "liveVerified": false
+    },
+    {
+      "id": "link",
+      "title": "Link",
+      "recordType": "component",
+      "category": "free-public-component",
+      "officialPage": "https://ui.lukacho.com/components/link",
+      "license": "Unspecified: official page describes components as open source, but no code license was found in the official terms/docs; source redistribution not authorized by this catalog.",
+      "availability": "free-code-public-license-unclear",
+      "dependencies": [
+        "Next Link",
+        "next/navigation",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "description": "Next.js link uses primary text for the exact current pathname and secondary text otherwise, with underline on hover.",
+      "behavior": "Reads usePathname and compares pathname === href; no animated state.",
+      "propsDefaults": "All anchor props except children/href/className are forwarded; href is required; className?; children.",
+      "variantComparison": "No separate flavor is listed for this component on the official index; theme light/dark classes are included where documented. This is a docs-snapshot comparison; live variants not reviewed.",
+      "flozioFit": "Could support route navigation that needs a visible current item.",
+      "limitations": "Exact equality does not highlight nested routes or normalized trailing-slash variants; verify app router context; no aria-current is set.",
+      "tags": [
+        "visual",
+        "link",
+        "motion",
+        "interaction",
+        "navigation",
+        "component",
+        "source-reviewed"
+      ],
+      "sourceReviewed": true,
+      "sourceStatus": "source-reviewed",
+      "documentationReviewed": true,
+      "sourceRevision": null,
+      "sourceHash": null,
+      "sourceEvidence": "Official component documentation installation/source snippet and example; docs are unversioned.",
+      "sourceLinks": [
+        "https://ui.lukacho.com/components/link"
+      ],
+      "sourceReviewedAt": "2026-10-29",
+      "liveVerified": false
+    },
+    {
+      "id": "marquee",
+      "title": "Marquee",
+      "recordType": "component",
+      "category": "free-public-component",
+      "officialPage": "https://ui.lukacho.com/components/marquee",
+      "license": "Unspecified: official page describes components as open source, but no code license was found in the official terms/docs; source redistribution not authorized by this catalog.",
+      "availability": "free-code-public-license-unclear",
+      "dependencies": [
+        "Tailwind marquee animation/keyframes"
+      ],
+      "description": "Overflow-clipped horizontal strip renders children twice so one content run can loop continuously.",
+      "behavior": "CSS animation translates the duplicated row to -50%, linear infinite; component sets duration 30s.",
+      "propsDefaults": "children required; no className/direction/speed props documented.",
+      "variantComparison": "No separate flavor is listed for this component on the official index; theme light/dark classes are included where documented. This is a docs-snapshot comparison; live variants not reviewed.",
+      "flozioFit": "Slow logo, client, or testimonial strip when repetition is genuinely useful.",
+      "limitations": "No pause-on-hover, reduced-motion, direction control, or gap guarantee; duplicate content may repeat accessible reading.",
+      "tags": [
+        "visual",
+        "marquee",
+        "motion",
+        "component",
+        "source-reviewed"
+      ],
+      "sourceReviewed": true,
+      "sourceStatus": "source-reviewed",
+      "documentationReviewed": true,
+      "sourceRevision": null,
+      "sourceHash": null,
+      "sourceEvidence": "Official component documentation installation/source snippet and example; docs are unversioned.",
+      "sourceLinks": [
+        "https://ui.lukacho.com/components/marquee"
+      ],
+      "sourceReviewedAt": "2026-10-29",
+      "liveVerified": false
+    },
+    {
+      "id": "maxed-seo",
+      "title": "Maxed SEO",
+      "recordType": "component",
+      "category": "free-public-component",
+      "officialPage": "https://ui.lukacho.com/components/maxed-seo",
+      "license": "Unspecified: official page describes components as open source, but no code license was found in the official terms/docs; source redistribution not authorized by this catalog.",
+      "availability": "free-code-public-license-unclear",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "description": "Circular score badge with cyan background, animated white SVG ring and large numeric score counting to 100.",
+      "behavior": "Framer Motion animates number over 0.9s; viewport-triggered once; layered glow box shadow begins after 2.3s and lasts 0.6s.",
+      "propsDefaults": "No public props in docs; score target 100 is fixed.",
+      "variantComparison": "No separate flavor is listed for this component on the official index; theme light/dark classes are included where documented. This is a docs-snapshot comparison; live variants not reviewed.",
+      "flozioFit": "Could be an illustrative Lighthouse score module only if populated from a real measured result.",
+      "limitations": "Hardcoded score and benchmark imply proof; animation call occurs during component render in documented snippet; no reduced-motion branch.",
+      "tags": [
+        "visual",
+        "maxed",
+        "seo",
+        "motion",
+        "component",
+        "source-reviewed"
+      ],
+      "sourceReviewed": true,
+      "sourceStatus": "source-reviewed",
+      "documentationReviewed": true,
+      "sourceRevision": null,
+      "sourceHash": null,
+      "sourceEvidence": "Official component documentation installation/source snippet and example; docs are unversioned.",
+      "sourceLinks": [
+        "https://ui.lukacho.com/components/maxed-seo"
+      ],
+      "sourceReviewedAt": "2026-10-29",
+      "liveVerified": false
+    },
+    {
+      "id": "mock-browser",
+      "title": "Mock Browser",
+      "recordType": "component",
+      "category": "free-public-component",
+      "officialPage": "https://ui.lukacho.com/components/mock-browser",
+      "license": "Unspecified: official page describes components as open source, but no code license was found in the official terms/docs; source redistribution not authorized by this catalog.",
+      "availability": "free-code-public-license-unclear",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge",
+        "mini-svg-data-uri",
+        "custom Tailwind dots utility"
+      ],
+      "description": "Fixed-height browser frame with three window dots, address bar/lock icon, dotted canvas, and child content inset below chrome.",
+      "behavior": "No motion behavior in documented component.",
+      "propsDefaults": "children? and className?; frame has fixed 400px height.",
+      "variantComparison": "No separate flavor is listed for this component on the official index; theme light/dark classes are included where documented. This is a docs-snapshot comparison; live variants not reviewed.",
+      "flozioFit": "Present a Flozio interface preview within an explanatory section.",
+      "limitations": "Fixed 400px host and content absolute positioning; no actual browser/navigation behavior; content must fit viewport.",
+      "tags": [
+        "visual",
+        "mock",
+        "browser",
+        "motion",
+        "component",
+        "source-reviewed"
+      ],
+      "sourceReviewed": true,
+      "sourceStatus": "source-reviewed",
+      "documentationReviewed": true,
+      "sourceRevision": null,
+      "sourceHash": null,
+      "sourceEvidence": "Official component documentation installation/source snippet and example; docs are unversioned.",
+      "sourceLinks": [
+        "https://ui.lukacho.com/components/mock-browser"
+      ],
+      "sourceReviewedAt": "2026-10-29",
+      "liveVerified": false
+    },
+    {
+      "id": "pricing",
+      "title": "Pricing Card",
+      "recordType": "component",
+      "category": "free-public-component",
+      "officialPage": "https://ui.lukacho.com/components/pricing",
+      "license": "Unspecified: official page describes components as open source, but no code license was found in the official terms/docs; source redistribution not authorized by this catalog.",
+      "availability": "free-code-public-license-unclear",
+      "dependencies": [
+        "Next Link",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "description": "Tall bordered pricing card with child-provided title, price, description, offering list and bottom contact action; supports light/dark styles.",
+      "behavior": "Static composition; no animation found in documented implementation.",
+      "propsDefaults": "PriceCard accepts className?, required contactPageHref and children; OfferingWrapper/Offering/ProductName/Price accept children and optional className; Description accepts children.",
+      "variantComparison": "No separate flavor is listed for this component on the official index; theme light/dark classes are included where documented. This is a docs-snapshot comparison; live variants not reviewed.",
+      "flozioFit": "A real Flozio plan/pricing comparison if pricing and entitlements are approved and accurate.",
+      "limitations": "Min height 700px; each card’s contact route is caller-provided; no motion despite site-wide animated description.",
+      "tags": [
+        "visual",
+        "pricing",
+        "static",
+        "component",
+        "source-reviewed"
+      ],
+      "sourceReviewed": true,
+      "sourceStatus": "source-reviewed",
+      "documentationReviewed": true,
+      "sourceRevision": null,
+      "sourceHash": null,
+      "sourceEvidence": "Official component documentation installation/source snippet and example; docs are unversioned.",
+      "sourceLinks": [
+        "https://ui.lukacho.com/components/pricing"
+      ],
+      "sourceReviewedAt": "2026-10-29",
+      "liveVerified": false
+    },
+    {
+      "id": "side-menu-button",
+      "title": "Side Menu Button",
+      "recordType": "component",
+      "category": "free-public-component",
+      "officialPage": "https://ui.lukacho.com/components/side-menu-button",
+      "license": "Unspecified: official page describes components as open source, but no code license was found in the official terms/docs; source redistribution not authorized by this catalog.",
+      "availability": "free-code-public-license-unclear",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "description": "Two short horizontal strokes form a compact circular-context menu toggle; on open they rotate into an X.",
+      "behavior": "Click toggles internal crossed state; each stroke rotates/offsets into X over 0.1s with bounce 0.",
+      "propsDefaults": "No props; button exposes aria-expanded; implementation comment recommends moving open/close state to parent.",
+      "variantComparison": "No separate flavor is listed for this component on the official index; theme light/dark classes are included where documented. This is a docs-snapshot comparison; live variants not reviewed.",
+      "flozioFit": "Could suit a compact mobile navigation toggle when connected to a real accessible menu.",
+      "limitations": "The button owns state internally despite integration comment; it has no aria-label and does not control or identify a menu itself. No reduced-motion branch.",
+      "tags": [
+        "visual",
+        "side",
+        "menu",
+        "button",
+        "motion",
+        "interaction",
+        "navigation",
+        "component",
+        "source-reviewed"
+      ],
+      "sourceReviewed": true,
+      "sourceStatus": "source-reviewed",
+      "documentationReviewed": true,
+      "sourceRevision": null,
+      "sourceHash": null,
+      "sourceEvidence": "Official component documentation installation/source snippet and example; docs are unversioned.",
+      "sourceLinks": [
+        "https://ui.lukacho.com/components/side-menu-button"
+      ],
+      "sourceReviewedAt": "2026-10-29",
+      "liveVerified": false
+    },
+    {
+      "id": "skeleton",
+      "title": "Skeleton",
+      "recordType": "component",
+      "category": "free-public-component",
+      "officialPage": "https://ui.lukacho.com/components/skeleton",
+      "license": "Unspecified: official page describes components as open source, but no code license was found in the official terms/docs; source redistribution not authorized by this catalog.",
+      "availability": "free-code-public-license-unclear",
+      "dependencies": [
+        "TailwindCSS animate-pulse utility"
+      ],
+      "description": "A 12px-high horizontal skeleton row with circular avatar placeholder and two rounded text bars at full and two-thirds width.",
+      "behavior": "Tailwind animate-pulse applies recurring opacity pulse; no JS or motion library.",
+      "propsDefaults": "No props.",
+      "variantComparison": "No separate flavor is listed for this component on the official index; theme light/dark classes are included where documented. This is a docs-snapshot comparison; live variants not reviewed.",
+      "flozioFit": "Useful as a lightweight placeholder for list rows or profile summaries while real data loads.",
+      "limitations": "No aria-hidden/status semantics or configurable dimensions; pulse duration depends on Tailwind configuration; no reduced-motion override in snippet.",
+      "tags": [
+        "visual",
+        "skeleton",
+        "motion",
+        "component",
+        "source-reviewed"
+      ],
+      "sourceReviewed": true,
+      "sourceStatus": "source-reviewed",
+      "documentationReviewed": true,
+      "sourceRevision": null,
+      "sourceHash": null,
+      "sourceEvidence": "Official component documentation installation/source snippet and example; docs are unversioned.",
+      "sourceLinks": [
+        "https://ui.lukacho.com/components/skeleton"
+      ],
+      "sourceReviewedAt": "2026-10-29",
+      "liveVerified": false
+    },
+    {
+      "id": "tab-list",
+      "title": "Tab List",
+      "recordType": "component",
+      "category": "free-public-component",
+      "officialPage": "https://ui.lukacho.com/components/tab-list",
+      "license": "Unspecified: official page describes components as open source, but no code license was found in the official terms/docs; source redistribution not authorized by this catalog.",
+      "availability": "free-code-public-license-unclear",
+      "dependencies": [
+        "React",
+        "TailwindCSS",
+        "tailwind-merge (despite docs saying no deps) and cn helper"
+      ],
+      "description": "Rounded pill navigation row with a dark/light selected background that slides beneath the active label.",
+      "behavior": "Click measures selected button offset/width and moves the absolute indicator over 300ms; a ref suppresses initial animation.",
+      "propsDefaults": "tabs: string[]; selected index hardcoded to 0; internal state only. Uses static IDs `uuu-btn-${i}`.",
+      "variantComparison": "No separate flavor is listed for this component on the official index; theme light/dark classes are included where documented. This is a docs-snapshot comparison; live variants not reviewed.",
+      "flozioFit": "A compact in-page section selector where the tabs are navigation links or actual panels.",
+      "limitations": "Does not implement routing or tab-panel ARIA; no resize observer after mount; IDs can collide across instances; documentation says no dependencies but the source imports tailwind-merge.",
+      "tags": [
+        "visual",
+        "tab",
+        "list",
+        "motion",
+        "interaction",
+        "navigation",
+        "component",
+        "source-reviewed"
+      ],
+      "sourceReviewed": true,
+      "sourceStatus": "source-reviewed",
+      "documentationReviewed": true,
+      "sourceRevision": null,
+      "sourceHash": null,
+      "sourceEvidence": "Official component documentation installation/source snippet and example; docs are unversioned.",
+      "sourceLinks": [
+        "https://ui.lukacho.com/components/tab-list"
+      ],
+      "sourceReviewedAt": "2026-10-29",
+      "liveVerified": false
+    },
+    {
+      "id": "ai-saas-template",
+      "title": "AI SaaS Template",
+      "recordType": "template",
+      "category": "paid-template",
+      "officialPage": "https://ui.lukacho.com/templates",
+      "license": "Paid; license/redistribution terms not evaluated.",
+      "availability": "paid",
+      "dependencies": [
+        "Next.js 14",
+        "TailwindCSS",
+        "Framer Motion",
+        "TypeScript",
+        "MDX"
+      ],
+      "description": "Full website template including landing, pricing, auth, contact and blog pages.",
+      "sourceReviewed": false,
+      "sourceStatus": "paid-out-of-free-component-scope",
+      "documentationReviewed": true,
+      "sourceLinks": [
+        "https://ui.lukacho.com/templates"
+      ],
+      "sourceRevision": null,
+      "sourceHash": null,
+      "liveVerified": false,
+      "tags": [
+        "template",
+        "paid",
+        "AI SaaS"
+      ]
+    }
+  ]
+}

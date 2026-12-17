@@ -22,6 +22,13 @@ const reducedMotionMissing = itemRoutes.filter((variant) => variant.mobileReduce
 const noPixelDelta = itemRoutes.filter((variant) => variant.screenshotChangedAfterInput === false);
 const consoleNoticeRoutes = itemRoutes.filter((variant) => variant.desktop?.consoleWarnings > 0);
 const explicitReducedMotionComponents = free.filter((item) => item.review?.explicitReducedMotionSupport);
+const officialAudit = catalog.officialCatalogAudit ?? {};
+const publicExamples = catalog.items.filter((item) => item.kind === "example-variant" && item.officialTier === "free-example");
+const officialCatalogItems = catalog.items.filter((item) => item.kind !== "example-variant");
+const paidItems = officialCatalogItems.filter((item) => item.officialTier?.startsWith("pro-") || item.kind === "hook");
+const reviewedPublicExamples = publicExamples.filter((item) => item.review?.status === "free-example-preview-and-motion-reviewed");
+const proBlockCount = officialAudit.recordsByTier?.["pro-block"] ?? "unknown";
+const exploreBlockCount = officialAudit.explorePageCounts?.paidBlocks ?? "unknown";
 
 const lines = [
   "# Aceternity UI Component Guide",
@@ -31,7 +38,8 @@ const lines = [
   "## Inventory and review status",
   "",
   `- Free components with exact registry source cached locally: **${free.length}/${free.length}**.`,
-  `- Preview routes audited: **${itemRoutes.length}** (${officialVariants} published example variants and ${sourceOnlyVariants} source-only wrappers with no published example).`,
+  `- Component preview routes audited: **${itemRoutes.length}** (${officialVariants} published example variants and ${sourceOnlyVariants} source-only wrappers with no published example).`,
+  `- Additional public Cards/Feature Sections examples: **${reviewedPublicExamples.length}/${publicExamples.length}** have complete visual and motion reviews; ${publicExamples.length - reviewedPublicExamples.length} remains explicitly incomplete.`,
   `- Browser result counts: ${Object.entries(statuses).map(([key, value]) => `${key}: ${value}`).join("; ") || "none"}.`,
   `- Desktop horizontal overflow: ${desktopOverflow.length} routes; mobile horizontal overflow at the emulated 390px width: ${mobileOverflow.length} routes; reduced-motion preference not confirmed: ${reducedMotionMissing.length} routes; uncaught runtime exceptions: ${runtimeExceptions.length} routes.`,
   `- Console warnings/notices were recorded on ${consoleNoticeRoutes.length} routes. ${explicitReducedMotionComponents.length}/${free.length} sources explicitly include reduced-motion handling; every route's mobile preview was still captured with the reduced-motion preference enabled.`,
@@ -40,7 +48,7 @@ const lines = [
   "",
   "## Open inventory boundaries",
   "",
-  "The official AI catalog snapshot reports 114 free components, 23 Pro components, 182 Pro blocks, 17 templates, and 1 hook. Its 23 Pro-tier source records are `/blocks/...` category paths rather than individual components, and its single hook is not itemized in those records. The official registry also has 11 block records and 4 page records absent from the AI catalog. Paid sources were not imported; the 182 paid blocks and 17 templates need authorized source access. These entries stay blocked/unresolved, so the **free public component set is reviewed; the full commercial library is not 100% closed**.",
+  `The official AI catalog and Explore index each list 182 Pro blocks, 17 templates, 23 Pro category pages, 4 paid Pages, and the \`${officialAudit.hook?.name ?? "use-outside-click"}\` hook. Some All-Access marketing footers still say 181 blocks; the current catalog index count is 182. The 23 Pro category pages are groupings, not additional standalone components. The full inventory contains ${officialCatalogItems.length} records (plus ${publicExamples.length} separately indexed free examples), and all paid records are now visible/searchable in the local catalog with official detail links and explicit source-access status. Paid source, live interaction, responsive states, and motion remain unreviewed because the installation guide requires authorized purchase/access. The **free component set is reviewed; the paid implementation review is still open**.`,
   "",
   "Aceternity's license restricts source redistribution. Source code and demo assets remain local and ignored. Use the official docs/registry links below to inspect source. See the [official license](https://ui.aceternity.com/licence) and [AI inventory](https://ui.aceternity.com/ai-recommendations).",
   "",
@@ -68,6 +76,11 @@ const lines = [
   "## Component index",
   "",
 ];
+
+lines.push("", "## Paid catalog records (metadata only)", "", "These records have official descriptions and detail links in the local lab. The access badge is not a completed source, visual, or motion review. No paid source is bundled locally.", "", "| Official item | Kind | Official detail page | Description | Status |", "| --- | --- | --- | --- | --- |");
+for (const item of paidItems.sort((a, b) => a.title.localeCompare(b.title))) {
+  lines.push(`| ${escape(item.title)} | ${escape(item.kind)} | ${item.docsUrl ? `[Details](${item.docsUrl})` : "—"} | ${escape(item.description ?? item.officialDescription)} | ${escape(item.reviewStatus ?? "not-reviewed")} |`);
+}
 
 for (const item of free) {
   const review = item.review ?? {};
@@ -110,5 +123,26 @@ for (const item of free) {
   }
 }
 
+lines.push("## Additional free published examples", "", "These six official Cards and Feature Sections examples are tracked separately from the 114-item component catalog. Their vendor copy and mock visuals are research references, not Flozio claims or product UI.", "");
+for (const item of publicExamples) {
+  const variant = item.review?.variants?.[0] ?? {};
+  const route = variant.route ? `http://localhost:38473${variant.route}` : "not imported";
+  lines.push(`### ${escape(item.title)} — \`${escape(item.name)}\``, "");
+  lines.push(`**What it renders:** ${escape(item.description)}`);
+  lines.push(`**Observed motion/interaction:** ${escape(variant.motionObservation || "Evidence pending; do not infer visible behavior from source alone.")}`);
+  lines.push(`**Flozio fit:** \`${escape(item.fit)}\` — ${escape(item.reason)}`);
+  lines.push(`**Tags:** ${(item.searchTags ?? []).map((tag) => `\`${escape(tag)}\``).join(" ") || "none"}`);
+  lines.push(`**Source:** [Official docs](${item.docsUrl}) · [Registry JSON](${item.registryUrl}) · SHA-256 \`${item.sourceSha256}\``);
+  lines.push(`**Review:** \`${escape(item.review?.status || item.reviewStatus)}\`; [local preview](${route}); desktop initial/active and 390px mobile captures ${variant.desktopScreenshots?.initial && variant.mobileScreenshot ? "recorded" : "pending"}; mobile horizontal overflow ${variant.mobileHorizontalOverflow ?? "unknown"}; reduced motion ${variant.reducedMotion ? "enabled" : "not confirmed"}.`);
+  if (variant.desktopScreenshots?.initial && variant.mobileScreenshot) {
+    lines.push(`**Evidence:** [desktop initial](../${variant.desktopScreenshots.initial.replaceAll("\\", "/")}) · [desktop after input](../${variant.desktopScreenshots.afterInput.replaceAll("\\", "/")}) · [mobile/reduced motion](../${variant.mobileScreenshot.replaceAll("\\", "/")})`);
+  }
+  if (variant.secondaryInteraction?.screenshot?.path) lines.push(`**Secondary interaction evidence:** [${escape(variant.secondaryInteraction.action)}](../${variant.secondaryInteraction.screenshot.path.replaceAll("\\", "/")})`);
+  if (variant.continuousMotionProbe?.before?.path && variant.continuousMotionProbe?.after?.path) lines.push(`**Continuous motion frames:** [before](../${variant.continuousMotionProbe.before.path.replaceAll("\\", "/")}) · [after](../${variant.continuousMotionProbe.after.path.replaceAll("\\", "/")})`);
+  if (variant.continuousMotionProbe) lines.push(`**Continuous motion probe:** ${variant.continuousMotionProbe.changed ? "visible viewport frame change observed" : "no viewport pixel change sampled"}; see the linked screenshots in the local browser-audit directory.`);
+  if (item.review?.reviewNotes?.length) lines.push(`**Notes:** ${item.review.reviewNotes.map(escape).join(" ")}`);
+  lines.push("");
+}
+
 await fs.writeFile(guidePath, `${lines.join("\n").trimEnd()}\n`);
-console.log(`Wrote ${path.relative(root, guidePath)} for ${free.length} free components and ${itemRoutes.length} routes.`);
+console.log(`Wrote ${path.relative(root, guidePath)} for ${free.length} free components, ${itemRoutes.length} component routes, and ${publicExamples.length} additional free examples.`);

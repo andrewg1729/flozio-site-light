@@ -1,0 +1,93 @@
+﻿# Ant Design
+
+- Official site: https://ant.design/; source repository: https://github.com/ant-design/ant-design.
+- Status: source-goal complete; 80 / 80 tracked items source-reviewed; live-verified: 0.
+- Official overview scope: 73 core entries plus six entries linking to ProComponents. The public root has a further deprecated BackTop export; Grid's public Row/Col subcomponents are covered under Grid. Icon is implemented in separately pinned @ant-design/icons@6.3.4; Util is a support/API docs entry rather than visual UI. See published-inventory.json for exact reconciliation.
+- Source-reviewed: 80 / 80 tracked items. The reconciled scope covers 73 core overview entries, six separately hosted ProComponents entries, deprecated BackTop, Icon, Util, and documented supporting entries. Live-verified: 0.
+- Exact next item: none; source-goal coverage complete. ProComponents is separately pinned to MIT v3.1.15-4 and its six overview-linked entries and additional docs pages were reconciled.
+- Catalog: catalog.json; source analysis: source-reviews.md; inventory: published-inventory.json.
+- Follow COMPONENT_REVIEW_PROCESS.md. No Mercury or external model analysis.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

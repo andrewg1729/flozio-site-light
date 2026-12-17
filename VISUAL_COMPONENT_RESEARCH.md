@@ -266,7 +266,7 @@ Additional 21st.dev libraries that merit triage before opening every individual 
 
 ## What is still unreviewed
 
-Coverage note: the 2026-10-21 Magic UI audit is recorded in `MAGIC_UI_COMPONENT_GUIDE.md` and its JSON audit files. React Bits and Aceternity gallery scans recorded here are only discovery scans, not individual source-and-motion reviews. Aceternity is the first library in the current TODO queue; its registry and current license must be checked from official sources before importing it. Do not infer completion from the earlier counts or gallery scans in this research note.
+Coverage note: this file is comparative design research, not the authoritative library queue. Magic UI's completed source catalog is in `MAGIC_UI_COMPONENT_GUIDE.md`; the active library order and source-first completion method are in `TODO.md` and `COMPONENT_REVIEW_PROCESS.md`. Earlier gallery scans in this document are discovery-only and do not replace the per-library source analysis.
 
 ## Source inventory links
 

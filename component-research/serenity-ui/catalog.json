@@ -1,0 +1,839 @@
+{
+  "library": "Serenity UI",
+  "officialUrl": "https://www.serenity-ui.com/",
+  "repository": "https://github.com/ayushmxxn/serenity-ui",
+  "checkedAt": "2026-10-28",
+  "license": "MIT",
+  "sourceCheckout": ".component-lab-cache/serenity-ui/ (gitignored)",
+  "sourceRevision": "c19872c281f29809eccee60cf9c73daa41828818",
+  "scope": {
+    "currentAppRegistryComponents": 12,
+    "currentAppRegistryBlocks": 1,
+    "registryJsonRecords": 12,
+    "registryJsonComponents": 11,
+    "registryJsonBlocks": 1,
+    "extraAppRegistryRecordAbsentFromRegistryJson": "mechanical-keyboard",
+    "sourceReviewed": 13,
+    "deepSourceReviewed": 13,
+    "liveVerified": 0,
+    "note": "All 13 entries in pinned app/registry/index.ts (12 components + 1 block) have deep source records. registry.json contains only 11 components + 1 block and omits Mechanical Keyboard; this product registry discrepancy is documented. Current public catalog highlights the same 12 components; its block is separately listed. Source goal complete for the pinned app registry; live verification remains 0.",
+    "coverageCompleteForPinnedAppRegistry": true
+  },
+  "cursor": {
+    "phase": "complete-source-review",
+    "itemId": null,
+    "nextItem": null,
+    "completedItemIds": [
+      "portfolio-book",
+      "mechanical-keyboard",
+      "carousel-360",
+      "typewriter-testimonial",
+      "tubelight-navbar",
+      "brand-marquee",
+      "3d-flip-card",
+      "swipe-card",
+      "image-carousel",
+      "image-gallery",
+      "testimonial",
+      "flame-button",
+      "vintage-keyboard"
+    ]
+  },
+  "manifest": [
+    {
+      "id": "mechanical-keyboard",
+      "title": "Mechanical Keyboard",
+      "type": "component",
+      "description": "3D Mechanical Keyboard, live clock and interactive typing.",
+      "dependencies": [
+        "@react-three/fiber",
+        "@react-three/drei",
+        "three"
+      ],
+      "sourcePath": "app/components/serenity/mechanical-keyboard.tsx",
+      "status": "source-reviewed",
+      "registryDiscrepancy": "Present in app/registry/index.ts and current Components page, absent from registry.json."
+    },
+    {
+      "id": "portfolio-book",
+      "title": "Portfolio Book",
+      "type": "component",
+      "description": "An interactive sketchbook portfolio with realistic 3D page flip animation.",
+      "dependencies": [],
+      "sourcePath": "app/components/serenity/portfolio-book.tsx",
+      "status": "source-reviewed"
+    },
+    {
+      "id": "vintage-keyboard",
+      "title": "Vintage Keyboard",
+      "type": "component",
+      "description": "A photorealistic mechanical keyboard with real-time audio synthesizer and key variance.",
+      "dependencies": [],
+      "sourcePath": "app/components/serenity/vintage-keyboard.tsx",
+      "status": "source-reviewed"
+    },
+    {
+      "id": "flame-button",
+      "title": "Flame Button",
+      "type": "component",
+      "description": "An interactive flame glow button with dynamic mouse tracking and fiery gradients.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "sourcePath": "app/components/serenity/flame-button.tsx",
+      "status": "source-reviewed"
+    },
+    {
+      "id": "carousel-360",
+      "title": "Carousel 360",
+      "type": "component",
+      "description": "A 3D perspective continuous rotation image cylinder carousel with drag and click navigation.",
+      "dependencies": [
+        "framer-motion",
+        "react-icons"
+      ],
+      "sourcePath": "app/components/serenity/carousel-360.tsx",
+      "status": "source-reviewed"
+    },
+    {
+      "id": "typewriter-testimonial",
+      "title": "Typewriter Testimonial",
+      "type": "component",
+      "description": "A typewriter testimonial showcase with pen-writing animation and avatar stacks.",
+      "dependencies": [
+        "framer-motion",
+        "lucide-react"
+      ],
+      "sourcePath": "app/components/serenity/typewriter-testimonial.tsx",
+      "status": "source-reviewed"
+    },
+    {
+      "id": "tubelight-navbar",
+      "title": "Tubelight Navbar",
+      "type": "component",
+      "description": "A floating island navigation bar with a realistic glowing tubelight lamp and animated active indicator.",
+      "dependencies": [
+        "framer-motion",
+        "react-icons"
+      ],
+      "sourcePath": "app/components/serenity/tubelight-navbar.tsx",
+      "status": "source-reviewed"
+    },
+    {
+      "id": "brand-marquee",
+      "title": "Brand Marquee",
+      "type": "component",
+      "description": "A lightweight, smooth continuous brand logos marquee with pause-on-hover and edge fade masking.",
+      "dependencies": [
+        "react-icons"
+      ],
+      "sourcePath": "app/components/serenity/brand-marquee.tsx",
+      "status": "source-reviewed"
+    },
+    {
+      "id": "3d-flip-card",
+      "title": "3D Flip Card",
+      "type": "component",
+      "description": "A layered 3D fanning and popping card stack with custom spring physics.",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "sourcePath": "app/components/serenity/flip-card-3d.tsx",
+      "status": "source-reviewed"
+    },
+    {
+      "id": "swipe-card",
+      "title": "Swipe Card",
+      "type": "component",
+      "description": "Tinder-like gestural swipeable card stack with drag throw physics and rotation.",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "sourcePath": "app/components/serenity/swipe-card.tsx",
+      "status": "source-reviewed"
+    },
+    {
+      "id": "image-carousel",
+      "title": "Image Carousel",
+      "type": "component",
+      "description": "A stacked parallax image carousel with smooth drag navigation and card peeling transitions.",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "sourcePath": "app/components/serenity/image-carousel.tsx",
+      "status": "source-reviewed"
+    },
+    {
+      "id": "image-gallery",
+      "title": "Image Gallery",
+      "type": "component",
+      "description": "An interactive expanding image gallery with smooth horizontal spring layout transitions.",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "sourcePath": "app/components/serenity/image-gallery.tsx",
+      "status": "source-reviewed"
+    },
+    {
+      "id": "testimonial",
+      "title": "Testimonial",
+      "type": "block",
+      "description": "A testimonial block featuring multi-row marquee animation, integrated audio player with waveforms, and video player modal dialog.",
+      "dependencies": [
+        "framer-motion",
+        "react-icons"
+      ],
+      "sourcePath": "app/components/serenity/voice-testimonial.tsx",
+      "status": "source-reviewed"
+    }
+  ],
+  "items": [
+    {
+      "id": "portfolio-book",
+      "title": "Portfolio Book",
+      "type": "component",
+      "availability": "free-open-source",
+      "appearance": "An illustrated, warm paper scrapbook with sketched ink, spiral binding, taped photographs, notes, stickers, and a two-page open-book layout. Three leaves contain cover/about, skills/projects, and experience/contact content, ending in a back cover. The book shifts from centered closed cover to a broad open spread.",
+      "motionAndTriggers": "Click/tap the active right page to turn forward and active left page to turn back; the active sheet also has button role/tab stop and keyboard Enter/Space/ArrowRight or ArrowLeft. A CSS 3D rotateY flip runs 900ms with a custom easing curve; state commits at animationend. Reduced-motion lowers turn and wrapper transitions to 1ms. Page layout shifts horizontally and shadow width changes during open/close. Hover reveals a folded-corner cue. This is page navigation, not pointer dragging or simulated page-curl physics.",
+      "propsAndDefaults": "PortfolioBookProps: className; authorName, authorRole, avatarUrl; bioIntro, bioFocus, services[]; skills[] with 0?100 levels and quote; projects[] (only first four shown) and moreProjectsUrl; experience[]; education; tools[] is currently unused; contact fields email/website/social/github/linkedin. Most content is optional and falls back to hardcoded portfolio examples. Internal share, email, social, project and external links are embedded in page markup.",
+      "variantComparison": "One implementation and one page sequence; no published visual variants. Customization changes portfolio content/avatar, not the scrapbook visual system or page-turn behavior. Three leaves are fixed; projects are capped at four and tools is a reserved unused prop.",
+      "dependenciesAndAssets": "MIT at pinned commit. React and inline CSS 3D/transitions; Next.js Google font imports for Gaegu and Patrick Hand. Defaults depend on remote postimg profile/project images; replace with owned/local imagery. SVG doodles and paper grain are inline; no WebGL or motion package.",
+      "limitations": "The page-sized `<div>` flipper uses button semantics only on the currently active sheet. It has no touch drag/curl gesture, no announced page index/live region, and its page turns are instantaneous 1ms under reduced motion. Remote image/font availability affects the authored aesthetic. Hardcoded portfolio sample content and contact destinations must be replaced; do not reuse the sample claims/persona. Source inferred, not live verified.",
+      "flozioFit": "A memorable portfolio/storytelling showcase for a founder, agency, or creative case study; possible reference for an editorial Flozio origin or customer-story sequence if all content is real. Poor fit for the core product workflow or dense dashboard UI.",
+      "tags": [
+        "portfolio",
+        "storytelling",
+        "scrapbook",
+        "editorial",
+        "page-flip",
+        "css-3d",
+        "click-navigation",
+        "keyboard",
+        "reduced-motion",
+        "responsive-layout",
+        "profile",
+        "case-study"
+      ],
+      "sourceFiles": [
+        "app/components/serenity/portfolio-book.tsx"
+      ],
+      "sourceHashes": [
+        {
+          "file": "app/components/serenity/portfolio-book.tsx",
+          "sha256": "25c262e30e242d18c4136f026c562c6f63706ea733f082bcaa95739729f607df",
+          "gitBlobOid": "4d0ae441062c725d766d351f357d824d10e06b80"
+        }
+      ],
+      "sourceUrls": [
+        "https://github.com/ayushmxxn/serenity-ui/blob/c19872c281f29809eccee60cf9c73daa41828818/app/components/serenity/portfolio-book.tsx"
+      ],
+      "evidence": "Inspected complete PortfolioBook component, page content builders, state transitions, click/key handlers, reduced-motion CSS, styling, and defaults at pinned MIT commit. Source-only; no browser verification."
+    },
+    {
+      "id": "mechanical-keyboard",
+      "title": "Mechanical Keyboard",
+      "type": "component",
+      "availability": "free-open-source",
+      "appearance": "Photorealistic top-down aluminum keyboard model: six rows of sculpted keycaps, dark switch well, orange accent caps/cable/power switch, dual rotary knobs, recessed LCD, machined chassis, soft studio lighting and shadows. The display can show a live clock/date or fixed custom text.",
+      "motionAndTriggers": "React Three Fiber/WebGL scene rotates/zooms through OrbitControls (no pan); each key depresses with a frame-smoothed spring-like interpolation and hover lift, supports pointer/touch press, and emits a synthesized mechanical sound. Physical keyboard keydown/up lights matching keycaps globally while the scene is visible and typingInteraction is enabled; window blur clears pressed keys. Knob pointer drag rotates its indicator. Camera responsive adjustment and loading overlay fade in after the first rendered frame (at least 300ms then 400ms fade). Canvas frameloop pauses when the tab is hidden or component is outside IntersectionObserver (5% threshold, 120px margin).",
+      "propsAndDefaults": "MechanicalKeyboard: keycapColor default #f3f4f7; accentColor #e6511b; interactive=true; displayContent=\"clock\"; customDisplayText=\"SERENITY\"; typingInteraction=true. Registry demo exposes no props and uses defaults. Keys, layout, geometry, sounds, lighting, model proportions and audio mix are otherwise hardcoded.",
+      "variantComparison": "No published variants. `interactive=false` removes OrbitControls and keycap/knob pointer activation; typingInteraction independently disables the global computer-keyboard listeners. `displayContent` toggles clock/custom-text mode; `keycapColor`, `accentColor`, and `customDisplayText` customize the model. These are API modes, not separate published implementations.",
+      "dependenciesAndAssets": "MIT at pinned commit. @react-three/fiber, @react-three/drei, three, React; source embeds a base64 audio sample and generates CanvasTexture key legends/display/noise procedurally. Uses WebGL, Web Audio API, Canvas 2D texture APIs, OrbitControls and ResizeObserver-like responsive sizing. No external model/image asset.",
+      "limitations": "Requires WebGL and a capable GPU; no reduced-motion preference path. Canvas has no semantic DOM equivalent for individually rendered keys. Global key listeners attach whenever visible and interactive, even when the user has not focused the keyboard; ordinary key input can affect the demo and is not contained to a focused region. `touch-action:none` captures touch gestures across the canvas. Readiness timeout is not cleared on unmount. Background context initialization can be browser-policy dependent. Source inferred, not live verified.",
+      "flozioFit": "Strong visual reference for a premium hardware/operations showcase, interactive product configurator, or tactile keyboard command surface; too GPU-heavy and literal for routine Flozio app UI. Could inspire one focused product hero, with accessibility fallback and motion budget considered.",
+      "tags": [
+        "3d",
+        "webgl",
+        "react-three-fiber",
+        "product-showcase",
+        "keyboard",
+        "hardware",
+        "interactive",
+        "audio",
+        "pointer-press",
+        "drag-rotate",
+        "clock",
+        "gpu-intensive",
+        "no-reduced-motion"
+      ],
+      "sourceFiles": [
+        "app/components/serenity/mechanical-keyboard.tsx",
+        "app/registry/index.ts",
+        "registry.json",
+        "package.json"
+      ],
+      "sourceHashes": [
+        {
+          "file": "app/components/serenity/mechanical-keyboard.tsx",
+          "sha256": "dc3ed0dc544e863d45a457f56c4b918818eb91206822313ea0c32ca73e9ed2da",
+          "gitBlobOid": "28ff96fdffb30ca12d5d1ba030015cc1dfefbd41"
+        },
+        {
+          "file": "app/registry/index.ts",
+          "sha256": "f65fb01715f2263fb96ce992444265ffe6d8628f3217f91eef108d1f9e5af758",
+          "gitBlobOid": "b77e139c1c9cf49d15f0e7d819f6ffffb7a088b5"
+        },
+        {
+          "file": "registry.json",
+          "sha256": "f6c3cd0126ed815e2d13c62ef4efa3f4b00dfb44536f94cc9461504382df0d4c",
+          "gitBlobOid": "f73ad57af1e2a47102d87df129fdb8445bed9f6a"
+        },
+        {
+          "file": "package.json",
+          "sha256": "448c849fb20aeb2b82ab154115f808412ad6ecb94090025a70fe5092497a8327",
+          "gitBlobOid": "7268e5f86f5e8a2fa9d1ea14f3342233496ab477"
+        }
+      ],
+      "sourceUrls": [
+        "https://github.com/ayushmxxn/serenity-ui/blob/c19872c281f29809eccee60cf9c73daa41828818/app/components/serenity/mechanical-keyboard.tsx",
+        "https://github.com/ayushmxxn/serenity-ui/blob/c19872c281f29809eccee60cf9c73daa41828818/app/registry/index.ts",
+        "https://github.com/ayushmxxn/serenity-ui/blob/c19872c281f29809eccee60cf9c73daa41828818/registry.json",
+        "https://github.com/ayushmxxn/serenity-ui/blob/c19872c281f29809eccee60cf9c73daa41828818/package.json"
+      ],
+      "evidence": "Traced the complete keyboard scene source, geometry/config, key layouts, audio buffer/pitch path, pressed-key and knob handlers, visibility/intersection pausing, loader/readiness and registry/API. Source-only; no browser verification."
+    },
+    {
+      "id": "carousel-360",
+      "title": "Carousel 360",
+      "type": "component",
+      "availability": "free-open-source",
+      "appearance": "Ten external landscape photos sit as small tilted thumbnails around a featured square image, arranged as a vertical-tilted 3D cylinder/ring. The central image crossfades as the carousel rotates; loading spinners overlay images until each loads. Circular glass-like prev/next buttons sit below.",
+      "motionAndTriggers": "Auto-rotates one 36-degree image step every 2.4s; Framer Motion spring (stiffness 60, damping 16, mass .7) rotates the ring and counter-rotates thumbnails to keep their faces oriented. Prev/next buttons move one item. Center image crossfades/scale enters over .45s. Radius tracks 55% of container width clamped 120?320px; perspective is radius?2.4 and thumbnails tilt 38 degrees. Autoplay runs continuously, including hidden/offscreen, and no reduced-motion path exists.",
+      "propsAndDefaults": "No public props; ten Unsplash image URLs and sizing/timing/ring values are constants. Native labeled buttons allow previous/next.",
+      "variantComparison": "One hardcoded image set and geometry; no alternate style/motion variants or pause setting.",
+      "dependenciesAndAssets": "React, Framer Motion, Next Image, react-icons; images are remote Unsplash assets.",
+      "limitations": "Autoplay is always active with no pause/visibility/reduced-motion option. There is no swipe/drag gesture or arrow-key handling beyond native focused button activation. Images are generic sample landscapes and alt labels are ordinal, not descriptive.",
+      "flozioFit": "Useful for a visual destination/product-image feature where continuous rotation is intentionally prominent; use sparingly in Flozio because the automatic movement competes with product copy and has no motion controls.",
+      "tags": [
+        "carousel",
+        "3d-ring",
+        "autoplay",
+        "image",
+        "spring",
+        "crossfade",
+        "remote-images",
+        "no-reduced-motion",
+        "no-pause"
+      ],
+      "sourceFiles": [
+        "app/components/serenity/carousel-360.tsx"
+      ],
+      "sourceHashes": [
+        {
+          "file": "app/components/serenity/carousel-360.tsx",
+          "sha256": "8008bfd8f17adbe0fa04680eb253238166aa7ed563e8e56fe98b47f663321ed8",
+          "gitBlobOid": "329d939df63ff7682bcbaf6c4d770487bdf8fce3"
+        }
+      ],
+      "sourceUrls": [
+        "https://github.com/ayushmxxn/serenity-ui/blob/c19872c281f29809eccee60cf9c73daa41828818/app/components/serenity/carousel-360.tsx"
+      ],
+      "evidence": "Inspected the complete Carousel 360 React source, state, triggers, styling, accessibility paths, defaults and lifecycle at pinned MIT revision c19872c281f29809eccee60cf9c73daa41828818. Source-only; no live verification."
+    },
+    {
+      "id": "typewriter-testimonial",
+      "title": "Typewriter Testimonial",
+      "type": "component",
+      "availability": "free-open-source",
+      "appearance": "Centered overlapping row of five avatar circles. Hovering or keyboard-focusing one opens a floating white/dark quote card with name and role; a small pen icon wiggles alongside progressively typed text.",
+      "motionAndTriggers": "Hover or focus selects a profile, clears quote, types one character every 60ms and starts its matching `/audio/{name}.mp3` clip. Card enters/exits with 220ms opacity/vertical/scale. Pen rotates and bobs in a .5s infinite loop while text is being written. Leaving the stack or blurring a focused avatar stops audio and clears selection; cleanup pauses/resets audio.",
+      "propsAndDefaults": "No props. Five fixed profile/photos/quotes/audio filenames, 60ms typing step, 36px avatars and -10px overlap are constants. Focusable native avatar buttons have per-person aria-labels; selection is driven by onMouseEnter/onFocus.",
+      "variantComparison": "One hardcoded testimonial set and voice playback only; no configurable data or text/media modes.",
+      "dependenciesAndAssets": "React, Framer Motion, lucide-react Pen, Next Image; five external Unsplash photos and expected local MP3s under public/audio (those MP3s are included in the checkout).",
+      "limitations": "Claims/identities in defaults are sample testimonials and cannot be reused as Flozio customer proof. Hover is also the selection trigger; moving across avatars repeatedly restarts text/audio. No reduced-motion path; live announcement of the changing quote is absent.",
+      "flozioFit": "Potentially useful for an authentic quote/story interaction if real approved testimonials and audio exist. Adapt the interaction model with a click/focus choice and remove all sample claims.",
+      "tags": [
+        "testimonial",
+        "typewriter",
+        "pen",
+        "audio",
+        "hover",
+        "focus",
+        "avatar-stack",
+        "quote",
+        "no-reduced-motion"
+      ],
+      "sourceFiles": [
+        "app/components/serenity/typewriter-testimonial.tsx"
+      ],
+      "sourceHashes": [
+        {
+          "file": "app/components/serenity/typewriter-testimonial.tsx",
+          "sha256": "53faddc716129cfeb20138668e9aac349b087347821ffd211a5274af32155cad",
+          "gitBlobOid": "e4e2fef5e725fa03ad99e55b1b7cbd171b1965d5"
+        }
+      ],
+      "sourceUrls": [
+        "https://github.com/ayushmxxn/serenity-ui/blob/c19872c281f29809eccee60cf9c73daa41828818/app/components/serenity/typewriter-testimonial.tsx"
+      ],
+      "evidence": "Inspected the complete Typewriter Testimonial React source, state, triggers, styling, accessibility paths, defaults and lifecycle at pinned MIT revision c19872c281f29809eccee60cf9c73daa41828818. Source-only; no live verification.",
+      "assetHashes": [
+        {
+          "file": "public/audio/David.mp3",
+          "sha256": "4fd2f46a7ae83f2c5264403a091bb9397debf5ff78393e26fe22630cbe979ea7",
+          "gitBlobOid": "afe8c6c474a8950800dcd66224607dafde1ec547"
+        },
+        {
+          "file": "public/audio/Emily.mp3",
+          "sha256": "c58fea6afbcdfe665c04f2dc1d547d211e1845330c1032b127bc3328dfddee05",
+          "gitBlobOid": "69f8e4c45373341ce231e9a56aed34f24695ce5d"
+        },
+        {
+          "file": "public/audio/Sarah.mp3",
+          "sha256": "7c1e17474eea018f13443948e0f12fd696595e12c1c9dbf2d4812751e0e1a8e3",
+          "gitBlobOid": "9759a1ae6b9059768235591d1e2723405fd79fae"
+        },
+        {
+          "file": "public/audio/Kevin.mp3",
+          "sha256": "c3484a8bfd204ddd24933db55c521b383a12a96602f819f77e4ce7a2bdea91a2",
+          "gitBlobOid": "64eeb5916dd499158afdfa3b0cd175e3fc139033"
+        },
+        {
+          "file": "public/audio/Brian.mp3",
+          "sha256": "9f83731192a8bbe87894b5e3b5fc0e22248b9bd61ade62d8cc590964525ed25b",
+          "gitBlobOid": "eb168fd6ea6ff6d9dfb3e814d3d04332af192106"
+        }
+      ]
+    },
+    {
+      "id": "tubelight-navbar",
+      "title": "Tubelight Navbar",
+      "type": "component",
+      "availability": "free-open-source",
+      "appearance": "Small floating pill nav with four tabs?Home, About, Projects, Resume?shown as labels on wider widths and icons on mobile. Active tab gets a subtle background capsule and a short luminous lamp plus two blurred halos above it.",
+      "motionAndTriggers": "Clicking a tab updates local active state. Framer Motion shared `layoutId` springs move the pill (`350/28/.9`) and lamp (`300/30`) between links; CSS text color transitions over 200ms. No other motion or input listeners.",
+      "propsAndDefaults": "No props. Four fixed Link entries all use `href=\"#\"`; React state starts at Home.",
+      "variantComparison": "Only one pill-navigation treatment; tab names/destinations are hardcoded.",
+      "dependenciesAndAssets": "React, Framer Motion, Next Link, react-icons/lu. No media assets.",
+      "limitations": "Links navigate to `#`, so the sample destinations do not route. Active state is not expressed with aria-current or tab semantics; no reduced-motion override.",
+      "flozioFit": "A restrained navigation-indicator reference for product docs/marketing; replace links with real routes and semantic current-page state.",
+      "tags": [
+        "navigation",
+        "navbar",
+        "shared-layout",
+        "spring",
+        "glow",
+        "responsive-icons",
+        "placeholder-links",
+        "no-reduced-motion"
+      ],
+      "sourceFiles": [
+        "app/components/serenity/tubelight-navbar.tsx"
+      ],
+      "sourceHashes": [
+        {
+          "file": "app/components/serenity/tubelight-navbar.tsx",
+          "sha256": "6bccf2e422fb61a66c88f856592d0415f79370a071584fb67682f7f3a7c17ce2",
+          "gitBlobOid": "d8aca687d945750d39b9b6207d7896c66097dbe2"
+        }
+      ],
+      "sourceUrls": [
+        "https://github.com/ayushmxxn/serenity-ui/blob/c19872c281f29809eccee60cf9c73daa41828818/app/components/serenity/tubelight-navbar.tsx"
+      ],
+      "evidence": "Inspected the complete Tubelight Navbar React source, state, triggers, styling, accessibility paths, defaults and lifecycle at pinned MIT revision c19872c281f29809eccee60cf9c73daa41828818. Source-only; no live verification."
+    },
+    {
+      "id": "brand-marquee",
+      "title": "Brand Marquee",
+      "type": "component",
+      "availability": "free-open-source",
+      "appearance": "Centered heading ?Trusted by teams at? over an edge-faded strip of eight monochrome company icon/name chips separated by fine dividers. The duplicated strip produces a seamless horizontal logo loop.",
+      "motionAndTriggers": "A CSS linear marquee translates the 16-chip duplicated track from 0 to -50% over 28s indefinitely. Pointer hover pauses/resumes when `PAUSE_ON_HOVER` is true. There is no viewport, focus or visibility listener.",
+      "propsAndDefaults": "No props; eight logos/names, heading text, size, colors, divider, edge fade, gap, 28s speed and hover pause are constants near file top.",
+      "variantComparison": "One horizontal style; variation requires editing constants/source.",
+      "dependenciesAndAssets": "React, react-icons/brands, inline CSS keyframes and CSS mask-image; no binary assets.",
+      "limitations": "No `prefers-reduced-motion` rule or keyboard/focus pause. ?Trusted by teams at? and brands are demonstrative copy and must not imply Flozio customers/partners.",
+      "flozioFit": "Use only as a real partner/technology strip with verified brands; otherwise adapt as a non-claiming product capability ticker or keep static.",
+      "tags": [
+        "logo-cloud",
+        "marquee",
+        "infinite-scroll",
+        "hover-pause",
+        "edge-mask",
+        "brand-icons",
+        "social-proof-risk",
+        "no-reduced-motion"
+      ],
+      "sourceFiles": [
+        "app/components/serenity/brand-marquee.tsx"
+      ],
+      "sourceHashes": [
+        {
+          "file": "app/components/serenity/brand-marquee.tsx",
+          "sha256": "3d6eb3f249c7459b41d114907281b4c576f7916c4b8db84741b70f299fb33b2c",
+          "gitBlobOid": "99d87b9a58d4cfc97ee871d9e087385006abee7e"
+        }
+      ],
+      "sourceUrls": [
+        "https://github.com/ayushmxxn/serenity-ui/blob/c19872c281f29809eccee60cf9c73daa41828818/app/components/serenity/brand-marquee.tsx"
+      ],
+      "evidence": "Inspected the complete Brand Marquee React source, state, triggers, styling, accessibility paths, defaults and lifecycle at pinned MIT revision c19872c281f29809eccee60cf9c73daa41828818. Source-only; no live verification."
+    },
+    {
+      "id": "3d-flip-card",
+      "title": "3D Flip Card",
+      "type": "component",
+      "availability": "free-open-source",
+      "appearance": "Five small photographic cards overlap like a tilted stack. Hover fans them into a layered 3D spread; clicking one lifts/scales it toward the front with a deep shadow while other cards blur/dim. Desktop fans laterally with Y-axis tilt; mobile uses a vertical spread.",
+      "motionAndTriggers": "Pointer entry fans cards using Framer springs (stiffness 280/damping26), per-card stagger .07s; pointer leave resets and closes a selected card. Click toggles one card to raised front using a heavier spring (180/24/mass1.6), 1.18 scale and -130px desktop/-110px mobile lift. Rest spring 300/22 with stagger. Breakpoint <=768px switches fan direction and suppresses card rotation.",
+      "propsAndDefaults": "Optional `images: {src,alt}[]`, default five remote Pexels images. Width/height, gap, scale, spring and 768px breakpoint are source constants.",
+      "variantComparison": "No published visual flavors. Image list is the only runtime prop; interaction/motion geometry is fixed.",
+      "dependenciesAndAssets": "React, Framer Motion, Next Image; remote Pexels photos.",
+      "limitations": "Cards are clickable divs with no role/tabIndex/keyboard action. Mobile click can pop a card, but hover-only fan behavior is unavailable on touch; mouse-leave closes active state. No reduced-motion support.",
+      "flozioFit": "Good reference for showing a selected case study or featured item emerging from a stack; content must remain reachable on touch and keyboard.",
+      "tags": [
+        "card-stack",
+        "3d-transform",
+        "fan",
+        "spring",
+        "click-select",
+        "hover",
+        "gallery",
+        "responsive-motion",
+        "no-keyboard",
+        "no-reduced-motion"
+      ],
+      "sourceFiles": [
+        "app/components/serenity/flip-card-3d.tsx"
+      ],
+      "sourceHashes": [
+        {
+          "file": "app/components/serenity/flip-card-3d.tsx",
+          "sha256": "4b25173ed813d5df588b205491a11abdb0d19c502753749e9ce8a6dc40ecaa66",
+          "gitBlobOid": "fe2200b7cfb132ab84351ebcbe509541528bbd87"
+        }
+      ],
+      "sourceUrls": [
+        "https://github.com/ayushmxxn/serenity-ui/blob/c19872c281f29809eccee60cf9c73daa41828818/app/components/serenity/flip-card-3d.tsx"
+      ],
+      "evidence": "Inspected the complete 3D Flip Card React source, state, triggers, styling, accessibility paths, defaults and lifecycle at pinned MIT revision c19872c281f29809eccee60cf9c73daa41828818. Source-only; no live verification."
+    },
+    {
+      "id": "swipe-card",
+      "title": "Swipe Card",
+      "type": "component",
+      "availability": "free-open-source",
+      "appearance": "Square photo cards overlap in a tilted stack. The front card sits level, shows a slight hover scale, and can be thrown off-axis to reveal the next card; released cards return if the drag is short.",
+      "motionAndTriggers": "Front card alone is draggable on x/y with elastic constraint .5. Drag offset over 120px on either axis sends it to back of list; otherwise motion values reset to zero and spring home. During drag, x/y map linearly across ?200px to up-to-25? 3D rotateY/rotateX; stack cards use spring settling (260/24) and per-index Z rotation/scale. Viewport <=480px multiplies card dimensions by .8 and tracks media-query changes.",
+      "propsAndDefaults": "`cards?: {id:number|string,img:string}[]` defaults to five Unsplash photos; `settings?: Partial` width320, height320, radius16, swipeThreshold120, stackRotation5, stackScale.035, tiltStrength25, stiffness300/damping30, mobileBreakpoint480/mobileScale.8; `className`.",
+      "variantComparison": "Single stack behavior with configurable geometry/threshold/spring; card array is read into initial state only, so later prop replacement does not synchronize.",
+      "dependenciesAndAssets": "React, Framer Motion, Next Image; remote Unsplash images.",
+      "limitations": "Cards are drag-enabled divs with no keyboard action/role and generic alt `card-{id}`. No reduced-motion alternative. Any-axis threshold advances, independent of drag velocity; keys must be unique.",
+      "flozioFit": "Potential product-story or screenshot deck for tactile browsing; require visible next/back controls and keyboard support before production use.",
+      "tags": [
+        "cards",
+        "drag",
+        "swipe",
+        "throw",
+        "3d-tilt",
+        "stack",
+        "spring",
+        "mobile-scale",
+        "no-keyboard",
+        "no-reduced-motion"
+      ],
+      "sourceFiles": [
+        "app/components/serenity/swipe-card.tsx"
+      ],
+      "sourceHashes": [
+        {
+          "file": "app/components/serenity/swipe-card.tsx",
+          "sha256": "506f11186af672fe67722b68befd1188a9db28bded717543e10173f8eb21aeb5",
+          "gitBlobOid": "4b608b48f019c57f1224596d0021cdedf48579ab"
+        }
+      ],
+      "sourceUrls": [
+        "https://github.com/ayushmxxn/serenity-ui/blob/c19872c281f29809eccee60cf9c73daa41828818/app/components/serenity/swipe-card.tsx"
+      ],
+      "evidence": "Inspected the complete Swipe Card React source, state, triggers, styling, accessibility paths, defaults and lifecycle at pinned MIT revision c19872c281f29809eccee60cf9c73daa41828818. Source-only; no live verification."
+    },
+    {
+      "id": "image-carousel",
+      "title": "Image Carousel",
+      "type": "component",
+      "availability": "free-open-source",
+      "appearance": "Seven square travel photos occupy a clipped viewport; the active image is larger while neighboring slides are reduced. A row of seven image thumbnails with active ring sits below.",
+      "motionAndTriggers": "Autoplay advances cyclically every 5s only when drag MotionValue is exactly zero. User can drag track horizontally; an offset of at least 50px moves one image if within index bounds; spring mass3/stiffness400/damping50 returns track to aligned state. Active/inactive scale .95/.85, thumbnails select directly.",
+      "propsAndDefaults": "No props; seven remote Unsplash images, 320px mobile/384px larger slide, 5s interval and 50px drag buffer are constants. Thumbnail controls are native labeled buttons.",
+      "variantComparison": "One fixed image carousel. No pause or timing/data API; image list is code-configured.",
+      "dependenciesAndAssets": "React, Framer Motion, Next Image; remote Unsplash assets.",
+      "limitations": "Autoplay has no document/offscreen pause or reduced-motion support; drag can be absent keyboard input except focusable thumbnail buttons. There is no previous/next native control.",
+      "flozioFit": "Useful for a genuinely visual case-study/product image sequence; avoid autoplay unless content warrants it and add motion controls.",
+      "tags": [
+        "image-carousel",
+        "autoplay",
+        "drag",
+        "thumbnail-navigation",
+        "spring",
+        "travel-images",
+        "no-reduced-motion",
+        "no-pause"
+      ],
+      "sourceFiles": [
+        "app/components/serenity/image-carousel.tsx"
+      ],
+      "sourceHashes": [
+        {
+          "file": "app/components/serenity/image-carousel.tsx",
+          "sha256": "78da80beb4bbaa5d8a0a0669aaf08a0cc71c3a620be037e5f291b3085c5ccbe9",
+          "gitBlobOid": "73b3e3aa45c7eabad068ae054eb56fa24575cf77"
+        }
+      ],
+      "sourceUrls": [
+        "https://github.com/ayushmxxn/serenity-ui/blob/c19872c281f29809eccee60cf9c73daa41828818/app/components/serenity/image-carousel.tsx"
+      ],
+      "evidence": "Inspected the complete Image Carousel React source, state, triggers, styling, accessibility paths, defaults and lifecycle at pinned MIT revision c19872c281f29809eccee60cf9c73daa41828818. Source-only; no live verification."
+    },
+    {
+      "id": "image-gallery",
+      "title": "Image Gallery",
+      "type": "component",
+      "availability": "free-open-source",
+      "appearance": "Responsive masonry gallery (2/3/4 CSS columns) with image captions revealed in a dark bottom gradient on hover. Clicking opens the selected image in a centered lightbox with caption and close control over a dark blurred backdrop.",
+      "motionAndTriggers": "Tiles reveal once as they enter viewport from opacity0/y16/blur6 to visible over .6s, stagger .05s capped after 12 positions; hover lifts 3px, CSS scales image to 1.06. Clicking animates shared `layoutId` into modal with spring (260/28); backdrop fades .25s, caption enters after .2s over .35s, close arrives after .15s. Clicking backdrop, close button, or Escape closes. Body scroll locks and restores previous overflow/padding. Reduced motion disables tile initial/hovers but modal shared-layout/backdrop/caption animations remain.",
+      "propsAndDefaults": "`images?: {id,src,alt,description,width?,height?}[]`, className; default five remote Pexels images, fallback size1260x750, CSS columns and motion constants. Modal portal uses `createPortal`; `useSyncExternalStore` gates it until mounted.",
+      "variantComparison": "Single masonry/lightbox design, customizable image collection/metadata and intrinsic dimensions; no gallery style flavor.",
+      "dependenciesAndAssets": "React, Framer Motion (including useReducedMotion), Next Image, React portal; remote Pexels image set.",
+      "limitations": "Modal lacks `role=dialog`, focus trap, initial focus and focus restoration. Escape listener is global while open. Reduced motion is partial. `id` values should be unique.",
+      "flozioFit": "Strong reference for visual project/case-study galleries; for Flozio, use only real product imagery and improve lightbox keyboard/modal semantics.",
+      "tags": [
+        "gallery",
+        "masonry",
+        "lightbox",
+        "shared-layout",
+        "while-in-view",
+        "reduced-motion-partial",
+        "escape-close",
+        "scroll-lock",
+        "responsive"
+      ],
+      "sourceFiles": [
+        "app/components/serenity/image-gallery.tsx"
+      ],
+      "sourceHashes": [
+        {
+          "file": "app/components/serenity/image-gallery.tsx",
+          "sha256": "97b46120427539bf3a89f653eaa270dd0d7a4ac6c3badb49b30fa132f527d8ea",
+          "gitBlobOid": "9b506de5fbe5600be51f859aebcde2fc0498fabb"
+        }
+      ],
+      "sourceUrls": [
+        "https://github.com/ayushmxxn/serenity-ui/blob/c19872c281f29809eccee60cf9c73daa41828818/app/components/serenity/image-gallery.tsx"
+      ],
+      "evidence": "Inspected the complete Image Gallery React source, state, triggers, styling, accessibility paths, defaults and lifecycle at pinned MIT revision c19872c281f29809eccee60cf9c73daa41828818. Source-only; no live verification."
+    },
+    {
+      "id": "testimonial",
+      "title": "Testimonial",
+      "type": "block",
+      "availability": "free-open-source",
+      "appearance": "Two alternating-direction horizontal rows of compact testimonial cards, each with avatar/name/role/quote and optional social link; media can add a play/waveform strip or inline video. At desktop edge fades mask the loops; load-more button opens two additional rows with an animated height/fade.",
+      "motionAndTriggers": "Rows duplicate their cards and scroll linearly forever; duration is row length?8s. Hover over either row pauses both marquee directions through CSS. Voice mode creates one lazy-preloaded Audio object per testimonial; one clip plays at a time, waveform bars animate while that card plays, audio end resets state. Video mode uses native controls/playsInline/preload=none. Load more reveals rows in .4s and calls optional callback. No reduced-motion or hidden/offscreen pause.",
+      "propsAndDefaults": "`testimonials`, `moreTestimonials`, `heading`, `showHeading`, `defaultSocialIcon`, `showSocialIcon`, `showLoadMore`, `minRowItems` default10, `onLoadMore`, `audioBasePath` default `/audio/`, `media` none|voice|video default voice. If moreTestimonials absent/empty it repeats the main data for expanded rows.",
+      "variantComparison": "`none` shows text only; `voice` adds player and moving waveform; `video` hides quote text and shows video. Same card/marquee structure across modes.",
+      "dependenciesAndAssets": "React, Framer Motion, Next Image, react-icons; seven local default avatar webp files, audio MP3s under `/public/audio`, shared demo MP4; no external runtime service.",
+      "limitations": "Default names, quotes, social URLs and roles are unverified sample social proof and must not be presented as Flozio customers. No reduced-motion pause for infinite marquee/waveform. Scroll still moves on touch; play state matches duplicated row keys. `onLoadMore` runs after local expand but does not load content itself.",
+      "flozioFit": "Useful only with verified testimonials and owned audio/video. For Flozio, adapt card structure or use static real quotes; avoid auto-marquee for critical proof.",
+      "tags": [
+        "testimonial",
+        "social-proof",
+        "marquee",
+        "audio-player",
+        "waveform",
+        "video",
+        "load-more",
+        "three-media-modes",
+        "no-reduced-motion",
+        "demo-claims"
+      ],
+      "sourceFiles": [
+        "app/components/serenity/voice-testimonial.tsx"
+      ],
+      "sourceHashes": [
+        {
+          "file": "app/components/serenity/voice-testimonial.tsx",
+          "sha256": "2457be39d2c06b0b266dcaa4d0355db80e9643a17f7ce8103482015f5f3048d5",
+          "gitBlobOid": "35d61a2f3f3bd2b18718be1a84b15cc963a26455"
+        }
+      ],
+      "sourceUrls": [
+        "https://github.com/ayushmxxn/serenity-ui/blob/c19872c281f29809eccee60cf9c73daa41828818/app/components/serenity/voice-testimonial.tsx"
+      ],
+      "evidence": "Inspected the complete Testimonial React source, state, triggers, styling, accessibility paths, defaults and lifecycle at pinned MIT revision c19872c281f29809eccee60cf9c73daa41828818. Source-only; no live verification.",
+      "assetHashes": [
+        {
+          "file": "public/audio/Alice.mp3",
+          "sha256": "074763888ca851fd0491215137a63b7f0854f9b32d19ac764e81b6d91731afc6",
+          "gitBlobOid": "2b3dd971a0af565e620fbd6d1954af967f36c07b"
+        },
+        {
+          "file": "public/audio/David.mp3",
+          "sha256": "4fd2f46a7ae83f2c5264403a091bb9397debf5ff78393e26fe22630cbe979ea7",
+          "gitBlobOid": "afe8c6c474a8950800dcd66224607dafde1ec547"
+        },
+        {
+          "file": "public/audio/Emma.mp3",
+          "sha256": "2479c284a94d132a84f5befde2d161800350fe28c7c93bb5be0a205acbfa7e2d",
+          "gitBlobOid": "eae7d27076983f5f79ace84e7fd11a706939a2f3"
+        },
+        {
+          "file": "public/audio/Emily.mp3",
+          "sha256": "c58fea6afbcdfe665c04f2dc1d547d211e1845330c1032b127bc3328dfddee05",
+          "gitBlobOid": "69f8e4c45373341ce231e9a56aed34f24695ce5d"
+        },
+        {
+          "file": "public/audio/Sarah.mp3",
+          "sha256": "7c1e17474eea018f13443948e0f12fd696595e12c1c9dbf2d4812751e0e1a8e3",
+          "gitBlobOid": "9759a1ae6b9059768235591d1e2723405fd79fae"
+        },
+        {
+          "file": "public/audio/Kevin.mp3",
+          "sha256": "c3484a8bfd204ddd24933db55c521b383a12a96602f819f77e4ce7a2bdea91a2",
+          "gitBlobOid": "64eeb5916dd499158afdfa3b0cd175e3fc139033"
+        },
+        {
+          "file": "public/audio/Brian.mp3",
+          "sha256": "9f83731192a8bbe87894b5e3b5fc0e22248b9bd61ade62d8cc590964525ed25b",
+          "gitBlobOid": "eb168fd6ea6ff6d9dfb3e814d3d04332af192106"
+        },
+        {
+          "file": "public/video/testimonial-demo.mp4",
+          "sha256": "5d5e535b7a4901d3536e80edd73c943d082f38e2ce59d5924bdd18cd001fe6e4",
+          "gitBlobOid": "0f0a5c3647ab7c4efca154f0f57309b6be27199d"
+        },
+        {
+          "file": "public/images/avatars/punk-ape.webp",
+          "sha256": "39f5e0a19997c2ab3f32b1a03ed457bdc8872de98e92020f4c938cc74e3500d8",
+          "gitBlobOid": "d41495c608a426703568b63c7dc2b26763f646ae"
+        },
+        {
+          "file": "public/images/avatars/punk-alien.webp",
+          "sha256": "eb2938289452dc211c23cda021d77b7f8295bc8cc67a51331368d796d5a6e032",
+          "gitBlobOid": "c1670676b1fe100439646af0698a02c137700605"
+        },
+        {
+          "file": "public/images/avatars/punk-hoodie.webp",
+          "sha256": "610cb93fc21b97ac09550b87f592f102435eb7da3b0d41155fa9265de7ab15a1",
+          "gitBlobOid": "5d50a93d914208066792dc542cccfade50daf7d0"
+        },
+        {
+          "file": "public/images/avatars/punk-beanie.webp",
+          "sha256": "ab9d6e25c73043af369e3f1d6e5cf069d23fe97811c457c8b818e01ccc83559d",
+          "gitBlobOid": "49ce886ab0efc2c475e92ddfccc443f0a42ad1cb"
+        },
+        {
+          "file": "public/images/avatars/punk-pipe.webp",
+          "sha256": "17db668173f824664ec1c2ffe41a22686a4ad5d4330b78cefbda076919e9612f",
+          "gitBlobOid": "6b4c4ff01148efe59c748b42ef65e3768b7eba27"
+        },
+        {
+          "file": "public/images/avatars/punk-headband.webp",
+          "sha256": "ab7de7f6632d5ff1c80c3bb49e24b93f8d71b97aaca90e9dad37a466dc080889",
+          "gitBlobOid": "dc7cffae5cfeaa1cf640d6ef5112b0d0324b1de8"
+        },
+        {
+          "file": "public/images/avatars/punk-zombie.webp",
+          "sha256": "9eb850da997608502e1245fe4d0549425e8078e3086073dd2a01699f8a9b87a7",
+          "gitBlobOid": "77d56c35b71da8cee9633851723e80193837f503"
+        }
+      ]
+    },
+    {
+      "id": "flame-button",
+      "title": "Flame Button",
+      "type": "component",
+      "availability": "free-open-source",
+      "appearance": "Pill-shaped grey/silver CTA with uppercase label/optional arrow. Hover creates a small white-hot/coral radial hotspot following horizontal pointer position and a larger blurred ember, plus a second broad magenta/orange glow spilling from the side nearest the pointer.",
+      "motionAndTriggers": "Mouse enter measures button width; move updates x, and edge proximity determines which end blooms. Target glow opacity approaches the target each RAF by 15% for a soft easing. Mouse leave fades the spill. Native click opens configured href in `_blank` with `noopener,noreferrer`, then calls optional onClick.",
+      "propsAndDefaults": "text=\"FOLLOW ON X\", showArrow=true, height44, textColor #5a250a, borderColor transparent, href defaults to author X, optional onClick. Glow colors/geometry and silver background are hardcoded.",
+      "variantComparison": "One style; text, arrow, height, text/border colors, destination and click callback are the API; no glow control.",
+      "dependenciesAndAssets": "React, lucide-react ArrowRight, CSS gradients and requestAnimationFrame; no external assets.",
+      "limitations": "Glow is pointer-mouse driven; keyboard/touch can activate CTA but do not receive equivalent focus/touch visual flare. Motion has no reduced-motion check. Default outbound link is creator social profile and must be replaced.",
+      "flozioFit": "Could be a distinctive hover treatment for a genuine Flozio CTA, provided focus/touch has a visible state and destination is real.",
+      "tags": [
+        "button",
+        "cta",
+        "pointer-tracking",
+        "radial-glow",
+        "hover",
+        "external-link",
+        "reduced-motion-missing"
+      ],
+      "sourceFiles": [
+        "app/components/serenity/flame-button.tsx"
+      ],
+      "sourceHashes": [
+        {
+          "file": "app/components/serenity/flame-button.tsx",
+          "sha256": "012ad3691fa5aa46ada82e8366bf7a4a59c18f01b04e21df3c9be2ba02211ed5",
+          "gitBlobOid": "3fb4e2e2140bbe45208c03cbdc161659faf609aa"
+        }
+      ],
+      "sourceUrls": [
+        "https://github.com/ayushmxxn/serenity-ui/blob/c19872c281f29809eccee60cf9c73daa41828818/app/components/serenity/flame-button.tsx"
+      ],
+      "evidence": "Inspected the complete Flame Button React source, state, triggers, styling, accessibility paths, defaults and lifecycle at pinned MIT revision c19872c281f29809eccee60cf9c73daa41828818. Source-only; no live verification."
+    },
+    {
+      "id": "vintage-keyboard",
+      "title": "Vintage Keyboard",
+      "type": "component",
+      "availability": "free-open-source",
+      "appearance": "Wide retro mechanical keyboard with polished white/cream legends, individually sculpted beige keycaps, deep walnut case and dense inline wood grain/pores/scratches/dents, aged dark bezel and shadow. A compact live key-combination indicator sits above. Width/spacing/legend/shadows/case details adapt to mobile/tablet/desktop tiers.",
+      "motionAndTriggers": "Mouse/touch press uses pointer capture and depresses the selected key with a 55ms minimum visible press; physical keyboard keydown/up activates matched key and displays ordered modifier+key labels. Modifier state is reconciled from KeyboardEvent; held keys release on window blur/focus and when tab becomes hidden. Pointer cancel/up/leave release too. Each press plays a shared embedded OGG ?thock? sample with compressor, 200ms generated noise impulse convolution reverb, dry/wet gains, category-specific playback rate/gain/filter for normal/spacebar/modifier, random gain and stereo pan hint. Combo indicator remains 550ms after final key, fades over220ms, then clears. No canvas/WebGL: CSS texture/data-URI layers draw wood grain.",
+      "propsAndDefaults": "`embedded=false` and className. `embedded` is declared/destructured but unused. Keyboard layout, labels, sound mix, color palette and responsive breakpoint/tier measurements are constants.",
+      "variantComparison": "One fixed vintage layout; responsive CSS tier is selected at <=639px mobile, <=1023px tablet, else desktop. No published palette/layout variant.",
+      "dependenciesAndAssets": "React, Web Audio API, HTML buttons, pointer capture, CSS gradients and generated inline SVG data URIs; embedded base64 OGG sample decoded at runtime. No external binary or render library.",
+      "limitations": "The component globally listens for physical key events except input/textarea/contenteditable, even without focus; it prevents default only for Alt keydown. This can mirror shortcut/input keys while interacting with other page controls. Key controls are semantic buttons with labels but no keyboard focus gating. `embedded` has no effect. No reduced-motion branch; live audio initialization may be blocked until browser gesture.",
+      "flozioFit": "Good tactile interaction reference for a hardware/typing feature or keyboard-shortcut explainer; too elaborate for everyday Flozio controls. If adapting, scope key listeners to focus and make motion/audio user-controlled.",
+      "tags": [
+        "keyboard",
+        "vintage",
+        "wood",
+        "physical-keys",
+        "pointer-capture",
+        "keyboard-input",
+        "audio",
+        "responsive-tiers",
+        "shortcut-indicator",
+        "no-reduced-motion"
+      ],
+      "sourceFiles": [
+        "app/components/serenity/vintage-keyboard.tsx"
+      ],
+      "sourceHashes": [
+        {
+          "file": "app/components/serenity/vintage-keyboard.tsx",
+          "sha256": "bc1e27c2970426bfe07634a402195d2cd8ee31c54886b8a77e20477c2dc2185f",
+          "gitBlobOid": "ee9c003edadc0ed0d6559e633d96f1e094ef73dc"
+        }
+      ],
+      "sourceUrls": [
+        "https://github.com/ayushmxxn/serenity-ui/blob/c19872c281f29809eccee60cf9c73daa41828818/app/components/serenity/vintage-keyboard.tsx"
+      ],
+      "evidence": "Inspected the complete Vintage Keyboard React source, state, triggers, styling, accessibility paths, defaults and lifecycle at pinned MIT revision c19872c281f29809eccee60cf9c73daa41828818. Source-only; no live verification."
+    }
+  ],
+  "librarySourceHashes": [
+    {
+      "file": "LICENSE",
+      "sha256": "e192629c17833c1e3b1e8538a08b9c1d8e2a19cb79563696169782b10a51c0dc",
+      "gitBlobOid": "8412c1f317c61692d4b2091d50a0fb64e4ee54c2"
+    },
+    {
+      "file": "registry.json",
+      "sha256": "f6c3cd0126ed815e2d13c62ef4efa3f4b00dfb44536f94cc9461504382df0d4c",
+      "gitBlobOid": "f73ad57af1e2a47102d87df129fdb8445bed9f6a"
+    },
+    {
+      "file": "app/registry/index.ts",
+      "sha256": "f65fb01715f2263fb96ce992444265ffe6d8628f3217f91eef108d1f9e5af758",
+      "gitBlobOid": "b77e139c1c9cf49d15f0e7d819f6ffffb7a088b5"
+    },
+    {
+      "file": "package.json",
+      "sha256": "448c849fb20aeb2b82ab154115f808412ad6ecb94090025a70fe5092497a8327",
+      "gitBlobOid": "7268e5f86f5e8a2fa9d1ea14f3342233496ab477"
+    }
+  ]
+}

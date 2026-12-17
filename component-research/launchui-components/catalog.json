@@ -1,0 +1,1525 @@
+{
+  "library": "Launch UI Components",
+  "officialSite": "https://www.launchuicomponents.com/",
+  "docsVersion": "v2.10.1",
+  "retrievedAt": "2026-10-30",
+  "sourceRepository": "https://github.com/launch-ui/launch-ui",
+  "sourceRevision": "b0d4d5bce91d13523450416ce1797109076b2787",
+  "license": {
+    "spdx": "MIT",
+    "file": "LICENSE.md",
+    "status": "verified in pinned repository",
+    "sha256": "aa36a0f63ef5b38b54fa3c786338c129a12a93efc149d6ee11818cc77582e5f7",
+    "bytes": 1082,
+    "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/LICENSE.md"
+  },
+  "sourceWorkspace": ".component-lab-cache/launchui-source (ignored)",
+  "status": "source-goal-complete-with-source-missing-exclusions",
+  "liveVerified": 0,
+  "counts": {
+    "freeStandaloneDocs": 5,
+    "freeBlockDocs": 9,
+    "freeRegistryEndpoints": 14,
+    "freePreviewFlavors": 45,
+    "directlyMappedFreeFlavors": 41,
+    "sourceMappingGaps": 0,
+    "uniqueRegistrySourceFiles": 33,
+    "registryFileReferences": 45,
+    "repositoryFilesCompared": 33,
+    "repositoryRegistryContentMatches": 0,
+    "paidStandaloneDocs": 1,
+    "paidBlockFamilies": 7,
+    "paidBlockVariantsAcrossDocumentedFreeFamilies": 27,
+    "sourceMissingFreePreviewFlavors": 4,
+    "recoverableFreeFlavorsInScope": 41
+  },
+  "coverage": {
+    "sourceReviewedRegistryEndpoints": 14,
+    "sourceReviewedFiles": 33,
+    "previewInventoryComplete": true,
+    "sourceFlavorCoverageComplete": true,
+    "blockers": [],
+    "cursor": "Advance to Motiq; reopen the four exclusions if Launch UI publishes their source.",
+    "recoverableFreeFlavorsInScope": 41,
+    "sourceMissingExcluded": 4,
+    "sourceMissingRecords": [
+      {
+        "item": "cta",
+        "flavor": "box",
+        "tier": "free-preview",
+        "status": "source-missing",
+        "evidence": "Official docs page labels the preview Free and renders a boxed CTA; /r/cta.json and pinned public repo expose only default.tsx."
+      },
+      {
+        "item": "cta",
+        "flavor": "beam",
+        "tier": "free-preview",
+        "status": "source-missing",
+        "evidence": "Official docs page labels the preview Free and renders an email-input CTA; /r/cta.json and pinned public repo expose only default.tsx."
+      },
+      {
+        "item": "footer",
+        "flavor": "minimal",
+        "tier": "free-preview",
+        "status": "source-missing",
+        "evidence": "Official docs page labels the preview Free and renders a minimal legal/action footer; /r/footer.json and pinned public repo expose only default.tsx."
+      },
+      {
+        "item": "footer",
+        "flavor": "5-columns",
+        "tier": "free-preview",
+        "status": "source-missing",
+        "evidence": "Official docs page labels the preview Free and renders a five-column footer; /r/footer.json and pinned public repo expose only default.tsx."
+      }
+    ]
+  },
+  "freeItems": [
+    {
+      "id": "badge",
+      "kind": "standalone",
+      "title": "Badge",
+      "docs": "https://www.launchuicomponents.com/docs/components/badge",
+      "registry": "https://www.launchuicomponents.com/r/badge.json",
+      "sourcePath": "components/ui/badge.tsx",
+      "previewFlavors": [
+        "default",
+        "brand",
+        "brand-secondary",
+        "secondary",
+        "destructive",
+        "outline",
+        "default-size",
+        "sm"
+      ],
+      "sourceVariants": [
+        "default",
+        "brand",
+        "brand-secondary",
+        "secondary",
+        "destructive",
+        "outline"
+      ],
+      "sourceSizes": [
+        "default",
+        "sm"
+      ],
+      "uses": "Inline pill label; no internal state or motion. `asChild` uses Radix Slot.",
+      "props": "span attributes, className, variant, size, asChild=false",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority"
+      ],
+      "assets": [],
+      "limitations": [
+        "Static span is not inherently keyboard-focusable; use asChild with an interactive element when needed."
+      ],
+      "flozioFit": "Candidate for truthful status, update, or taxonomy labels; do not imply interactivity without a link/action.",
+      "tags": [
+        "badge",
+        "status",
+        "label",
+        "pill",
+        "taxonomy"
+      ],
+      "status": "source-reviewed"
+    },
+    {
+      "id": "button",
+      "kind": "standalone",
+      "title": "Button",
+      "docs": "https://www.launchuicomponents.com/docs/components/button",
+      "registry": "https://www.launchuicomponents.com/r/button.json",
+      "sourcePath": "components/ui/button.tsx",
+      "previewFlavors": [
+        "default",
+        "glow",
+        "outline",
+        "secondary",
+        "destructive",
+        "ghost",
+        "link",
+        "xs",
+        "sm",
+        "default-size",
+        "lg",
+        "icon"
+      ],
+      "sourceVariants": [
+        "default",
+        "destructive",
+        "outline",
+        "glow",
+        "secondary",
+        "ghost",
+        "link"
+      ],
+      "sourceSizes": [
+        "xs",
+        "sm",
+        "default",
+        "lg",
+        "icon"
+      ],
+      "uses": "Button or Slot-rendered anchor with variant/size styling, disabled semantics, and focus-visible ring; no internal action logic.",
+      "props": "button attributes, className, variant, size, asChild=false",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority"
+      ],
+      "assets": [],
+      "limitations": [
+        "Glow is glass styling; no animation controller. Link variant is styling only."
+      ],
+      "flozioFit": "Candidate for real actions with a clear hierarchy; reserve glow treatment for a principal CTA.",
+      "tags": [
+        "button",
+        "cta",
+        "primary",
+        "secondary",
+        "focus",
+        "disabled"
+      ],
+      "status": "source-reviewed"
+    },
+    {
+      "id": "glow",
+      "kind": "standalone",
+      "title": "Glow",
+      "docs": "https://www.launchuicomponents.com/docs/components/glow",
+      "registry": "https://www.launchuicomponents.com/r/glow.json",
+      "sourcePath": "components/ui/glow.tsx",
+      "previewFlavors": [
+        "top",
+        "above",
+        "above-inner",
+        "center",
+        "bottom-inner",
+        "below-inner"
+      ],
+      "sourceVariants": [
+        "top",
+        "above",
+        "bottom",
+        "below",
+        "center"
+      ],
+      "uses": "Two absolute radial-gradient ellipses with no JS state, trigger, or animation.",
+      "props": "div attributes, className, variant (default top)",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "assets": [
+        "brand CSS variables and Tailwind radial-gradient utilities"
+      ],
+      "limitations": [
+        "Docs publish three named compositions unsupported by the exposed variant API; decorative contrast and positioning need host context."
+      ],
+      "flozioFit": "Conditional as restrained background lighting behind a real product message; reject as standalone decoration.",
+      "tags": [
+        "glow",
+        "radial",
+        "background",
+        "decoration",
+        "brand"
+      ],
+      "status": "source-reviewed-with-flavor-gap",
+      "flavorMappings": [
+        {
+          "docsFlavor": "top",
+          "sourceVariant": "top",
+          "host": "open host"
+        },
+        {
+          "docsFlavor": "above",
+          "sourceVariant": "above",
+          "host": "open host"
+        },
+        {
+          "docsFlavor": "above-inner",
+          "sourceVariant": "above",
+          "host": "inside framed host"
+        },
+        {
+          "docsFlavor": "center",
+          "sourceVariant": "center",
+          "host": "open host"
+        },
+        {
+          "docsFlavor": "bottom-inner",
+          "sourceVariant": "bottom",
+          "host": "inside framed host"
+        },
+        {
+          "docsFlavor": "below-inner",
+          "sourceVariant": "below",
+          "host": "outside framed host"
+        }
+      ]
+    },
+    {
+      "id": "mockup",
+      "kind": "standalone",
+      "title": "Mockup",
+      "docs": "https://www.launchuicomponents.com/docs/components/mockup",
+      "registry": "https://www.launchuicomponents.com/r/mockup.json",
+      "sourcePath": "components/ui/mockup.tsx",
+      "previewFlavors": [
+        "frame-small",
+        "frame-large",
+        "mobile"
+      ],
+      "sourceVariants": [
+        "responsive",
+        "mobile"
+      ],
+      "sourceSizes": [
+        "small",
+        "large"
+      ],
+      "uses": "Composes an inset frame and clipped/shadowed child viewport; it supplies no screenshot or device chrome itself.",
+      "props": "div attributes, className, type (responsive default); frame div attributes, size (small default)",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "assets": [],
+      "limitations": [
+        "Consumer supplies truthful child content; mobile is a fixed max-width frame."
+      ],
+      "flozioFit": "Candidate for a real Flozio interface preview; not a source of product UI by itself.",
+      "tags": [
+        "mockup",
+        "device-frame",
+        "screenshot",
+        "product-preview",
+        "responsive"
+      ],
+      "status": "source-reviewed"
+    },
+    {
+      "id": "screenshot",
+      "kind": "standalone",
+      "title": "Screenshot",
+      "docs": "https://www.launchuicomponents.com/docs/components/screenshot",
+      "registry": "https://www.launchuicomponents.com/r/screenshot.json",
+      "sourcePath": "components/ui/screenshot.tsx",
+      "previewFlavors": [
+        "basic",
+        "light-only",
+        "mobile"
+      ],
+      "sourceVariants": [
+        "single-image",
+        "light-dark-pair"
+      ],
+      "uses": "Next Image output; optional dark asset toggles via dark CSS classes, no internal state or motion.",
+      "props": "srcLight, alt, width, height required; srcDark, loading, className optional",
+      "dependencies": [
+        "next/image",
+        "next-themes"
+      ],
+      "assets": [
+        "consumer-provided screenshot files; remote images need Next host configuration"
+      ],
+      "limitations": [
+        "Dark variant requires both images to depict matching UI; SVG sources are unoptimized; supply meaningful alt text."
+      ],
+      "flozioFit": "Candidate for a real product screenshot with an honest UI state and useful alt text.",
+      "tags": [
+        "screenshot",
+        "image",
+        "light-dark",
+        "theme",
+        "product-preview",
+        "alt"
+      ],
+      "status": "source-reviewed"
+    },
+    {
+      "id": "navbar",
+      "kind": "block",
+      "title": "Navbar",
+      "docs": "https://www.launchuicomponents.com/docs/sections/navbar",
+      "registry": "https://www.launchuicomponents.com/r/navbar.json",
+      "sourcePath": "components/sections/navbar/default.tsx",
+      "previewFlavors": [
+        "default"
+      ],
+      "paidFlavors": [
+        "static",
+        "sticky",
+        "floating",
+        "centered"
+      ],
+      "uses": "Sticky translucent desktop header with brand/navigation/actions and Radix Sheet mobile navigation.",
+      "props": "logo, name, homeUrl, mobileLinks, actions, showNavigation, customNavigation, className",
+      "dependencies": [
+        "@radix-ui/react-dialog",
+        "@radix-ui/react-navigation-menu",
+        "@radix-ui/react-slot",
+        "lucide-react"
+      ],
+      "assets": [
+        "Launch UI SVG default mark"
+      ],
+      "limitations": [
+        "Desktop menu/actions and mobileLinks are configured separately; synchronize URLs/content. Vendor URLs are defaults."
+      ],
+      "flozioFit": "Conditional for Flozio product/docs header if its navigation density calls for dropdowns and a mobile sheet.",
+      "tags": [
+        "navbar",
+        "navigation",
+        "mobile-menu",
+        "sheet",
+        "sticky",
+        "responsive"
+      ],
+      "status": "source-reviewed"
+    },
+    {
+      "id": "hero",
+      "kind": "block",
+      "title": "Hero",
+      "docs": "https://www.launchuicomponents.com/docs/sections/hero",
+      "registry": "https://www.launchuicomponents.com/r/hero.json",
+      "sourcePath": "components/sections/hero/default.tsx",
+      "previewFlavors": [
+        "default"
+      ],
+      "paidFlavors": [
+        "layers",
+        "illustration",
+        "top-glow",
+        "mobile-app"
+      ],
+      "uses": "Centered announcement, large headline, description, CTA row, framed theme-aware screenshot, and glow.",
+      "props": "title, description, mockup, badge, buttons, className; mockup/badge/buttons accept false",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "lucide-react",
+        "next/image",
+        "next-themes",
+        "class-variance-authority"
+      ],
+      "assets": [
+        "default light/dark dashboard images and local Github logo"
+      ],
+      "limitations": [
+        "Requires truthful screenshot asset. Entrance classes stage text/actions/mockup/glow at 0/100/300/700/1000 ms; no explicit reduced-motion branch."
+      ],
+      "flozioFit": "Strong candidate for a Flozio overview hero if copy and screenshot reflect a real workflow.",
+      "tags": [
+        "hero",
+        "headline",
+        "product-shot",
+        "entrance",
+        "cta",
+        "glow"
+      ],
+      "status": "source-reviewed"
+    },
+    {
+      "id": "faq",
+      "kind": "block",
+      "title": "FAQ",
+      "docs": "https://www.launchuicomponents.com/docs/sections/faq",
+      "registry": "https://www.launchuicomponents.com/r/faq.json",
+      "sourcePath": "components/sections/faq/default.tsx",
+      "previewFlavors": [
+        "default"
+      ],
+      "paidFlavors": [
+        "static",
+        "raised",
+        "2-cols",
+        "2-cols-raised"
+      ],
+      "uses": "Centered title and single-open collapsible accordion of question/ReactNode answers.",
+      "props": "title, items (question, answer, optional value), className; items false or empty hides rows",
+      "dependencies": [
+        "@radix-ui/react-accordion",
+        "@radix-ui/react-icons"
+      ],
+      "assets": [],
+      "limitations": [
+        "Radix provides keyboard interaction; content animation classes rely on project CSS. Default text contains vendor claims and must be replaced."
+      ],
+      "flozioFit": "Candidate for factual security, billing, or workflow answers; only use approved product information.",
+      "tags": [
+        "faq",
+        "accordion",
+        "question-answer",
+        "single-open",
+        "disclosure"
+      ],
+      "status": "source-reviewed"
+    },
+    {
+      "id": "items",
+      "kind": "block",
+      "title": "Items",
+      "docs": "https://www.launchuicomponents.com/docs/sections/items",
+      "registry": "https://www.launchuicomponents.com/r/items.json",
+      "sourcePath": "components/sections/items/default.tsx",
+      "previewFlavors": [
+        "default"
+      ],
+      "paidFlavors": [
+        "default-brand",
+        "large",
+        "large-brand"
+      ],
+      "uses": "Centered heading over an icon/title/description grid; 2, 3, then 4 columns across responsive breakpoints.",
+      "props": "title, items (title, description, icon), className; items false or empty hides grid",
+      "dependencies": [
+        "lucide-react",
+        "@radix-ui/react-slot"
+      ],
+      "assets": [],
+      "limitations": [
+        "Default items contain unsupported quality/availability claims; replace them with accurate Flozio content."
+      ],
+      "flozioFit": "Candidate for a concise real-capability or workflow-stage grid.",
+      "tags": [
+        "feature-grid",
+        "benefits",
+        "icon-grid",
+        "responsive-grid",
+        "static"
+      ],
+      "status": "source-reviewed"
+    },
+    {
+      "id": "logos",
+      "kind": "block",
+      "title": "Logos",
+      "docs": "https://www.launchuicomponents.com/docs/sections/logos",
+      "registry": "https://www.launchuicomponents.com/r/logos.json",
+      "sourcePath": "components/sections/logos/default.tsx",
+      "previewFlavors": [
+        "default"
+      ],
+      "paidFlavors": [
+        "marquee",
+        "static",
+        "grid-8",
+        "grid-6"
+      ],
+      "uses": "Optional update badge/title followed by wrapping static row of labeled/versioned SVG marks.",
+      "props": "title, badge, logos, className; badge/logos accept ReactNode or false",
+      "dependencies": [
+        "@radix-ui/react-slot"
+      ],
+      "assets": [
+        "five local technology logo SVG components"
+      ],
+      "limitations": [
+        "Default logos are technology marks, not customer proof; marquee and grid flavors are paid."
+      ],
+      "flozioFit": "Conditional for truthful integrations/partner logos only; otherwise omit.",
+      "tags": [
+        "logo-cloud",
+        "integrations",
+        "partner-logos",
+        "technology",
+        "static"
+      ],
+      "status": "source-reviewed"
+    },
+    {
+      "id": "pricing",
+      "kind": "block",
+      "title": "Pricing",
+      "docs": "https://www.launchuicomponents.com/docs/sections/pricing",
+      "registry": "https://www.launchuicomponents.com/r/pricing.json",
+      "sourcePath": "components/sections/pricing/default.tsx",
+      "previewFlavors": [
+        "default"
+      ],
+      "paidFlavors": [
+        "2-cols",
+        "3-cols-subscription",
+        "2-cols-subscription",
+        "discounts",
+        "discounts-banner"
+      ],
+      "uses": "Centered title/description and responsive one-to-three pricing-card grid with feature lists and CTAs.",
+      "props": "title, description, plans, className; title/description/plans accept false; plan fields documented in PricingColumnProps",
+      "dependencies": [
+        "lucide-react",
+        "@radix-ui/react-slot"
+      ],
+      "assets": [],
+      "limitations": [
+        "Positive prices are hard-coded as USD with one-time-payment/local-tax text; no billing toggle or subscription logic. Default prices/features are vendor data."
+      ],
+      "flozioFit": "Conditional only if Flozio has approved public plans and pricing terms.",
+      "tags": [
+        "pricing",
+        "plans",
+        "comparison",
+        "one-time",
+        "commercial"
+      ],
+      "status": "source-reviewed"
+    },
+    {
+      "id": "stats",
+      "kind": "block",
+      "title": "Stats",
+      "docs": "https://www.launchuicomponents.com/docs/sections/stats",
+      "registry": "https://www.launchuicomponents.com/r/stats.json",
+      "sourcePath": "components/sections/stats/default.tsx",
+      "previewFlavors": [
+        "default"
+      ],
+      "paidFlavors": [
+        "boxed",
+        "grid",
+        "grid-boxed"
+      ],
+      "uses": "Four typographic metric groups in a 2-column small-screen grid and 4-column sm+ row.",
+      "props": "items (optional label, required value, optional suffix/description), className; items false or empty hides grid",
+      "dependencies": [
+        "@radix-ui/react-slot"
+      ],
+      "assets": [],
+      "limitations": [
+        "Defaults are vendor metrics; thousands formatting rounds to one decimal. No count-up animation."
+      ],
+      "flozioFit": "Reject until Flozio has verified metrics and measurement context.",
+      "tags": [
+        "metrics",
+        "stats",
+        "count",
+        "responsive",
+        "proof"
+      ],
+      "status": "source-reviewed"
+    },
+    {
+      "id": "cta",
+      "kind": "block",
+      "title": "CTA",
+      "docs": "https://www.launchuicomponents.com/docs/sections/cta",
+      "registry": "https://www.launchuicomponents.com/r/cta.json",
+      "sourcePath": "components/sections/cta/default.tsx",
+      "previewFlavors": [
+        "default",
+        "box",
+        "beam"
+      ],
+      "sourceMappedFlavors": [
+        "default"
+      ],
+      "sourceMappingGaps": [
+        "box",
+        "beam"
+      ],
+      "uses": "Registry source renders centered heading/button(s) over a bottom glow that shifts/fades on group hover. Other two free docs previews show boxed and email-form compositions.",
+      "props": "title, buttons (LinkButton props plus text), className; buttons false or empty hides actions",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority"
+      ],
+      "assets": [],
+      "limitations": [
+        "box and beam are marked Free but are absent from registry/repository free source. Do not infer form submission/validation from the email preview. Default glow has no reduced-motion branch."
+      ],
+      "flozioFit": "Base CTA candidate at a real workflow completion; form flavor unassessed until source is available.",
+      "tags": [
+        "cta",
+        "conversion",
+        "button",
+        "glow",
+        "form",
+        "source-gap"
+      ],
+      "status": "source-reviewed-with-source-missing-exclusions"
+    },
+    {
+      "id": "footer",
+      "kind": "block",
+      "title": "Footer",
+      "docs": "https://www.launchuicomponents.com/docs/sections/footer",
+      "registry": "https://www.launchuicomponents.com/r/footer.json",
+      "sourcePath": "components/sections/footer/default.tsx",
+      "previewFlavors": [
+        "default",
+        "minimal",
+        "5-columns"
+      ],
+      "sourceMappedFlavors": [
+        "default"
+      ],
+      "sourceMappingGaps": [
+        "minimal",
+        "5-columns"
+      ],
+      "uses": "Brand row and configurable link columns above copyright/policies and optional light/dark/system theme menu.",
+      "props": "logo, name, columns, copyright, policies, showModeToggle, className",
+      "dependencies": [
+        "@radix-ui/react-dropdown-menu",
+        "next-themes",
+        "@radix-ui/react-slot"
+      ],
+      "assets": [
+        "local Launch UI SVG default mark"
+      ],
+      "limitations": [
+        "Docs mark minimal and 5-columns Free but free endpoint/repo expose default only. Default demo links/copyright are placeholders."
+      ],
+      "flozioFit": "Candidate after replacing all vendor content with actual Flozio links and legal details.",
+      "tags": [
+        "footer",
+        "link-columns",
+        "theme-toggle",
+        "legal",
+        "source-gap"
+      ],
+      "status": "source-reviewed-with-source-missing-exclusions"
+    }
+  ],
+  "paidOrUnavailable": [
+    {
+      "id": "card",
+      "kind": "standalone",
+      "tier": "paid",
+      "docs": "https://www.launchuicomponents.com/docs/components/card",
+      "reason": "Official installation steps require Launch UI Pro; excluded from free count."
+    },
+    {
+      "id": "bento-grid",
+      "kind": "block-family",
+      "tier": "pro",
+      "docs": "https://www.launchuicomponents.com/docs/sections/bento-grid",
+      "sourceStatus": "paid; source not fetched"
+    },
+    {
+      "id": "carousel",
+      "kind": "block-family",
+      "tier": "pro",
+      "docs": "https://www.launchuicomponents.com/docs/sections/carousel",
+      "sourceStatus": "paid; source not fetched"
+    },
+    {
+      "id": "feature",
+      "kind": "block-family",
+      "tier": "pro",
+      "docs": "https://www.launchuicomponents.com/docs/sections/feature",
+      "sourceStatus": "paid; source not fetched"
+    },
+    {
+      "id": "gallery",
+      "kind": "block-family",
+      "tier": "pro",
+      "docs": "https://www.launchuicomponents.com/docs/sections/gallery",
+      "sourceStatus": "paid; source not fetched"
+    },
+    {
+      "id": "social-proof",
+      "kind": "block-family",
+      "tier": "pro",
+      "docs": "https://www.launchuicomponents.com/docs/sections/social-proof",
+      "sourceStatus": "paid; source not fetched"
+    },
+    {
+      "id": "tabs",
+      "kind": "block-family",
+      "tier": "pro",
+      "docs": "https://www.launchuicomponents.com/docs/sections/tabs",
+      "sourceStatus": "paid; source not fetched"
+    },
+    {
+      "id": "testimonials",
+      "kind": "block-family",
+      "tier": "pro",
+      "docs": "https://www.launchuicomponents.com/docs/sections/testimonials",
+      "sourceStatus": "paid; source not fetched"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "path": "components/logos/figma.tsx",
+      "registryContentSha256": "188f10bb7ed33f95394cb7ab1e0c532167e4bf41379ae88f9dca56009ab18862",
+      "registryContentBytes": 748,
+      "type": "registry:component",
+      "referencedBy": [
+        "logos"
+      ],
+      "pinnedRepoSha256": "b46e4a58ac1f5852e9675ea8ce4da33b6a8130b3763e929284aee2342b2de21d",
+      "pinnedRepoBytes": 766,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/logos/figma.tsx"
+    },
+    {
+      "path": "components/logos/github.tsx",
+      "registryContentSha256": "203a7d8dce03d6d64d35d40b718ec600d854358507d70293905002249970004c",
+      "registryContentBytes": 2341,
+      "type": "registry:component",
+      "referencedBy": [
+        "hero"
+      ],
+      "pinnedRepoSha256": "5e17a8788a762a8afc13d4848e86286e1c272f8c5cea035d53bd2fbebb6a5f9a",
+      "pinnedRepoBytes": 2350,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/logos/github.tsx"
+    },
+    {
+      "path": "components/logos/launch-ui.tsx",
+      "registryContentSha256": "83cad8d85e83a1586934637984cea59f37174d32e9681b9e0cc4039d3363105a",
+      "registryContentBytes": 563,
+      "type": "registry:component",
+      "referencedBy": [
+        "footer",
+        "navbar"
+      ],
+      "pinnedRepoSha256": "9046b1688f8faf5dab36271d6153a0cef9517126942a6b9fc021985d1c192a25",
+      "pinnedRepoBytes": 582,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/logos/launch-ui.tsx"
+    },
+    {
+      "path": "components/logos/react.tsx",
+      "registryContentSha256": "181c1eeadc71733449c2edc4ecc93a3fb440f2149029a353be5f893825539510",
+      "registryContentBytes": 1295,
+      "type": "registry:component",
+      "referencedBy": [
+        "logos"
+      ],
+      "pinnedRepoSha256": "5da1cfb3c530762e6bdff15e019da886f7d997e3c69003bfcab524537bafa6ef",
+      "pinnedRepoBytes": 1326,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/logos/react.tsx"
+    },
+    {
+      "path": "components/logos/shadcn-ui.tsx",
+      "registryContentSha256": "e687273d2651908badb34d377a4aeb8ec5127465a3b3e68e071c7bff1bfadec3",
+      "registryContentBytes": 540,
+      "type": "registry:component",
+      "referencedBy": [
+        "logos"
+      ],
+      "pinnedRepoSha256": "3b2c61e4544a0e6ae102dbc830985b61a5e3aa6d483a975fdba7361317f2ba34",
+      "pinnedRepoBytes": 566,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/logos/shadcn-ui.tsx"
+    },
+    {
+      "path": "components/logos/tailwind.tsx",
+      "registryContentSha256": "5b360830c517fb2777f1414981d5cf20849abdb7aa39a93940f5f2d2baea0297",
+      "registryContentBytes": 1214,
+      "type": "registry:component",
+      "referencedBy": [
+        "logos"
+      ],
+      "pinnedRepoSha256": "454f603719be8757e04c8d1c93755f983cfe4990f21c7c16c12ccf50c448fa71",
+      "pinnedRepoBytes": 1230,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/logos/tailwind.tsx"
+    },
+    {
+      "path": "components/logos/typescript.tsx",
+      "registryContentSha256": "0622776ffd8a7ab7ca2832f080ddc245e6645fb71eecf36d238015f28f1f6024",
+      "registryContentBytes": 2588,
+      "type": "registry:component",
+      "referencedBy": [
+        "logos"
+      ],
+      "pinnedRepoSha256": "6511648be74bb76d7c85d1ef1f266f1952093737d7ad8fa13a310fdabba22f81",
+      "pinnedRepoBytes": 2606,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/logos/typescript.tsx"
+    },
+    {
+      "path": "components/sections/cta/default.tsx",
+      "registryContentSha256": "2d7c710ef28dc1669018870105901063cc418083a57bb09e76d70080b391d009",
+      "registryContentBytes": 1801,
+      "type": "registry:block",
+      "referencedBy": [
+        "cta"
+      ],
+      "pinnedRepoSha256": "676843b5960797941916af71cb5cc8d1212a1ebf1e334deb3dc62039f8fc88b6",
+      "pinnedRepoBytes": 1891,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/sections/cta/default.tsx"
+    },
+    {
+      "path": "components/sections/faq/default.tsx",
+      "registryContentSha256": "04d9d0a43e7b6de04afeb79aab57515818221fa0e8d30af730cd05b1f435e010",
+      "registryContentBytes": 6023,
+      "type": "registry:block",
+      "referencedBy": [
+        "faq"
+      ],
+      "pinnedRepoSha256": "1cccc07a992071b8f2baa2057dccbd5a7733212b499551c3840c6d8c5b92338a",
+      "pinnedRepoBytes": 6205,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/sections/faq/default.tsx"
+    },
+    {
+      "path": "components/sections/footer/default.tsx",
+      "registryContentSha256": "0ba0262a49f8ab2af946fa39269ab253012e142fb6204c6bf3e3054e33d2bcca",
+      "registryContentBytes": 3209,
+      "type": "registry:block",
+      "referencedBy": [
+        "footer"
+      ],
+      "pinnedRepoSha256": "73fff79f67941d8359d436c023cef7c68f10d4e60d8c6c0d3f33e4cef6871a22",
+      "pinnedRepoBytes": 3144,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/sections/footer/default.tsx"
+    },
+    {
+      "path": "components/sections/hero/default.tsx",
+      "registryContentSha256": "2c9ef877d1237d250416c4932e4b4346cdb4b43cbae76128f2662c247252217f",
+      "registryContentBytes": 4141,
+      "type": "registry:block",
+      "referencedBy": [
+        "hero"
+      ],
+      "pinnedRepoSha256": "296d577d852ea94c183abc9ab5bc2ca47680938eef61ad845627540333fc869d",
+      "pinnedRepoBytes": 4272,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/sections/hero/default.tsx"
+    },
+    {
+      "path": "components/sections/items/default.tsx",
+      "registryContentSha256": "2412fe2c710c1527c8cff134768365d455652f0949da7678fb8ccbb38ea1612c",
+      "registryContentBytes": 2930,
+      "type": "registry:block",
+      "referencedBy": [
+        "items"
+      ],
+      "pinnedRepoSha256": "d3fa07e22da6a0763f0ccf76bcf507e63eb58aae86101325ccdeb4c52a9784ec",
+      "pinnedRepoBytes": 3028,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/sections/items/default.tsx"
+    },
+    {
+      "path": "components/sections/logos/default.tsx",
+      "registryContentSha256": "5a04e618df8b0ad1b0d47f0476ffbfb8e2bb176c6e722924744ba10f60541f39",
+      "registryContentBytes": 1815,
+      "type": "registry:block",
+      "referencedBy": [
+        "logos"
+      ],
+      "pinnedRepoSha256": "d8794628a9f6b2446d2fcb15374db8520130fed01a21a799ccac3aeb45db31a2",
+      "pinnedRepoBytes": 1955,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/sections/logos/default.tsx"
+    },
+    {
+      "path": "components/sections/navbar/default.tsx",
+      "registryContentSha256": "8abae4f80d84d123a27e3d141b2629791706ed78685d89fa1dcb8723e6ffd23d",
+      "registryContentBytes": 4315,
+      "type": "registry:block",
+      "referencedBy": [
+        "navbar"
+      ],
+      "pinnedRepoSha256": "0bf62c9c75afc376b8bf234bf5ff38390bf97f5d34e326afa0dbd5fd04a6c563",
+      "pinnedRepoBytes": 4364,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/sections/navbar/default.tsx"
+    },
+    {
+      "path": "components/sections/pricing/default.tsx",
+      "registryContentSha256": "24b9bddcbee4e0b1d3e60b3320d3f4f9d8822a36853fd26a60dc48dbb3bb294e",
+      "registryContentBytes": 3622,
+      "type": "registry:block",
+      "referencedBy": [
+        "pricing"
+      ],
+      "pinnedRepoSha256": "633ca2cc94f442d314395932f27b62bfd81534e77cee850c523aab1340892963",
+      "pinnedRepoBytes": 3842,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/sections/pricing/default.tsx"
+    },
+    {
+      "path": "components/sections/stats/default.tsx",
+      "registryContentSha256": "7a6c0b2a1f7aa9d8f919ae2d835e34265e53cea9e264a8432727e95dcc8c4759",
+      "registryContentBytes": 2434,
+      "type": "registry:block",
+      "referencedBy": [
+        "stats"
+      ],
+      "pinnedRepoSha256": "973db1079dc87cdca595d5bfaf1ff54de03952feb6e1f1be8a76e8bb73f5b708",
+      "pinnedRepoBytes": 2639,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/sections/stats/default.tsx"
+    },
+    {
+      "path": "components/ui/accordion.tsx",
+      "registryContentSha256": "34c6e5ed17f92d78a1af87278fa4bbdbb63d6050a4153327f751db81b9c8ba96",
+      "registryContentBytes": 2067,
+      "type": "registry:ui",
+      "referencedBy": [
+        "faq"
+      ],
+      "pinnedRepoSha256": "dab741d98e3fa59fdf5ad6e5b50ae96467fc94cad61649fa593da5562d48a19f",
+      "pinnedRepoBytes": 2133,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/accordion.tsx"
+    },
+    {
+      "path": "components/ui/badge.tsx",
+      "registryContentSha256": "5bcff95f3345e755574c3f478c61716e38445b58cf43f0ac8a69b93a8a54ff50",
+      "registryContentBytes": 1685,
+      "type": "registry:ui",
+      "referencedBy": [
+        "badge",
+        "hero",
+        "logos"
+      ],
+      "pinnedRepoSha256": "6a4141373615baa1adb18b2661b1278dad87f96f6a69a1e7feac46cdbd4d74ac",
+      "pinnedRepoBytes": 1740,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/badge.tsx"
+    },
+    {
+      "path": "components/ui/button.tsx",
+      "registryContentSha256": "211f3ba02eb20b4a10fe0a8d630fbd3ac2685d861b6a0d6ebf12ca11ceed3ab0",
+      "registryContentBytes": 2034,
+      "type": "registry:ui",
+      "referencedBy": [
+        "button",
+        "cta",
+        "footer",
+        "hero",
+        "navbar"
+      ],
+      "pinnedRepoSha256": "2ea4112845e9c01fb15130af1426129f79feb737d941e5e1663fb0a1af907db5",
+      "pinnedRepoBytes": 2094,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/button.tsx"
+    },
+    {
+      "path": "components/ui/dropdown-menu.tsx",
+      "registryContentSha256": "215c6953376ff0683cd6057b0860125eaffff0dd0a3391246836347b28c623b4",
+      "registryContentBytes": 8184,
+      "type": "registry:ui",
+      "referencedBy": [
+        "footer"
+      ],
+      "pinnedRepoSha256": "81afd9dd112ff36832890a27651b5af7f26161a2c00348a2626d36ae892209c3",
+      "pinnedRepoBytes": 8438,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/dropdown-menu.tsx"
+    },
+    {
+      "path": "components/ui/footer.tsx",
+      "registryContentSha256": "a3f4a34fd7fb9b0671379bb624c7abf0b4c2926c1cb65d7f9d144f84b6da1fbd",
+      "registryContentBytes": 1232,
+      "type": "registry:ui",
+      "referencedBy": [
+        "footer"
+      ],
+      "pinnedRepoSha256": "409850a5220e145d426078adf35e45f80ccf757adc6f62d5debd9654ac992401",
+      "pinnedRepoBytes": 1283,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/footer.tsx"
+    },
+    {
+      "path": "components/ui/glow.tsx",
+      "registryContentSha256": "26c5ede41aec3868403ea54238e5f0f5fd8895f7950239bc2fcf5d1f6734c8f5",
+      "registryContentBytes": 1298,
+      "type": "registry:ui",
+      "referencedBy": [
+        "cta",
+        "glow",
+        "hero"
+      ],
+      "pinnedRepoSha256": "7e115ee3f6b2ee6175f1a8d126f3aceee30831089a12ffd30dfa0c89940b3167",
+      "pinnedRepoBytes": 1346,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/glow.tsx"
+    },
+    {
+      "path": "components/ui/item.tsx",
+      "registryContentSha256": "fcafb27b68481856cbf24148e3a16a65ad94c7384705e1a60bf9b50c7fde440d",
+      "registryContentBytes": 1143,
+      "type": "registry:ui",
+      "referencedBy": [
+        "items"
+      ],
+      "pinnedRepoSha256": "bdd654441a084d0a665cb2bf65e12891bb0ca93fdb476ba8896b2044e4fc6c62",
+      "pinnedRepoBytes": 1194,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/item.tsx"
+    },
+    {
+      "path": "components/ui/link-button.tsx",
+      "registryContentSha256": "e691da739d933b7c5741907697edfbc24cffdb45e450e2d98f71bae38baa8a3a",
+      "registryContentBytes": 706,
+      "type": "registry:ui",
+      "referencedBy": [
+        "cta",
+        "hero"
+      ],
+      "pinnedRepoSha256": "0dfb157950be674d9dc36c50762980b7ad76082309423c30d2031bb374e924ce",
+      "pinnedRepoBytes": 738,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/link-button.tsx"
+    },
+    {
+      "path": "components/ui/logo.tsx",
+      "registryContentSha256": "672dd1689fb8faea75382b64eec3f1355730dd811e48904565fe5cea691bba0e",
+      "registryContentBytes": 1073,
+      "type": "registry:ui",
+      "referencedBy": [
+        "logos"
+      ],
+      "pinnedRepoSha256": "8f32f7b70e7cfd34aeee2ebf2b735609673ccb51b77b6fc6968d09f8576f6791",
+      "pinnedRepoBytes": 1122,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/logo.tsx"
+    },
+    {
+      "path": "components/ui/mockup.tsx",
+      "registryContentSha256": "07ee1a74664856d10c795e3f8b51928f99ec70b3fbc681baa508196b1bb284a3",
+      "registryContentBytes": 1434,
+      "type": "registry:ui",
+      "referencedBy": [
+        "hero",
+        "mockup"
+      ],
+      "pinnedRepoSha256": "6ae2c597fec8f56cd3ed2206fdbe964c0aec90e0594ca6df99694a581d8fc2d7",
+      "pinnedRepoBytes": 1500,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/mockup.tsx"
+    },
+    {
+      "path": "components/ui/mode-toggle.tsx",
+      "registryContentSha256": "20f4f84922ec37ae098c2c36531cdc0eb6b733008a53ae31b5ce9142b7ffb528",
+      "registryContentBytes": 1180,
+      "type": "registry:ui",
+      "referencedBy": [
+        "footer"
+      ],
+      "pinnedRepoSha256": "60ea766d8166eaf3da3c2a07aa5d9cf0e60afebd21056252f9bf004c0edc9a1a",
+      "pinnedRepoBytes": 1222,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/mode-toggle.tsx"
+    },
+    {
+      "path": "components/ui/navbar.tsx",
+      "registryContentSha256": "d9b64ef977b38f61fc1ceb1e1d3bf1d1dafef0ef6606dd10f07191e103de8281",
+      "registryContentBytes": 1047,
+      "type": "registry:ui",
+      "referencedBy": [
+        "navbar"
+      ],
+      "pinnedRepoSha256": "6dd30bbe4d16e74ab32aecaac46a28c74537456114d148ce177acfd96b0e58c4",
+      "pinnedRepoBytes": 1092,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/navbar.tsx"
+    },
+    {
+      "path": "components/ui/navigation-menu.tsx",
+      "registryContentSha256": "28d28dfe9d20818e4ce826d269c61b37f6075dd0984c303b7c854bf580350ccd",
+      "registryContentBytes": 6781,
+      "type": "registry:ui",
+      "referencedBy": [
+        "navbar"
+      ],
+      "pinnedRepoSha256": "304217c1b127b97662aabd1bccd5b0281bd34dd6656d9d692ab83ad125ac5bcb",
+      "pinnedRepoBytes": 6949,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/navigation-menu.tsx"
+    },
+    {
+      "path": "components/ui/navigation.tsx",
+      "registryContentSha256": "c8180fa4362a40f35e1a98c8ba45384b7f573a6a0c4094514c6d80c3fbd03b14",
+      "registryContentBytes": 6914,
+      "type": "registry:ui",
+      "referencedBy": [
+        "navbar"
+      ],
+      "pinnedRepoSha256": "0b5fb09a9774d2a1f94c8fec90909586c685948505e079b393ab81e3005f18f5",
+      "pinnedRepoBytes": 6972,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/navigation.tsx"
+    },
+    {
+      "path": "components/ui/pricing-column.tsx",
+      "registryContentSha256": "57d138794b62627950e5efbafb255b07f47e166230e584d2ddebf3e683c28d16",
+      "registryContentBytes": 4698,
+      "type": "registry:ui",
+      "referencedBy": [
+        "pricing"
+      ],
+      "pinnedRepoSha256": "b7fd397f798fdda9d45491f7a82890d0fffed3e4ad5c51cac2e4debf1b65adf9",
+      "pinnedRepoBytes": 4844,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/pricing-column.tsx"
+    },
+    {
+      "path": "components/ui/screenshot.tsx",
+      "registryContentSha256": "2792cb20f003a674c2b9be5ba4e9bad654eb0c198c902fa002cb4e16e79b0b25",
+      "registryContentBytes": 1162,
+      "type": "registry:ui",
+      "referencedBy": [
+        "hero",
+        "screenshot"
+      ],
+      "pinnedRepoSha256": "e35a53bef08b2e34512e61c62450a717d0b039a246dcbf316ea9bee0024b63df",
+      "pinnedRepoBytes": 1222,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/screenshot.tsx"
+    },
+    {
+      "path": "components/ui/sheet.tsx",
+      "registryContentSha256": "b8b6bd583c13248527ccc28653b499ed473b1ae3e33f12189edba81a727002fe",
+      "registryContentBytes": 4859,
+      "type": "registry:ui",
+      "referencedBy": [
+        "navbar"
+      ],
+      "pinnedRepoSha256": "b043c0fe3c1f889e340ea3c7ad3f51aafc9640f9e0bd1223e86d0674a63ecc66",
+      "pinnedRepoBytes": 5021,
+      "registryMatchesPinnedRepo": false,
+      "pinnedRepoUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/sheet.tsx"
+    }
+  ],
+  "registryPayloads": [
+    {
+      "name": "badge",
+      "type": "registry:ui",
+      "url": "https://www.launchuicomponents.com/r/badge.json",
+      "sha256": "42ba90920701f57573bc4f2c08abcefda71059fa6f60c253d4ada938bfe0dc7e",
+      "bytes": 2234,
+      "fileReferences": 1,
+      "declaredDependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority"
+      ],
+      "registryDependencies": []
+    },
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "url": "https://www.launchuicomponents.com/r/button.json",
+      "sha256": "30af3abf38cee9611fc0129ac7b81fb3432fdb8952800533ffa4841e030f6f1b",
+      "bytes": 2605,
+      "fileReferences": 1,
+      "declaredDependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority"
+      ],
+      "registryDependencies": []
+    },
+    {
+      "name": "cta",
+      "type": "registry:block",
+      "url": "https://www.launchuicomponents.com/r/cta.json",
+      "sha256": "1f43ed6acea92da92c2e175279358a61da87dd349752f8ee54cd7318a49373ab",
+      "bytes": 7210,
+      "fileReferences": 4,
+      "declaredDependencies": [
+        "@radix-ui/react-slot"
+      ],
+      "registryDependencies": [
+        "https://launchuicomponents.com/r/button.json",
+        "https://launchuicomponents.com/r/glow.json"
+      ]
+    },
+    {
+      "name": "faq",
+      "type": "registry:block",
+      "url": "https://www.launchuicomponents.com/r/faq.json",
+      "sha256": "efd7d2cd6a710117f8c58bc1daba0aa7f5f896add45aebcb0ac9b9785d6ec865",
+      "bytes": 9085,
+      "fileReferences": 2,
+      "declaredDependencies": [
+        "@radix-ui/react-icons",
+        "@radix-ui/react-accordion"
+      ],
+      "registryDependencies": []
+    },
+    {
+      "name": "footer",
+      "type": "registry:block",
+      "url": "https://www.launchuicomponents.com/r/footer.json",
+      "sha256": "98c37d1b22f8596306664662b03d5efcad8e826ac2fd8d6352ee06990e6507b4",
+      "bytes": 18606,
+      "fileReferences": 6,
+      "declaredDependencies": [
+        "@radix-ui/react-icons",
+        "@radix-ui/react-dropdown-menu",
+        "next-themes"
+      ],
+      "registryDependencies": [
+        "https://launchuicomponents.com/r/button.json"
+      ]
+    },
+    {
+      "name": "glow",
+      "type": "registry:ui",
+      "url": "https://www.launchuicomponents.com/r/glow.json",
+      "sha256": "4b598ea08782336ab4f366b1755192e0ec2587f05fd9a1a959962d8f887a84e7",
+      "bytes": 1799,
+      "fileReferences": 1,
+      "declaredDependencies": [
+        "class-variance-authority"
+      ],
+      "registryDependencies": []
+    },
+    {
+      "name": "hero",
+      "type": "registry:block",
+      "url": "https://www.launchuicomponents.com/r/hero.json",
+      "sha256": "3537f2b2e05530e8a32aa06f70ce535f6a23c6f646f91e847a7e2511f6e759f1",
+      "bytes": 17407,
+      "fileReferences": 8,
+      "declaredDependencies": [
+        "@radix-ui/react-slot",
+        "lucide-react",
+        "next-themes"
+      ],
+      "registryDependencies": [
+        "https://launchuicomponents.com/r/button.json",
+        "https://launchuicomponents.com/r/badge.json",
+        "https://launchuicomponents.com/r/mockup.json",
+        "https://launchuicomponents.com/r/glow.json",
+        "https://launchuicomponents.com/r/screenshot.json"
+      ]
+    },
+    {
+      "name": "items",
+      "type": "registry:block",
+      "url": "https://www.launchuicomponents.com/r/items.json",
+      "sha256": "deabf7c094e558cad6e268561af5c112a878d6c0061f5d5582fd5d8acfd6dc2c",
+      "bytes": 4966,
+      "fileReferences": 2,
+      "declaredDependencies": [
+        "@radix-ui/react-slot",
+        "lucide-react"
+      ],
+      "registryDependencies": []
+    },
+    {
+      "name": "logos",
+      "type": "registry:block",
+      "url": "https://www.launchuicomponents.com/r/logos.json",
+      "sha256": "6b12528d5ea40d090ca8056684e5a030e5d7283c0a7c2e33cd10c4e7f38513e6",
+      "bytes": 13116,
+      "fileReferences": 8,
+      "declaredDependencies": [
+        "@radix-ui/react-slot"
+      ],
+      "registryDependencies": [
+        "https://launchuicomponents.com/r/badge.json"
+      ]
+    },
+    {
+      "name": "mockup",
+      "type": "registry:ui",
+      "url": "https://www.launchuicomponents.com/r/mockup.json",
+      "sha256": "dd802d429a18b9a96cd34d0dd94425953d401063e7106bd00050fb16f1a76732",
+      "bytes": 1952,
+      "fileReferences": 1,
+      "declaredDependencies": [
+        "class-variance-authority"
+      ],
+      "registryDependencies": []
+    },
+    {
+      "name": "navbar",
+      "type": "registry:block",
+      "url": "https://www.launchuicomponents.com/r/navbar.json",
+      "sha256": "b469e852511f88de88e489fe7efe6d608e7433e730513650dc38ffb953c38d6a",
+      "bytes": 29364,
+      "fileReferences": 7,
+      "declaredDependencies": [
+        "@radix-ui/react-slot",
+        "@radix-ui/react-dialog",
+        "@radix-ui/react-navigation-menu",
+        "@radix-ui/react-icons",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://launchuicomponents.com/r/button.json"
+      ]
+    },
+    {
+      "name": "pricing",
+      "type": "registry:block",
+      "url": "https://www.launchuicomponents.com/r/pricing.json",
+      "sha256": "857d5909b2440d17855b645050ad94c16b4ed474a47f8aa76a4b6886f6133602",
+      "bytes": 9479,
+      "fileReferences": 2,
+      "declaredDependencies": [
+        "@radix-ui/react-slot",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://launchuicomponents.com/r/button.json"
+      ]
+    },
+    {
+      "name": "screenshot",
+      "type": "registry:ui",
+      "url": "https://www.launchuicomponents.com/r/screenshot.json",
+      "sha256": "38508d817f5a6091aa1ecb0b8052aaf544882d8d011cffc80e1e087fb916e68c",
+      "bytes": 1694,
+      "fileReferences": 1,
+      "declaredDependencies": [
+        "next-themes"
+      ],
+      "registryDependencies": []
+    },
+    {
+      "name": "stats",
+      "type": "registry:block",
+      "url": "https://www.launchuicomponents.com/r/stats.json",
+      "sha256": "e08e5d1afaa64d7630b1adc661176665ef043d762f70f4ed34c88de999f1c59e",
+      "bytes": 3028,
+      "fileReferences": 1,
+      "declaredDependencies": [
+        "@radix-ui/react-slot"
+      ],
+      "registryDependencies": []
+    }
+  ],
+  "officialDependencies": {
+    "runtime": [
+      "@radix-ui/react-accordion@^1.2.20",
+      "@radix-ui/react-dialog@^1.1.23",
+      "@radix-ui/react-dropdown-menu@^2.1.24",
+      "@radix-ui/react-icons@^1.3.2",
+      "@radix-ui/react-navigation-menu@^1.2.22",
+      "@radix-ui/react-slot@^1.3.3",
+      "class-variance-authority@^0.7.1",
+      "clsx@^2.1.1",
+      "lucide-react@^1.40.0",
+      "next@16.3.4",
+      "next-themes@^0.4.6",
+      "react@19.2.8",
+      "react-dom@19.2.8",
+      "tailwind-merge@^3.6.0",
+      "tw-animate-css@^1.4.0"
+    ],
+    "dev": [
+      "tailwindcss@^4.3.3",
+      "typescript@^6.0.3"
+    ]
+  },
+  "officialDocsPages": [
+    {
+      "url": "https://www.launchuicomponents.com/docs/components/badge",
+      "captureFile": "docs-components-badge.html",
+      "bytes": 216569,
+      "sha256": "49076343218629e04dd96e9bdb58e49f91f5e9ddeff515ee0ed270fb1923446d",
+      "retrievedAt": "2026-10-30"
+    },
+    {
+      "url": "https://www.launchuicomponents.com/docs/components/button",
+      "captureFile": "docs-components-button.html",
+      "bytes": 282724,
+      "sha256": "ed3d9f11939cd7c738fc88f713e631b9ead92aa49712b9759b2218768d20d431",
+      "retrievedAt": "2026-10-30"
+    },
+    {
+      "url": "https://www.launchuicomponents.com/docs/components/card",
+      "captureFile": "docs-components-card.html",
+      "bytes": 147773,
+      "sha256": "3d93baa72ae78ddf3d934e99c9a266bc3416dc7b0b745db6e9f1bec6c597c557",
+      "retrievedAt": "2026-10-30"
+    },
+    {
+      "url": "https://www.launchuicomponents.com/docs/components/glow",
+      "captureFile": "docs-components-glow.html",
+      "bytes": 190488,
+      "sha256": "24c3833ad96c01391d39177d83090ef2428310e778bbad16e65d682ec3cca26e",
+      "retrievedAt": "2026-10-30"
+    },
+    {
+      "url": "https://www.launchuicomponents.com/docs/components/mockup",
+      "captureFile": "docs-components-mockup.html",
+      "bytes": 157616,
+      "sha256": "e24f3d9d4f304bb43d6bc015a27747470ad6b2488a5c9eade96e7c2457c75633",
+      "retrievedAt": "2026-10-30"
+    },
+    {
+      "url": "https://www.launchuicomponents.com/docs/components/screenshot",
+      "captureFile": "docs-components-screenshot.html",
+      "bytes": 153214,
+      "sha256": "5ef7a12b752b9273a023df2addd97cbacc8536466f72b928a5f0b499409b3f3e",
+      "retrievedAt": "2026-10-30"
+    },
+    {
+      "url": "https://www.launchuicomponents.com/docs/sections/cta",
+      "captureFile": "docs-sections-cta.html",
+      "bytes": 348288,
+      "sha256": "b352e5601ef37accdc0f3c19c000d8767476b2f9c2c5f2f64658188195c91816",
+      "retrievedAt": "2026-10-30"
+    },
+    {
+      "url": "https://www.launchuicomponents.com/docs/sections/faq",
+      "captureFile": "docs-sections-faq.html",
+      "bytes": 387681,
+      "sha256": "29d1cd4c7f7d3fba21997edc0db1ad583fb388e68a2b0f7322f10f12a2958995",
+      "retrievedAt": "2026-10-30"
+    },
+    {
+      "url": "https://www.launchuicomponents.com/docs/sections/footer",
+      "captureFile": "docs-sections-footer.html",
+      "bytes": 548618,
+      "sha256": "3dc162ce348f9429542bf3e023042e39fc0bea16a41a117a4ae24be6efe8cd28",
+      "retrievedAt": "2026-10-30"
+    },
+    {
+      "url": "https://www.launchuicomponents.com/docs/sections/hero",
+      "captureFile": "docs-sections-hero.html",
+      "bytes": 367563,
+      "sha256": "cce2174d0680735a35d90123cf8befd91118d53820afd0cfa7eb1c91f633b0f2",
+      "retrievedAt": "2026-10-30"
+    },
+    {
+      "url": "https://www.launchuicomponents.com/docs/sections/items",
+      "captureFile": "docs-sections-items.html",
+      "bytes": 302404,
+      "sha256": "56ff1f3d7bdec75f97eff7626496651b5ed128145fdd4f68c1a3e47d75da6059",
+      "retrievedAt": "2026-10-30"
+    },
+    {
+      "url": "https://www.launchuicomponents.com/docs/sections/logos",
+      "captureFile": "docs-sections-logos.html",
+      "bytes": 1595289,
+      "sha256": "987d42ea5c40ebab577aa43d25ee90519d57dd6aad4398f925db93587e54fa38",
+      "retrievedAt": "2026-10-30"
+    },
+    {
+      "url": "https://www.launchuicomponents.com/docs/sections/navbar",
+      "captureFile": "docs-sections-navbar.html",
+      "bytes": 340468,
+      "sha256": "36ac7ec6be34da1b4f20e5b9487d9bb49db2b1d798610535cf34400a183856ab",
+      "retrievedAt": "2026-10-30"
+    },
+    {
+      "url": "https://www.launchuicomponents.com/docs/sections/pricing",
+      "captureFile": "docs-sections-pricing.html",
+      "bytes": 413071,
+      "sha256": "e4424196ae3abbcf29a9d59ea3eea47b7da6cfe01e9eaebbb86f168e7ce9bee8",
+      "retrievedAt": "2026-10-30"
+    },
+    {
+      "url": "https://www.launchuicomponents.com/docs/sections/stats",
+      "captureFile": "docs-sections-stats.html",
+      "bytes": 259450,
+      "sha256": "2a943cf35f314d605804c3e7f285f3766af805c1427a1e6445c58f94a20c196b",
+      "retrievedAt": "2026-10-30"
+    }
+  ],
+  "inventoryMismatches": [
+    {
+      "claim": "README Included section list shows eight block types and omits Pricing.",
+      "evidence": "Official Pricing docs and /r/pricing.json are present; the official pricing card says the free tier contains nine blocks/sections.",
+      "resolution": "Count nine public free block endpoints; record README as stale/incomplete for the free-section inventory."
+    },
+    {
+      "claim": "Pinned repository files and current CLI registry payloads match.",
+      "evidence": "All 33 referenced path pairs were compared; none are byte-identical. The registry content differs from repository commit b0d4d5b, including default URLs/imports and other edits.",
+      "resolution": "Registry payloads are primary current CLI source and are hashed independently; pinned repository files remain a secondary reference."
+    }
+  ]
+}

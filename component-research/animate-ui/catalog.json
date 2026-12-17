@@ -1,0 +1,19 @@
+{
+  "library": "Animate UI",
+  "officialSite": "https://animate-ui.com/",
+  "status": "source-review-in-progress",
+  "retrievedAt": null,
+  "sourceRepository": null,
+  "sourceRevision": null,
+  "license": null,
+  "counts": {
+    "reactCliAdapterRecords": 66,
+    "cliExportedFlavors": 62,
+    "documentedEffectPrimitives": 50,
+    "vueRegistryItems": 787,
+    "vueReactIconPairsVerified": 773,
+    "vueReactOtherPairsCompared": 14,
+    "liveVerified": 0
+  },
+  "researchCursor": "All 66 adapter sources, 50 documented effect primitives and 787 Vue registry records are reconciled and source-reviewed. Source audit next: confirm documented example/asset dependency ledger and excluded/stale records; no runtime verification was requested."
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "library": "Frimousse",
+  "officialSite": "https://frimousse.liveblocks.io/",
+  "sourceRepository": "https://github.com/liveblocks/frimousse",
+  "reviewDate": "2026-11-01",
+  "inventoryStatus": "source-complete",
+  "sourceRevision": "5723fc11a8162b3b795cd2f5d1164bd6795ae30e",
+  "release": "v0.4.0",
+  "license": "MIT",
+  "scope": {
+    "components": "One compound EmojiPicker with nine named parts: Root, Search, Viewport, List, Loading, Empty, ActiveEmoji, SkinTone, SkinToneSelector.",
+    "supportApis": ["defaultEmojiDataResolver", "createEmojiDataCache", "getEmojiDetails", "useEmojiDetails", "useActiveEmoji", "useSkinTone"],
+    "officialCompositions": "Current shadcn registry UI payload, v0 emoji-picker block, v0 emoji-picker-popover block, and official styled usage examples.",
+    "sourceAccess": "Public source cloned read-only and pinned; package, behavior-bearing implementation/data/store/types/hooks, registry payloads, and official examples reviewed."
+  },
+  "completion": {
+    "compoundComponents": 1,
+    "namedParts": 9,
+    "supportApis": 6,
+    "registryPayloads": 3,
+    "sourceReviewed": 1,
+    "sourceTotal": 1,
+    "sourceReviewedParts": 9,
+    "sourceTotalParts": 9,
+    "liveVerified": 0,
+    "sourceGoalStatus": "source-complete"
+  },
+  "sourceHashes": {
+    "package.json": "3b1ea6752ca5555ccc7ae370d8c11c088656fdeefec1f316c292ccc2307292d9",
+    "README.md": "9e70920888fc2b0c9d7ac0759f3800d8316e823d70e6c8c682cd42562271251f",
+    "LICENSE": "d7cb8afdb4b1c9e2fc4cca40afb8d75283a8565aa22059b218fc9acfc715c1c6",
+    "src/components/emoji-picker.tsx": "982552b77d3fc2dc04add9136c3025486ab6b66623fb6ea6169e148816eec9f7",
+    "src/types.ts": "bf84cc99591d1254ae1689de6f95884038135191ede147f2622d1e4c9236e296",
+    "src/store.ts": "78b339dbbd63ef487516cd1ad513b037fe82cb88262e083b6fe2273d08d2653e",
+    "src/data/emoji.ts": "2818a445bb2ff3a6248bddd6ce681f0f27110aa7196279f7e06caf20d512dc89",
+    "src/data/emoji-picker.ts": "e67dc8a6044f5dad40a3507f62c7a670bf40ecdf4221b1dda8c9fbbb5a503969",
+    "src/data/emoji-data-store.ts": "f2d95cb3c4a1b296f98b5d82bbf6aa825f825cf5eeb08d98cdbb9c3461f7b005",
+    "src/data/emoji-data-cache.ts": "36b302f2bb6c2bdc5d3175f9e06ff64691f067898948416efd6bcde90cf5cbc0",
+    "src/data/get-emoji-details.ts": "cdd8dc4f9bfec497c5ffa18c6bffee27e5ad90d2e4b917e5167e315bab347550",
+    "src/hooks.ts": "93e97ba5371319f125413c1c9fa694250f8cc0c066534db31de552bdecc4d98c",
+    "src/hooks/use-emoji-details.ts": "32ba15ecd9d92c9609079cb2e32bbd8127505e2257d85f651a8d855c4b6d06e7",
+    "src/utils/is-emoji-supported.ts": "d21a9424778d9371f65200f0b9704d4c6281a07996fe5b8f504953c0fd1ab492",
+    "src/utils/get-skin-tone-variations.ts": "e9378bfa95fbab9cc3494f5b798cb9f85d680d3ac7baeb462f5df37fe7176300",
+    "site/src/components/ui/emoji-picker.tsx": "2a963beb592c4a99282b5b79c4c305c12700981b24417aafef7db3fd1ab8d97c",
+    "site/src/examples/usage/usage.client.tsx": "71156ca3e6ba48160ca3c415f67a4ffa59bde4d72deeed23864b79f474cf3565",
+    "site/src/examples/shadcnui/ui/emoji-picker.tsx": "a963ab08fabd4ad0a738e747c9c2de7d0259a473c8503aa1a728d1ddc88d375a",
+    "site/src/examples/shadcnui/shadcnui-popover.client.tsx": "effc9ef297b3df42f9bbeb77f6915cfdbf7cdd5ac4f616c147d040e253ad3e46",
+    "site/public/registry/emoji-picker.json": "8d378bf70c0271a144c2de2287d527e383426251f418addfee7690aff7b5ddff",
+    "site/public/registry/v0/emoji-picker.json": "221a267a418913bbe09a23bcdbde58fbf14be278b47686e4b9a24ce6c31509e",
+    "site/public/registry/v0/emoji-picker-popover.json": "8f5b60f68c567d92ebf0aa4a3c41edbd9caa8630401fab1907dcce76762339db"
+  },
+  "records": [
+    {
+      "id": "emoji-picker",
+      "name": "EmojiPicker compound component",
+      "type": "composable-react-picker",
+      "freeStatus": "public MIT npm package and public registry component",
+      "status": "source-reviewed",
+      "sourceUrl": "https://github.com/liveblocks/frimousse/blob/5723fc11a8162b3b795cd2f5d1164bd6795ae30e/src/components/emoji-picker.tsx",
+      "officialDocs": "https://frimousse.liveblocks.io/",
+      "description": "Unstyled, virtualized, category-grouped Unicode emoji picker, built by composing Root, Search, Viewport, List, Loading, Empty, ActiveEmoji, SkinTone and SkinToneSelector.",
+      "parts": [
+        {"name":"Root","role":"shared state, data resolver, focus, keyboard grid navigation and selection callback","api":"locale, columns, skinTone, emojiVersion, emojibaseUrl, resolveEmojiData, sticky, onEmojiSelect, standard div props","defaults":"Runtime locale en, columns 9, skinTone none, sticky true. Type docs say 10 columns; pinned implementation uses 9."},
+        {"name":"Search","role":"native text input for localized label/tag filtering","api":"standard input props and frimousse-search marker"},
+        {"name":"Viewport","role":"scroll container and measured geometry for virtual list","api":"standard div props, ResizeObserver sizes"},
+        {"name":"List","role":"virtualized grid grouped by category","api":"components override for Row, Emoji, CategoryHeader; row/header child dimensions must stay uniform"},
+        {"name":"Loading","role":"customizable loading presentation while data is pending","api":"span props/children"},
+        {"name":"Empty","role":"customizable no-results presentation; render callback receives search string","api":"span props/children"},
+        {"name":"ActiveEmoji","role":"render prop for pointer/keyboard active localized emoji"},
+        {"name":"SkinTone","role":"render prop for selected tone, tone setter and variations for a specified glyph"},
+        {"name":"SkinToneSelector","role":"button that cycles/selects skin tones and announces current selection","api":"button props, visual emoji, accessible label"}
+      ],
+      "behavior": "Default resolver loads locale data/messages from Emojibase CDN, checks browser glyph support and filters unsupported emoji, uses ETag/localStorage data cache and sessionStorage support metadata; custom resolver can load synchronously/asynchronously and is aborted when stale. Search updates a virtualized grid. Pointer movement sets active emoji; arrows move grid cursor; Enter selects; click/tap selects and calls onEmojiSelect. Skin tone selector updates shared tone. Loading/empty and active emoji are composable. Data is text glyphs, not image assets. No popover is included.",
+      "dependencies": {"runtimePeer":"React ^18 || ^19","optionalPeer":"TypeScript >=5.1","dataSource":"Emojibase CDN by default, replaceable/self-hostable","packageRuntimeDependencies":[]},
+      "accessibility": "Native input/buttons, arrow-key/Enter interaction, focus management, aria grid row/column/current state, active label live announcement; consumer provides accessible name, loading/empty labels and popover focus/dismissal behavior.",
+      "motion": "Core is unstyled and has no motion preset/reduced-motion branch. Transitions/spinner in examples are styling choices; touch uses normal button activation, not a special drag gesture.",
+      "limitations": ["Unstyled by design; consumer must supply dimensions, color, grid/active states, focus indicator and usable empty/loading states.", "Default data needs network access to Emojibase CDN; locale/source can be self-hosted.", "Only Unicode text emoji are supported; appearance depends on OS/browser font.", "Custom virtualized row/category-header/emoji renderers must keep stable dimensions.", "No popover, dialog, message composer, save/send behavior included."],
+      "flavors": [
+        {"name":"Unstyled package primitives","sourceFiles":["src/components/emoji-picker.tsx"],"comparison":"Primary behavior and composable nine-part API."},
+        {"name":"Official styled site example","sourceFiles":["site/src/examples/usage/usage.client.tsx","site/src/components/ui/emoji-picker.tsx"],"comparison":"Dark/light neutral fixed panel, search, grid, sticky category headers and active state; example toast only. CSS/Tailwind styling, no engine changes."},
+        {"name":"Current shadcn registry UI","sourceFiles":["site/public/registry/emoji-picker.json"],"comparison":"Local wrapper exports styled picker/search/viewport/row/emoji/category/footer; lucide-react icons and data-slot attrs; same engine, adds lucide-react dependency."},
+        {"name":"v0 registry blocks","sourceFiles":["site/public/registry/v0/emoji-picker.json","site/public/registry/v0/emoji-picker-popover.json"],"comparison":"Standalone v0 styling and separate shadcn Popover composition. Popover flavor closes on select, depends on external Popover/Button and is not part of Frimousse runtime."}
+      ],
+      "examples": [
+        {"id":"usage","status":"source-reviewed","source":"site/src/examples/usage/usage.client.tsx","behavior":"select calls a demo toast"},
+        {"id":"shadcn-standalone","status":"source-reviewed","source":"site/src/examples/shadcnui/shadcnui.client.tsx","behavior":"styled picker, selected emoji callback"},
+        {"id":"shadcn-popover","status":"source-reviewed","source":"site/src/examples/shadcnui/shadcnui-popover.client.tsx","behavior":"external controlled popover closes on selection"},
+        {"id":"current-registry-ui","status":"source-reviewed","source":"site/public/registry/emoji-picker.json","behavior":"one current shadcn UI component payload"},
+        {"id":"v0-picker","status":"source-reviewed","source":"site/public/registry/v0/emoji-picker.json","behavior":"unstyled engine in v0 registry block"},
+        {"id":"v0-popover-picker","status":"source-reviewed","source":"site/public/registry/v0/emoji-picker-popover.json","behavior":"engine composed with Popover; selection closes it"}
+      ],
+      "flozioFit": "conditional: a message/reaction composer or feedback workflow if it is actually part of the product. It adds no standalone Flozio function without that context. Choose a self-hosted/localized data source and add a real dialog/popover shell if needed.",
+      "tags": ["emoji", "picker", "search", "virtualized grid", "keyboard navigation", "skin tone", "localization", "reaction", "composer", "popover example"],
+      "evidenceType": "pinned-source-official-docs-registry-and-examples",
+      "sourceRevision": "5723fc11a8162b3b795cd2f5d1164bd6795ae30e"
+    }
+  ]
+}

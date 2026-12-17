@@ -1,0 +1,2343 @@
+{
+  "library": "Astryx stable core component list",
+  "revision": "v0.7.5 / 776dfd37e4de643cff05503b9eada1c31cbad7c9",
+  "retrievalDate": "2026-10-31",
+  "method": "Source-derived reproduction of discoverComponents() in component-discovery.mjs, joined with core package export metadata and catalog record names. This is not a live CLI invocation.",
+  "publishedListEntries": 173,
+  "visualComponentDenominator": 170,
+  "supportProvidersExcludedFromVisualDenominator": [
+    {
+      "name": "InternationalizationProvider",
+      "recordId": "support:i18n",
+      "reason": "provides locale/direction and message context; renders no UI"
+    },
+    {
+      "name": "MediaTheme",
+      "recordId": "support:theme",
+      "reason": "media-aware image/surface theme context; no standalone visual control"
+    },
+    {
+      "name": "Theme",
+      "recordId": "support:theme",
+      "reason": "theme context/provider; no standalone visual control"
+    }
+  ],
+  "mappedEntries": 173,
+  "unmappedEntries": 0,
+  "groupCount": 77,
+  "groups": [
+    {
+      "group": "AppShell",
+      "items": [
+        {
+          "name": "AppShell",
+          "group": "AppShell",
+          "sourceFile": "packages/core/src/AppShell/AppShell.tsx",
+          "docFile": "packages/core/src/AppShell/AppShell.doc.mjs",
+          "catalogRecordIds": [
+            "AppShell"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "AspectRatio",
+      "items": [
+        {
+          "name": "AspectRatio",
+          "group": null,
+          "sourceFile": "packages/core/src/AspectRatio/AspectRatio.tsx",
+          "docFile": "packages/core/src/AspectRatio/AspectRatio.doc.mjs",
+          "catalogRecordIds": [
+            "AspectRatio"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Avatar",
+      "items": [
+        {
+          "name": "Avatar",
+          "group": "Avatar",
+          "sourceFile": "packages/core/src/Avatar/Avatar.tsx",
+          "docFile": "packages/core/src/Avatar/Avatar.doc.mjs",
+          "catalogRecordIds": [
+            "Avatar"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "AvatarGroup",
+          "group": "Avatar",
+          "sourceFile": "packages/core/src/AvatarGroup/AvatarGroup.tsx",
+          "docFile": "packages/core/src/AvatarGroup/AvatarGroup.doc.mjs",
+          "catalogRecordIds": [
+            "AvatarGroup"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "AvatarGroupOverflow",
+          "group": "Avatar",
+          "sourceFile": "packages/core/src/AvatarGroup/AvatarGroupOverflow.tsx",
+          "docFile": "packages/core/src/AvatarGroup/AvatarGroupOverflow.doc.mjs",
+          "catalogRecordIds": [
+            "AvatarGroupOverflow"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "AvatarStatusDot",
+          "group": "Avatar",
+          "sourceFile": "packages/core/src/Avatar/AvatarStatusDot.tsx",
+          "docFile": "packages/core/src/Avatar/AvatarStatusDot.doc.mjs",
+          "catalogRecordIds": [
+            "AvatarStatusDot"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Badge",
+      "items": [
+        {
+          "name": "Badge",
+          "group": null,
+          "sourceFile": "packages/core/src/Badge/Badge.tsx",
+          "docFile": "packages/core/src/Badge/Badge.doc.mjs",
+          "catalogRecordIds": [
+            "Badge"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Banner",
+      "items": [
+        {
+          "name": "Banner",
+          "group": null,
+          "sourceFile": "packages/core/src/Banner/Banner.tsx",
+          "docFile": "packages/core/src/Banner/Banner.doc.mjs",
+          "catalogRecordIds": [
+            "Banner"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Blockquote",
+      "items": [
+        {
+          "name": "Blockquote",
+          "group": null,
+          "sourceFile": "packages/core/src/Blockquote/Blockquote.tsx",
+          "docFile": "packages/core/src/Blockquote/Blockquote.doc.mjs",
+          "catalogRecordIds": [
+            "Blockquote"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "BottomSheet",
+      "items": [
+        {
+          "name": "BottomSheet",
+          "group": "BottomSheet",
+          "sourceFile": "packages/core/src/BottomSheet/BottomSheet.tsx",
+          "docFile": "packages/core/src/BottomSheet/BottomSheet.doc.mjs",
+          "catalogRecordIds": [
+            "BottomSheet"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "BottomSheetSwitcher",
+          "group": "BottomSheet",
+          "sourceFile": "packages/core/src/BottomSheet/BottomSheetSwitcher.tsx",
+          "docFile": "packages/core/src/BottomSheet/BottomSheetSwitcher.doc.mjs",
+          "catalogRecordIds": [
+            "BottomSheetSwitcher"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Breadcrumbs",
+      "items": [
+        {
+          "name": "BreadcrumbItem",
+          "group": "Breadcrumbs",
+          "sourceFile": "packages/core/src/Breadcrumbs/BreadcrumbItem.tsx",
+          "docFile": "packages/core/src/Breadcrumbs/BreadcrumbItem.doc.mjs",
+          "catalogRecordIds": [
+            "BreadcrumbItem"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "Breadcrumbs",
+          "group": "Breadcrumbs",
+          "sourceFile": "packages/core/src/Breadcrumbs/Breadcrumbs.tsx",
+          "docFile": "packages/core/src/Breadcrumbs/Breadcrumbs.doc.mjs",
+          "catalogRecordIds": [
+            "Breadcrumbs"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Button",
+      "items": [
+        {
+          "name": "Button",
+          "group": "Button",
+          "sourceFile": "packages/core/src/Button/Button.tsx",
+          "docFile": "packages/core/src/Button/Button.doc.mjs",
+          "catalogRecordIds": [
+            "Button"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "ButtonGroup",
+          "group": "Button",
+          "sourceFile": "packages/core/src/ButtonGroup/ButtonGroup.tsx",
+          "docFile": "packages/core/src/ButtonGroup/ButtonGroup.doc.mjs",
+          "catalogRecordIds": [
+            "ButtonGroup"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "IconButton",
+          "group": "Button",
+          "sourceFile": "packages/core/src/IconButton/IconButton.tsx",
+          "docFile": "packages/core/src/IconButton/IconButton.doc.mjs",
+          "catalogRecordIds": [
+            "IconButton"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "ToggleButton",
+          "group": "Button",
+          "sourceFile": "packages/core/src/ToggleButton/ToggleButton.tsx",
+          "docFile": "packages/core/src/ToggleButton/ToggleButton.doc.mjs",
+          "catalogRecordIds": [
+            "ToggleButton"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "ToggleButtonGroup",
+          "group": "Button",
+          "sourceFile": "packages/core/src/ToggleButton/ToggleButtonGroup.tsx",
+          "docFile": "packages/core/src/ToggleButton/ToggleButtonGroup.doc.mjs",
+          "catalogRecordIds": [
+            "ToggleButtonGroup"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Calendar",
+      "items": [
+        {
+          "name": "Calendar",
+          "group": null,
+          "sourceFile": "packages/core/src/Calendar/Calendar.tsx",
+          "docFile": "packages/core/src/Calendar/Calendar.doc.mjs",
+          "catalogRecordIds": [
+            "Calendar"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Card",
+      "items": [
+        {
+          "name": "Card",
+          "group": "Card",
+          "sourceFile": "packages/core/src/Card/Card.tsx",
+          "docFile": "packages/core/src/Card/Card.doc.mjs",
+          "catalogRecordIds": [
+            "Card"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "ClickableCard",
+          "group": "Card",
+          "sourceFile": "packages/core/src/ClickableCard/ClickableCard.tsx",
+          "docFile": "packages/core/src/ClickableCard/ClickableCard.doc.mjs",
+          "catalogRecordIds": [
+            "ClickableCard"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "SelectableCard",
+          "group": "Card",
+          "sourceFile": "packages/core/src/SelectableCard/SelectableCard.tsx",
+          "docFile": "packages/core/src/SelectableCard/SelectableCard.doc.mjs",
+          "catalogRecordIds": [
+            "SelectableCard"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Carousel",
+      "items": [
+        {
+          "name": "Carousel",
+          "group": null,
+          "sourceFile": "packages/core/src/Carousel/Carousel.tsx",
+          "docFile": "packages/core/src/Carousel/Carousel.doc.mjs",
+          "catalogRecordIds": [
+            "Carousel"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Chat",
+      "items": [
+        {
+          "name": "ChatComposer",
+          "group": "Chat",
+          "sourceFile": "packages/core/src/Chat/ChatComposer.tsx",
+          "docFile": "packages/core/src/Chat/ChatComposer.doc.mjs",
+          "catalogRecordIds": [
+            "ChatComposer"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "ChatComposerDrawer",
+          "group": "Chat",
+          "sourceFile": "packages/core/src/Chat/ChatComposerDrawer.tsx",
+          "docFile": "packages/core/src/Chat/ChatComposerDrawer.doc.mjs",
+          "catalogRecordIds": [
+            "ChatComposerDrawer"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "ChatComposerInput",
+          "group": "Chat",
+          "sourceFile": "packages/core/src/Chat/ChatComposerInput.tsx",
+          "docFile": "packages/core/src/Chat/ChatComposerInput.doc.mjs",
+          "catalogRecordIds": [
+            "ChatComposerInput"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "ChatDictationButton",
+          "group": "Chat",
+          "sourceFile": "packages/core/src/Chat/ChatDictationButton.tsx",
+          "docFile": "packages/core/src/Chat/ChatDictationButton.doc.mjs",
+          "catalogRecordIds": [
+            "ChatDictationButton"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "ChatLayout",
+          "group": "Chat",
+          "sourceFile": "packages/core/src/Chat/ChatLayout.tsx",
+          "docFile": "packages/core/src/Chat/ChatLayout.doc.mjs",
+          "catalogRecordIds": [
+            "ChatLayout"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "ChatLayoutScrollButton",
+          "group": "Chat",
+          "sourceFile": "packages/core/src/Chat/ChatLayoutScrollButton.tsx",
+          "docFile": "packages/core/src/Chat/ChatLayoutScrollButton.doc.mjs",
+          "catalogRecordIds": [
+            "ChatLayoutScrollButton"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "ChatMessage",
+          "group": "Chat",
+          "sourceFile": "packages/core/src/Chat/ChatMessage.tsx",
+          "docFile": "packages/core/src/Chat/ChatMessage.doc.mjs",
+          "catalogRecordIds": [
+            "ChatMessage"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "ChatMessageBubble",
+          "group": "Chat",
+          "sourceFile": "packages/core/src/Chat/ChatMessageBubble.tsx",
+          "docFile": "packages/core/src/Chat/ChatMessageBubble.doc.mjs",
+          "catalogRecordIds": [
+            "ChatMessageBubble"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "ChatMessageList",
+          "group": "Chat",
+          "sourceFile": "packages/core/src/Chat/ChatMessageList.tsx",
+          "docFile": "packages/core/src/Chat/ChatMessageList.doc.mjs",
+          "catalogRecordIds": [
+            "ChatMessageList"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "ChatMessageMetadata",
+          "group": "Chat",
+          "sourceFile": "packages/core/src/Chat/ChatMessageMetadata.tsx",
+          "docFile": "packages/core/src/Chat/ChatMessageMetadata.doc.mjs",
+          "catalogRecordIds": [
+            "ChatMessageMetadata"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "ChatSendButton",
+          "group": "Chat",
+          "sourceFile": "packages/core/src/Chat/ChatSendButton.tsx",
+          "docFile": "packages/core/src/Chat/ChatSendButton.doc.mjs",
+          "catalogRecordIds": [
+            "ChatSendButton"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "ChatSystemMessage",
+          "group": "Chat",
+          "sourceFile": "packages/core/src/Chat/ChatSystemMessage.tsx",
+          "docFile": "packages/core/src/Chat/ChatSystemMessage.doc.mjs",
+          "catalogRecordIds": [
+            "ChatSystemMessage"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "ChatTokenizedText",
+          "group": "Chat",
+          "sourceFile": "packages/core/src/Chat/ChatTokenizedText.tsx",
+          "docFile": "packages/core/src/Chat/ChatTokenizedText.doc.mjs",
+          "catalogRecordIds": [
+            "ChatTokenizedText"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "ChatToolCalls",
+          "group": "Chat",
+          "sourceFile": "packages/core/src/Chat/ChatToolCalls.tsx",
+          "docFile": "packages/core/src/Chat/ChatToolCalls.doc.mjs",
+          "catalogRecordIds": [
+            "ChatToolCalls"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Checkbox",
+      "items": [
+        {
+          "name": "CheckboxInput",
+          "group": "Checkbox",
+          "sourceFile": "packages/core/src/CheckboxInput/CheckboxInput.tsx",
+          "docFile": "packages/core/src/CheckboxInput/CheckboxInput.doc.mjs",
+          "catalogRecordIds": [
+            "CheckboxInput"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "CheckboxList",
+          "group": "Checkbox",
+          "sourceFile": "packages/core/src/CheckboxList/CheckboxList.tsx",
+          "docFile": "packages/core/src/CheckboxList/CheckboxList.doc.mjs",
+          "catalogRecordIds": [
+            "CheckboxList"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "CheckboxListItem",
+          "group": "Checkbox",
+          "sourceFile": "packages/core/src/CheckboxList/CheckboxListItem.tsx",
+          "docFile": "packages/core/src/CheckboxList/CheckboxListItem.doc.mjs",
+          "catalogRecordIds": [
+            "CheckboxListItem"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Citation",
+      "items": [
+        {
+          "name": "Citation",
+          "group": "Citation",
+          "sourceFile": "packages/core/src/Citation/Citation.tsx",
+          "docFile": "packages/core/src/Citation/Citation.doc.mjs",
+          "catalogRecordIds": [
+            "Citation"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Code",
+      "items": [
+        {
+          "name": "Code",
+          "group": "Code",
+          "sourceFile": "packages/core/src/Code/Code.tsx",
+          "docFile": "packages/core/src/Code/Code.doc.mjs",
+          "catalogRecordIds": [
+            "Code"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "CodeBlock",
+      "items": [
+        {
+          "name": "CodeBlock",
+          "group": null,
+          "sourceFile": "packages/core/src/CodeBlock/CodeBlock.tsx",
+          "docFile": "packages/core/src/CodeBlock/CodeBlock.doc.mjs",
+          "catalogRecordIds": [
+            "CodeBlock"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Collapsible",
+      "items": [
+        {
+          "name": "Collapsible",
+          "group": "Collapsible",
+          "sourceFile": "packages/core/src/Collapsible/Collapsible.tsx",
+          "docFile": "packages/core/src/Collapsible/Collapsible.doc.mjs",
+          "catalogRecordIds": [
+            "Collapsible"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "CollapsibleGroup",
+          "group": "Collapsible",
+          "sourceFile": "packages/core/src/Collapsible/CollapsibleGroup.tsx",
+          "docFile": "packages/core/src/Collapsible/CollapsibleGroup.doc.mjs",
+          "catalogRecordIds": [
+            "CollapsibleGroup"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "CommandPalette",
+      "items": [
+        {
+          "name": "CommandPalette",
+          "group": "CommandPalette",
+          "sourceFile": "packages/core/src/CommandPalette/CommandPalette.tsx",
+          "docFile": "packages/core/src/CommandPalette/CommandPalette.doc.mjs",
+          "catalogRecordIds": [
+            "CommandPalette"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "CommandPaletteEmpty",
+          "group": "CommandPalette",
+          "sourceFile": "packages/core/src/CommandPalette/CommandPaletteEmpty.tsx",
+          "docFile": "packages/core/src/CommandPalette/CommandPaletteEmpty.doc.mjs",
+          "catalogRecordIds": [
+            "CommandPaletteEmpty"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "CommandPaletteFooter",
+          "group": "CommandPalette",
+          "sourceFile": "packages/core/src/CommandPalette/CommandPaletteFooter.tsx",
+          "docFile": "packages/core/src/CommandPalette/CommandPaletteFooter.doc.mjs",
+          "catalogRecordIds": [
+            "CommandPaletteFooter"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "CommandPaletteGroup",
+          "group": "CommandPalette",
+          "sourceFile": "packages/core/src/CommandPalette/CommandPaletteGroup.tsx",
+          "docFile": "packages/core/src/CommandPalette/CommandPaletteGroup.doc.mjs",
+          "catalogRecordIds": [
+            "CommandPaletteGroup"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "CommandPaletteInput",
+          "group": "CommandPalette",
+          "sourceFile": "packages/core/src/CommandPalette/CommandPaletteInput.tsx",
+          "docFile": "packages/core/src/CommandPalette/CommandPaletteInput.doc.mjs",
+          "catalogRecordIds": [
+            "CommandPaletteInput"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "CommandPaletteItem",
+          "group": "CommandPalette",
+          "sourceFile": "packages/core/src/CommandPalette/CommandPaletteItem.tsx",
+          "docFile": "packages/core/src/CommandPalette/CommandPaletteItem.doc.mjs",
+          "catalogRecordIds": [
+            "CommandPaletteItem"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "CommandPaletteList",
+          "group": "CommandPalette",
+          "sourceFile": "packages/core/src/CommandPalette/CommandPaletteList.tsx",
+          "docFile": "packages/core/src/CommandPalette/CommandPaletteList.doc.mjs",
+          "catalogRecordIds": [
+            "CommandPaletteList"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "ContextMenu",
+      "items": [
+        {
+          "name": "ContextMenu",
+          "group": "ContextMenu",
+          "sourceFile": "packages/core/src/ContextMenu/ContextMenu.tsx",
+          "docFile": "packages/core/src/ContextMenu/ContextMenu.doc.mjs",
+          "catalogRecordIds": [
+            "ContextMenu"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "DateInput",
+      "items": [
+        {
+          "name": "DateInput",
+          "group": "DateInput",
+          "sourceFile": "packages/core/src/DateInput/DateInput.tsx",
+          "docFile": "packages/core/src/DateInput/DateInput.doc.mjs",
+          "catalogRecordIds": [
+            "DateInput"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "DateRangeInput",
+          "group": "DateInput",
+          "sourceFile": "packages/core/src/DateRangeInput/DateRangeInput.tsx",
+          "docFile": "packages/core/src/DateRangeInput/DateRangeInput.doc.mjs",
+          "catalogRecordIds": [
+            "DateRangeInput"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "DateTimeInput",
+          "group": "DateInput",
+          "sourceFile": "packages/core/src/DateTimeInput/DateTimeInput.tsx",
+          "docFile": "packages/core/src/DateTimeInput/DateTimeInput.doc.mjs",
+          "catalogRecordIds": [
+            "DateTimeInput"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Dialog",
+      "items": [
+        {
+          "name": "AlertDialog",
+          "group": "Dialog",
+          "sourceFile": "packages/core/src/AlertDialog/AlertDialog.tsx",
+          "docFile": "packages/core/src/AlertDialog/AlertDialog.doc.mjs",
+          "catalogRecordIds": [
+            "AlertDialog"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "Dialog",
+          "group": "Dialog",
+          "sourceFile": "packages/core/src/Dialog/Dialog.tsx",
+          "docFile": "packages/core/src/Dialog/Dialog.doc.mjs",
+          "catalogRecordIds": [
+            "Dialog"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "DialogHeader",
+          "group": "Dialog",
+          "sourceFile": "packages/core/src/Dialog/DialogHeader.tsx",
+          "docFile": "packages/core/src/Dialog/DialogHeader.doc.mjs",
+          "catalogRecordIds": [
+            "DialogHeader"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Divider",
+      "items": [
+        {
+          "name": "Divider",
+          "group": null,
+          "sourceFile": "packages/core/src/Divider/Divider.tsx",
+          "docFile": "packages/core/src/Divider/Divider.doc.mjs",
+          "catalogRecordIds": [
+            "Divider"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Drawer",
+      "items": [
+        {
+          "name": "Drawer",
+          "group": "Drawer",
+          "sourceFile": "packages/core/src/Drawer/Drawer.tsx",
+          "docFile": "packages/core/src/Drawer/Drawer.doc.mjs",
+          "catalogRecordIds": [
+            "Drawer"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "DrawerHeader",
+          "group": "Drawer",
+          "sourceFile": "packages/core/src/Drawer/DrawerHeader.tsx",
+          "docFile": "packages/core/src/Drawer/DrawerHeader.doc.mjs",
+          "catalogRecordIds": [
+            "DrawerHeader"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "DropdownMenu",
+      "items": [
+        {
+          "name": "DropdownMenu",
+          "group": "DropdownMenu",
+          "sourceFile": "packages/core/src/DropdownMenu/DropdownMenu.tsx",
+          "docFile": "packages/core/src/DropdownMenu/DropdownMenu.doc.mjs",
+          "catalogRecordIds": [
+            "DropdownMenu"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "DropdownMenuCheckboxItem",
+          "group": "DropdownMenu",
+          "sourceFile": "packages/core/src/DropdownMenu/DropdownMenuCheckboxItem.tsx",
+          "docFile": "packages/core/src/DropdownMenu/DropdownMenuCheckboxItem.doc.mjs",
+          "catalogRecordIds": [
+            "DropdownMenuCheckboxItem"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "DropdownMenuDivider",
+          "group": "DropdownMenu",
+          "sourceFile": "packages/core/src/DropdownMenu/DropdownMenuDivider.tsx",
+          "docFile": "packages/core/src/DropdownMenu/DropdownMenuDivider.doc.mjs",
+          "catalogRecordIds": [
+            "DropdownMenuDivider"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "DropdownMenuGroup",
+          "group": "DropdownMenu",
+          "sourceFile": "packages/core/src/DropdownMenu/DropdownMenuGroup.tsx",
+          "docFile": "packages/core/src/DropdownMenu/DropdownMenuGroup.doc.mjs",
+          "catalogRecordIds": [
+            "DropdownMenuGroup"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "DropdownMenuItem",
+          "group": "DropdownMenu",
+          "sourceFile": "packages/core/src/DropdownMenu/DropdownMenuItem.tsx",
+          "docFile": "packages/core/src/DropdownMenu/DropdownMenuItem.doc.mjs",
+          "catalogRecordIds": [
+            "DropdownMenuItem"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "DropdownMenuRadioGroup",
+          "group": "DropdownMenu",
+          "sourceFile": "packages/core/src/DropdownMenu/DropdownMenuRadioGroup.tsx",
+          "docFile": "packages/core/src/DropdownMenu/DropdownMenuRadioGroup.doc.mjs",
+          "catalogRecordIds": [
+            "DropdownMenuRadioGroup"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "DropdownMenuRadioItem",
+          "group": "DropdownMenu",
+          "sourceFile": "packages/core/src/DropdownMenu/DropdownMenuRadioItem.tsx",
+          "docFile": "packages/core/src/DropdownMenu/DropdownMenuRadioItem.doc.mjs",
+          "catalogRecordIds": [
+            "DropdownMenuRadioItem"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "DropdownMenuSubMenu",
+          "group": "DropdownMenu",
+          "sourceFile": "packages/core/src/DropdownMenu/DropdownMenuSubMenu.tsx",
+          "docFile": "packages/core/src/DropdownMenu/DropdownMenuSubMenu.doc.mjs",
+          "catalogRecordIds": [
+            "DropdownMenuSubMenu"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "EmptyState",
+      "items": [
+        {
+          "name": "EmptyState",
+          "group": null,
+          "sourceFile": "packages/core/src/EmptyState/EmptyState.tsx",
+          "docFile": "packages/core/src/EmptyState/EmptyState.doc.mjs",
+          "catalogRecordIds": [
+            "EmptyState"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Field",
+      "items": [
+        {
+          "name": "Field",
+          "group": "Field",
+          "sourceFile": "packages/core/src/Field/Field.tsx",
+          "docFile": "packages/core/src/Field/Field.doc.mjs",
+          "catalogRecordIds": [
+            "Field"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "FieldLabel",
+          "group": "Field",
+          "sourceFile": "packages/core/src/Field/FieldLabel.tsx",
+          "docFile": "packages/core/src/Field/FieldLabel.doc.mjs",
+          "catalogRecordIds": [
+            "FieldLabel"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "FieldStatus",
+          "group": "Field",
+          "sourceFile": "packages/core/src/FieldStatus/FieldStatus.tsx",
+          "docFile": "packages/core/src/FieldStatus/FieldStatus.doc.mjs",
+          "catalogRecordIds": [
+            "FieldStatus"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "InputGroup",
+          "group": "Field",
+          "sourceFile": "packages/core/src/InputGroup/InputGroup.tsx",
+          "docFile": "packages/core/src/InputGroup/InputGroup.doc.mjs",
+          "catalogRecordIds": [
+            "InputGroup"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "InputGroupText",
+          "group": "Field",
+          "sourceFile": "packages/core/src/InputGroup/InputGroupText.tsx",
+          "docFile": "packages/core/src/InputGroup/InputGroupText.doc.mjs",
+          "catalogRecordIds": [
+            "InputGroupText"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "FileInput",
+      "items": [
+        {
+          "name": "FileInput",
+          "group": null,
+          "sourceFile": "packages/core/src/FileInput/FileInput.tsx",
+          "docFile": "packages/core/src/FileInput/FileInput.doc.mjs",
+          "catalogRecordIds": [
+            "FileInput"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Heading",
+      "items": [
+        {
+          "name": "Heading",
+          "group": null,
+          "sourceFile": "packages/core/src/Heading/Heading.tsx",
+          "docFile": "packages/core/src/Text/Text.doc.mjs",
+          "catalogRecordIds": [
+            "Heading"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "HoverCard",
+      "items": [
+        {
+          "name": "HoverCard",
+          "group": "HoverCard",
+          "sourceFile": "packages/core/src/HoverCard/HoverCard.tsx",
+          "docFile": "packages/core/src/HoverCard/HoverCard.doc.mjs",
+          "catalogRecordIds": [
+            "HoverCard"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Icon",
+      "items": [
+        {
+          "name": "Icon",
+          "group": null,
+          "sourceFile": "packages/core/src/Icon/Icon.tsx",
+          "docFile": "packages/core/src/Icon/Icon.doc.mjs",
+          "catalogRecordIds": [
+            "Icon"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Item",
+      "items": [
+        {
+          "name": "Item",
+          "group": "Item",
+          "sourceFile": "packages/core/src/Item/Item.tsx",
+          "docFile": "packages/core/src/Item/Item.doc.mjs",
+          "catalogRecordIds": [
+            "Item"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Kbd",
+      "items": [
+        {
+          "name": "Kbd",
+          "group": null,
+          "sourceFile": "packages/core/src/Kbd/Kbd.tsx",
+          "docFile": "packages/core/src/Kbd/Kbd.doc.mjs",
+          "catalogRecordIds": [
+            "Kbd"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Layout",
+      "items": [
+        {
+          "name": "Center",
+          "group": "Layout",
+          "sourceFile": "packages/core/src/Center/Center.tsx",
+          "docFile": "packages/core/src/Center/Center.doc.mjs",
+          "catalogRecordIds": [
+            "Center"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "FormLayout",
+          "group": "Layout",
+          "sourceFile": "packages/core/src/FormLayout/FormLayout.tsx",
+          "docFile": "packages/core/src/FormLayout/FormLayout.doc.mjs",
+          "catalogRecordIds": [
+            "FormLayout"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "Grid",
+          "group": "Layout",
+          "sourceFile": "packages/core/src/Grid/Grid.tsx",
+          "docFile": "packages/core/src/Grid/Grid.doc.mjs",
+          "catalogRecordIds": [
+            "Grid"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "GridSpan",
+          "group": "Layout",
+          "sourceFile": "packages/core/src/Grid/GridSpan.tsx",
+          "docFile": "packages/core/src/Grid/GridSpan.doc.mjs",
+          "catalogRecordIds": [
+            "GridSpan"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "HStack",
+          "group": "Layout",
+          "sourceFile": "packages/core/src/HStack/HStack.tsx",
+          "docFile": "packages/core/src/Stack/Stack.doc.mjs",
+          "catalogRecordIds": [
+            "HStack"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "Layout",
+          "group": "Layout",
+          "sourceFile": "packages/core/src/Layout/Layout.tsx",
+          "docFile": "packages/core/src/Layout/Layout.doc.mjs",
+          "catalogRecordIds": [
+            "Layout"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "LayoutContent",
+          "group": "Layout",
+          "sourceFile": "packages/core/src/Layout/LayoutContent.tsx",
+          "docFile": "packages/core/src/Layout/LayoutContent.doc.mjs",
+          "catalogRecordIds": [
+            "LayoutContent"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "LayoutFooter",
+          "group": "Layout",
+          "sourceFile": "packages/core/src/Layout/LayoutFooter.tsx",
+          "docFile": "packages/core/src/Layout/LayoutFooter.doc.mjs",
+          "catalogRecordIds": [
+            "LayoutFooter"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "LayoutHeader",
+          "group": "Layout",
+          "sourceFile": "packages/core/src/Layout/LayoutHeader.tsx",
+          "docFile": "packages/core/src/Layout/LayoutHeader.doc.mjs",
+          "catalogRecordIds": [
+            "LayoutHeader"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "LayoutPanel",
+          "group": "Layout",
+          "sourceFile": "packages/core/src/Layout/LayoutPanel.tsx",
+          "docFile": "packages/core/src/Layout/LayoutPanel.doc.mjs",
+          "catalogRecordIds": [
+            "LayoutPanel"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "Section",
+          "group": "Layout",
+          "sourceFile": "packages/core/src/Section/Section.tsx",
+          "docFile": "packages/core/src/Section/Section.doc.mjs",
+          "catalogRecordIds": [
+            "Section"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "Stack",
+          "group": "Layout",
+          "sourceFile": "packages/core/src/Stack/Stack.tsx",
+          "docFile": "packages/core/src/Stack/Stack.doc.mjs",
+          "catalogRecordIds": [
+            "Stack"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "VStack",
+          "group": "Layout",
+          "sourceFile": "packages/core/src/VStack/VStack.tsx",
+          "docFile": "packages/core/src/Stack/Stack.doc.mjs",
+          "catalogRecordIds": [
+            "VStack"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Lightbox",
+      "items": [
+        {
+          "name": "Lightbox",
+          "group": null,
+          "sourceFile": "packages/core/src/Lightbox/Lightbox.tsx",
+          "docFile": "packages/core/src/Lightbox/Lightbox.doc.mjs",
+          "catalogRecordIds": [
+            "Lightbox"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Link",
+      "items": [
+        {
+          "name": "Link",
+          "group": null,
+          "sourceFile": "packages/core/src/Link/Link.tsx",
+          "docFile": "packages/core/src/Link/Link.doc.mjs",
+          "catalogRecordIds": [
+            "Link"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "List",
+      "items": [
+        {
+          "name": "List",
+          "group": "List",
+          "sourceFile": "packages/core/src/List/List.tsx",
+          "docFile": "packages/core/src/List/List.doc.mjs",
+          "catalogRecordIds": [
+            "List"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "ListItem",
+          "group": "List",
+          "sourceFile": "packages/core/src/List/ListItem.tsx",
+          "docFile": "packages/core/src/List/ListItem.doc.mjs",
+          "catalogRecordIds": [
+            "ListItem"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Markdown",
+      "items": [
+        {
+          "name": "Markdown",
+          "group": null,
+          "sourceFile": "packages/core/src/Markdown/Markdown.tsx",
+          "docFile": "packages/core/src/Markdown/Markdown.doc.mjs",
+          "catalogRecordIds": [
+            "Markdown"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "MetadataList",
+      "items": [
+        {
+          "name": "MetadataList",
+          "group": "MetadataList",
+          "sourceFile": "packages/core/src/MetadataList/MetadataList.tsx",
+          "docFile": "packages/core/src/MetadataList/MetadataList.doc.mjs",
+          "catalogRecordIds": [
+            "MetadataList"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "MetadataListItem",
+          "group": "MetadataList",
+          "sourceFile": "packages/core/src/MetadataList/MetadataListItem.tsx",
+          "docFile": "packages/core/src/MetadataList/MetadataListItem.doc.mjs",
+          "catalogRecordIds": [
+            "MetadataListItem"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "MoreMenu",
+      "items": [
+        {
+          "name": "MoreMenu",
+          "group": null,
+          "sourceFile": "packages/core/src/MoreMenu/MoreMenu.tsx",
+          "docFile": "packages/core/src/MoreMenu/MoreMenu.doc.mjs",
+          "catalogRecordIds": [
+            "MoreMenu"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Navigation",
+      "items": [
+        {
+          "name": "MobileNav",
+          "group": "Navigation",
+          "sourceFile": "packages/core/src/MobileNav/MobileNav.tsx",
+          "docFile": "packages/core/src/MobileNav/MobileNav.doc.mjs",
+          "catalogRecordIds": [
+            "MobileNav"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "NavIcon",
+          "group": "Navigation",
+          "sourceFile": "packages/core/src/NavIcon/NavIcon.tsx",
+          "docFile": "packages/core/src/NavIcon/NavIcon.doc.mjs",
+          "catalogRecordIds": [
+            "NavIcon"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "SideNav",
+          "group": "Navigation",
+          "sourceFile": "packages/core/src/SideNav/SideNav.tsx",
+          "docFile": "packages/core/src/SideNav/SideNav.doc.mjs",
+          "catalogRecordIds": [
+            "SideNav"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "SideNavCollapseButton",
+          "group": "Navigation",
+          "sourceFile": "packages/core/src/SideNav/SideNavCollapseButton.tsx",
+          "docFile": "packages/core/src/SideNav/SideNavCollapseButton.doc.mjs",
+          "catalogRecordIds": [
+            "SideNavCollapseButton"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "SideNavHeading",
+          "group": "Navigation",
+          "sourceFile": "packages/core/src/SideNav/SideNavHeading.tsx",
+          "docFile": "packages/core/src/SideNav/SideNavHeading.doc.mjs",
+          "catalogRecordIds": [
+            "SideNavHeading"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "SideNavItem",
+          "group": "Navigation",
+          "sourceFile": "packages/core/src/SideNav/SideNavItem.tsx",
+          "docFile": "packages/core/src/SideNav/SideNavItem.doc.mjs",
+          "catalogRecordIds": [
+            "SideNavItem"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "SideNavSection",
+          "group": "Navigation",
+          "sourceFile": "packages/core/src/SideNav/SideNavSection.tsx",
+          "docFile": "packages/core/src/SideNav/SideNavSection.doc.mjs",
+          "catalogRecordIds": [
+            "SideNavSection"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "TopNav",
+          "group": "Navigation",
+          "sourceFile": "packages/core/src/TopNav/TopNav.tsx",
+          "docFile": "packages/core/src/TopNav/TopNav.doc.mjs",
+          "catalogRecordIds": [
+            "TopNav"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "TopNavHeading",
+          "group": "Navigation",
+          "sourceFile": "packages/core/src/TopNav/TopNavHeading.tsx",
+          "docFile": "packages/core/src/TopNav/TopNavHeading.doc.mjs",
+          "catalogRecordIds": [
+            "TopNavHeading"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "TopNavItem",
+          "group": "Navigation",
+          "sourceFile": "packages/core/src/TopNav/TopNavItem.tsx",
+          "docFile": "packages/core/src/TopNav/TopNavItem.doc.mjs",
+          "catalogRecordIds": [
+            "TopNavItem"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "TopNavMegaMenu",
+          "group": "Navigation",
+          "sourceFile": "packages/core/src/TopNav/TopNavMegaMenu.tsx",
+          "docFile": "packages/core/src/TopNav/TopNavMegaMenu.doc.mjs",
+          "catalogRecordIds": [
+            "TopNavMegaMenu"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "TopNavMegaMenuFeaturedCard",
+          "group": "Navigation",
+          "sourceFile": "packages/core/src/TopNav/TopNavMegaMenuFeaturedCard.tsx",
+          "docFile": "packages/core/src/TopNav/TopNavMegaMenuFeaturedCard.doc.mjs",
+          "catalogRecordIds": [
+            "TopNavMegaMenuFeaturedCard"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "TopNavMegaMenuItem",
+          "group": "Navigation",
+          "sourceFile": "packages/core/src/TopNav/TopNavMegaMenuItem.tsx",
+          "docFile": "packages/core/src/TopNav/TopNavMegaMenuItem.doc.mjs",
+          "catalogRecordIds": [
+            "TopNavMegaMenuItem"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "TopNavMenu",
+          "group": "Navigation",
+          "sourceFile": "packages/core/src/TopNav/TopNavMenu.tsx",
+          "docFile": "packages/core/src/TopNav/TopNavMenu.doc.mjs",
+          "catalogRecordIds": [
+            "TopNavMenu"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "NumberInput",
+      "items": [
+        {
+          "name": "NumberInput",
+          "group": null,
+          "sourceFile": "packages/core/src/NumberInput/NumberInput.tsx",
+          "docFile": "packages/core/src/NumberInput/NumberInput.doc.mjs",
+          "catalogRecordIds": [
+            "NumberInput"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Outline",
+      "items": [
+        {
+          "name": "Outline",
+          "group": "Outline",
+          "sourceFile": "packages/core/src/Outline/Outline.tsx",
+          "docFile": "packages/core/src/Outline/Outline.doc.mjs",
+          "catalogRecordIds": [
+            "Outline"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "OverflowList",
+      "items": [
+        {
+          "name": "OverflowList",
+          "group": null,
+          "sourceFile": "packages/core/src/OverflowList/OverflowList.tsx",
+          "docFile": "packages/core/src/OverflowList/OverflowList.doc.mjs",
+          "catalogRecordIds": [
+            "OverflowList"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Overlay",
+      "items": [
+        {
+          "name": "Overlay",
+          "group": "Overlay",
+          "sourceFile": "packages/core/src/Overlay/Overlay.tsx",
+          "docFile": "packages/core/src/Overlay/Overlay.doc.mjs",
+          "catalogRecordIds": [
+            "Overlay"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Pagination",
+      "items": [
+        {
+          "name": "Pagination",
+          "group": null,
+          "sourceFile": "packages/core/src/Pagination/Pagination.tsx",
+          "docFile": "packages/core/src/Pagination/Pagination.doc.mjs",
+          "catalogRecordIds": [
+            "Pagination"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Popover",
+      "items": [
+        {
+          "name": "Popover",
+          "group": "Popover",
+          "sourceFile": "packages/core/src/Popover/Popover.tsx",
+          "docFile": "packages/core/src/Popover/Popover.doc.mjs",
+          "catalogRecordIds": [
+            "core:Popover"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "PowerSearch",
+      "items": [
+        {
+          "name": "PowerSearch",
+          "group": null,
+          "sourceFile": "packages/core/src/PowerSearch/PowerSearch.tsx",
+          "docFile": "packages/core/src/PowerSearch/PowerSearch.doc.mjs",
+          "catalogRecordIds": [
+            "PowerSearch"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "ProgressBar",
+      "items": [
+        {
+          "name": "ProgressBar",
+          "group": null,
+          "sourceFile": "packages/core/src/ProgressBar/ProgressBar.tsx",
+          "docFile": "packages/core/src/ProgressBar/ProgressBar.doc.mjs",
+          "catalogRecordIds": [
+            "ProgressBar"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Radio",
+      "items": [
+        {
+          "name": "RadioList",
+          "group": "Radio",
+          "sourceFile": "packages/core/src/RadioList/RadioList.tsx",
+          "docFile": "packages/core/src/RadioList/RadioList.doc.mjs",
+          "catalogRecordIds": [
+            "RadioList"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "RadioListItem",
+          "group": "Radio",
+          "sourceFile": "packages/core/src/RadioList/RadioListItem.tsx",
+          "docFile": "packages/core/src/RadioList/RadioListItem.doc.mjs",
+          "catalogRecordIds": [
+            "RadioListItem"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "ScrollableArea",
+      "items": [
+        {
+          "name": "ScrollableArea",
+          "group": null,
+          "sourceFile": "packages/core/src/ScrollableArea/ScrollableArea.tsx",
+          "docFile": "packages/core/src/ScrollableArea/ScrollableArea.doc.mjs",
+          "catalogRecordIds": [
+            "ScrollableArea"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "SegmentedControl",
+      "items": [
+        {
+          "name": "SegmentedControl",
+          "group": "SegmentedControl",
+          "sourceFile": "packages/core/src/SegmentedControl/SegmentedControl.tsx",
+          "docFile": "packages/core/src/SegmentedControl/SegmentedControl.doc.mjs",
+          "catalogRecordIds": [
+            "SegmentedControl"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "SegmentedControlItem",
+          "group": "SegmentedControl",
+          "sourceFile": "packages/core/src/SegmentedControl/SegmentedControlItem.tsx",
+          "docFile": "packages/core/src/SegmentedControl/SegmentedControlItem.doc.mjs",
+          "catalogRecordIds": [
+            "SegmentedControlItem"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Selector",
+      "items": [
+        {
+          "name": "ComplexSelector",
+          "group": "Selector",
+          "sourceFile": "packages/core/src/ComplexSelector/ComplexSelector.tsx",
+          "docFile": "packages/core/src/ComplexSelector/ComplexSelector.doc.mjs",
+          "catalogRecordIds": [
+            "ComplexSelector"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "MultiSelector",
+          "group": "Selector",
+          "sourceFile": "packages/core/src/MultiSelector/MultiSelector.tsx",
+          "docFile": "packages/core/src/MultiSelector/MultiSelector.doc.mjs",
+          "catalogRecordIds": [
+            "MultiSelector"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "Selector",
+          "group": "Selector",
+          "sourceFile": "packages/core/src/Selector/Selector.tsx",
+          "docFile": "packages/core/src/Selector/Selector.doc.mjs",
+          "catalogRecordIds": [
+            "Selector"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "SelectorOption",
+          "group": "Selector",
+          "sourceFile": "packages/core/src/Selector/SelectorOption.tsx",
+          "docFile": "packages/core/src/Selector/SelectorOption.doc.mjs",
+          "catalogRecordIds": [
+            "SelectorOption"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Skeleton",
+      "items": [
+        {
+          "name": "Skeleton",
+          "group": null,
+          "sourceFile": "packages/core/src/Skeleton/Skeleton.tsx",
+          "docFile": "packages/core/src/Skeleton/Skeleton.doc.mjs",
+          "catalogRecordIds": [
+            "Skeleton"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Slider",
+      "items": [
+        {
+          "name": "Slider",
+          "group": null,
+          "sourceFile": "packages/core/src/Slider/Slider.tsx",
+          "docFile": "packages/core/src/Slider/Slider.doc.mjs",
+          "catalogRecordIds": [
+            "Slider"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Spinner",
+      "items": [
+        {
+          "name": "Spinner",
+          "group": null,
+          "sourceFile": "packages/core/src/Spinner/Spinner.tsx",
+          "docFile": "packages/core/src/Spinner/Spinner.doc.mjs",
+          "catalogRecordIds": [
+            "Spinner"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "StatusDot",
+      "items": [
+        {
+          "name": "StatusDot",
+          "group": null,
+          "sourceFile": "packages/core/src/StatusDot/StatusDot.tsx",
+          "docFile": "packages/core/src/StatusDot/StatusDot.doc.mjs",
+          "catalogRecordIds": [
+            "StatusDot"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Stepper",
+      "items": [
+        {
+          "name": "Step",
+          "group": "Stepper",
+          "sourceFile": "packages/core/src/Stepper/Step.tsx",
+          "docFile": "packages/core/src/Stepper/Step.doc.mjs",
+          "catalogRecordIds": [
+            "Step"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "Stepper",
+          "group": "Stepper",
+          "sourceFile": "packages/core/src/Stepper/Stepper.tsx",
+          "docFile": "packages/core/src/Stepper/Stepper.doc.mjs",
+          "catalogRecordIds": [
+            "Stepper"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Switch",
+      "items": [
+        {
+          "name": "Switch",
+          "group": null,
+          "sourceFile": "packages/core/src/Switch/Switch.tsx",
+          "docFile": "packages/core/src/Switch/Switch.doc.mjs",
+          "catalogRecordIds": [
+            "Switch"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Table",
+      "items": [
+        {
+          "name": "Table",
+          "group": "Table",
+          "sourceFile": "packages/core/src/Table/Table.tsx",
+          "docFile": "packages/core/src/Table/Table.doc.mjs",
+          "catalogRecordIds": [
+            "core:Table"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "TableBody",
+          "group": "Table",
+          "sourceFile": "packages/core/src/Table/TableBody.tsx",
+          "docFile": "packages/core/src/Table/TableBody.doc.mjs",
+          "catalogRecordIds": [
+            "core:TableBody"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "TableCell",
+          "group": "Table",
+          "sourceFile": "packages/core/src/Table/TableCell.tsx",
+          "docFile": "packages/core/src/Table/TableCell.doc.mjs",
+          "catalogRecordIds": [
+            "core:TableCell"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "TableFooter",
+          "group": "Table",
+          "sourceFile": "packages/core/src/Table/TableFooter.tsx",
+          "docFile": "packages/core/src/Table/TableFooter.doc.mjs",
+          "catalogRecordIds": [
+            "core:TableFooter"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "TableHeader",
+          "group": "Table",
+          "sourceFile": "packages/core/src/Table/TableHeader.tsx",
+          "docFile": "packages/core/src/Table/TableHeader.doc.mjs",
+          "catalogRecordIds": [
+            "core:TableHeader"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "TableHeaderCell",
+          "group": "Table",
+          "sourceFile": "packages/core/src/Table/TableHeaderCell.tsx",
+          "docFile": "packages/core/src/Table/TableHeaderCell.doc.mjs",
+          "catalogRecordIds": [
+            "core:TableHeaderCell"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "TableRow",
+          "group": "Table",
+          "sourceFile": "packages/core/src/Table/TableRow.tsx",
+          "docFile": "packages/core/src/Table/TableRow.doc.mjs",
+          "catalogRecordIds": [
+            "core:TableRow"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "TableSelectionToolbar",
+          "group": "Table",
+          "sourceFile": "packages/core/src/Table/TableSelectionToolbar.tsx",
+          "docFile": "packages/core/src/Table/TableSelectionToolbar.doc.mjs",
+          "catalogRecordIds": [
+            "core:TableSelectionToolbar"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Tabs",
+      "items": [
+        {
+          "name": "Tab",
+          "group": "Tabs",
+          "sourceFile": "packages/core/src/TabList/Tab.tsx",
+          "docFile": "packages/core/src/TabList/Tab.doc.mjs",
+          "catalogRecordIds": [
+            "Tab"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "TabList",
+          "group": "Tabs",
+          "sourceFile": "packages/core/src/TabList/TabList.tsx",
+          "docFile": "packages/core/src/TabList/TabList.doc.mjs",
+          "catalogRecordIds": [
+            "TabList"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "TabMenu",
+          "group": "Tabs",
+          "sourceFile": "packages/core/src/TabList/TabMenu.tsx",
+          "docFile": "packages/core/src/TabList/TabMenu.doc.mjs",
+          "catalogRecordIds": [
+            "TabMenu"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Text",
+      "items": [
+        {
+          "name": "Text",
+          "group": null,
+          "sourceFile": "packages/core/src/Text/Text.tsx",
+          "docFile": "packages/core/src/Text/Text.doc.mjs",
+          "catalogRecordIds": [
+            "Text"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "TextArea",
+      "items": [
+        {
+          "name": "TextArea",
+          "group": null,
+          "sourceFile": "packages/core/src/TextArea/TextArea.tsx",
+          "docFile": "packages/core/src/TextArea/TextArea.doc.mjs",
+          "catalogRecordIds": [
+            "TextArea"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "TextInput",
+      "items": [
+        {
+          "name": "TextInput",
+          "group": null,
+          "sourceFile": "packages/core/src/TextInput/TextInput.tsx",
+          "docFile": "packages/core/src/TextInput/TextInput.doc.mjs",
+          "catalogRecordIds": [
+            "TextInput"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Thumbnail",
+      "items": [
+        {
+          "name": "Thumbnail",
+          "group": null,
+          "sourceFile": "packages/core/src/Thumbnail/Thumbnail.tsx",
+          "docFile": "packages/core/src/Thumbnail/Thumbnail.doc.mjs",
+          "catalogRecordIds": [
+            "Thumbnail"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "TimeInput",
+      "items": [
+        {
+          "name": "TimeInput",
+          "group": null,
+          "sourceFile": "packages/core/src/TimeInput/TimeInput.tsx",
+          "docFile": "packages/core/src/TimeInput/TimeInput.doc.mjs",
+          "catalogRecordIds": [
+            "TimeInput"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Timer",
+      "items": [
+        {
+          "name": "Timer",
+          "group": null,
+          "sourceFile": "packages/core/src/Timer/Timer.tsx",
+          "docFile": "packages/core/src/Timer/Timer.doc.mjs",
+          "catalogRecordIds": [
+            "Timer"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Timestamp",
+      "items": [
+        {
+          "name": "Timestamp",
+          "group": null,
+          "sourceFile": "packages/core/src/Timestamp/Timestamp.tsx",
+          "docFile": "packages/core/src/Timestamp/Timestamp.doc.mjs",
+          "catalogRecordIds": [
+            "Timestamp"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Toast",
+      "items": [
+        {
+          "name": "Toast",
+          "group": "Toast",
+          "sourceFile": "packages/core/src/Toast/Toast.tsx",
+          "docFile": "packages/core/src/Toast/Toast.doc.mjs",
+          "catalogRecordIds": [
+            "core:Toast"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Token",
+      "items": [
+        {
+          "name": "Token",
+          "group": null,
+          "sourceFile": "packages/core/src/Token/Token.tsx",
+          "docFile": "packages/core/src/Token/Token.doc.mjs",
+          "catalogRecordIds": [
+            "Token"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Tokenizer",
+      "items": [
+        {
+          "name": "Tokenizer",
+          "group": null,
+          "sourceFile": "packages/core/src/Tokenizer/Tokenizer.tsx",
+          "docFile": "packages/core/src/Tokenizer/Tokenizer.doc.mjs",
+          "catalogRecordIds": [
+            "Tokenizer"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Toolbar",
+      "items": [
+        {
+          "name": "Toolbar",
+          "group": null,
+          "sourceFile": "packages/core/src/Toolbar/Toolbar.tsx",
+          "docFile": "packages/core/src/Toolbar/Toolbar.doc.mjs",
+          "catalogRecordIds": [
+            "Toolbar"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Tooltip",
+      "items": [
+        {
+          "name": "Tooltip",
+          "group": "Tooltip",
+          "sourceFile": "packages/core/src/Tooltip/Tooltip.tsx",
+          "docFile": "packages/core/src/Tooltip/Tooltip.doc.mjs",
+          "catalogRecordIds": [
+            "Tooltip"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "TreeList",
+      "items": [
+        {
+          "name": "TreeList",
+          "group": "TreeList",
+          "sourceFile": "packages/core/src/TreeList/TreeList.tsx",
+          "docFile": "packages/core/src/TreeList/TreeList.doc.mjs",
+          "catalogRecordIds": [
+            "TreeList"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Typeahead",
+      "items": [
+        {
+          "name": "BaseTypeahead",
+          "group": "Typeahead",
+          "sourceFile": "packages/core/src/Typeahead/BaseTypeahead.tsx",
+          "docFile": "packages/core/src/Typeahead/BaseTypeahead.doc.mjs",
+          "catalogRecordIds": [
+            "BaseTypeahead"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "Typeahead",
+          "group": "Typeahead",
+          "sourceFile": "packages/core/src/Typeahead/Typeahead.tsx",
+          "docFile": "packages/core/src/Typeahead/Typeahead.doc.mjs",
+          "catalogRecordIds": [
+            "Typeahead"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "TypeaheadItem",
+          "group": "Typeahead",
+          "sourceFile": "packages/core/src/Typeahead/TypeaheadItem.tsx",
+          "docFile": "packages/core/src/Typeahead/TypeaheadItem.doc.mjs",
+          "catalogRecordIds": [
+            "TypeaheadItem"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "Utilities",
+      "items": [
+        {
+          "name": "InternationalizationProvider",
+          "group": "Utilities",
+          "sourceFile": "packages/core/src/i18n/InternationalizationProvider.tsx",
+          "docFile": "packages/core/src/i18n/InternationalizationProvider.doc.mjs",
+          "catalogRecordIds": [],
+          "supportRecordId": "support:i18n",
+          "mapped": true
+        },
+        {
+          "name": "LinkProvider",
+          "group": "Utilities",
+          "sourceFile": "packages/core/src/Link/LinkProvider.tsx",
+          "docFile": "packages/core/src/Link/LinkProvider.doc.mjs",
+          "catalogRecordIds": [
+            "LinkProvider"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        },
+        {
+          "name": "MediaTheme",
+          "group": "Utilities",
+          "sourceFile": "packages/core/src/theme/MediaTheme.tsx",
+          "docFile": "packages/core/src/theme/MediaTheme.doc.mjs",
+          "catalogRecordIds": [],
+          "supportRecordId": "support:theme",
+          "mapped": true
+        },
+        {
+          "name": "Theme",
+          "group": "Utilities",
+          "sourceFile": "packages/core/src/theme/Theme.tsx",
+          "docFile": "packages/core/src/theme/Theme.doc.mjs",
+          "catalogRecordIds": [],
+          "supportRecordId": "support:theme",
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "group": "VisuallyHidden",
+      "items": [
+        {
+          "name": "VisuallyHidden",
+          "group": null,
+          "sourceFile": "packages/core/src/VisuallyHidden/VisuallyHidden.tsx",
+          "docFile": "packages/core/src/VisuallyHidden/VisuallyHidden.doc.mjs",
+          "catalogRecordIds": [
+            "core:VisuallyHidden"
+          ],
+          "supportRecordId": null,
+          "mapped": true
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "packages/cli/foundation/discovery/component-discovery.mjs",
+      "url": "https://github.com/meta/astryx/blob/776dfd37e4de643cff05503b9eada1c31cbad7c9/packages/cli/foundation/discovery/component-discovery.mjs",
+      "sha256": "8f52f3f82b932041c9c02a353dcfb365f726366a1d64593039f6c91e50d3ee64"
+    },
+    {
+      "path": "packages/cli/api/component/list/list.mjs",
+      "url": "https://github.com/meta/astryx/blob/776dfd37e4de643cff05503b9eada1c31cbad7c9/packages/cli/api/component/list/list.mjs",
+      "sha256": "e20bc7bdcbf9067fad46804a5d0ee98ab705216450433d9b3a896f3ba78315d2"
+    },
+    {
+      "path": "packages/core/package.json",
+      "url": "https://github.com/meta/astryx/blob/776dfd37e4de643cff05503b9eada1c31cbad7c9/packages/core/package.json",
+      "sha256": "12d327ee162dcc109cd0fce2fd388b0f839d7a48094b153beae5418d2f2966db"
+    },
+    {
+      "path": "packages/core/src/index.ts",
+      "url": "https://github.com/meta/astryx/blob/776dfd37e4de643cff05503b9eada1c31cbad7c9/packages/core/src/index.ts",
+      "sha256": "e877d5b3e6dd1f299444c0d9e99527cc4c8fc3512b1071253d9467b0b0a4dae2"
+    },
+    {
+      "path": "packages/core/groups.doc.mjs",
+      "url": "https://github.com/meta/astryx/blob/776dfd37e4de643cff05503b9eada1c31cbad7c9/packages/core/groups.doc.mjs",
+      "sha256": "cdf74753bcdda62e44cf22578e38a0824ba196ff2025ea61d6d2de572211154f"
+    }
+  ],
+  "package": "@astryxdesign/core",
+  "version": "0.7.5",
+  "license": "MIT",
+  "freeStatus": "all CLI-listed entries are from the public MIT package; no paid tier applies to these entries"
+}

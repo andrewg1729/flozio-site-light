@@ -1,101 +1,88 @@
 # Component library review process
 
-This is the operating procedure for the Flozio visual component lab. `TODO.md` is the queue. Per-library manifests are the evidence record. `VISUAL_COMPONENT_RESEARCH.md` is comparative design research, not the authoritative completion tracker.
+`TODO.md` is the library queue. Each library catalog is the evidence manifest. This guide is the repeatable process for understanding free component libraries for Flozio's discovery library.
 
-## User scope: free components only
+## User's methodology and scope
 
-The user has clarified that only free components are in scope. For the current library queue, reconcile paid material so it cannot be mistaken for free, but paid components, templates, and blocks are excluded from the review denominator and do not block advancing. Complete every currently published, free component and its public preview variants. Recheck the vendor's free/paid boundary when starting each library.
+- Use Codex's own direct analysis of pinned source. Never use Mercury, another model provider, or an external AI analysis service unless the user specifically asks. Never send component source to a provider.
+- Use the source-first path by default. The user does not want lengthy browser verification and has instructed us to assume components in polished professional libraries render correctly and work on mobile.
+- Do not confuse source inference with a live observation. Record whether a claim came from source, official examples/media, an existing local capture, or a live run. Do not run long browser audits unless the user asks.
+- The goal is to understand, for every component and published flavor: what it renders and looks like; what moves and how; the trigger, timing, repetition, and stopping behavior; how it is configured; dependencies/assets; limitations; where it could fit in Flozio; and where it should not be used.
+- Review free public components and examples. Record paid, unavailable, stale, unreleased, or source-missing records explicitly, outside or inside the denominator as appropriate. Never invent behavior for a record with no recoverable source.
 
-## What “complete” means
+## What counts as complete for the user's goals
 
-A component is not complete because its catalog tile or documentation page was opened. Mark it **reviewed** only when its actual implementation and runnable preview have both been checked, its motion and interaction are described from evidence, and its likely Flozio uses and limitations are recorded.
+A free component is `source-reviewed` only after its actual source and official example/configuration have been understood and recorded. Every published source flavor must be compared directly. A source inventory, a generated summary, matching props, or matching hashes alone is not enough.
 
-**Do not stop the library review after inventory, setup, a sample component, or a batch. Continue through every entry and every published example variant until the completion criteria below are met. Do not ask whether to continue, move to the next library, or call the library complete while any reviewable entries remain. A turn ending or a batch finishing is only a checkpoint: record the exact cursor and resume with the next unreviewed item.**
+A library is `source-complete` when every in-scope free component and flavor has:
 
-Keep working around ordinary implementation friction: find alternate official source routes, resolve dependencies, repair the preview harness, and retry failed builds or interactions. If an item is genuinely blocked by missing paid access, removed source, or an external service the workspace cannot reach, exhaust reasonable alternatives, record the evidence and exact blocker on that item, and continue reviewing the remaining items. A blocked item is not understood or complete; the library stays `In progress` until the blocker is resolved and the review is finished. Never silently drop an item or lower the completion standard to meet a time limit.
+1. Pinned official source link, revision/hash, license/free status, source files, imports, dependencies, assets, and public example/props.
+2. A direct explanation of its rendered structure/visual form; animation mechanism; trigger; timing/direction/loop/reset/settling; pointer, click, drag, keyboard, and touch paths present in source; and reduced-motion/responsive branches present in source.
+3. A comparison of all published flavors (for example JS/TS, CSS/Tailwind, framework/base-primitive variants), with material behavior/API/default/dependency differences and edge cases written down. Group behavior only where the behavior-bearing source actually matches.
+4. A plain-language description, configurable props/defaults, content/image requirements, dependencies, limitations/accessibility notes, specific Flozio fit judgment, and searchable tags for visual form, motion, interaction, content, and likely section/job.
+5. An honest status for anything excluded, stale, inaccessible, or source-missing, with the exact reason and evidence.
 
-Track each item through these statuses:
+`source-complete` does not mean every local preview was browser-triggered. Keep separate fields/counts for `source-reviewed` and `live-verified`; do not call source inference an observed runtime result. The user has explicitly prioritized source-grounded understanding over lengthy browser verification.
 
-1. `discovered` — found in the library's current official inventory.
-2. `source-located` — official implementation or documentation source identified and version recorded.
-3. `license-checked` — free/paid status and redistribution terms recorded for this item.
-4. `imported` — exact library component loaded into the isolated local lab, or a specific blocker recorded.
-5. `preview-verified` — preview renders and its initial visual was inspected.
-6. `motion-verified` — the documented trigger was exercised (hover, click, drag, scroll, timer, or other input); motion lifecycle and reduced-motion/mobile behavior were checked where applicable.
-7. `tagged` — description, motion, dependencies, tradeoffs, and Flozio use tags have been recorded.
+## Repeatable source-first workflow
 
-Only items that pass all applicable stages may be marked `reviewed`. Mark `blocked`, `paid`, `unavailable`, `source-only`, `legacy`, or `rejected` explicitly, with evidence and a reason. Those dispositions make the inventory honest; they do **not** mean the item's animation was understood. Within the user's free-only scope, do not mark a library complete while any in-scope free item lacks a completed review or an evidence-backed disposition.
+### Per-library artifacts for new entries
 
-### Required per-item completion record
+- For each library added to the queue going forward, keep its detailed work in `component-research/<slug>/`: a concise `README.md` for scope/status/cursor, a machine-readable `catalog.json` for records/evidence/hashes/tags, and `source-reviews.md` for direct component/example analysis. Keep other specialized files only when they hold distinct reusable research.
+- Keep `TODO.md` as the queue and short status index: one concise status/count line and a link to the per-library folder. Do not paste per-component notes, detailed limitations, or full inventory crosswalks into TODO.
+- Existing library artifact layouts may remain as they are; apply this structure to libraries added from this point forward.
+- Keep `component-index.jsonl` as a generated cross-library search view, built with `node scripts/build-component-index.mjs`; each per-library `catalog.json` remains the source of truth. Never edit the generated index directly. Search it with `node scripts/search-component-index.mjs <query> --limit 5`; it defaults to source-reviewed records, and `--all` includes records with incomplete or unavailable source. The index is a lexical shortlist, not a replacement for reviewing each candidate's detailed notes and fit.
+- When adding or updating a catalog, populate searchable tags and explicit per-record source-review state wherever the evidence supports it, then rebuild the cross-library index. Do not infer item-level review status from a library-level completion count. Index totals are mixed record counts, not unique component totals; label them accordingly.
+- For component recommendations in chat, inspect the matching source-review notes and give every recommendation a clickable direct official component/docs/preview URL when recorded, an official source/repository URL when available, and a local research link. If no direct component URL is recorded, label the link as the library homepage and say that a direct URL is unavailable. Include a concrete fit reason and a meaningful limitation; never present lexical search rank alone as a quality judgment.
 
-For every component and every published example/variant, record all of the following before marking it reviewed:
+### 1. Reconcile the official inventory
 
-- Read the actual implementation and its official example; record the source version/hash, imports, dependencies, configurable props, and any external assets.
-- Import and compile the real component in the library's isolated local app. Open its live preview and inspect the visible result at desktop and mobile widths.
-- Exercise the actual trigger (for example scroll, hover, click, drag, or timer) in the preview. Describe what moves or changes, what starts it, its timing/direction/repetition/settling behavior, and whether it loops or stops.
-- Check reduced-motion behavior and relevant keyboard/touch behavior. Record what was observed separately from what was inferred from source. If the effect cannot be observed, do not call motion verified.
-- Write a concise plain-language description and searchable tags for visual form, motion, interaction, content/assets required, constraints, and suitable Flozio jobs/sections. Include a specific fit judgment and why.
-- Save the preview/build result and evidence reference in the manifest. Failures need their exact error and a retry/blocker note; they cannot be counted as reviewed.
+- Read the official catalog/docs and, where available, its registry/API/repository. Record the retrieval date, pinned revision, official URLs, license, free/paid boundary, and inventory checksum.
+- Reconcile public navigation against machine-readable metadata. Count components, examples/variants, blocks, templates, paid items, duplicates, stale/unreleased names, and unavailable records separately.
+- Use the current free public entries as the source-completion denominator. Keep out-of-scope items visible with their status and reason.
 
-If a library publishes variants, audit each variant separately; a component-level summary does not substitute for variant review. Reconcile final reviewed, variant-reviewed, and blocked counts against the complete official inventory before advancing the queue.
+### 2. Pin and read source
 
-## Library-by-library workflow
+- Keep the vendor checkout and dependencies in a library-isolated, ignored workspace. Do not add research dependencies to Flozio's homepage package. Check whether source redistribution is allowed; if not, retain only URLs, hashes, and analysis in tracked files.
+- For each component, read the exact implementation and official example. Inspect relevant CSS, JSX/TSX, SVG/canvas/WebGL code, hooks/helpers, imported global styles, data/assets, and dependency implementations where they affect behavior.
+- Record source hashes per flavor, imports/dependencies, props and defaults, controlled/uncontrolled state, callbacks, example props, and external content/assets.
+- Derive appearance from markup/layout/styles/assets/shaders and, when readily available, official screenshots/video. Do not spend time on long browser sessions. State when appearance or behavior is inferred from source.
 
-### 1. Establish the official inventory
+### 3. Understand motion and interaction from code
 
-- Prefer the library's machine-readable registry/API/CLI. Save the source URL, retrieval date, version or commit, and a checksum of the inventory.
-- Reconcile that inventory against the public component index. Count components, blocks, templates, pages, paid items, and duplicate/legacy entries separately.
-- Never repeat an old marketing count as the audited count. Record the exact inventory snapshot and any mismatch.
-- Keep a manifest row for every catalog item, including excluded and unavailable items, so the coverage denominator is visible.
+For every flavor, trace the actual render path and each behavior-bearing function/effect:
 
-### 2. Check source and license before importing
+- What the user sees: geometry, layout, layers, colors, image/text treatment, stacking, crop, and static/initial state.
+- What changes: animated properties and mechanism (CSS, WAAPI, spring, timer, RAF, canvas/WebGL, scroll observer, or third-party motion library).
+- What starts/stops/resets it: source-backed hover, pointer, click, keyboard, touch, drag, scroll, timer, mount, or callback behavior.
+- Timing and lifecycle: durations, delays, easing/spring parameters, direction, sequencing, repetition, idle work, reset/cleanup, and whether it settles or loops.
+- Variations/presets and relevant state; reduced-motion and responsive branches; semantics, focus/keyboard support, and content requirements.
 
-- Record the official docs URL, source URL, dependencies, props, and license/free/paid boundary for each item.
-- Check the license at the component level when the library does not apply one clear license to the whole catalog.
-- Do not commit or publish source that cannot be redistributed. Store restricted source and installed dependencies only in an ignored local workspace, and retain official links plus source hashes in the tracked manifest.
-- Treat third-party assets, demo copy, testimonial names, customer marks, and sample metrics as untrusted demo material. Do not reuse them as Flozio facts.
+Use small scripts/AST/diff tools to locate candidate differences, then inspect the actual source around them. Automation is an index into source, not the conclusion. In particular, compare effect dependencies, nullish/falsy guards, event targets, controlled state, defaults, CSS media queries, and data conversions. Record meaningful divergence rather than dumping raw diffs.
 
-### 3. Import previews into an isolated local library workspace
+### 4. Explain fit for Flozio
 
-- Use one isolated app/workspace per library, with that library's real component source and dependencies. Do not add research dependencies to Flozio's homepage package or change the `/` rewrite.
-- Generate one selectable, lazy-mounted preview per catalog item, using the official example where available. Keep the live preview, source view, props/dependencies, license, evidence, and tags together in the lab.
-- The central Component Lab may use an iframe **only as a boundary around our own local imported preview app** to isolate incompatible CSS and dependencies. An iframe of the vendor's documentation page by itself is not a completed import or audit.
-- Keep proprietary workspaces in gitignored paths. The lab shell and manifests may be committed when they contain no restricted implementation or assets.
-- Render one selected component at a time. Do not mount hundreds of animated components simultaneously.
+- Give each item a specific fit (`candidate`, `conditional`, or `reject`) with a concrete section/job and why.
+- Record when a component needs truthful images, real data, user-provided media, semantic HTML, a fixed-height host, a specific font, GPU support, or another dependency.
+- Reject decoration that adds motion without explaining a real Flozio workflow. Never reuse a vendor's demo copy, metrics, logos, customer claims, or fictional product UI as Flozio facts.
+- Keep product plans labeled as plans; don't imply an unshipped capability.
 
-### 4. Review the whole library in batches
+### 5. Keep evidence/statuses honest
 
-- Build and render every manifest item in batches. Save per-item compile/runtime outcomes; a failed item stays visible with its reason.
-- Use browser automation to visit each local preview, capture a consistent initial/active/settled state, and exercise the interaction inferred from source. Produce a compact contact sheet or short motion reel per batch rather than manually taking repeated screenshots of the whole library.
-- A visual contact sheet is for scanning appearance; it does not prove motion behavior. Pair it with source inspection and automated interaction/frame sampling, and inspect the actual preview for any ambiguous or failed signal.
-- Record what was visibly observed separately from what was inferred from source. A preview that renders is not automatically motion-verified.
-- Inspect responsive layout and reduced-motion behavior for components with motion. Record unsupported accessibility or browser behavior rather than assuming it works.
-- Batches are only a way to organize the work, not a stopping point. After each batch, persist completed rows and the next exact item/variant to review; continue until the whole inventory is reconciled.
+Use `source-reviewed` for direct source understanding and `live-verified` only for behavior actually exercised in a local preview. Other useful statuses include `discovered`, `source-located`, `license-checked`, `source-only`, `paid`, `unavailable`, `stale`, `unreleased`, `blocked`, and `rejected`. A status never substitutes for the component description, flavor comparison, fit, and tags.
 
-### 5. Write a useful searchable record
+Do not rerun existing compile/mount checks or browser evidence if the source hash is unchanged and the user did not ask for it. If an actual ambiguity blocks source understanding, record the exact question and use the smallest targeted check that resolves it; do not launch a broad audit by default.
 
-Every manifest item should include:
+## Flozio-specific rules
 
-- Stable library ID and item ID; official title/category; exact docs and source links; source version and hash.
-- Item kind and availability: component/effect/block/template/page; free/paid; license and redistribution note.
-- Concise description of what appears, motion mechanism, trigger, lifecycle, interaction inputs, and motion-reduction behavior.
-- Dependencies and notable props; local preview route and source-view route; browser/build result and limitations.
-- Search tags for visual form, motion/interaction, content requirements, and likely Flozio section/job. Include `requires-approved-imagery`, `requires-real-metrics`, or `resembles-product-ui` when relevant.
-- A fit judgment: `candidate`, `conditional`, or `reject`, with a specific Flozio use or reason it does not fit. Tags are discovery aids, not permission to publish.
-
-## Flozio-specific review rules
-
-- No guessed Flozio interface, product screenshots, dashboards, fake deal records, invented customer proof, or fabricated metrics.
-- Prefer a component when its form or behavior explains a known sales workflow. Do not approve a component solely because it is animated or visually impressive.
-- Check fit against `BRAND.md`, `DESIGN_GUARDRAILS.md`, and `HOMEPAGE_DESIGN_MAP.md` before recommending it for the public site.
+- Check recommendations against `BRAND.md`, `DESIGN_GUARDRAILS.md`, and `HOMEPAGE_DESIGN_MAP.md` when the work will influence a site design.
 - The homepage is not a component playground. Do not change homepage sections, global styles, routes, or dependencies while cataloging libraries.
+- Don't invent Flozio UI, product workflows, customer proof, numbers, guarantees, or interface details.
 
-## Current implementation boundary
+## Current isolated workspaces
 
-Magic UI has an existing pinned source/docs workspace and a detailed source/runtime audit. Its preview currently uses the vendor docs app locally. That is useful evidence but is not the target architecture for new libraries. Aceternity's 114 free components and their 199 preview variants/routes are imported into the separate ignored Next app at `.component-lab-cache/aceternity-app`; six additional public Cards and Feature Sections example records have separate exact-source previews there, for 205 audited routes total. Under the user's free-only scope, the free Aceternity review is complete; paid records remain cataloged with access status but are excluded from the review denominator. The browser harness resets touch state before each desktop interaction and uses a true 390px CSS viewport for mobile. Regenerate with `node scripts/prepare-aceternity-preview.mjs`, then run `npm.cmd run dev --prefix .component-lab-cache/aceternity-app` and open `http://localhost:38473/`. Use `ACETERNITY_COMPONENT_GUIDE.md` and `component-research/aceternity/catalog.json` for route evidence and fit tags. Keep Magic UI's pinned guide as its historical audit record; do not silently revise its counts when the vendor changes its catalog.
-
-Kokonut UI's official MIT repo is cloned to the ignored `.component-lab-cache/kokonutui-source`; the clone's own Fumadocs app imports and renders its actual free component sources and docs examples. At the reviewed commit, the pinned registry contains 80 free components and the docs preview wrappers contain 92 rendered component instances. Start `npm run dev`; when its install is present it starts the local docs app at `http://localhost:38474/lab`. The central Component Lab links there. `npm run review:kokonutui` refreshes the desktop, mobile/reduced-motion, targeted-gesture, multi-instance, and selected source-specific interaction evidence, builds contact sheets, then regenerates the enriched tracked guide and catalog. The local Kokonut app must already be running on port 38474. The generator `node scripts/refresh-kokonutui-catalog.mjs` resets enrichment and should only be used as the first step of a full review refresh. Use `component-research/kokonutui/catalog.json` as the tracked evidence manifest and `KOKONUTUI_COMPONENT_GUIDE.md` as the query guide. The audit evidence, cloned vendor source, dependencies, and local cached sample images stay in the ignored cache. Reconcile live inventory changes against the pinned commit before updating counts. The reviewed manifest distinguishes an attempted interaction that visibly changed state from one that did not; recheck the exact candidate and its exact props in the live preview before adopting it.
-
-## Handoff rule for future chats
-
-When continuing active library work, read this file and `TODO.md`, inspect the manifest's exact cursor, and resume at the next unreviewed in-scope free item without restarting completed work or asking the user whether to continue. Send brief progress updates as useful, but keep working until the current library's free inventory meets the completion criteria. Only after it is complete, report a standout item with its observed appearance, trigger/motion, and plausible Flozio use, then begin the next queued library. Never advance the queue while an in-scope free item has an unfinished or unresolved review. Do not describe a library as done until every in-scope free inventory entry and published variant is accounted for and every applicable review has evidence.
+- Magic UI has a pinned source/docs workspace and source/runtime audit. Its guide is a historical pinned snapshot; don't silently revise counts when the vendor changes its catalog.
+- Aceternity source and dependencies remain in ignored `.component-lab-cache/aceternity/` and `.component-lab-cache/aceternity-app/` because of its redistribution terms. Keep only permitted metadata, links, hashes, and analysis in tracked files.
+- Kokonut UI source and local docs workspace remain under ignored `.component-lab-cache/kokonutui-source/`.
+- ReactBits source and evidence remain under ignored `.component-lab-cache/react-bits-source/` and `.component-lab-cache/react-bits-evidence/`.
+- Start future work by reading this guide and `TODO.md`, then read the current library manifest and resume at its exact next item. Do not repeat completed source work or ask whether to continue. Before advancing the queue, report one standout item with its source-grounded look/behavior and plausible Flozio use, and reconcile source-completion coverage.

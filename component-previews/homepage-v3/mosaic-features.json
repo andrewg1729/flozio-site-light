@@ -1,0 +1,290 @@
+{
+  "reviewedOn": "2026-12-16",
+  "scope": "Restore the exact original reference grid and four center tiles. Only outer-cell icons and labels change; maximum two visible words per cell.",
+  "excluded": [
+    "E-signatures",
+    "Buying signals / intent monitoring",
+    "Contact discovery database"
+  ],
+  "central": [],
+  "features": [
+    {
+      "slug": "flows",
+      "label": "Flows",
+      "pageTitle": "Multichannel flows",
+      "icon": "Waypoints",
+      "href": "#platform"
+    },
+    {
+      "slug": "conversation-intelligence",
+      "label": "Conversation intelligence",
+      "pageTitle": "Conversation intelligence",
+      "icon": "AudioLines",
+      "href": "#conversations"
+    },
+    {
+      "slug": "deal-intelligence",
+      "label": "Deal intelligence",
+      "pageTitle": "Deal intelligence",
+      "icon": "ScanEye",
+      "href": "#intelligence"
+    },
+    {
+      "slug": "sales-floors",
+      "label": "Sales Floors",
+      "pageTitle": "Virtual Sales Floors",
+      "icon": "Presentation",
+      "href": "#sales-floors"
+    },
+    {
+      "slug": "sales-crm",
+      "label": "Sales CRM",
+      "icon": "Database",
+      "href": "#daily-work"
+    },
+    {
+      "slug": "lead-research",
+      "label": "Lead research",
+      "icon": "SearchCheck",
+      "href": "/features/lead-research"
+    },
+    {
+      "slug": "lead-scoring",
+      "label": "Lead scoring",
+      "icon": "Gauge",
+      "href": "#intelligence"
+    },
+    {
+      "slug": "sales-workspace",
+      "label": "Sales workspace",
+      "icon": "LayoutDashboard",
+      "href": "#daily-work"
+    },
+    {
+      "slug": "sales-email",
+      "label": "Sales email",
+      "icon": "Mail",
+      "href": "#platform"
+    },
+    {
+      "slug": "power-dialer",
+      "label": "Power dialer",
+      "icon": "PhoneCall",
+      "href": "#sales-floors"
+    },
+    {
+      "slug": "parallel-dialer",
+      "label": "Parallel dialer",
+      "icon": "Split",
+      "href": "#sales-floors"
+    },
+    {
+      "slug": "sms-outreach",
+      "label": "SMS outreach",
+      "icon": "MessageSquareText",
+      "href": "#platform"
+    },
+    {
+      "slug": "sales-forecasting",
+      "label": "Forecasting",
+      "icon": "ChartNoAxesCombined",
+      "href": "#intelligence"
+    },
+    {
+      "slug": "sales-analytics",
+      "label": "Sales analytics",
+      "icon": "ChartPie",
+      "href": "#intelligence"
+    },
+    {
+      "slug": "sales-coaching",
+      "label": "Sales coaching",
+      "icon": "GraduationCap",
+      "href": "#conversations"
+    },
+    {
+      "slug": "ai-roleplay",
+      "label": "AI roleplay",
+      "icon": "Theater",
+      "href": "#conversations"
+    },
+    {
+      "slug": "sales-playbooks",
+      "label": "Playbooks",
+      "icon": "BookOpenCheck",
+      "href": "#conversations"
+    },
+    {
+      "slug": "ai-notetaker",
+      "label": "AI notetaker",
+      "icon": "NotebookPen",
+      "href": "#conversations"
+    },
+    {
+      "slug": "meeting-scheduling",
+      "label": "Meeting scheduling",
+      "icon": "CalendarClock",
+      "href": "#inbound"
+    },
+    {
+      "slug": "lead-routing",
+      "label": "Lead routing",
+      "icon": "Signpost",
+      "href": "#inbound"
+    },
+    {
+      "slug": "sales-automation",
+      "label": "Sales automation",
+      "icon": "Zap",
+      "href": "#approvals"
+    },
+    {
+      "slug": "email-tracking",
+      "label": "Email tracking",
+      "icon": "MailCheck",
+      "href": "#platform"
+    },
+    {
+      "slug": "email-templates",
+      "label": "Email templates",
+      "icon": "LayoutTemplate",
+      "href": "#platform"
+    },
+    {
+      "slug": "ab-testing",
+      "label": "A/B testing",
+      "icon": "FlaskConical",
+      "href": "#platform"
+    },
+    {
+      "slug": "email-deliverability",
+      "label": "Email deliverability",
+      "icon": "ShieldCheck",
+      "href": "#platform"
+    },
+    {
+      "slug": "mutual-action-plans",
+      "label": "Action plans",
+      "icon": "ListChecks",
+      "href": "#intelligence",
+      "pageTitle": "Mutual action plans"
+    },
+    {
+      "slug": "document-tracking",
+      "label": "Document tracking",
+      "icon": "FileSearch",
+      "href": "#intelligence"
+    },
+    {
+      "slug": "pipeline-management",
+      "label": "Pipeline management",
+      "icon": "Kanban",
+      "href": "#intelligence"
+    },
+    {
+      "slug": "contact-management",
+      "label": "Contacts",
+      "icon": "ContactRound",
+      "href": "#daily-work",
+      "pageTitle": "Contact management"
+    },
+    {
+      "slug": "lead-management",
+      "label": "Leads",
+      "icon": "FolderKanban",
+      "href": "#daily-work",
+      "pageTitle": "Lead management"
+    },
+    {
+      "slug": "personalized-outreach",
+      "label": "Personalized outreach",
+      "icon": "WandSparkles",
+      "href": "#platform"
+    },
+    {
+      "slug": "video-email",
+      "label": "Video email",
+      "icon": "Video",
+      "href": "#platform"
+    },
+    {
+      "slug": "sales-gamification",
+      "label": "Gamification",
+      "icon": "Trophy",
+      "href": "#sales-floors"
+    },
+    {
+      "slug": "flow-optimization",
+      "label": "Flow optimization",
+      "icon": "SlidersHorizontal",
+      "href": "#approvals"
+    },
+    {
+      "slug": "crm-integrations",
+      "label": "CRM integrations",
+      "icon": "Unplug",
+      "href": "#inbound",
+      "availability": "planned-for-launch"
+    },
+    {
+      "slug": "call-recording",
+      "label": "Call recording",
+      "icon": "AudioWaveform",
+      "href": "#conversations"
+    },
+    {
+      "slug": "transcription",
+      "label": "Transcription",
+      "icon": "Captions",
+      "href": "#conversations"
+    },
+    {
+      "slug": "call-analytics",
+      "label": "Call analytics",
+      "icon": "ChartColumnIncreasing",
+      "href": "#intelligence"
+    },
+    {
+      "slug": "email-analytics",
+      "label": "Email analytics",
+      "icon": "ChartBarIncreasing",
+      "href": "#intelligence"
+    },
+    {
+      "slug": "flow-analytics",
+      "label": "Flow analytics",
+      "icon": "ChartNetwork",
+      "href": "#intelligence"
+    },
+    {
+      "slug": "battlecards",
+      "label": "Battlecards",
+      "icon": "Swords",
+      "href": "#conversations"
+    },
+    {
+      "slug": "ai-writing",
+      "label": "AI writing",
+      "icon": "Sparkles",
+      "href": "#platform"
+    },
+    {
+      "slug": "account-management",
+      "label": "Account management",
+      "icon": "Building2",
+      "href": "#daily-work"
+    },
+    {
+      "slug": "activity-tracking",
+      "label": "Activity tracking",
+      "icon": "Activity",
+      "href": "#daily-work"
+    }
+  ],
+  "referenceCenter": [
+    "Projects",
+    "Docs",
+    "Brain",
+    "Chat"
+  ]
+}

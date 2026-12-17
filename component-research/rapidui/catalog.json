@@ -1,0 +1,40 @@
+{
+  "library": "Rapid UI",
+  "officialSite": "https://rapidui.dev/",
+  "repository": "https://github.com/staskurg/rapidui",
+  "retrievedAt": "2026-10-31",
+  "sourceStatus": "out-of-scope",
+  "scope": {
+    "userRequested": true,
+    "category": "agent-first workflow-spec platform",
+    "productVersion": "0.2",
+    "workflowSpec": "RUI JSON describing entities, operations and transitions",
+    "officiallySaysNotReactApps": true,
+    "componentLibraryInventoryFound": false,
+    "componentCount": null,
+    "explanation": "The product validates and persists operational UI workflow JSON and exposes its own platform interface. It does not publish a reusable component catalog for import into third-party sites; therefore its internal application components are outside this research goal."
+  },
+  "license": {
+    "status": "not-assessed",
+    "reason": "No component package in scope; public GitHub visibility is not treated as a license grant."
+  },
+  "revision": {
+    "status": "not-pinned",
+    "reason": "No component source was required after scope classification."
+  },
+  "items": [],
+  "sourceReviews": [
+    {
+      "url": "https://rapidui.dev/",
+      "role": "official homepage and product scope",
+      "evidence": "Describes RUIs as JSON documents for operational UI workflows, says ?Not React apps,? and documents discover/validate/save."
+    },
+    {
+      "url": "https://github.com/staskurg/rapidui",
+      "role": "official repository description and README",
+      "evidence": "Describes an agent-first platform for schema-driven UI workflows, validation, persistence, telemetry and evals; repository includes the platform app UI, not a reusable component distribution catalog."
+    }
+  ],
+  "liveVerified": 0,
+  "nextQueueItem": "Delta Components"
+}

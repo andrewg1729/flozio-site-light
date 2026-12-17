@@ -1,0 +1,936 @@
+﻿{
+    "schemaVersion":  1,
+    "library":  "8bit CNLibs",
+    "officialSite":  "https://8bit.cnlibs.com/",
+    "sourceRepository":  "https://github.com/ekmas/cnlibs (monorepo; 8bit workspace under apps/8bit)",
+    "reviewDate":  "2026-11-01",
+    "inventoryStatus":  "official-registry-metadata-reviewed-source-payloads-unavailable",
+    "sourceRevision":  null,
+    "license":  "MIT at the cnlibs monorepo level; 8bit app\u0027s own distribution/source terms were not independently confirmed",
+    "evidence":  {
+                     "officialSite":  "Calls itself an 8-bit-styled shadcn-based UI library, copyable/installable via shadcn CLI; names Samuel as builder and links GitHub.",
+                     "officialDocs":  "Installation page documents registry installation (`https://8bit.cnlibs.com/r/button.json`) and says each component page has a Manual tab with full source.",
+                     "repository":  "The cnlibs monorepo identifies itself as a collection of shadcn-based UI libraries; README lists 8bit and ascii sub-sites; repository has MIT license.",
+                     "thirdPartyDiscoveryOnly":  "21st directory lists 40 component names. This is not an official inventory and is not used as a source-review denominator.",
+                     "officialRegistry":  "The official GitHub registry.json (main branch) exposes 57 8bit registry item names, source paths, and dependency metadata. It does not embed implementation code. The official r/*.json payloads and GitHub source blobs could not be fetched; main is mutable and no revision is pinned."
+                 },
+    "relationshipTo8bitcn":  {
+                                 "sameLibrary":  false,
+                                 "priorLibrary":  "8bitcn",
+                                 "priorRepository":  "https://github.com/TheOrcDev/8bitcn-ui",
+                                 "finding":  "8bit CNLibs links to a different repository, https://github.com/ekmas/cnlibs, with an apps/8bit workspace. It is a separate library despite sharing retro styling and the 8bit name. Existing 8bitcn source work cannot be transferred to it."
+                             },
+    "records":  [
+                    {
+                        "name":  "accordion",
+                        "registryName":  "8bit/accordion",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/accordion.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/accordion.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "alert-dialog",
+                        "registryName":  "8bit/alert-dialog",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/alert-dialog.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/alert-dialog.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "alert",
+                        "registryName":  "8bit/alert",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/alert.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/alert.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "attachment",
+                        "registryName":  "8bit/attachment",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/attachment.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/attachment.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "avatar",
+                        "registryName":  "8bit/avatar",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/avatar.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/avatar.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "badge",
+                        "registryName":  "8bit/badge",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/badge.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/badge.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "breadcrumb",
+                        "registryName":  "8bit/breadcrumb",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/breadcrumb.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/breadcrumb.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "bubble",
+                        "registryName":  "8bit/bubble",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/bubble.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/bubble.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "button-group",
+                        "registryName":  "8bit/button-group",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/button-group.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/button-group.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "button",
+                        "registryName":  "8bit/button",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/button.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/button.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "calendar",
+                        "registryName":  "8bit/calendar",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/calendar.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/calendar.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "card",
+                        "registryName":  "8bit/card",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/card.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/card.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "carousel",
+                        "registryName":  "8bit/carousel",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/carousel.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/carousel.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "chart",
+                        "registryName":  "8bit/chart",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/chart.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/chart.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "checkbox",
+                        "registryName":  "8bit/checkbox",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/checkbox.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/checkbox.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "collapsible",
+                        "registryName":  "8bit/collapsible",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/collapsible.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/collapsible.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "combobox",
+                        "registryName":  "8bit/combobox",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/combobox.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/combobox.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "command",
+                        "registryName":  "8bit/command",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/command.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/command.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "context-menu",
+                        "registryName":  "8bit/context-menu",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/context-menu.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/context-menu.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "data-table",
+                        "registryName":  "8bit/data-table",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/data-table.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/data-table.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "date-picker",
+                        "registryName":  "8bit/date-picker",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/date-picker.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/date-picker.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "dialog",
+                        "registryName":  "8bit/dialog",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/dialog.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/dialog.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "drawer",
+                        "registryName":  "8bit/drawer",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/drawer.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/drawer.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "dropdown-menu",
+                        "registryName":  "8bit/dropdown-menu",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/dropdown-menu.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/dropdown-menu.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "empty",
+                        "registryName":  "8bit/empty",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/empty.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/empty.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "field",
+                        "registryName":  "8bit/field",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/field.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/field.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "hover-card",
+                        "registryName":  "8bit/hover-card",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/hover-card.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/hover-card.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "input-group",
+                        "registryName":  "8bit/input-group",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/input-group.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/input-group.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "input-otp",
+                        "registryName":  "8bit/input-otp",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/input-otp.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/input-otp.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "input",
+                        "registryName":  "8bit/input",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/input.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/input.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "item",
+                        "registryName":  "8bit/item",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/item.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/item.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "kbd",
+                        "registryName":  "8bit/kbd",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/kbd.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/kbd.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "label",
+                        "registryName":  "8bit/label",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/label.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/label.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "marker",
+                        "registryName":  "8bit/marker",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/marker.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/marker.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "menubar",
+                        "registryName":  "8bit/menubar",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/menubar.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/menubar.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "message-scroller",
+                        "registryName":  "8bit/message-scroller",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/message-scroller.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/message-scroller.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "message",
+                        "registryName":  "8bit/message",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/message.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/message.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "native-select",
+                        "registryName":  "8bit/native-select",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/native-select.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/native-select.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "navigation-menu",
+                        "registryName":  "8bit/navigation-menu",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/navigation-menu.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/navigation-menu.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "pagination",
+                        "registryName":  "8bit/pagination",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/pagination.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/pagination.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "popover",
+                        "registryName":  "8bit/popover",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/popover.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/popover.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "progress",
+                        "registryName":  "8bit/progress",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/progress.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/progress.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "radio-group",
+                        "registryName":  "8bit/radio-group",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/radio-group.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/radio-group.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "resizable",
+                        "registryName":  "8bit/resizable",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/resizable.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/resizable.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "scroll-area",
+                        "registryName":  "8bit/scroll-area",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/scroll-area.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/scroll-area.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "select",
+                        "registryName":  "8bit/select",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/select.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/select.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "separator",
+                        "registryName":  "8bit/separator",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/separator.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/separator.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "sheet",
+                        "registryName":  "8bit/sheet",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/sheet.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/sheet.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "sidebar",
+                        "registryName":  "8bit/sidebar",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/sidebar.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/sidebar.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "skeleton",
+                        "registryName":  "8bit/skeleton",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/skeleton.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/skeleton.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "slider",
+                        "registryName":  "8bit/slider",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/slider.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/slider.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "spinner",
+                        "registryName":  "8bit/spinner",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/spinner.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/spinner.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "switch",
+                        "registryName":  "8bit/switch",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/switch.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/switch.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "table",
+                        "registryName":  "8bit/table",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/table.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/table.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "tabs",
+                        "registryName":  "8bit/tabs",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/tabs.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/tabs.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "textarea",
+                        "registryName":  "8bit/textarea",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/textarea.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/textarea.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    },
+                    {
+                        "name":  "tooltip",
+                        "registryName":  "8bit/tooltip",
+                        "kind":  "shadcn registry UI item",
+                        "registryMetadataReviewed":  true,
+                        "sourceReviewed":  false,
+                        "docsReviewed":  false,
+                        "sourcePath":  "apps/8bit/components/ui/tooltip.tsx",
+                        "registryPayload":  "https://8bit.cnlibs.com/r/tooltip.json",
+                        "sourceStatus":  "official implementation payload inaccessible",
+                        "tags":  [
+
+                                 ],
+                        "notes":  "Registry metadata confirms item and source path only; visual behavior, variants, props, limitations and Flozio fit remain unreviewed."
+                    }
+                ],
+    "excludedRecords":  [
+
+                        ],
+    "discoveryOnly":  {
+                          "reportedCount":  40,
+                          "reportedBy":  "21st.dev directory page, not official source",
+                          "names":  [
+                                        "Accordion",
+                                        "Alert",
+                                        "Alert Dialog",
+                                        "Attachment",
+                                        "Avatar",
+                                        "Badge",
+                                        "Bubble",
+                                        "Button",
+                                        "Calendar",
+                                        "Card",
+                                        "Checkbox",
+                                        "Collapsible",
+                                        "Data Table",
+                                        "Date Picker",
+                                        "Drawer",
+                                        "Empty",
+                                        "Field",
+                                        "Hover Card",
+                                        "Input",
+                                        "Input OTP",
+                                        "Item",
+                                        "Label",
+                                        "Marker",
+                                        "Message",
+                                        "Native Select",
+                                        "Navigation Menu",
+                                        "Pagination",
+                                        "Popover",
+                                        "Progress",
+                                        "Radio Group",
+                                        "Resizable",
+                                        "Sheet",
+                                        "Skeleton",
+                                        "Slider",
+                                        "Spinner",
+                                        "Switch",
+                                        "Table",
+                                        "Tabs",
+                                        "Textarea",
+                                        "Tooltip"
+                                    ]
+                      },
+    "completion":  {
+                       "sourceReviewed":  0,
+                       "sourceTotal":  57,
+                       "liveVerified":  0,
+                       "sourceGoalStatus":  "blocked-implementation-payload-access",
+                       "inventoryReviewed":  57
+                   }
+}

@@ -1,0 +1,21 @@
+import fs from 'node:fs'
+import crypto from 'node:crypto'
+const root='.component-lab-cache/tripled-source', dir='component-research/tripled', rev='05d18376db775072ed61d0cab8ea184f8f527429'
+const registryPath=`${root}/packages/registry/registry.json`, raw=JSON.parse(fs.readFileSync(registryPath,'utf8'))
+const hash=b=>crypto.createHash('sha256').update(b).digest('hex')
+const resolve=p=>p.replace('@uitripled/react-shadcn/','packages/components/react-shadcn/').replace('@uitripled/react-baseui/','packages/components/react-baseui/').replace('@uitripled/react-carbon/','packages/components/react-carbon/')
+const read=(p)=>fs.readFileSync(`${root}/${resolve(p)}`)
+const records=raw.items.map(item=>{
+  const files=item.files.map(f=>({path:f.path,sha256:hash(read(f.path)),bytes:read(f.path).length,sourceUrl:`https://github.com/moumen-soliman/uitripled/blob/${rev}/${f.path}`,sourceReviewed:false}))
+  const id=item.name, flavor=id.endsWith('-baseui')?'Base UI':id.endsWith('-shadcnui')?'shadcn UI':'unpaired'
+  return {id,title:item.title,description:item.description,registryType:item.type,category:item.category??null,subcategory:item.subcategory??null,flavor,flavorGroup:id.replace(/-(baseui|shadcnui)$/,''),availability:'free-public-registry',sourceStatus:'source-located',reviewStatus:'pending',officialRegistryUrl:`https://ui.tripled.work/r/${id}.json`,dependencies:item.dependencies??[],registryDependencies:item.registryDependencies??[],files,appearance:'',motionAndInteraction:'',propsAndDefaults:'',dependenciesAndAssets:'',limitations:'',flozioFit:'',fitRationale:'',tags:[],evidence:''}
+})
+const typeCounts={};for(const x of records)typeCounts[x.registryType]=(typeCounts[x.registryType]??0)+1
+const groups={};for(const x of records)(groups[x.flavorGroup]??=[]).push(x.id)
+const manifest={library:'UI Tripled',homepage:'https://ui.tripled.work/',repository:'https://github.com/moumen-soliman/uitripled',officialRegistry:'https://ui.tripled.work/r/registry.json',inventorySource:'Pinned packages/registry/registry.json and per-item public registry payloads',inventoryRetrievedAt:new Date().toISOString().slice(0,10),sourceCheckout:'.component-lab-cache/tripled-source (gitignored)',sourceRevision:rev,license:'MIT',licensePath:'LICENSE.md',scope:{registryRecords:records.length,typeCounts,flavorGroups:Object.keys(groups).length,recordsWithMultipleFlavors:Object.values(groups).filter(x=>x.length>1).length,publishedExamples:'The registry entries are implementation payloads. Documentation/preview composition files have not yet been reconciled as a separate example inventory.',paidBoundary:'Public pinned registry is the included scope; no paid/free registry split yet established.'},counts:{registryRecords:records.length,reviewedRegistryRecords:0,flavorGroups:Object.keys(groups).length,reviewedFlavors:0,liveVerifiedRecords:0},reviewCursor:{nextComponent:records[0]?.id??null,nextExample:null},flavorGroups:groups,components:records}
+fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(`${dir}/catalog.json`,JSON.stringify(manifest,null,2)+'\n')
+const lines=['# UI Tripled source review checklist','','Pinned source: `05d18376db775072ed61d0cab8ea184f8f527429` (MIT).','',...records.map(x=>`- [ ] ${x.id} (${x.registryType}; ${x.flavor}; ${x.files[0].path})`),'']
+fs.writeFileSync(`${dir}/source-reviews.md`,lines.join('\n'))
+const readme=`# UI Tripled source research\n\n- Pinned repository commit: \`${rev}\`\n- License: MIT (LICENSE.md)\n- Isolated checkout: \`.component-lab-cache/tripled-source/\` (gitignored)\n- Registry records: ${records.length} (${Object.entries(typeCounts).map(([k,v])=>`${k} ${v}`).join(', ')})\n- Flavor pairs/groups: ${manifest.scope.recordsWithMultipleFlavors} groups have multiple public flavors; compare source payloads directly.\n- Source-reviewed: 0/${records.length}; live-verified: 0; cursor: ${manifest.reviewCursor.nextComponent}.\n- The registry payloads and documentation previews/examples need separate reconciliation before source-goal completion.\n`
+fs.writeFileSync(`${dir}/README.md`,readme)
+console.log(JSON.stringify({records:records.length,typeCounts,flavorGroups:manifest.scope.flavorGroups,paired:manifest.scope.recordsWithMultipleFlavors,cursor:manifest.reviewCursor}))

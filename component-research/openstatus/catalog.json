@@ -1,0 +1,13 @@
+﻿{
+  "schemaVersion": 1,
+  "library": "OpenStatus",
+  "officialSite": "https://www.openstatus.dev/",
+  "sourceRepository": "https://github.com/openstatusHQ/openstatus",
+  "reviewDate": "2026-11-01",
+  "inventoryStatus": "reviewed-excluded",
+  "sourceRevision": null,
+  "license": "AGPL-3.0",
+  "records": [],
+  "excludedRecords": [{"name":"OpenStatus platform","type":"product application","reason":"The official site and repository describe an uptime monitoring, status page, and incident response platform. The repository includes app/dashboard/status-page products and lists shadcn/ui as its UI component foundation; it does not publish a distinct reusable component library at the submitted resource.","evidence":["https://www.openstatus.dev/","https://github.com/openstatusHQ/openstatus"],"license":"AGPL-3.0","sourceReviewed":true}],
+  "completion": {"sourceReviewed": 1, "sourceTotal": 1, "liveVerified": 0, "sourceGoalStatus": "reviewed-excluded"}
+}

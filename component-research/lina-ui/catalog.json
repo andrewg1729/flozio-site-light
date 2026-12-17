@@ -1,0 +1,871 @@
+{
+  "schemaVersion": "1.0",
+  "library": "Lina",
+  "officialSite": "https://lina.sameer.sh/",
+  "sourceRepository": "https://github.com/SameerJS6/lina",
+  "sourceBranch": "main",
+  "sourceRevision": "6c1934820003c6289dd603ea9bceb0de066c8489",
+  "sourceCommitDate": "2025-09-01T18:50:51+05:30",
+  "retrievedAt": "2026-10-30",
+  "license": {
+    "spdx": "MIT",
+    "path": "LICENSE",
+    "gitBlobSha1": "535956aca46ed434cb635fb2bfd09fd8eae7e5d3",
+    "sha256": "9000a87a7aa748e49c220abb65a2293080884a4e474bbed70348061a6cca0162",
+    "noticeRequired": true,
+    "note": "Repository license applies to repository files; dependencies and externally hosted Unsplash images retain their own terms."
+  },
+  "status": "source-goal-complete",
+  "scopeStatus": "source-goal-complete-all-public-registry-items",
+  "availabilityAssessment": {
+    "publicRegistry": "The pinned MIT repository registry.json exposes 10 items: 4 registry:ui implementations and 6 registry:component demo records. No paid marker or separate paid source set is present in this pinned registry.",
+    "staleOrUnreleased": "Pinned main commit is dated 2025-09-01. This is the exact reviewed public registry snapshot; later site-only changes are outside this pinned repository inventory.",
+    "liveVerification": "No live verification performed."
+  },
+  "scope": {
+    "registryItems": 10,
+    "registryUi": 4,
+    "publishedExamples": 6,
+    "sourceOnlyExamples": 2,
+    "additionalSupportArtifacts": 4,
+    "sourceReviewedRegistryItems": 10,
+    "sourceReviewedFlavors": 10,
+    "liveVerified": 0,
+    "registryCountsReconciled": true
+  },
+  "cursor": {
+    "nextIndex": 10,
+    "nextItem": "complete",
+    "lastCompleted": "command-base"
+  },
+  "sourceEvidence": [
+    {
+      "path": "LICENSE",
+      "gitBlobSha1": "535956aca46ed434cb635fb2bfd09fd8eae7e5d3",
+      "sha256": "9000a87a7aa748e49c220abb65a2293080884a4e474bbed70348061a6cca0162",
+      "bytes": 1090
+    },
+    {
+      "path": "README.md",
+      "gitBlobSha1": "6fcdd12545b25c06f05b575881895f4f6897293f",
+      "sha256": "1314b4af33d059fe83d09e7816908aee9a5d40c580aaa2fc194541cd146d930a",
+      "bytes": 2238
+    },
+    {
+      "path": "app/globals.css",
+      "gitBlobSha1": "e4e937fc43e474ea0bd3c0fe3faeacc815b3c165",
+      "sha256": "c77f02d0721fb3c3704467115702e6cf6be3fa13ad4bd10e8f0ee628392deea9",
+      "bytes": 5570
+    },
+    {
+      "path": "components/ui/dialog.tsx",
+      "gitBlobSha1": "3e1416891ca9b5242aac52eca58a1098374220ea",
+      "sha256": "c2ec8468c707ee165a1c57e3c629a81995839d9dfc529e6971e9fa6f15bd2ef9",
+      "bytes": 4080
+    },
+    {
+      "path": "hooks/use-has-primary-touch.tsx",
+      "gitBlobSha1": "76fdc5cc1176fa9f4f81b4319a22a67c36b1cefa",
+      "sha256": "a0f1e24a9971a3ab80d7de262b16e4f7f378cd0a5b56ed4a7b897a40a965d288",
+      "bytes": 851
+    },
+    {
+      "path": "lib/utils.ts",
+      "gitBlobSha1": "a5ef193506d07d0459fec4f187af08283094d7c8",
+      "sha256": "c0adf27efbfa148d5abcf99e860f8e3e6c8fc77a1f99e023c08ef4f12e6ece29",
+      "bytes": 175
+    },
+    {
+      "path": "package.json",
+      "gitBlobSha1": "840e5b97abcaf756edb33cd8ed1f39f4edcd35a6",
+      "sha256": "9a40991aa73e94152b0d6b6b627636f6ceb9a889e6d920779b4e8155b142ed2d",
+      "bytes": 2077
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "gitBlobSha1": "0f7cd2ce6ea9c5684074ea15c65f6415233914a3",
+      "sha256": "40c4feab8c576258e302745efbbbb4126c0d35e3d2a87a339a856909f69c8160",
+      "bytes": 345566
+    },
+    {
+      "path": "registry.json",
+      "gitBlobSha1": "1ead2f96b12470b674e922210bef653793cdc610",
+      "sha256": "35db6436c80e2f2e89d2d6495322c185be2479315c5a9800402be38a89fe22ea",
+      "bytes": 5211
+    },
+    {
+      "path": "registry/base-ui/examples/command.tsx",
+      "gitBlobSha1": "84e626ba0c5f91c96c9fb312cebf0fa19ecac345",
+      "sha256": "9bf3cd5f98f7b9702dda4c818653fe5586e13e2c0f663ba65fbea51b834c6eac",
+      "bytes": 4745
+    },
+    {
+      "path": "registry/base-ui/examples/horizontal-scroll.tsx",
+      "gitBlobSha1": "33ffaf1762074b1e2ea673549046ecb41f98e089",
+      "sha256": "3a3380155186efd47cdc3185d4c2f0f970e0d14c1b53d3341f6cc6560a8113a8",
+      "bytes": 1587
+    },
+    {
+      "path": "registry/base-ui/examples/timezone-select.tsx",
+      "gitBlobSha1": "ddaa2f23ef62a56494195700d198196b222e5606",
+      "sha256": "d7356e0268d2d5d381a50ee3b71e7057d971acc6d3001efc725af7d0512929dd",
+      "bytes": 3732
+    },
+    {
+      "path": "registry/base-ui/examples/usage-demo.tsx",
+      "gitBlobSha1": "7c364062f6f8e7b9502136f5ac3aa783e4925d5c",
+      "sha256": "6c4cd93b2a91d4a399cfeb6e67c5740423e4697fe742deea3be7265c3daaa987",
+      "bytes": 660
+    },
+    {
+      "path": "registry/base-ui/examples/vertical-scroll.tsx",
+      "gitBlobSha1": "3ee0c44356107d3ebd81480db03e6ae5902ab9aa",
+      "sha256": "bed14d4f036b26e1eeedd95e7bda5a1b8444382eb1b100404c26be5ec9620239",
+      "bytes": 715
+    },
+    {
+      "path": "registry/base-ui/scroll-area.tsx",
+      "gitBlobSha1": "836fa8004d4e33f6a49bedef4de9fe24ffc6e6f5",
+      "sha256": "ae0d023929ce0b55a4a12a68ba8914e0813dc35dc3579ab6a0c5e7c8bfaece90",
+      "bytes": 7855
+    },
+    {
+      "path": "registry/radix-ui/examples/command.tsx",
+      "gitBlobSha1": "17c35d974cf0f980ef3c71fe579638e0c14303a1",
+      "sha256": "029eb4e9b75b61100441e734f80c2423029cf4e4794a7c3e67d6e80986175719",
+      "bytes": 4746
+    },
+    {
+      "path": "registry/radix-ui/examples/horizontal-scroll.tsx",
+      "gitBlobSha1": "af9dee65c0f1057ec2da0426632d74dd81476f9b",
+      "sha256": "6af190b40bae40f75583ad523abc17e41139c1279a3427c7def3cba926b5fd07",
+      "bytes": 1588
+    },
+    {
+      "path": "registry/radix-ui/examples/timezone-select.tsx",
+      "gitBlobSha1": "7692eff03a16479d5e81d4a36477711f4068c2f2",
+      "sha256": "e7dd0daab8eb41f1ea982fa37353c8161f353ec8fc1ee93d31fa5286f3e7dd92",
+      "bytes": 3734
+    },
+    {
+      "path": "registry/radix-ui/examples/usage-demo.tsx",
+      "gitBlobSha1": "bd23ad5905366a35502f12994babc781b73bce1b",
+      "sha256": "3468ec8472ba65fc046925039ca7379d1220e79d08b055e8d744821a8928d477",
+      "bytes": 661
+    },
+    {
+      "path": "registry/radix-ui/examples/vertical-scroll.tsx",
+      "gitBlobSha1": "c224ac645fe975cc188d2941e5bf9bf0b6677ea7",
+      "sha256": "8a51dd64bf081e95ffe7b70e0b430b3733ac2387ca2a9383c98b1b7821d27fad",
+      "bytes": 716
+    },
+    {
+      "path": "registry/radix-ui/scroll-area.tsx",
+      "gitBlobSha1": "5d7e3afefd0cd0a8be821df5661c308913112cc1",
+      "sha256": "87cd54b71e745b62868ed459bb03a494deeae3c64d926e941c4c8080d4e49f17",
+      "bytes": 7769
+    },
+    {
+      "path": "registry/registry.ts",
+      "gitBlobSha1": "488a479717d9cce81e4ea55d16570c7105a094c3",
+      "sha256": "fd4115df5d1af2b49789c40c90c56d7a3015687cfda690c5c9c1714d285a314e",
+      "bytes": 2351
+    }
+  ],
+  "sourceOnlyArtifacts": [
+    {
+      "path": "registry/radix-ui/examples/usage-demo.tsx",
+      "description": "Unregistered 200x350 ScrollArea prose sample using the Radix adapter; example-only; identical sample text to Base UI version.",
+      "evidence": {
+        "path": "registry/radix-ui/examples/usage-demo.tsx",
+        "gitBlobSha1": "bd23ad5905366a35502f12994babc781b73bce1b",
+        "sha256": "3468ec8472ba65fc046925039ca7379d1220e79d08b055e8d744821a8928d477",
+        "bytes": 661
+      }
+    },
+    {
+      "path": "registry/base-ui/examples/usage-demo.tsx",
+      "description": "Unregistered 200x350 ScrollArea prose sample using the Base UI adapter; example-only; identical sample text to Radix version.",
+      "evidence": {
+        "path": "registry/base-ui/examples/usage-demo.tsx",
+        "gitBlobSha1": "7c364062f6f8e7b9502136f5ac3aa783e4925d5c",
+        "sha256": "6c4cd93b2a91d4a399cfeb6e67c5740423e4697fe742deea3be7265c3daaa987",
+        "bytes": 660
+      }
+    },
+    {
+      "path": "registry/registry.ts",
+      "description": "Website gallery map exposing ScrollArea vertical, horizontal and timezone demo pairs for Radix/Base UI; the command registry items are not separately listed in this gallery map.",
+      "evidence": {
+        "path": "registry/registry.ts",
+        "gitBlobSha1": "488a479717d9cce81e4ea55d16570c7105a094c3",
+        "sha256": "fd4115df5d1af2b49789c40c90c56d7a3015687cfda690c5c9c1714d285a314e",
+        "bytes": 2351
+      }
+    },
+    {
+      "path": "components/ui/dialog.tsx",
+      "description": "Local Radix Dialog source that determines CommandDialog portal, title/description, close button, and fade/zoom behavior.",
+      "evidence": {
+        "path": "components/ui/dialog.tsx",
+        "gitBlobSha1": "3e1416891ca9b5242aac52eca58a1098374220ea",
+        "sha256": "c2ec8468c707ee165a1c57e3c629a81995839d9dfc529e6971e9fa6f15bd2ef9",
+        "bytes": 4080
+      }
+    },
+    {
+      "path": "lib/utils.ts",
+      "description": "Local cn helper: clsx followed by tailwind-merge.",
+      "evidence": {
+        "path": "lib/utils.ts",
+        "gitBlobSha1": "a5ef193506d07d0459fec4f187af08283094d7c8",
+        "sha256": "c0adf27efbfa148d5abcf99e860f8e3e6c8fc77a1f99e023c08ef4f12e6ece29",
+        "bytes": 175
+      }
+    },
+    {
+      "path": "app/globals.css",
+      "description": "Theme tokens, Tailwind and tw-animate-css setup referenced by registry styles.",
+      "evidence": {
+        "path": "app/globals.css",
+        "gitBlobSha1": "e4e937fc43e474ea0bd3c0fe3faeacc815b3c165",
+        "sha256": "c77f02d0721fb3c3704467115702e6cf6be3fa13ad4bd10e8f0ee628392deea9",
+        "bytes": 5570
+      }
+    }
+  ],
+  "records": [
+    {
+      "id": "lina-radix",
+      "title": "Adaptive Scroll Area ? Radix",
+      "kind": "registry:ui",
+      "status": "source-reviewed",
+      "registryPath": "registry.json#lina-radix",
+      "registryFiles": [
+        "registry/radix-ui/scroll-area.tsx",
+        "hooks/use-has-primary-touch.tsx"
+      ],
+      "sourceFiles": [
+        {
+          "path": "registry/radix-ui/scroll-area.tsx",
+          "gitBlobSha1": "5d7e3afefd0cd0a8be821df5661c308913112cc1",
+          "sha256": "87cd54b71e745b62868ed459bb03a494deeae3c64d926e941c4c8080d4e49f17",
+          "bytes": 7769
+        },
+        {
+          "path": "hooks/use-has-primary-touch.tsx",
+          "gitBlobSha1": "76fdc5cc1176fa9f4f81b4319a22a67c36b1cefa",
+          "sha256": "a0f1e24a9971a3ab80d7de262b16e4f7f378cd0a5b56ed4a7b897a40a965d288",
+          "bytes": 851
+        },
+        {
+          "path": "lib/utils.ts",
+          "gitBlobSha1": "a5ef193506d07d0459fec4f187af08283094d7c8",
+          "sha256": "c0adf27efbfa148d5abcf99e860f8e3e6c8fc77a1f99e023c08ef4f12e6ece29",
+          "bytes": 175
+        },
+        {
+          "path": "app/globals.css",
+          "gitBlobSha1": "e4e937fc43e474ea0bd3c0fe3faeacc815b3c165",
+          "sha256": "c77f02d0721fb3c3704467115702e6cf6be3fa13ad4bd10e8f0ee628392deea9",
+          "bytes": 5570
+        }
+      ],
+      "registryDependencies": [],
+      "dependencies": [
+        "@radix-ui/react-scroll-area@1.2.9 (lockfile resolution)",
+        "clsx",
+        "tailwind-merge",
+        "tw-animate-css (fade-in/out utilities)"
+      ],
+      "composition": [
+        "ScrollArea",
+        "ScrollBar"
+      ],
+      "defaults": {
+        "maskHeight": "30px; 0 disables masks",
+        "scrollHideDelay": "0ms passed to Radix Root",
+        "orientation": "vertical for ScrollBar"
+      },
+      "appearance": "A clipped rounded scroll viewport with a platform-sensitive presentation: touch-primary devices use a native overflow:auto region; other devices use Radix viewport and a custom thin scrollbar. Four pointer-transparent edge overlays fade background-colored gradients into the content where more content exists. Scrollbar thumb is rounded and slightly compresses while active.",
+      "motion": "Mask edges change from zero to maskHeight/opacity 1 over 300ms on scrollability changes. Radix scrollbar visibility uses data-state fade-in/fade-out and animate-in/out classes; the root forces scrollHideDelay=0. Thumb scales slightly on active press over 150ms. No reduced-motion branch.",
+      "interaction": "Scrolls natively on touch-primary mode; desktop uses Radix scrolling and draggable scrollbar. `useTouchPrimary` selects mode after mount and on coarse-pointer media changes/pointerdown. Scroll/resize/viewport ResizeObserver updates top/bottom/left/right mask state. ScrollBar can be horizontal or vertical; forwarded Root props configure Radix.",
+      "limitations": [
+        "Initial SSR/client render is non-touch until the effect runs, then can switch to native mode; expect a post-mount mode change on touch-primary devices.",
+        "ResizeObserver observes only the viewport box, not content; content-size changes that do not resize the viewport may leave edge masks stale until scroll/window resize.",
+        "Touch detection uses global `(pointer: coarse)` plus touch capability, not the current event pointer; hybrid devices follow the primary pointer.",
+        "Physical left/right masks are not RTL-aware; scrollLeft semantics vary by browser/direction.",
+        "maskClassName and remaining div props are spread to both overlay elements.",
+        "No reduced-motion handling for mask, scrollbar, or active-thumb transitions."
+      ],
+      "flozioFit": {
+        "judgment": "candidate",
+        "context": "Scrollable chooser/list, compact resource panel, or horizontally browsable gallery where edge fades clarify that more real content exists.",
+        "avoid": "Do not use the mask to imply hidden content without an actual overflow region; verify contrast when background differs from the theme background."
+      },
+      "tags": [
+        "scroll-area",
+        "scrollbar",
+        "edge-fade",
+        "overflow-cue",
+        "radix-ui",
+        "touch-native-branch",
+        "horizontal-scroll",
+        "vertical-scroll",
+        "source-reviewed",
+        "not-live-verified"
+      ],
+      "flavors": [
+        {
+          "name": "Radix primitive",
+          "path": "registry/radix-ui/scroll-area.tsx",
+          "gitBlobSha1": "5d7e3afefd0cd0a8be821df5661c308913112cc1",
+          "difference": "Radix Root/Viewport/ScrollAreaScrollbar; scrollHideDelay defaults to zero; scrollbar fade states use tw-animate-css."
+        }
+      ]
+    },
+    {
+      "id": "lina-base",
+      "title": "Adaptive Scroll Area ? Base UI",
+      "kind": "registry:ui",
+      "status": "source-reviewed",
+      "registryPath": "registry.json#lina-base",
+      "registryFiles": [
+        "registry/base-ui/scroll-area.tsx",
+        "hooks/use-has-primary-touch.tsx"
+      ],
+      "sourceFiles": [
+        {
+          "path": "registry/base-ui/scroll-area.tsx",
+          "gitBlobSha1": "836fa8004d4e33f6a49bedef4de9fe24ffc6e6f5",
+          "sha256": "ae0d023929ce0b55a4a12a68ba8914e0813dc35dc3579ab6a0c5e7c8bfaece90",
+          "bytes": 7855
+        },
+        {
+          "path": "hooks/use-has-primary-touch.tsx",
+          "gitBlobSha1": "76fdc5cc1176fa9f4f81b4319a22a67c36b1cefa",
+          "sha256": "a0f1e24a9971a3ab80d7de262b16e4f7f378cd0a5b56ed4a7b897a40a965d288",
+          "bytes": 851
+        },
+        {
+          "path": "lib/utils.ts",
+          "gitBlobSha1": "a5ef193506d07d0459fec4f187af08283094d7c8",
+          "sha256": "c0adf27efbfa148d5abcf99e860f8e3e6c8fc77a1f99e023c08ef4f12e6ece29",
+          "bytes": 175
+        },
+        {
+          "path": "app/globals.css",
+          "gitBlobSha1": "e4e937fc43e474ea0bd3c0fe3faeacc815b3c165",
+          "sha256": "c77f02d0721fb3c3704467115702e6cf6be3fa13ad4bd10e8f0ee628392deea9",
+          "bytes": 5570
+        }
+      ],
+      "registryDependencies": [],
+      "dependencies": [
+        "@base-ui-components/react@1.0.0-beta.2",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "composition": [
+        "ScrollArea",
+        "ScrollBar"
+      ],
+      "defaults": {
+        "type": "hover",
+        "maskHeight": "30px; 0 disables masks",
+        "orientation": "vertical for ScrollBar"
+      },
+      "appearance": "The same edge-faded clipped scroll viewport, rounded content, thin scrollbar, and press-responsive thumb as the Radix flavor. On touch-primary devices, uses an ordinary overflow:auto div; otherwise Base UI Root/Viewport and Scrollbar primitives provide the desktop path.",
+      "motion": "Mask transitions use 300ms height/width and opacity; scrollbar colors/opacity transition over 150ms. `type=hover` reveals the thumb on Base UI hovering state; `type=scroll` reveals it during scrolling. No reduced-motion branch.",
+      "interaction": "Base UI owns desktop scrolling/scrollbar state; touch-primary mode falls back to native scrolling. `type` is consumed into context, and the wrapper maps hover/scroll to data-state selectors. Public type also allows auto and always, but those values add no visibility classes and are not forwarded to Base UI Root, so they appear persistently visible in this source.",
+      "limitations": [
+        "`type=auto` and `type=always` are accepted by the declared API but are not implemented or forwarded; source leaves the scrollbar visible for either.",
+        "On desktop, viewportClassName is merged into both the Base UI Root and Viewport, unlike the Radix flavor.",
+        "ResizeObserver watches viewport size, not content size; mask state can stale after content-only resize until a scroll/window resize.",
+        "Touch mode switches after mount and uses global coarse-pointer/touch-capability detection.",
+        "Physical edge fades are not direction-aware for RTL.",
+        "No reduced-motion branch.",
+        "The pinned registry.json incorrectly labels the shared Base UI hook file as registry:ui (the Radix entry labels the same file registry:hook); source content is a hook, not a UI component."
+      ],
+      "flozioFit": {
+        "judgment": "candidate",
+        "context": "Same jobs as Lina Radix flavor when a project standardizes on Base UI primitives.",
+        "avoid": "Do not assume all four exposed `type` values work equivalently; use hover/scroll or patch the auto/always path."
+      },
+      "tags": [
+        "scroll-area",
+        "scrollbar",
+        "edge-fade",
+        "base-ui",
+        "api-default-mismatch",
+        "touch-native-branch",
+        "source-reviewed",
+        "not-live-verified"
+      ],
+      "flavors": [
+        {
+          "name": "Base UI primitive",
+          "path": "registry/base-ui/scroll-area.tsx",
+          "gitBlobSha1": "836fa8004d4e33f6a49bedef4de9fe24ffc6e6f5",
+          "difference": "Base UI Root/Viewport/Scrollbar; adds type hover/scroll appearance modes. auto/always are typed but not reflected in rendered classes."
+        }
+      ]
+    },
+    {
+      "id": "command-radix",
+      "title": "Command Palette ? Radix Scroll Area",
+      "kind": "registry:ui",
+      "status": "source-reviewed",
+      "registryPath": "registry.json#command-radix",
+      "sourceFiles": [
+        {
+          "path": "registry/radix-ui/examples/command.tsx",
+          "gitBlobSha1": "17c35d974cf0f980ef3c71fe579638e0c14303a1",
+          "sha256": "029eb4e9b75b61100441e734f80c2423029cf4e4794a7c3e67d6e80986175719",
+          "bytes": 4746
+        },
+        {
+          "path": "registry/radix-ui/scroll-area.tsx",
+          "gitBlobSha1": "5d7e3afefd0cd0a8be821df5661c308913112cc1",
+          "sha256": "87cd54b71e745b62868ed459bb03a494deeae3c64d926e941c4c8080d4e49f17",
+          "bytes": 7769
+        },
+        {
+          "path": "components/ui/dialog.tsx",
+          "gitBlobSha1": "3e1416891ca9b5242aac52eca58a1098374220ea",
+          "sha256": "c2ec8468c707ee165a1c57e3c629a81995839d9dfc529e6971e9fa6f15bd2ef9",
+          "bytes": 4080
+        },
+        {
+          "path": "lib/utils.ts",
+          "gitBlobSha1": "a5ef193506d07d0459fec4f187af08283094d7c8",
+          "sha256": "c0adf27efbfa148d5abcf99e860f8e3e6c8fc77a1f99e023c08ef4f12e6ece29",
+          "bytes": 175
+        }
+      ],
+      "dependencies": [
+        "cmdk@1.1.1",
+        "lucide-react@0.536.0",
+        "@radix-ui/react-scroll-area@1.2.9",
+        "local Dialog/Button primitives and cn helper"
+      ],
+      "registryDependencies": [
+        "button",
+        "dialog",
+        "https://lina.sameer.sh/r/lina-radix.json"
+      ],
+      "composition": [
+        "Command",
+        "CommandDialog",
+        "CommandInput",
+        "CommandList",
+        "CommandEmpty",
+        "CommandGroup",
+        "CommandItem",
+        "CommandSeparator",
+        "CommandShortcut"
+      ],
+      "defaults": {
+        "dialogTitle": "Command Palette",
+        "dialogDescription": "Search for a command to run...",
+        "CommandList max-height": "20rem",
+        "CommandInput height": "2.5rem"
+      },
+      "appearance": "A compact rounded popover-toned command surface with a full-width search row and magnifier, grouped selectable results, muted section headings, separators, optional trailing keyboard hint, and a bounded scroll list. Dialog flavor centers the content in a responsive modal up to sm:max-w-lg, with a visually hidden title/description.",
+      "motion": "The wrapper defines no motion itself; dialog open/close fade/zoom comes from the local Radix Dialog, scrollbars and edge masks from Lina Radix ScrollArea, and command selection behavior from cmdk. No reduced-motion branch in the supplied wrappers.",
+      "interaction": "cmdk supplies filtering, active-item movement, keyboard selection, disabled/empty states. Dialog open state is controlled through Radix Dialog props; this wrapper does not bind a global shortcut. ScrollArea bounds and scrolls the result list. Search icon is decorative. The built-in Dialog close button is hidden by a descendant CSS selector.",
+      "limitations": [
+        "The dialog close button is display-hidden; consumers need an alternate close path such as Escape or outside dismissal and should check their actual Dialog configuration.",
+        "CommandDialog does not itself register a shortcut or provide command data.",
+        "The title/description nodes are rendered as sr-only siblings of DialogContent; Radix Title/Description IDs supply the dialog accessible naming relationship.",
+        "CommandList hard-caps at 20rem; long result sets scroll inside a second scroll-area wrapper.",
+        "No reduced-motion handling in the command source."
+      ],
+      "flozioFit": {
+        "judgment": "candidate",
+        "context": "A real project/resource/action finder when it can execute meaningful navigation or commands and has useful grouped labels.",
+        "avoid": "Do not add a command palette as decoration or imply commands work before actions and shortcut entry are wired."
+      },
+      "tags": [
+        "command-palette",
+        "search",
+        "keyboard-navigation",
+        "grouped-actions",
+        "dialog",
+        "cmdk",
+        "radix-ui",
+        "source-reviewed",
+        "not-live-verified"
+      ],
+      "flavors": [
+        {
+          "name": "Radix",
+          "path": "registry/radix-ui/examples/command.tsx",
+          "gitBlobSha1": "17c35d974cf0f980ef3c71fe579638e0c14303a1",
+          "difference": "CommandList imports Lina Radix ScrollArea; otherwise exact wrapper shape matches Base flavor."
+        }
+      ]
+    },
+    {
+      "id": "command-base",
+      "title": "Command Palette ? Base UI Scroll Area",
+      "kind": "registry:ui",
+      "status": "source-reviewed",
+      "registryPath": "registry.json#command-base",
+      "sourceFiles": [
+        {
+          "path": "registry/base-ui/examples/command.tsx",
+          "gitBlobSha1": "84e626ba0c5f91c96c9fb312cebf0fa19ecac345",
+          "sha256": "9bf3cd5f98f7b9702dda4c818653fe5586e13e2c0f663ba65fbea51b834c6eac",
+          "bytes": 4745
+        },
+        {
+          "path": "registry/base-ui/scroll-area.tsx",
+          "gitBlobSha1": "836fa8004d4e33f6a49bedef4de9fe24ffc6e6f5",
+          "sha256": "ae0d023929ce0b55a4a12a68ba8914e0813dc35dc3579ab6a0c5e7c8bfaece90",
+          "bytes": 7855
+        },
+        {
+          "path": "components/ui/dialog.tsx",
+          "gitBlobSha1": "3e1416891ca9b5242aac52eca58a1098374220ea",
+          "sha256": "c2ec8468c707ee165a1c57e3c629a81995839d9dfc529e6971e9fa6f15bd2ef9",
+          "bytes": 4080
+        },
+        {
+          "path": "lib/utils.ts",
+          "gitBlobSha1": "a5ef193506d07d0459fec4f187af08283094d7c8",
+          "sha256": "c0adf27efbfa148d5abcf99e860f8e3e6c8fc77a1f99e023c08ef4f12e6ece29",
+          "bytes": 175
+        }
+      ],
+      "dependencies": [
+        "cmdk@1.1.1",
+        "lucide-react@0.536.0",
+        "@base-ui-components/react@1.0.0-beta.2",
+        "local Dialog/Button primitives and cn helper"
+      ],
+      "registryDependencies": [
+        "button",
+        "dialog",
+        "https://lina.sameer.sh/r/lina-base.json"
+      ],
+      "composition": [
+        "Command",
+        "CommandDialog",
+        "CommandInput",
+        "CommandList",
+        "CommandEmpty",
+        "CommandGroup",
+        "CommandItem",
+        "CommandSeparator",
+        "CommandShortcut"
+      ],
+      "defaults": {
+        "dialogTitle": "Command Palette",
+        "dialogDescription": "Search for a command to run...",
+        "CommandList max-height": "20rem",
+        "CommandInput height": "2.5rem"
+      },
+      "appearance": "Same command palette layout and visual classes as the Radix flavor: search header, grouped command rows, selected/disabled states, separators, trailing shortcut label, hidden close affordance and bounded results list.",
+      "motion": "Command wrapper itself adds no motion; Base UI scroll behavior, Lina edge mask, local Radix Dialog transitions and cmdk state are delegated. No reduced-motion branch in the supplied wrappers.",
+      "interaction": "Same cmdk filtering/keyboard behavior and Radix Dialog open-state path. List uses Lina Base UI ScrollArea. On overflow, the Base flavor defaults to a hover-revealed scrollbar.",
+      "limitations": [
+        "Inherits Base ScrollArea `type` caveats and hidden close-button/dialog notes from command-radix.",
+        "CommandDialog does not bind a global keyboard shortcut or populate actions.",
+        "No reduced-motion handling."
+      ],
+      "flozioFit": {
+        "judgment": "candidate",
+        "context": "Same action-finder pattern when the consuming project is built on Base UI components.",
+        "avoid": "Use meaningful actions and preserve an accessible way to close and invoke it."
+      },
+      "tags": [
+        "command-palette",
+        "search",
+        "keyboard-navigation",
+        "grouped-actions",
+        "dialog",
+        "cmdk",
+        "base-ui",
+        "source-reviewed",
+        "not-live-verified"
+      ],
+      "flavors": [
+        {
+          "name": "Base UI",
+          "path": "registry/base-ui/examples/command.tsx",
+          "gitBlobSha1": "84e626ba0c5f91c96c9fb312cebf0fa19ecac345",
+          "difference": "CommandList imports Lina Base UI ScrollArea; the rest is identical to the Radix source."
+        }
+      ]
+    },
+    {
+      "id": "vertical-scroll-demo-radix",
+      "title": "Vertical Scroll Example ? Radix",
+      "kind": "registry:component",
+      "status": "source-reviewed",
+      "registryPath": "registry.json#vertical-scroll-demo-radix",
+      "sourceFiles": [
+        {
+          "path": "registry/radix-ui/examples/vertical-scroll.tsx",
+          "gitBlobSha1": "c224ac645fe975cc188d2941e5bf9bf0b6677ea7",
+          "sha256": "8a51dd64bf081e95ffe7b70e0b430b3733ac2387ca2a9383c98b1b7821d27fad",
+          "bytes": 716
+        }
+      ],
+      "registryDependencies": [],
+      "dependencies": [
+        "React 19",
+        "Tailwind CSS v4"
+      ],
+      "defaults": {
+        "layout": "registry-defined example; no public props beyond its exported function"
+      },
+      "appearance": "A bordered 12rem by 18rem vertical pane with 50 descending beta-version labels and separators.",
+      "motion": "Vertical native or Radix scrolling; no independent animation.",
+      "interaction": "Overflow cue comes from Lina mask and primitive scrollbar.",
+      "limitations": [
+        "Uses generated in-source strings; no external assets."
+      ],
+      "flozioFit": {
+        "judgment": "conditional",
+        "context": "Use as a source example for the associated component family, then replace sample data with real Flozio content.",
+        "avoid": "Do not copy demo labels, third-party imagery or sample timezone metrics as Flozio product facts."
+      },
+      "tags": [
+        "scroll-area-example",
+        "radix-variant",
+        "source-reviewed",
+        "not-live-verified"
+      ],
+      "family": "scroll-area",
+      "variant": "radix"
+    },
+    {
+      "id": "vertical-scroll-demo-base",
+      "title": "Vertical Scroll Example ? Base UI",
+      "kind": "registry:component",
+      "status": "source-reviewed",
+      "registryPath": "registry.json#vertical-scroll-demo-base",
+      "sourceFiles": [
+        {
+          "path": "registry/base-ui/examples/vertical-scroll.tsx",
+          "gitBlobSha1": "3ee0c44356107d3ebd81480db03e6ae5902ab9aa",
+          "sha256": "bed14d4f036b26e1eeedd95e7bda5a1b8444382eb1b100404c26be5ec9620239",
+          "bytes": 715
+        }
+      ],
+      "registryDependencies": [],
+      "dependencies": [
+        "React 19",
+        "Tailwind CSS v4"
+      ],
+      "defaults": {
+        "layout": "registry-defined example; no public props beyond its exported function"
+      },
+      "appearance": "Same 12rem by 18rem bordered list of 50 descending beta-version labels and separators.",
+      "motion": "Vertical native or Base UI scrolling; no independent animation.",
+      "interaction": "Same data/layout as Radix; primitive differs.",
+      "limitations": [
+        "No external assets."
+      ],
+      "flozioFit": {
+        "judgment": "conditional",
+        "context": "Use as a source example for the associated component family, then replace sample data with real Flozio content.",
+        "avoid": "Do not copy demo labels, third-party imagery or sample timezone metrics as Flozio product facts."
+      },
+      "tags": [
+        "scroll-area-example",
+        "base-variant",
+        "source-reviewed",
+        "not-live-verified"
+      ],
+      "family": "scroll-area",
+      "variant": "base"
+    },
+    {
+      "id": "horizontal-scroll-demo-radix",
+      "title": "Horizontal Artwork Strip ? Radix",
+      "kind": "registry:component",
+      "status": "source-reviewed",
+      "registryPath": "registry.json#horizontal-scroll-demo-radix",
+      "sourceFiles": [
+        {
+          "path": "registry/radix-ui/examples/horizontal-scroll.tsx",
+          "gitBlobSha1": "af9dee65c0f1057ec2da0426632d74dd81476f9b",
+          "sha256": "6af190b40bae40f75583ad523abc17e41139c1279a3427c7def3cba926b5fd07",
+          "bytes": 1588
+        }
+      ],
+      "registryDependencies": [],
+      "dependencies": [
+        "React 19",
+        "Tailwind CSS v4",
+        "next/image"
+      ],
+      "defaults": {
+        "layout": "registry-defined example; no public props beyond its exported function"
+      },
+      "appearance": "A 24rem bordered horizontal rail of three 3:4 artwork cards; each has a photo and artist credit; flex row uses max-content width.",
+      "motion": "Horizontal native/Radix scrolling with a horizontal scrollbar; mask edge changes from scroll position.",
+      "interaction": "Image sources are three Unsplash URLs; Next Image remote-domain configuration may be required by the consuming app.",
+      "limitations": [
+        "External image availability and attribution text are part of the demo. No auto-scroll."
+      ],
+      "flozioFit": {
+        "judgment": "conditional",
+        "context": "Use as a source example for the associated component family, then replace sample data with real Flozio content.",
+        "avoid": "Do not copy demo labels, third-party imagery or sample timezone metrics as Flozio product facts."
+      },
+      "tags": [
+        "scroll-area-example",
+        "radix-variant",
+        "source-reviewed",
+        "not-live-verified"
+      ],
+      "assets": [
+        "Three Unsplash image URLs; see exact example source."
+      ],
+      "family": "scroll-area",
+      "variant": "radix"
+    },
+    {
+      "id": "horizontal-scroll-demo-base",
+      "title": "Horizontal Artwork Strip ? Base UI",
+      "kind": "registry:component",
+      "status": "source-reviewed",
+      "registryPath": "registry.json#horizontal-scroll-demo-base",
+      "sourceFiles": [
+        {
+          "path": "registry/base-ui/examples/horizontal-scroll.tsx",
+          "gitBlobSha1": "33ffaf1762074b1e2ea673549046ecb41f98e089",
+          "sha256": "3a3380155186efd47cdc3185d4c2f0f970e0d14c1b53d3341f6cc6560a8113a8",
+          "bytes": 1587
+        }
+      ],
+      "registryDependencies": [],
+      "dependencies": [
+        "React 19",
+        "Tailwind CSS v4",
+        "next/image"
+      ],
+      "defaults": {
+        "layout": "registry-defined example; no public props beyond its exported function"
+      },
+      "appearance": "Same three-card artwork strip, 3:4 crop, artist captions and horizontal bar as Radix example.",
+      "motion": "Horizontal native/Base UI scrolling; no auto-scroll.",
+      "interaction": "Only ScrollArea import differs; external Unsplash images remain.",
+      "limitations": [
+        "External image availability and host configuration."
+      ],
+      "flozioFit": {
+        "judgment": "conditional",
+        "context": "Use as a source example for the associated component family, then replace sample data with real Flozio content.",
+        "avoid": "Do not copy demo labels, third-party imagery or sample timezone metrics as Flozio product facts."
+      },
+      "tags": [
+        "scroll-area-example",
+        "base-variant",
+        "source-reviewed",
+        "not-live-verified"
+      ],
+      "assets": [
+        "Three Unsplash image URLs; see exact example source."
+      ],
+      "family": "scroll-area",
+      "variant": "base"
+    },
+    {
+      "id": "timezone-select-demo-radix",
+      "title": "Searchable Timezone Select ? Radix",
+      "kind": "registry:component",
+      "status": "source-reviewed",
+      "registryPath": "registry.json#timezone-select-demo-radix",
+      "sourceFiles": [
+        {
+          "path": "registry/radix-ui/examples/timezone-select.tsx",
+          "gitBlobSha1": "7692eff03a16479d5e81d4a36477711f4068c2f2",
+          "sha256": "e7dd0daab8eb41f1ea982fa37353c8161f353ec8fc1ee93d31fa5286f3e7dd92",
+          "bytes": 3734
+        }
+      ],
+      "registryDependencies": [],
+      "dependencies": [
+        "React 19",
+        "Tailwind CSS v4",
+        "cmdk",
+        "lucide-react",
+        "local Button/Label/Popover",
+        "Intl.supportedValuesOf timeZone"
+      ],
+      "defaults": {
+        "layout": "registry-defined example; no public props beyond its exported function"
+      },
+      "appearance": "Labeled full-width outline combobox button opens a popover with search input, grouped timezone options and selected check.",
+      "motion": "Click toggles popover; cmdk filters; choosing the current zone clears it, choosing another sets it and closes.",
+      "interaction": "Builds options from Intl.supportedValuesOf; offset labels use current Intl.DateTimeFormat shortOffset, sorted by parseInt of offset string. Radix command/scroll flavor.",
+      "limitations": [
+        "timezones array is recreated every render but included as useMemo dependency, so formatting recomputes each render. parseInt drops half-hour/minute offset precision, causing order ties/wrong order. Initial Asia/Calcutta may not match canonical supportedValuesOf entry (Asia/Kolkata), leaving trigger label empty. Requires Intl.supportedValuesOf(\"timeZone\")."
+      ],
+      "flozioFit": {
+        "judgment": "conditional",
+        "context": "Use as a source example for the associated component family, then replace sample data with real Flozio content.",
+        "avoid": "Do not copy demo labels, third-party imagery or sample timezone metrics as Flozio product facts."
+      },
+      "tags": [
+        "command-example",
+        "radix-variant",
+        "source-reviewed",
+        "not-live-verified"
+      ],
+      "family": "command",
+      "variant": "radix"
+    },
+    {
+      "id": "timezone-select-demo-base",
+      "title": "Searchable Timezone Select ? Base UI",
+      "kind": "registry:component",
+      "status": "source-reviewed",
+      "registryPath": "registry.json#timezone-select-demo-base",
+      "sourceFiles": [
+        {
+          "path": "registry/base-ui/examples/timezone-select.tsx",
+          "gitBlobSha1": "ddaa2f23ef62a56494195700d198196b222e5606",
+          "sha256": "d7356e0268d2d5d381a50ee3b71e7057d971acc6d3001efc725af7d0512929dd",
+          "bytes": 3732
+        }
+      ],
+      "registryDependencies": [],
+      "dependencies": [
+        "React 19",
+        "Tailwind CSS v4",
+        "cmdk",
+        "lucide-react",
+        "local Button/Label/Popover",
+        "Intl.supportedValuesOf timeZone"
+      ],
+      "defaults": {
+        "layout": "registry-defined example; no public props beyond its exported function"
+      },
+      "appearance": "Same labeled outline combobox, popover search, grouped timezone options, check mark and current-value toggle as Radix example.",
+      "motion": "Same open/filter/select/close/clear behavior. Uses Base UI command collection flavor.",
+      "interaction": "The only substantive source difference is the imported command; function name is misspelled `TimezonSelectExample` but registry imports that name, so it resolves.",
+      "limitations": [
+        "Same Intl offset limitations and dependency notes as Radix example."
+      ],
+      "flozioFit": {
+        "judgment": "conditional",
+        "context": "Use as a source example for the associated component family, then replace sample data with real Flozio content.",
+        "avoid": "Do not copy demo labels, third-party imagery or sample timezone metrics as Flozio product facts."
+      },
+      "tags": [
+        "command-example",
+        "base-variant",
+        "source-reviewed",
+        "not-live-verified"
+      ],
+      "family": "command",
+      "variant": "base"
+    }
+  ]
+}

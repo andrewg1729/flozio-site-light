@@ -1,0 +1,24 @@
+import fs from 'node:fs'
+const dir='component-research/tailark', p=`${dir}/catalog.json`, c=JSON.parse(fs.readFileSync(p,'utf8'))
+const id='mist-component-hero-section-3-header', x=c.components.find(v=>v.id===id)
+if(!x) throw new Error(`Missing ${id}`)
+x.sourceStatus=x.reviewStatus='source-reviewed'
+x.appearance='Fixed centered max-width navigation with a full logo at left, inline Features/Pricing/About links on desktop, and Login/Sign Up actions that switch to Get Started after scrolling. Mobile shows an icon toggle and a rounded, bordered stacked panel. Scrolled state adds a translucent background, subtle bottom border, and backdrop blur. Padding stays py-4 with lg:py-3; unlike header variant 2 it does not compress on scroll. Appearance inferred from source.'
+x.motionAndInteraction='Effect installs a window scroll listener and cleanup; scrollY > 50 toggles the scrolled state. Mobile click toggles menuState; Menu/X icons rotate, scale, and fade over 200ms through data-state selectors. Nav surface transitions over 300ms. Menu remains open after following a link; no Escape/outside-click behavior or reduced-motion branch. No autonomous loop.'
+x.flavorComparison='Base and Radix share the same logo layout, links, state, scroll threshold, CTA visibility, responsive panel and icon motion. Base uses its Logo/Button and render with nativeButton={false}; Radix uses Radix Logo/Button and asChild.'
+x.variantComparison=x.flavorComparison
+x.propsAndDefaults='No props. menuState=false, isScrolled=false; three menu links use #link, home uses /, account links use #. Scroll cutoff >50px.'
+x.dependenciesAndAssets='Next Link, React state/effect, lucide-react Menu/X, kit-specific Logo and Button, shared cn helper, Tailwind classes and theme tokens.'
+x.limitations='Placeholder links need replacement. Toggle exposes dynamic aria-label but not aria-expanded/aria-controls; no Escape, outside-click, or link-selection close. Scroll state initializes only on first scroll. Fixed positioning needs page offset planning. No reduced-motion styling.'
+x.flozioFit='conditional'; x.fitRationale='Could provide restrained product-site navigation when routes and action hierarchy are replaced with Flozio destinations. The switch from account links to a single scrolled CTA is useful only if that action is the real page goal.'
+x.tags=['navigation','fixed-header','responsive-menu','scroll-state','backdrop-blur','icon-transition','landing-page','conditional-fit']
+x.evidence='Directly inspected and diffed both pinned header.tsx flavor files, registry metadata, and imported kit Logo/Button. Exact URLs and SHA-256 values are retained in the catalog. Revision 8139698115c1341bfd2e3e286c04bb4d8146f472, MIT; source-derived, not live-verified.'
+for(const f of Object.values(x.flavors)){f.sourceReviewed=true;f.reviewNotes='Direct source review; same behavior and layout. Base render API compared with Radix asChild.'}
+c.counts.reviewedComponents=c.components.filter(v=>v.reviewStatus==='source-reviewed').length;c.counts.reviewedFlavorPayloads=c.components.reduce((s,v)=>s+Object.values(v.flavors).filter(f=>f.sourceReviewed).length,0)
+const n=c.components.find(v=>v.reviewStatus!=='source-reviewed');c.reviewCursor={nextComponent:n?.id??null,nextFlavor:n?'base':null}
+fs.writeFileSync(p,JSON.stringify(c,null,2)+'\n')
+let q=fs.readFileSync(`${dir}/source-reviews.md`,'utf8').replace(`- [ ] ${id} — Hero Section 3 Header (component, Base/Radix)`,`- [x] ${id} — Hero Section 3 Header (component, Base/Radix)`)
+q+=`\n\n## \`${id}\` — Hero Section 3 Header\n\n${x.appearance}\n\n${x.motionAndInteraction}\n\n**Variants.** ${x.flavorComparison}\n\n**Props/defaults.** ${x.propsAndDefaults}\n\n**Dependencies/assets.** ${x.dependenciesAndAssets}\n\n**Limitations.** ${x.limitations}\n\n**Flozio fit (${x.flozioFit}).** ${x.fitRationale}\n\n**Evidence.** ${x.evidence}\n`;fs.writeFileSync(`${dir}/source-reviews.md`,q)
+let r=fs.readFileSync(`${dir}/README.md`,'utf8').replace(/- Source-reviewed: .*?\n/,`- Source-reviewed: ${c.counts.reviewedComponents}/196 items; ${c.counts.reviewedFlavorPayloads}/392 Base/Radix payloads reviewed; live-verified: 0; cursor: ${c.reviewCursor.nextComponent}.\n`);fs.writeFileSync(`${dir}/README.md`,r)
+let t=fs.readFileSync('TODO.md','utf8').replace(/(14\. \[~\] Tailark - https:\/\/tailark\.com\/\n)([\s\S]*?)(?=\n15\.)/,`$1   Pinned OSS source 8139698115c1341bfd2e3e286c04bb4d8146f472 (MIT): 196 unique free registry items; 392 Base/Radix payloads. Source-reviewed: ${c.counts.reviewedComponents}/196 items; ${c.counts.reviewedFlavorPayloads}/392 flavors; 0 live-verified. Dusk complete. Active cursor: ${c.reviewCursor.nextComponent}. Quartz/paid illustrations excluded. See component-research/tailark/README.md and catalog.json.`);fs.writeFileSync('TODO.md',t)
+console.log(JSON.stringify({reviewed:c.counts.reviewedComponents,flavors:c.counts.reviewedFlavorPayloads,next:c.reviewCursor},null,2))

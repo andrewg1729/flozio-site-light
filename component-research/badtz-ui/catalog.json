@@ -1,0 +1,4032 @@
+{
+  "library": "Badtz UI",
+  "officialHomepage": "https://www.badtz-ui.com/",
+  "officialRepository": "https://github.com/badtzx0/badtz-ui",
+  "inventorySource": "Official docs navigation plus pinned repository registry, MDX, implementation TSX/JS, examples, and license.",
+  "inventoryRetrievedAt": "2026-10-30",
+  "sourceCheckout": ".component-lab-cache/badtz-ui-source (ignored isolated checkout; not committed)",
+  "sourceRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+  "license": "MIT text plus additional restriction: commercial redistribution/sale of original or modified software is permitted only if significantly modified; minor changes or unaltered versions cannot be sold; original must remain freely available. Not plain MIT; obtain license review before direct Flozio reuse.",
+  "licenseFile": {
+    "path": "LICENSE.md",
+    "sha256": "616107b4d3ccc7b35470a44a94c2c43ca0500c25413147b7eeeaab71852ade67",
+    "bytes": 1452
+  },
+  "registryManifest": {
+    "path": "registry.json",
+    "sha256": "f9e9c5f714f03278be58fc776104f3c9fb97e7da901fde01bd371af39a3e8f03",
+    "bytes": 26270
+  },
+  "inventoryChecksum": "f9e9c5f714f03278be58fc776104f3c9fb97e7da901fde01bd371af39a3e8f03",
+  "sourceControlFiles": [
+    {
+      "path": "README.md",
+      "sha256": "e07dd3ceadf9a1f61409201da88ac8a08319d11fcf15595b23e1b65faaebe9ab",
+      "bytes": 1475
+    },
+    {
+      "path": "LICENSE.md",
+      "sha256": "616107b4d3ccc7b35470a44a94c2c43ca0500c25413147b7eeeaab71852ade67",
+      "bytes": 1452
+    },
+    {
+      "path": "package.json",
+      "sha256": "922be05cdebc491a9720970b8f4453ca2d24b49e7c98e5e1aa0720527cc548ec",
+      "bytes": 5955
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "sha256": "fedc88c9e5f3babbc509b3e7e06f3c68a661b578388f9375a11e5811b0f1421c",
+      "bytes": 455673
+    },
+    {
+      "path": "registry.json",
+      "sha256": "f9e9c5f714f03278be58fc776104f3c9fb97e7da901fde01bd371af39a3e8f03",
+      "bytes": 26270
+    },
+    {
+      "path": "styles/globals.css",
+      "sha256": "0337d5b0607bd593982f51dd7c9d4e349eba951a18949f8b9182704c11854984",
+      "bytes": 16556
+    },
+    {
+      "path": "content/docs/meta.json",
+      "sha256": "5963ad51c5db1a82b22ee2dbf126c9889a34ad256c730e68b384b5b0620b94c3",
+      "bytes": 207
+    },
+    {
+      "path": "content/docs/(root)/meta.json",
+      "sha256": "01f6b557853ae32bf7f25ddef7ca2150724ebe76a5f916fdb45defa1ea63bd17",
+      "bytes": 80
+    },
+    {
+      "path": "content/docs/(root)/changelog.mdx",
+      "sha256": "eae4e4aefe726c8e6399421a0d0dd7b3d126705c9d700b4483f075deb6ef10a9",
+      "bytes": 8413
+    },
+    {
+      "path": "content/docs/(root)/index.mdx",
+      "sha256": "588939b387a8eeb06b711183da9679c892e8aba86eaab363953eed65c2a9b0be",
+      "bytes": 6230
+    },
+    {
+      "path": "content/docs/(root)/pro-plan.mdx",
+      "sha256": "8f9f441afb031a5809c9765710e52807b78399b24a0bb4954b583a45d07ea3bd",
+      "bytes": 5696
+    },
+    {
+      "path": "content/docs/animated-cards/animated-card-1.mdx",
+      "sha256": "6dc438a4d8da8b583dca13aaba9803c29f29aa7bf62a9f5045d089c5deffa0c4",
+      "bytes": 3185
+    },
+    {
+      "path": "content/docs/animated-cards/animated-card-2.mdx",
+      "sha256": "30ccaf1b526f61a89df0a268b62b9dac0e02a890506dad39027993b7feb58769",
+      "bytes": 3185
+    },
+    {
+      "path": "content/docs/animated-cards/animated-card-3.mdx",
+      "sha256": "3067c90eb0ad79faea0790995a10d7a8d4236d676ebb74b6870d9bc708510fef",
+      "bytes": 3185
+    },
+    {
+      "path": "content/docs/backgrounds/hyperspace-background.mdx",
+      "sha256": "2bf813bf909bc12472c675bf346236a05a9d4c72ab4f37f5545930a13b1b740a",
+      "bytes": 2624
+    },
+    {
+      "path": "content/docs/backgrounds/stripe-animated-gradient.mdx",
+      "sha256": "c1a802718f1146b3e89633a5ec65cfb0099dfdbac38da5ef91854b47b9449b76",
+      "bytes": 2730
+    },
+    {
+      "path": "content/docs/buttons/confetti-button.mdx",
+      "sha256": "d7eef4cf3d3e55137e36d93ba386a7c0b9643788966c50eefb693e222259432e",
+      "bytes": 2505
+    },
+    {
+      "path": "content/docs/buttons/glowing-button.mdx",
+      "sha256": "5709300d5339d7031b5cba7793f2fa991b0aa4ab463a89ab40208ce17a0bd594",
+      "bytes": 2238
+    },
+    {
+      "path": "content/docs/buttons/gradient-slide.mdx",
+      "sha256": "6364c6887c64ef45b4d93f361d7c97469eba39508929e6cacd10903baf327320",
+      "bytes": 2260
+    },
+    {
+      "path": "content/docs/buttons/like-button.mdx",
+      "sha256": "2339e85ce8a5b7b77665968ccce7c6cfc3cc6b4e1dec88b331bacbb0b62010ee",
+      "bytes": 2084
+    },
+    {
+      "path": "content/docs/buttons/shuffle-button.mdx",
+      "sha256": "3df6b43b6557113702c5fdb3a0e71af0c96eedee0a669fdd6393aac6d2a24bcc",
+      "bytes": 2641
+    },
+    {
+      "path": "content/docs/buttons/stagger-button.mdx",
+      "sha256": "8eb019e449cd9ed4c5f29d5c0c26032381b198eaaf129613b9ac84ce0b40210f",
+      "bytes": 2414
+    },
+    {
+      "path": "content/docs/buttons/star-button.mdx",
+      "sha256": "bc0d08212a135a5ebd6aa95c8a207ea45863a8ba9316b3cfbdaea1771c452d87",
+      "bytes": 3360
+    },
+    {
+      "path": "content/docs/buttons/swipe-button.mdx",
+      "sha256": "32551db54a9a15dd4d2e2a67607ec00194de7807c01e0af5ef9d60a7140839ca",
+      "bytes": 3202
+    },
+    {
+      "path": "content/docs/components/3d-wrapper.mdx",
+      "sha256": "f0dddb0dfd7896d40fcf750f48898c8ba6cbfa8f66e7d94b16d7508bade09da3",
+      "bytes": 2968
+    },
+    {
+      "path": "content/docs/components/animated-keyboard.mdx",
+      "sha256": "c25d2b6309ec88a507fa73a0c2c5a6f0dee4131930544789f85c7b9a77b20a0c",
+      "bytes": 4134
+    },
+    {
+      "path": "content/docs/components/animated-list.tsx.mdx",
+      "sha256": "152e7199f8257718d72adbe1f813f4350f8897d7e0c856dff5e98e4937d12520",
+      "bytes": 4445
+    },
+    {
+      "path": "content/docs/components/border-beam.mdx",
+      "sha256": "18cd5a7f1a1dc7f7d694424b81e63bf0738af2b5b28060f5581f05de474ecbd7",
+      "bytes": 2848
+    },
+    {
+      "path": "content/docs/components/cloud-orbit.mdx",
+      "sha256": "b1643ffe56640475533d4a3af32e0e7767aa088fc11947db7a632295391698ce",
+      "bytes": 4938
+    },
+    {
+      "path": "content/docs/components/cursor-card.mdx",
+      "sha256": "e161c02e6557111746f9045c8e0a4c817423c77bd88e89e78fdf39eeb4b0484e",
+      "bytes": 3572
+    },
+    {
+      "path": "content/docs/components/dock.mdx",
+      "sha256": "704df4c7e4d91d4f7e341d7820bf7f01327a2724ad30876897347090966149a3",
+      "bytes": 3818
+    },
+    {
+      "path": "content/docs/components/expandable-card.mdx",
+      "sha256": "e4c4f796457580c34794add147ebb2ec7c7bb096c8eb60e1e23e54da705c2152",
+      "bytes": 2673
+    },
+    {
+      "path": "content/docs/components/flipping-card.mdx",
+      "sha256": "3f915fc3be00479a1211b3f80499d5a587a38ccb28a58c5cceed8fd810582428",
+      "bytes": 2345
+    },
+    {
+      "path": "content/docs/components/image-split.mdx",
+      "sha256": "24aff6a5ad9446d2d10779a62568c7d6796e01f9f9decc1815f87fa6d93629d3",
+      "bytes": 3119
+    },
+    {
+      "path": "content/docs/components/image-trail.mdx",
+      "sha256": "955b0bac76ae4bffc89ba7aa1b439e261e6a228a89f52b202a76ef3e45180724",
+      "bytes": 2861
+    },
+    {
+      "path": "content/docs/components/infinite-ribbon.mdx",
+      "sha256": "4c6d6efa95bfe6d42afc547ea4a557e180a4ab90be53d6769f6b8e397d5e31de",
+      "bytes": 4262
+    },
+    {
+      "path": "content/docs/components/marquee.mdx",
+      "sha256": "9a08a55c61f6260285a4b7d4dcb77c5f4bd4cf80de0369f8d43068a5995415fb",
+      "bytes": 3546
+    },
+    {
+      "path": "content/docs/components/particles.mdx",
+      "sha256": "cf9827ad20e89ee505c4b9b5ae0c77d980e07b8c03f457fecd40ac2c98142ea7",
+      "bytes": 3050
+    },
+    {
+      "path": "content/docs/components/social-proof-avatars.mdx",
+      "sha256": "5263511de936bc0318033baa1a597be22f23617ec782a2edf9a2a8d607298d8d",
+      "bytes": 2862
+    },
+    {
+      "path": "content/docs/dark-mode/astro.mdx",
+      "sha256": "f2b234823b2af1b09535ee75f8e69aeb8d6da88ac57c07e8ea36adae3e8db4ff",
+      "bytes": 3273
+    },
+    {
+      "path": "content/docs/dark-mode/index.mdx",
+      "sha256": "a5d72951f36788016e76ca2739e060d1ade9ffa0bc3d507903e77786c77268e6",
+      "bytes": 5280
+    },
+    {
+      "path": "content/docs/dark-mode/next.mdx",
+      "sha256": "21883ba6eac8e0852291a2187066ed238912d390bd69cb7689115447ace7e23d",
+      "bytes": 1617
+    },
+    {
+      "path": "content/docs/dark-mode/remix.mdx",
+      "sha256": "b89a1084f843114d12d9f04ac3f81f2e8e0a9a5c9020b8576bbc7814bc0512db",
+      "bytes": 4526
+    },
+    {
+      "path": "content/docs/dark-mode/vite.mdx",
+      "sha256": "29d948eab50eccecb008238efe2ff376a9ceb5ba25e31340e6902ee8468ac5e0",
+      "bytes": 3593
+    },
+    {
+      "path": "content/docs/shaders/mouse-wave.mdx",
+      "sha256": "c5b5dbf492ae3d34362e9b103991bf5ea17a0c741a9cdf3f1a87bcf7d3b35c78",
+      "bytes": 4295
+    },
+    {
+      "path": "content/docs/shaders/pixel-distorsion.mdx",
+      "sha256": "9e02060a1102f9233397300bf0028f31360532e8b7c2b365341325f5f51f445d",
+      "bytes": 4813
+    },
+    {
+      "path": "content/docs/shaders/pulse-shader.mdx",
+      "sha256": "ffd50e30e39c2c8d4a8948da11db757ef2db3e6f8ce72d0bdff26e978dffbf7b",
+      "bytes": 4384
+    },
+    {
+      "path": "content/docs/text-effects/blur-reveal.mdx",
+      "sha256": "fb7778648493a8a94c0216b0eb615ea6d1c9137cab34d42b78dfa293e42f1d73",
+      "bytes": 2334
+    },
+    {
+      "path": "content/docs/text-effects/fade-up-word.mdx",
+      "sha256": "4de9ed516b1acdf69c9d07d392c8ea55a51380e094067c290f8480f77cd24ec6",
+      "bytes": 2124
+    },
+    {
+      "path": "content/docs/text-effects/stagger-blur-effect.mdx",
+      "sha256": "caae1af471162a85d6eb80ac57f8dff57e50c2772c7becbceb739f1eba452139",
+      "bytes": 2438
+    }
+  ],
+  "inventoryCounts": {
+    "registryUiRecords": 35,
+    "documentedComponentPages": 34,
+    "registryExamples": 40,
+    "componentsSourceReviewed": 35,
+    "examplesSourceReviewed": 40,
+    "supportRecords": 3,
+    "soonUnreleased": 8,
+    "paidTemplates": 2,
+    "paidComponents": 0,
+    "liveVerified": 0,
+    "implementationFiles": 45,
+    "implementationFilesHashVerified": 45,
+    "exampleFilesHashVerified": 40,
+    "allTrackedSourceReferencesHashVerified": 170
+  },
+  "cursor": {
+    "kind": "complete",
+    "id": null,
+    "sourceReviewed": 35,
+    "examplesReviewed": 40,
+    "note": "All free public UI items and registry examples source-reviewed; final file hashes and inventory reconciled. No live-render checks requested."
+  },
+  "reconciliation": [
+    "35 registry:ui items; 40 registry:example items; one registry:style, one registry:lib and one registry:hook record.",
+    "34 component docs pages; base Button is in the registry but lacks a component page.",
+    "Animated Cards 1-3 are distinct source art items. Keyboard/Particles/Ribbon differences are prop/example configurations sharing one implementation.",
+    "Eight docs items marked Soon and two Pro starter templates are excluded from free source-review denominator.",
+    "Marketing and README call the library MIT/open source, while LICENSE.md adds a commercial redistribution condition.",
+    "The Button source imports @radix-ui/react-slot, missing from its registry dependency array. It also needs the registry cn helper and host theme tokens.",
+    "No browser/runtime checks; source inference is kept separate."
+  ],
+  "items": [
+    {
+      "id": "cursor-cards",
+      "title": "Cursor Cards",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/components/cursor-card.mdx",
+        "sha256": "e161c02e6557111746f9045c8e0a4c817423c77bd88e89e78fdf39eeb4b0484e",
+        "bytes": 3572
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/cursor-cards.tsx",
+          "sha256": "a79899f0e56e076a3b1a9ef9ddf8cf0a4942258292044e8771037d53ebadac54",
+          "bytes": 5799
+        }
+      ],
+      "examplePreviewIds": [
+        "cursor-card-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/cursor-card-demo.tsx",
+          "sha256": "d80555fc23197c29e08088e1ae6b47ff312cc0ca6bc6d8dc6262e5abe0d16acc",
+          "bytes": 2870
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge",
+        "motion"
+      ],
+      "directImports": [
+        "motion/react",
+        "react"
+      ],
+      "propsAndDefaults": "container `proximityRange=400`; card `illuminationRadius=200`, `illuminationColor=#FFFFFF10`, `illuminationOpacity=.8`, `primaryHue=#93C5FD`, `secondaryHue=#2563EB`, `borderColor=#E5E5E5`.",
+      "visualDescription": "rounded card with a fine multicolor perimeter and a radial pointer light under the content.",
+      "motionAndInteraction": "the container installs document-level pointermove, filters by a default 400px bounding range, and clones only direct children whose type is exactly `CursorCard`. Each card computes local pointer coordinates and activates within its own bounds plus a further 100px. Motion values drive radial gradients; the light resets outside the active area.",
+      "limitations": "pointer-only enhancement and no reduced-motion path; every pointer move updates React state. Conditional for a small feature card where pointer focus has meaning. Direct reuse is license-conditional.",
+      "flozioFit": "pointer-only enhancement and no reduced-motion path; every pointer move updates React state. Conditional for a small feature card where pointer focus has meaning. Direct reuse is license-conditional.",
+      "tags": [
+        "card",
+        "pointer",
+        "radial-light",
+        "hover",
+        "feature"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [
+          "pointermove"
+        ],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": true,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1",
+        "motion": "^12.12.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "animated-keyboard",
+      "title": "Animated Keyboard",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/components/animated-keyboard.mdx",
+        "sha256": "c25d2b6309ec88a507fa73a0c2c5a6f0dee4131930544789f85c7b9a77b20a0c",
+        "bytes": 4134
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/animated-keyboard.tsx",
+          "sha256": "9667bfb5cb8d4f634f960a9b4d25b4dca0c1b5d6cf19f05542f8641528985958",
+          "bytes": 6774
+        }
+      ],
+      "examplePreviewIds": [
+        "animated-keyboard-demo",
+        "animated-keyboard-rgb-demo",
+        "mini-keyboard-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/animated-keyboard-demo.tsx",
+          "sha256": "dd7d9d042b68431c2d4bae29c4f27d090906b386c10289b4e638fc434da29e8f",
+          "bytes": 5530
+        },
+        {
+          "path": "registry/new-york-v4/examples/animated-keyboard-rgb-demo.tsx",
+          "sha256": "a0167b48a3f1e71ba26f6e1d5f0acfe70c8096e278ff5281dd16e76a71c42c99",
+          "bytes": 6387
+        },
+        {
+          "path": "registry/new-york-v4/examples/mini-keyboard-demo.tsx",
+          "sha256": "b97dd0bb8d8a0915d0f6f89a6843326199e1a99f202301d88250a2333bb5cfe7",
+          "bytes": 1222
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge",
+        "motion",
+        "class-variance-authority"
+      ],
+      "directImports": [
+        "class-variance-authority",
+        "react"
+      ],
+      "propsAndDefaults": "`Keycap height=48px`, `keylightColor=default|red|blue|green|purple|rgb`; shapes are default/double/tab/caps/shift/command/space. `Keyboard` and `KeyRow` use `gap=md` (sm/md/lg). Double keys support `secondaryChar`; it is discarded with a warning for other shapes.",
+      "visualDescription": "sculpted, light/dark keycaps with a range of square and wide key shapes, symbols and optional colored underglow.",
+      "motionAndInteraction": "keycaps depress by one pixel on hover. RGB mode changes a root CSS variable every 3s through six colors and clears its timer on unmount. It does not listen to actual keyboard input.",
+      "limitations": "keycaps are divs without button semantics. RGB writes a global root variable, so instances share the color. Useful as a keyboard-shortcut explainer; not a functional keyboard or workflow state.",
+      "flozioFit": "keycaps are divs without button semantics. RGB writes a global root variable, so instances share the color. Useful as a keyboard-shortcut explainer; not a functional keyboard or workflow state.",
+      "tags": [
+        "keyboard",
+        "keycap",
+        "rgb",
+        "shortcut",
+        "hover"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1",
+        "motion": "^12.12.1",
+        "class-variance-authority": "^0.7.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "flipping-card",
+      "title": "Flipping Card",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/components/flipping-card.mdx",
+        "sha256": "3f915fc3be00479a1211b3f80499d5a587a38ccb28a58c5cceed8fd810582428",
+        "bytes": 2345
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/flipping-card.tsx",
+          "sha256": "92ef588c3cdd2b6a604143dbf06f0fbc3729ddc70fb640f5c929b8ce7dc32ca3",
+          "bytes": 1788
+        }
+      ],
+      "examplePreviewIds": [
+        "flipping-card-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/flipping-card-demo.tsx",
+          "sha256": "a8445a09b22a01ebed624059c4b678dc9810b0bc1011eeefafc40b17b34ad892",
+          "bytes": 3035
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "directImports": [
+        "react"
+      ],
+      "propsAndDefaults": "`width=350`, `height=300`, `frontContent`, `backContent`.",
+      "visualDescription": "two rounded faces share a 3D card, front and back positioned with backface hidden.",
+      "motionAndInteraction": "CSS perspective 1000px; parent hover rotates the card 180deg about Y over 700ms and it reverses on leave.",
+      "limitations": "hover only, no keyboard/touch activation, and hidden-face accessibility is not managed. Use only for optional project detail, not required information.",
+      "flozioFit": "hover only, no keyboard/touch activation, and hidden-face accessibility is not managed. Use only for optional project detail, not required information.",
+      "tags": [
+        "card",
+        "flip",
+        "3d",
+        "hover"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1"
+      },
+      "externalExampleAssets": [
+        "https://cdn.badtz-ui.com/images/components/flipping-card/badtz.webp",
+        "https://cdn.badtz-ui.com/images/components/flipping-card/keroppii.webp"
+      ],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "animated-list",
+      "title": "Animated List",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/components/animated-list.tsx.mdx",
+        "sha256": "152e7199f8257718d72adbe1f813f4350f8897d7e0c856dff5e98e4937d12520",
+        "bytes": 4445
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/animated-list.tsx",
+          "sha256": "a51a6634a8c71bf745b659d47f30bf4dbf81d7d7d8304eec422559d6c3679248",
+          "bytes": 6360
+        }
+      ],
+      "examplePreviewIds": [
+        "animated-list-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/animated-list-demo.tsx",
+          "sha256": "5fb43cf6ddab2bca8d392ddd972504a8b135cf63633db3fe1e9498ada96c6ffd",
+          "bytes": 3785
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge",
+        "motion"
+      ],
+      "directImports": [
+        "motion/react",
+        "react"
+      ],
+      "propsAndDefaults": "`stackGap=20`, `columnGap=85`, `scaleFactor=.05`, `scrollDownDuration=5`, `formationDuration=1`.",
+      "visualDescription": "a stack of overlapping child cards fans into a vertical column, translates downward, then springs back into a stack.",
+      "motionAndInteraction": "phases are idle, forming, scrolling, resetting. Formation is 1s, scroll defaults to 5s over `listLength * columnGap`, then spring reset (list stiffness/damping 100/25; item 120/20). It loops after 100ms. The code declares a 500ms initial delay but the idle branch selects 100ms, so the 500ms value is unused. Four top stack children begin visible; column phase reveals all.",
+      "limitations": "always animates with no reduced-motion or visibility pause; index keys and no empty-list guard. Conditional for a short recent-activity preview when populated with real data; do not imply a live feed.",
+      "flozioFit": "always animates with no reduced-motion or visibility pause; index keys and no empty-list guard. Conditional for a short recent-activity preview when populated with real data; do not imply a live feed.",
+      "tags": [
+        "list",
+        "stack",
+        "loop",
+        "notifications",
+        "feed"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [
+          "onAnimationComplete",
+          "onFormationComplete"
+        ],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1",
+        "motion": "^12.12.1"
+      },
+      "externalExampleAssets": [
+        "https://cdn.badtz-ui.com/components/notification-icons/icon-1.png",
+        "https://cdn.badtz-ui.com/components/notification-icons/icon-10.png",
+        "https://cdn.badtz-ui.com/components/notification-icons/icon-2.png",
+        "https://cdn.badtz-ui.com/components/notification-icons/icon-3.png",
+        "https://cdn.badtz-ui.com/components/notification-icons/icon-4.png",
+        "https://cdn.badtz-ui.com/components/notification-icons/icon-5.png",
+        "https://cdn.badtz-ui.com/components/notification-icons/icon-6.png",
+        "https://cdn.badtz-ui.com/components/notification-icons/icon-7.png",
+        "https://cdn.badtz-ui.com/components/notification-icons/icon-8.png",
+        "https://cdn.badtz-ui.com/components/notification-icons/icon-9.png"
+      ],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "particles",
+      "title": "Particles",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/components/particles.mdx",
+        "sha256": "cf9827ad20e89ee505c4b9b5ae0c77d980e07b8c03f457fecd40ac2c98142ea7",
+        "bytes": 3050
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/particles.tsx",
+          "sha256": "23233e0fea09de2ceed78d45043403ebc7eecddf99238c0fb59fac8e4759fa63",
+          "bytes": 5201
+        }
+      ],
+      "examplePreviewIds": [
+        "particles-demo",
+        "particles-snow-demo",
+        "particles-stars-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/particles-demo.tsx",
+          "sha256": "7d210d615c51b1b419681465ec8cfb8835e96f41c53d9e705ae801ce2386217e",
+          "bytes": 482
+        },
+        {
+          "path": "registry/new-york-v4/examples/particles-snow-demo.tsx",
+          "sha256": "f395ab9559b6acd5c2de69bceb59ebcfa03f819c26909c0a4c42cb8afa726088",
+          "bytes": 478
+        },
+        {
+          "path": "registry/new-york-v4/examples/particles-stars-demo.tsx",
+          "sha256": "14d155febbb6e37245c6a3fd2fcc9aa738c7f4a090dde20acf733610d56b8be0",
+          "bytes": 481
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge",
+        "@tsparticles/react",
+        "@tsparticles/slim"
+      ],
+      "directImports": [
+        "@tsparticles/react",
+        "@tsparticles/slim",
+        "react"
+      ],
+      "propsAndDefaults": "default preset: count 200, size 2, speed 1.5, opacity .8, white; snow: 300/1.2/1/.6; stars: 200/1.5/0/.8. `interactive=true`, `fpsLimit=120`.",
+      "visualDescription": "transparent in-box canvas of floating dots, falling snow, or stationary twinkling stars.",
+      "motionAndInteraction": "tsParticles Slim initializes on mount. Default dots move randomly and pulse opacity; hover repels them within 150px for 1.2s. Snow falls at randomized speed 2\u20133 with hover disabled. Stars stay fixed and twinkle with white glow. `customOptions` deep-merges after the preset.",
+      "limitations": "persistent canvas work, no reduced-motion/pause branch. Conditional as a restrained, contained backdrop; avoid a site-wide effect.",
+      "flozioFit": "persistent canvas work, no reduced-motion/pause branch. Conditional as a restrained, contained backdrop; avoid a site-wide effect.",
+      "tags": [
+        "canvas",
+        "particles",
+        "background",
+        "snow",
+        "stars"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1",
+        "@tsparticles/react": "^3.0.0",
+        "@tsparticles/slim": "^3.8.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "marquee",
+      "title": "Marquee",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/components/marquee.mdx",
+        "sha256": "9a08a55c61f6260285a4b7d4dcb77c5f4bd4cf80de0369f8d43068a5995415fb",
+        "bytes": 3546
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/marquee.tsx",
+          "sha256": "86938463e46638b9b848e34bd10967036ebf31d98af4afdcd97c83bcb28a432c",
+          "bytes": 1046
+        }
+      ],
+      "examplePreviewIds": [
+        "marquee-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/marquee-demo.tsx",
+          "sha256": "babaef1f2272af00f33709aa45afc519f14b32da8e1d8b14902dfc0ac2396e35",
+          "bytes": 3062
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "directImports": [],
+      "propsAndDefaults": "`direction=left`, `repeat=4`, `duration=60s`; gap is 1rem.",
+      "visualDescription": "clipped horizontal track containing repeated copies of arbitrary children.",
+      "motionAndInteraction": "CSS moves left or right indefinitely at the configured duration; group hover pauses the tracks.",
+      "limitations": "the track needs sufficient repeated width to avoid a blank gap. The component replaces a passed `style` with its duration variable; no reduced-motion or explicit pause control. Conditional only for accurate, permitted logos or real short labels.",
+      "flozioFit": "the track needs sufficient repeated width to avoid a blank gap. The component replaces a passed `style` with its duration variable; no reduced-motion or explicit pause control. Conditional only for accurate, permitted logos or real short labels.",
+      "tags": [
+        "marquee",
+        "ticker",
+        "loop",
+        "testimonials"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1"
+      },
+      "externalExampleAssets": [
+        "https://cdn.badtz-ui.com/images/components/avatar-proof/avatar-1.webp",
+        "https://cdn.badtz-ui.com/images/components/avatar-proof/avatar-2.webp",
+        "https://cdn.badtz-ui.com/images/components/avatar-proof/avatar-4.webp",
+        "https://cdn.badtz-ui.com/images/components/avatar-proof/avatar-5.webp"
+      ],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "social-proof-avatars",
+      "title": "Social Proof Avatars",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/components/social-proof-avatars.mdx",
+        "sha256": "5263511de936bc0318033baa1a597be22f23617ec782a2edf9a2a8d607298d8d",
+        "bytes": 2862
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/social-proof-avatars.tsx",
+          "sha256": "3aca3e7e81f9642a6b287ef5d40fb7bd6566048125503fde6387aa3cff9343f3",
+          "bytes": 2814
+        }
+      ],
+      "examplePreviewIds": [
+        "social-proof-avatars-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/social-proof-avatars-demo.tsx",
+          "sha256": "f7b1e90c1c797dbed8a0d6a2446c52eaa11ba72544257d229f1901e035faa59e",
+          "bytes": 977
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "directImports": [
+        "react"
+      ],
+      "propsAndDefaults": "required `avatars: {src,alt}[]`; optional `extraCount`; `stars=true`.",
+      "visualDescription": "overlapping circular portraits, optional +N badge, optional amber five-star row and consumer caption.",
+      "motionAndInteraction": "on group hover each portrait scales to 110% and rotates -10deg with 60ms stagger.",
+      "limitations": "screen-reader text always claims \u201c5 stars\u201d and is disconnected from real rating data; only use if factual and authorized. Candidate as a participant roster with stars omitted, otherwise reject as generic marketing proof.",
+      "flozioFit": "screen-reader text always claims \u201c5 stars\u201d and is disconnected from real rating data; only use if factual and authorized. Candidate as a participant roster with stars omitted, otherwise reject as generic marketing proof.",
+      "tags": [
+        "avatar",
+        "overlap",
+        "rating",
+        "hover"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1"
+      },
+      "externalExampleAssets": [
+        "https://cdn.badtz-ui.com/images/components/avatar-proof/avatar-1.webp",
+        "https://cdn.badtz-ui.com/images/components/avatar-proof/avatar-2.webp",
+        "https://cdn.badtz-ui.com/images/components/avatar-proof/avatar-3.webp",
+        "https://cdn.badtz-ui.com/images/components/avatar-proof/avatar-4.webp",
+        "https://cdn.badtz-ui.com/images/components/avatar-proof/avatar-5.webp"
+      ],
+      "contentRequirements": "Consumer supplies the image/media/source props listed in propsAndDefaults; see externalExampleAssets for official demo-only URLs."
+    },
+    {
+      "id": "border-beam",
+      "title": "Border Beam",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/components/border-beam.mdx",
+        "sha256": "18cd5a7f1a1dc7f7d694424b81e63bf0738af2b5b28060f5581f05de474ecbd7",
+        "bytes": 2848
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/border-beam.tsx",
+          "sha256": "66e0d0bf15fdcc77b5278f4579024e51f0d26c9ad4f741c4825f2b923f09a385",
+          "bytes": 2399
+        }
+      ],
+      "examplePreviewIds": [
+        "border-beam-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/border-beam-demo.tsx",
+          "sha256": "a8583cb30bd9e9d7bd9146c0bfbeacd8499dcd0e843fed2259a082b5430059b8",
+          "bytes": 899
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge",
+        "motion"
+      ],
+      "directImports": [
+        "motion/react",
+        "react"
+      ],
+      "propsAndDefaults": "`lightWidth=200`, `duration=10s`, `lightColor=#FAFAFA`, `borderWidth=1`.",
+      "visualDescription": "masked rounded perimeter with a small radial light traveling along it.",
+      "motionAndInteraction": "Motion linearly animates CSS `offsetDistance` from 0% to 100% and repeats forever; measured path is refreshed on initial mount and window resize.",
+      "limitations": "requires CSS offset-path and mask-composite support plus a sized rounded host; no ResizeObserver/reduced motion. Conditional for one non-semantic featured card, never a signal of actual security/health.",
+      "flozioFit": "requires CSS offset-path and mask-composite support plus a sized rounded host; no ResizeObserver/reduced motion. Conditional for one non-semantic featured card, never a signal of actual security/health.",
+      "tags": [
+        "border",
+        "beam",
+        "glow",
+        "loop",
+        "card"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [
+          "resize"
+        ],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1",
+        "motion": "^12.12.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "cloud-orbit",
+      "title": "Cloud Orbit",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/components/cloud-orbit.mdx",
+        "sha256": "b1643ffe56640475533d4a3af32e0e7767aa088fc11947db7a632295391698ce",
+        "bytes": 4938
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/cloud-orbit.tsx",
+          "sha256": "27250cafd25dc64e449db0cf6c4909e72e719448bf1e92a30bd3d898ebf596e5",
+          "bytes": 6572
+        }
+      ],
+      "examplePreviewIds": [
+        "cloud-orbit-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/cloud-orbit-demo.tsx",
+          "sha256": "23f1895570a18dddc8f7e24dc75d8432e95d4df674b2b68d01ebe383d9ababbb",
+          "bytes": 3589
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge",
+        "motion"
+      ],
+      "directImports": [
+        "motion/react",
+        "react"
+      ],
+      "propsAndDefaults": "center size 160, duration 2; orbit radius 100, size 80, startAt 0, speed 20, duration 2; images are `{url,name}`.",
+      "visualDescription": "central image panel with optional image nodes moving around a circular path.",
+      "motionAndInteraction": "`CloudOrbit` changes the central image every `duration` (2s default) and spring-fades/scales it. `OrbitingImage` continuously rotates 360deg per `speed` (20s), while swapping its image every 2s. Both use perpetual RAF state updates even between image changes.",
+      "limitations": "multiple RAF loops update React state every frame; timestamp is not reset when props change; no reduced-motion or touch behavior. Conditional for a small diagram of actual product integrations.",
+      "flozioFit": "multiple RAF loops update React state every frame; timestamp is not reset when props change; no reduced-motion or touch behavior. Conditional for a small diagram of actual product integrations.",
+      "tags": [
+        "orbit",
+        "image",
+        "integration",
+        "loop",
+        "diagram"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1",
+        "motion": "^12.12.1"
+      },
+      "externalExampleAssets": [
+        "https://cdn.badtz-ui.com/images/components/cloud-orbit/avatar-1.webp",
+        "https://cdn.badtz-ui.com/images/components/cloud-orbit/avatar-2.webp",
+        "https://cdn.badtz-ui.com/images/components/cloud-orbit/deepseek-logo.webp",
+        "https://cdn.badtz-ui.com/images/components/cloud-orbit/drizzle-orm-logo.webp",
+        "https://cdn.badtz-ui.com/images/components/cloud-orbit/edge-logo.webp",
+        "https://cdn.badtz-ui.com/images/components/cloud-orbit/linear-logo.webp",
+        "https://cdn.badtz-ui.com/images/components/cloud-orbit/motion-logo.webp",
+        "https://cdn.badtz-ui.com/images/components/cloud-orbit/react-logo.webp",
+        "https://cdn.badtz-ui.com/images/components/cloud-orbit/tailwindcss-logo.webp"
+      ],
+      "contentRequirements": "Consumer supplies the image/media/source props listed in propsAndDefaults; see externalExampleAssets for official demo-only URLs."
+    },
+    {
+      "id": "dock",
+      "title": "Dock",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/components/dock.mdx",
+        "sha256": "704df4c7e4d91d4f7e341d7820bf7f01327a2724ad30876897347090966149a3",
+        "bytes": 3818
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/dock.tsx",
+          "sha256": "6746608eb1c9cdf9c5eafded6e6efe999a607b42236d38d0a434a584bc0f33f5",
+          "bytes": 5882
+        }
+      ],
+      "examplePreviewIds": [
+        "dock-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/dock-demo.tsx",
+          "sha256": "1f24f9b2c6e6378f8bad6504f86cf8929cab9df53786cec14e6756316720dbea",
+          "bytes": 1389
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge",
+        "motion"
+      ],
+      "directImports": [
+        "react"
+      ],
+      "propsAndDefaults": "`iconSize=55`, `maxAdditionalSize=5`; each `DockIcon` needs `href` and `name`, and takes either `src` or children.",
+      "visualDescription": "horizontal rounded icon tray with label tooltips; hovered icon grows and adjacent icons grow by 1.33x and 1.17x.",
+      "motionAndInteraction": "mouse position within the hovered list item writes left/right offsets; CSS transitions width, height and top margin over 150ms. Anchors perform navigation.",
+      "limitations": "magnification relies on mouse movement, adjacent-sibling and `:has` CSS; there is no touch equivalent or focus tooltip. Candidate only as a true compact shortcut nav, not decorative chrome.",
+      "flozioFit": "magnification relies on mouse movement, adjacent-sibling and `:has` CSS; there is no touch equivalent or focus tooltip. Candidate only as a true compact shortcut nav, not decorative chrome.",
+      "tags": [
+        "dock",
+        "navigation",
+        "icon",
+        "tooltip",
+        "hover"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [
+          "onMouseMove"
+        ],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": true,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1",
+        "motion": "^12.12.1"
+      },
+      "externalExampleAssets": [
+        "https://cdn.badtz-ui.com/images/components/dock/deepseek-logo.webp",
+        "https://cdn.badtz-ui.com/images/components/dock/drizzle-orm-logo.webp",
+        "https://cdn.badtz-ui.com/images/components/dock/edge-logo.webp",
+        "https://cdn.badtz-ui.com/images/components/dock/linear-logo.webp",
+        "https://cdn.badtz-ui.com/images/components/dock/motion-logo.webp",
+        "https://cdn.badtz-ui.com/images/components/dock/react-logo.webp",
+        "https://cdn.badtz-ui.com/images/components/dock/tailwindcss-logo.webp"
+      ],
+      "contentRequirements": "Consumer supplies the image/media/source props listed in propsAndDefaults; see externalExampleAssets for official demo-only URLs."
+    },
+    {
+      "id": "expandable-card",
+      "title": "Expandable Card",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/components/expandable-card.mdx",
+        "sha256": "e4c4f796457580c34794add147ebb2ec7c7bb096c8eb60e1e23e54da705c2152",
+        "bytes": 2673
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/expandable-card.tsx",
+          "sha256": "f715a95eaeac707185842c5d45e1e4c6c17744b6355ff22f794eceeb55c16092",
+          "bytes": 8571
+        }
+      ],
+      "examplePreviewIds": [
+        "expandable-card-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/expandable-card-demo.tsx",
+          "sha256": "9fa20b3e5818a660a2a114eee9e0ab98344d048b28d776da9dc8580506a8d3d4",
+          "bytes": 2910
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge",
+        "motion"
+      ],
+      "directImports": [
+        "motion/react",
+        "react"
+      ],
+      "propsAndDefaults": "required title, source image and description; optional children, className, classNameExpanded.",
+      "visualDescription": "image card expands to a centered, nearly full-screen detail panel over a blurred dim scrim; image/title/description/button share layout IDs.",
+      "motionAndInteraction": "click opens; Motion layout animates the shared elements; close icon rotates 45deg over .4s. Escape and outside mouse/touch close the panel.",
+      "limitations": "no focus trap/return, body scroll lock, or keyboard activation for the collapsed card; dialog semantics are incomplete. Multiple instances each install global listeners. Candidate only after accessibility repair for optional project details.",
+      "flozioFit": "no focus trap/return, body scroll lock, or keyboard activation for the collapsed card; dialog semantics are incomplete. Multiple instances each install global listeners. Candidate only after accessibility repair for optional project details.",
+      "tags": [
+        "card",
+        "modal",
+        "dialog",
+        "image",
+        "layout-transition"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [
+          "keydown",
+          "mousedown",
+          "onClick",
+          "touchstart"
+        ],
+        "explicitKeyboardHandler": true,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": true,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": [
+          "md:text-left",
+          "sm:mt-16",
+          "sm:px-8",
+          "sm:rounded-t-3xl",
+          "sm:text-4xl"
+        ]
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1",
+        "motion": "^12.12.1"
+      },
+      "externalExampleAssets": [
+        "https://cdn.badtz-ui.com/images/components/expandable-card/haunted-house.webp"
+      ],
+      "contentRequirements": "Consumer supplies the image/media/source props listed in propsAndDefaults; see externalExampleAssets for official demo-only URLs."
+    },
+    {
+      "id": "image-split",
+      "title": "Image Split",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/components/image-split.mdx",
+        "sha256": "24aff6a5ad9446d2d10779a62568c7d6796e01f9f9decc1815f87fa6d93629d3",
+        "bytes": 3119
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/image-split.tsx",
+          "sha256": "2076c0461c321041c9c6af8d19f01a5023c1d58876ba5ca6fec7985ed7b25e72",
+          "bytes": 6506
+        }
+      ],
+      "examplePreviewIds": [
+        "image-split-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/image-split-demo.tsx",
+          "sha256": "a43b826312e986fe556324de2293c89b6011f5f972582cf2f20f113d7893d7e4",
+          "bytes": 1307
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "directImports": [
+        "react"
+      ],
+      "propsAndDefaults": "`sections=9`, `offsetStep=30`, `initialBorderOpacity=.4`, `enableBorder=true`, `borderColor=#fff`, `viewportThreshold=.3`.",
+      "visualDescription": "supplied image becomes nine vertical canvas slices; interior strips start offset down and settle aligned, with fading dividers.",
+      "motionAndInteraction": "source image load triggers canvas slicing. Scroll progress is coalesced with RAF and applies each slice's offset times progress; CSS transform settles over 300ms. The nearest overflow-y auto/scroll parent or window is the trigger.",
+      "limitations": "cross-origin images without CORS can taint canvas and make `toDataURL` fail; section alts are generated rather than meaningful. The scroll listener cleanup returned by the helper is not retained, so it remains after unmount. Conditional for one approved editorial image.",
+      "flozioFit": "cross-origin images without CORS can taint canvas and make `toDataURL` fail; section alts are generated rather than meaningful. The scroll listener cleanup returned by the helper is not retained, so it remains after unmount. Conditional for one approved editorial image.",
+      "tags": [
+        "image",
+        "scroll",
+        "split",
+        "reveal",
+        "canvas"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [
+          "scroll"
+        ],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "image-trail",
+      "title": "Image Trail",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/components/image-trail.mdx",
+        "sha256": "955b0bac76ae4bffc89ba7aa1b439e261e6a228a89f52b202a76ef3e45180724",
+        "bytes": 2861
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/image-trail.tsx",
+          "sha256": "b6705e9fe98a8474b4f2b2775826ae2d725c044bc106ededc1dc2218548794e2",
+          "bytes": 4288
+        }
+      ],
+      "examplePreviewIds": [
+        "image-trail-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/image-trail-demo.tsx",
+          "sha256": "4fee98c99ca3d455163227e85a6586a9a8f3a1589f69d44cbfc80101972a1298",
+          "bytes": 1385
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge",
+        "gsap"
+      ],
+      "directImports": [
+        "gsap",
+        "react"
+      ],
+      "propsAndDefaults": "required image URL array; tile width/height 200px, threshold 50px, trail duration 1.6s.",
+      "visualDescription": "supplied images appear as overlapping absolute tiles behind the pointer, then drift down and fade.",
+      "motionAndInteraction": "global mousemove stores local coordinates. A perpetual RAF smooths a cached position by .1; once distance exceeds 50px it selects the next image, moves it from the cached position toward the current pointer with GSAP Expo ease for 1.6s, then fades and drifts down from .4s for 1s using Quint easing.",
+      "limitations": "mouse-only; RAF is not canceled on unmount; no idle pause or reduced motion. Resize refreshes the measured parent, but no touch path. Conditional only as contained image storytelling with licensed, relevant media.",
+      "flozioFit": "mouse-only; RAF is not canceled on unmount; no idle pause or reduced motion. Resize refreshes the measured parent, but no touch path. Conditional only as contained image storytelling with licensed, relevant media.",
+      "tags": [
+        "image",
+        "pointer-trail",
+        "mouse",
+        "gallery"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [
+          "mousemove",
+          "resize"
+        ],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1",
+        "gsap": "^3.13.0"
+      },
+      "externalExampleAssets": [
+        "https://cdn.badtz-ui.com/images/components/image-trail/image-trail-1.webp",
+        "https://cdn.badtz-ui.com/images/components/image-trail/image-trail-10.webp",
+        "https://cdn.badtz-ui.com/images/components/image-trail/image-trail-2.webp",
+        "https://cdn.badtz-ui.com/images/components/image-trail/image-trail-3.webp",
+        "https://cdn.badtz-ui.com/images/components/image-trail/image-trail-4.webp",
+        "https://cdn.badtz-ui.com/images/components/image-trail/image-trail-5.webp",
+        "https://cdn.badtz-ui.com/images/components/image-trail/image-trail-6.webp",
+        "https://cdn.badtz-ui.com/images/components/image-trail/image-trail-7.webp",
+        "https://cdn.badtz-ui.com/images/components/image-trail/image-trail-8.webp",
+        "https://cdn.badtz-ui.com/images/components/image-trail/image-trail-9.webp"
+      ],
+      "contentRequirements": "Consumer supplies the image/media/source props listed in propsAndDefaults; see externalExampleAssets for official demo-only URLs."
+    },
+    {
+      "id": "infinite-ribbon",
+      "title": "Infinite Ribbon",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/components/infinite-ribbon.mdx",
+        "sha256": "4c6d6efa95bfe6d42afc547ea4a557e180a4ab90be53d6769f6b8e397d5e31de",
+        "bytes": 4262
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/infinite-ribbon.tsx",
+          "sha256": "5722e5565e71d62f760a4ad7db19770bf8945a6306ff59be40c698f61878deef",
+          "bytes": 1138
+        }
+      ],
+      "examplePreviewIds": [
+        "infinite-ribbon-demo",
+        "infinite-ribbon-demo-2"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/infinite-ribbon-demo.tsx",
+          "sha256": "da9f290b9efb59966cd368a73d0397936ab0e94f6991e6cfe0d71c1956cf7c95",
+          "bytes": 701
+        },
+        {
+          "path": "registry/new-york-v4/examples/infinite-ribbon-demo-2.tsx",
+          "sha256": "3f501eb624bcbd852afe40288be7e96cbd17ae2650de42e091373ee825af04b6",
+          "bytes": 663
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "directImports": [
+        "react"
+      ],
+      "propsAndDefaults": "repeat 5, duration 10s, reverse false, rotation 0deg.",
+      "visualDescription": "colored clipped strip repeats the children with a 2rem gap; parent may be rotated.",
+      "motionAndInteraction": "CSS keyframes move forward or reverse forever; configured duration is passed through `--ribbon-duration`.",
+      "limitations": "depends on shared registry CSS keyframes; rotated content can clip. No pause/reduced-motion handling. Use only for short truthful labels where motion is useful.",
+      "flozioFit": "depends on shared registry CSS keyframes; rotated content can clip. No pause/reduced-motion handling. Use only for short truthful labels where motion is useful.",
+      "tags": [
+        "ribbon",
+        "marquee",
+        "loop",
+        "ticker",
+        "rotation"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "3d-wrapper",
+      "title": "3D Wrapper",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/components/3d-wrapper.mdx",
+        "sha256": "f0dddb0dfd7896d40fcf750f48898c8ba6cbfa8f66e7d94b16d7508bade09da3",
+        "bytes": 2968
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/3d-wrapper.tsx",
+          "sha256": "c1b7b8462aefe134932a5c375ab4493b1646ed5d7a5e9511df3a7d6092e637ad",
+          "bytes": 2259
+        }
+      ],
+      "examplePreviewIds": [
+        "3d-wrapper-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/3d-wrapper-demo.tsx",
+          "sha256": "4e69e68797360f0d87007d14cc7f3ac63b481bf5f0e950e530463e72b1f68393",
+          "bytes": 2254
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge",
+        "motion"
+      ],
+      "directImports": [
+        "motion/react",
+        "react"
+      ],
+      "propsAndDefaults": "maxRotation 100, translateZ 75px, perspective true; exposes damping, swiftness (passed as stiffness), mass and className.",
+      "visualDescription": "child content lifts on Z and tilts toward the pointer, with a one-time scale/fade entrance.",
+      "motionAndInteraction": "pointer position maps to rotateX/rotateY within +/-maxRotation/2; spring defaults are damping 20, stiffness 80, mass 1.5. Mouse leave resets to zero; entrance goes from opacity 0/scale .8 to 1 over 1s.",
+      "limitations": "mouse-only, no touch/reduced-motion branch. Keep rotation modest and use a static alternative on touch. Conditional for one accurate product-preview card.",
+      "flozioFit": "mouse-only, no touch/reduced-motion branch. Keep rotation modest and use a static alternative on touch. Conditional for one accurate product-preview card.",
+      "tags": [
+        "3d",
+        "tilt",
+        "card",
+        "pointer",
+        "spring"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [
+          "onMouseLeave",
+          "onMouseMove"
+        ],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1",
+        "motion": "^12.12.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "pixel-distorsion",
+      "title": "Pixel Distorsion",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/shaders/pixel-distorsion.mdx",
+        "sha256": "9e02060a1102f9233397300bf0028f31360532e8b7c2b365341325f5f51f445d",
+        "bytes": 4813
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/pixel-distorsion.tsx",
+          "sha256": "4d43d3f6d8109623526ffee7167476367b63aab40223c9993a881a9d81f3ab49",
+          "bytes": 4676
+        },
+        {
+          "path": "registry/new-york-v4/ui/pixel-distorsion-scene.tsx",
+          "sha256": "f6bb094484ed7589e4c7c590a6b3a3a2b931083dd07bb2be02a9a65bfbf29656",
+          "bytes": 3405
+        },
+        {
+          "path": "registry/new-york-v4/ui/pixel-distorsion-shader.tsx",
+          "sha256": "3f7487f74c6e8932eb74b0dec4308e357fde7a8932922e7f212025653b23a751",
+          "bytes": 838
+        }
+      ],
+      "examplePreviewIds": [
+        "pixel-distorsion-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/pixel-distorsion-demo.tsx",
+          "sha256": "8b8616fe12fde5bb3e8912a79cdc873e23cce957aa89d0e882ba7c317946a848",
+          "bytes": 602
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge",
+        "@react-three/fiber",
+        "@react-three/drei",
+        "three"
+      ],
+      "directImports": [
+        "@react-three/drei",
+        "@react-three/fiber",
+        "react",
+        "three"
+      ],
+      "propsAndDefaults": "source component requires imageSrc/canvasWidth/canvasHeight; optional grid, mouse, strength. Scene accepts alt.",
+      "visualDescription": "image on a tessellated plane; pointer velocity bends local UVs into coarse pixel-like displacement.",
+      "motionAndInteraction": "pointer updates a float DataTexture, whose grid values decay by .9 and are nudged by cursor velocity each frame. Fragment shader offsets texture UVs by the data texture. Default grid is 20, mouse influence .25, strength .2. The scene wrapper calculates image dimensions and substitutes a static image below 640px.",
+      "limitations": "Fiber/Drei/Three, WebGL, image texture and float-texture support required; work includes a grid-squared loop and per-frame upload. Scene initializes from `window` in state, starts with a 768px mobile threshold then changes to 640px. Conditional for one large, nonessential feature image; mobile intentionally loses effect.",
+      "flozioFit": "Fiber/Drei/Three, WebGL, image texture and float-texture support required; work includes a grid-squared loop and per-frame upload. Scene initializes from `window` in state, starts with a 768px mobile threshold then changes to 640px. Conditional for one large, nonessential feature image; mobile intentionally loses effect.",
+      "tags": [
+        "shader",
+        "webgl",
+        "image",
+        "pointer",
+        "distortion",
+        "gpu"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [
+          "onCreated",
+          "onPointerMove",
+          "resize"
+        ],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": true,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": [
+          "ResizeObserver",
+          "window.innerWidth"
+        ]
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1",
+        "@react-three/fiber": "^9.1.2",
+        "@react-three/drei": "^10.5.1",
+        "three": "^0.178.0"
+      },
+      "externalExampleAssets": [
+        "https://cdn.badtz-ui.com/images/shaders/medusa-image.webp"
+      ],
+      "contentRequirements": "Consumer supplies the image/media/source props listed in propsAndDefaults; see externalExampleAssets for official demo-only URLs."
+    },
+    {
+      "id": "pulse-shader",
+      "title": "Pulse Shader",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/shaders/pulse-shader.mdx",
+        "sha256": "ffd50e30e39c2c8d4a8948da11db757ef2db3e6f8ce72d0bdff26e978dffbf7b",
+        "bytes": 4384
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/pulse-shader.tsx",
+          "sha256": "3ad56d80af3fec72c730c474a5b8d76bb369ef507b2283feb17af17230b3453b",
+          "bytes": 2945
+        },
+        {
+          "path": "registry/new-york-v4/ui/pulse-shader-scene.tsx",
+          "sha256": "5d2366a562fbf2bbee26a78353a5c9036ade28e32c410de34de3e88e01fc94e3",
+          "bytes": 3263
+        },
+        {
+          "path": "registry/new-york-v4/ui/pulse-shader-shader.tsx",
+          "sha256": "2ebd361ca2234d732976c2d6d7593d9b677ad47098d6825d64d4ff8c8573973c",
+          "bytes": 3529
+        }
+      ],
+      "examplePreviewIds": [
+        "pulse-shader-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/pulse-shader-demo.tsx",
+          "sha256": "06f41dd6e803dcc3ba29bc8b9c8f2680be147754f0128a9b0c26a3e0974925db",
+          "bytes": 595
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge",
+        "@react-three/fiber",
+        "@react-three/drei",
+        "three"
+      ],
+      "directImports": [
+        "@react-three/drei",
+        "@react-three/fiber",
+        "gsap",
+        "leva",
+        "react",
+        "three"
+      ],
+      "propsAndDefaults": "imageSrc, canvasWidth and canvasHeight are required; scene wrapper sets image aspect and uses a static image below 640px.",
+      "visualDescription": "image texture on a 45x45 mesh with an animated radial pulse/distortion centered around the pointer.",
+      "motionAndInteraction": "Fiber advances shader time each frame; raycast updates pointer UV; GSAP changes hover strength 0/1 over 1s on pointer enter/leave. GLSL combines Perlin noise, a radial sine displacement and a progressive UV blend.",
+      "limitations": "requires Fiber/Drei/Three and WebGL; external image, nonzero dimensions and GPU. Scene is client-only and has no reduced-motion path; mobile intentionally becomes static. Conditional for a large image reveal where texture remains legible.",
+      "flozioFit": "requires Fiber/Drei/Three and WebGL; external image, nonzero dimensions and GPU. Scene is client-only and has no reduced-motion path; mobile intentionally becomes static. Conditional for a large image reveal where texture remains legible.",
+      "tags": [
+        "shader",
+        "webgl",
+        "image",
+        "hover",
+        "ripple",
+        "gpu"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [
+          "onCreated",
+          "onPointerEnter",
+          "onPointerLeave",
+          "onPointerMove",
+          "resize"
+        ],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": true,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": [
+          "ResizeObserver",
+          "window.innerWidth"
+        ]
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1",
+        "@react-three/fiber": "^9.1.2",
+        "@react-three/drei": "^10.5.1",
+        "three": "^0.178.0"
+      },
+      "externalExampleAssets": [
+        "https://cdn.badtz-ui.com/images/shaders/aurora-borealis-image.webp"
+      ],
+      "contentRequirements": "Consumer supplies the image/media/source props listed in propsAndDefaults; see externalExampleAssets for official demo-only URLs."
+    },
+    {
+      "id": "mouse-wave",
+      "title": "Mouse Wave",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/shaders/mouse-wave.mdx",
+        "sha256": "c5b5dbf492ae3d34362e9b103991bf5ea17a0c741a9cdf3f1a87bcf7d3b35c78",
+        "bytes": 4295
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/mouse-wave.tsx",
+          "sha256": "46f2694c2957068d74461b95b6f499ff13912c409b950e578df7a279fbbd70ae",
+          "bytes": 3136
+        },
+        {
+          "path": "registry/new-york-v4/ui/mouse-wave-scene.tsx",
+          "sha256": "8572db98351e1d7abaa3bcbc2cf8e10b554ecdab5d9eee07e53b9b01b0721d11",
+          "bytes": 3170
+        },
+        {
+          "path": "registry/new-york-v4/ui/mouse-wave-shader.tsx",
+          "sha256": "1c0f7e824d3ed50dbd3bbe14eca36bbec626a4a31afcfc005efe627ba529ef12",
+          "bytes": 3351
+        }
+      ],
+      "examplePreviewIds": [
+        "mouse-wave-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/mouse-wave-demo.tsx",
+          "sha256": "fb43059fca11d40f0f6792ee5c4c0c06649f5e4c68e39d5f024e0d3b00b86095",
+          "bytes": 578
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge",
+        "@react-three/fiber",
+        "@react-three/drei",
+        "three"
+      ],
+      "directImports": [
+        "@react-three/drei",
+        "@react-three/fiber",
+        "gsap",
+        "leva",
+        "react",
+        "three"
+      ],
+      "propsAndDefaults": "imageSrc, canvasWidth and canvasHeight required; scene marginFactor defaults to 1.05.",
+      "visualDescription": "image on a subdivided mesh with a pointer-centered, Perlin-noise sine wave that lifts the image surface.",
+      "motionAndInteraction": "each frame advances shader time; raycast writes mesh UV to the hover uniform. Pointer enter/leave eases hover amount between 0 and 1 over 1s with GSAP. Scene wrapper falls back to a static image below 640px.",
+      "limitations": "Fiber/Drei/Three/WebGL and an image texture required. Wrapper computes image dimensions and initializes from window; no reduced-motion path. Conditional for one legible editorial or product image.",
+      "flozioFit": "Fiber/Drei/Three/WebGL and an image texture required. Wrapper computes image dimensions and initializes from window; no reduced-motion path. Conditional for one legible editorial or product image.",
+      "tags": [
+        "shader",
+        "webgl",
+        "image",
+        "pointer",
+        "wave",
+        "gpu"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [
+          "onCreated",
+          "onPointerEnter",
+          "onPointerLeave",
+          "onPointerMove",
+          "resize"
+        ],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": true,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": [
+          "ResizeObserver",
+          "window.innerWidth"
+        ]
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1",
+        "@react-three/fiber": "^9.1.2",
+        "@react-three/drei": "^10.5.1",
+        "three": "^0.178.0"
+      },
+      "externalExampleAssets": [
+        "https://cdn.badtz-ui.com/images/shaders/forest-image.webp"
+      ],
+      "contentRequirements": "Consumer supplies the image/media/source props listed in propsAndDefaults; see externalExampleAssets for official demo-only URLs."
+    },
+    {
+      "id": "animated-card-1",
+      "title": "Animated Card 1 / Visual 1",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/animated-cards/animated-card-1.mdx",
+        "sha256": "6dc438a4d8da8b583dca13aaba9803c29f29aa7bf62a9f5045d089c5deffa0c4",
+        "bytes": 3185
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/animated-card.tsx",
+          "sha256": "89e17375cb137961cd6697485eae1126cacb6b28f2d070111202c176e56cabbc",
+          "bytes": 1734
+        },
+        {
+          "path": "registry/new-york-v4/ui/visual-1.tsx",
+          "sha256": "769f3edc3f83d118447f497d2d1ca73fd01bbd05a0a73cfeec569ff85aef9a29",
+          "bytes": 10092
+        }
+      ],
+      "examplePreviewIds": [
+        "animated-card-1-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/animated-card-1-demo.tsx",
+          "sha256": "6dafa4c93b22aa732ad090be3e8923a223575f8e62f104b2715c7cd2530e6a90",
+          "bytes": 621
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "directImports": [
+        "react"
+      ],
+      "propsAndDefaults": "mainColor #8b5cf6, secondaryColor #fbbf24, gridColor #80808015. Shared AnimatedCard is 356px wide; visual is 180px tall.",
+      "visualDescription": "356x180 abstract dashboard panel with violet/orange light, radial ellipse, masked grid and geometric interface fragments.",
+      "motionAndInteraction": "pure CSS layers slide horizontally and a gradient wipe crosses over 500ms; top overlay drops in and chips fade. Parent card's named group hover drives all layers.",
+      "limitations": "fixed art dimensions and false dashboard detail; no actual product data. Use as visual technique only, replacing every illustrative panel with genuine Flozio UI.",
+      "flozioFit": "fixed art dimensions and false dashboard detail; no actual product data. Use as visual technique only, replacing every illustrative panel with genuine Flozio UI.",
+      "tags": [
+        "card",
+        "abstract-ui",
+        "grid",
+        "gradient",
+        "hover",
+        "feature"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "animated-card-2",
+      "title": "Animated Card 2 / Visual 2",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/animated-cards/animated-card-2.mdx",
+        "sha256": "30ccaf1b526f61a89df0a268b62b9dac0e02a890506dad39027993b7feb58769",
+        "bytes": 3185
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/animated-card.tsx",
+          "sha256": "89e17375cb137961cd6697485eae1126cacb6b28f2d070111202c176e56cabbc",
+          "bytes": 1734
+        },
+        {
+          "path": "registry/new-york-v4/ui/visual-2.tsx",
+          "sha256": "b1329940a7b48ecfacfeb40bf7b289c5c98b109e7477af73806baa21e471c9ca",
+          "bytes": 9564
+        }
+      ],
+      "examplePreviewIds": [
+        "animated-card-2-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/animated-card-2-demo.tsx",
+          "sha256": "42b92a5e676cf9b166361afe687a913e4f0a043a43cb69cc57fb6959046ac8c0",
+          "bytes": 621
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "directImports": [
+        "react"
+      ],
+      "propsAndDefaults": "mainColor #8b5cf6, secondaryColor #fbbf24, gridColor #80808015.",
+      "visualDescription": "same fixed panel proportions with layered grid/ellipse lighting, abstract UI panels, labels and icon details.",
+      "motionAndInteraction": "a full-panel mouse overlay sets hover state; layers slide/scale and reveal alternate content over roughly 500ms. One visual layer also has an effect/timer path, unlike Visual 1's CSS-only state.",
+      "limitations": "client-side state, mouse-only overlay and fixed 356x180 visual; example UI is fictional. Conditional design reference only after replacing it with accurate Flozio details.",
+      "flozioFit": "client-side state, mouse-only overlay and fixed 356x180 visual; example UI is fictional. Conditional design reference only after replacing it with accurate Flozio details.",
+      "tags": [
+        "card",
+        "abstract-ui",
+        "grid",
+        "gradient",
+        "hover",
+        "feature"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [
+          "onMouseEnter",
+          "onMouseLeave"
+        ],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "animated-card-3",
+      "title": "Animated Card 3 / Visual 3",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/animated-cards/animated-card-3.mdx",
+        "sha256": "3067c90eb0ad79faea0790995a10d7a8d4236d676ebb74b6870d9bc708510fef",
+        "bytes": 3185
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/animated-card.tsx",
+          "sha256": "89e17375cb137961cd6697485eae1126cacb6b28f2d070111202c176e56cabbc",
+          "bytes": 1734
+        },
+        {
+          "path": "registry/new-york-v4/ui/visual-3.tsx",
+          "sha256": "7148da1dac3e3cd9cadf97f227da017a1a15a26160bf83979c4e83e21d0c194f",
+          "bytes": 9580
+        }
+      ],
+      "examplePreviewIds": [
+        "animated-card-3-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/animated-card-3-demo.tsx",
+          "sha256": "08acbbc3b0854d2e2ade60f15378edebeb21d1ed1bbbda7ae8ca4c8c0521c17b",
+          "bytes": 621
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "all three share `animated-card.tsx` shell and color props; Visual 1 is CSS-only, Visuals 2 and 3 add client hover state. Layer ordering, art and hover choreography differ, so they are not interchangeable variants.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "directImports": [
+        "react"
+      ],
+      "propsAndDefaults": "mainColor #8b5cf6, secondaryColor #fbbf24, gridColor #80808015.",
+      "visualDescription": "356x180 grid/ellipse background, abstract patterned panel, accent badges and layered overlays.",
+      "motionAndInteraction": "mouse hover state coordinates CSS transforms: information layers rise into view, overlay fades, and the pattern scales over 500ms.",
+      "limitations": "fixed dimensions and client-side mouse state; demo art implies UI but contains no real Flozio data. Conditional as an illustration reference after replacement.",
+      "flozioFit": "fixed dimensions and client-side mouse state; demo art implies UI but contains no real Flozio data. Conditional as an illustration reference after replacement.",
+      "tags": [
+        "card",
+        "abstract-ui",
+        "grid",
+        "gradient",
+        "hover",
+        "feature"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [
+          "onMouseEnter",
+          "onMouseLeave"
+        ],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "stripe-animated-gradient",
+      "title": "Stripe Animated Gradient",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/backgrounds/stripe-animated-gradient.mdx",
+        "sha256": "c1a802718f1146b3e89633a5ec65cfb0099dfdbac38da5ef91854b47b9449b76",
+        "bytes": 2730
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/stripe-animated-gradient.tsx",
+          "sha256": "72b21901acd1fb84884d529dc672a62e8c37595147e61ab09ba6bba6044eb483",
+          "bytes": 1161
+        },
+        {
+          "path": "registry/new-york-v4/ui/stripe-shader.js",
+          "sha256": "eed7e6a410aa7ddc768dd482a0dcde30f1a1462df36cd0e119a3f7a44b2b7edb",
+          "bytes": 41064
+        }
+      ],
+      "examplePreviewIds": [
+        "stripe-animated-gradient-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/stripe-animated-gradient-demo.tsx",
+          "sha256": "7d0039250ed90963c202c48c27e7e1efb7f5b749bbdb78ad086672e58298c3b4",
+          "bytes": 659
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "directImports": [
+        "react"
+      ],
+      "propsAndDefaults": "color1 #a960ee, color2 #ff333d, color3 #90e0ff, color4 #ffcb57.",
+      "visualDescription": "full-bleed canvas with four color bands forming a tilted field and soft undulating contour stripes.",
+      "motionAndInteraction": "custom MiniGL/WebGL shader renders simplex-noise vertex displacement and blended wave colors. RAF advances time, skips alternate frames and skips when document is hidden/not playing. Wrapper starts on mount, reads four CSS custom colors, resizes on window resize; renderer has internal pause/play methods but the React component exposes only colors.",
+      "limitations": "WebGL required; large custom renderer/shader; wrapper does not clean up renderer or resize listener and has no reduced-motion API. Vendored noise/blend shader notices remain in source. Conditional only as one contained, low-contrast branded backdrop.",
+      "flozioFit": "WebGL required; large custom renderer/shader; wrapper does not clean up renderer or resize listener and has no reduced-motion API. Vendored noise/blend shader notices remain in source. Conditional only as one contained, low-contrast branded backdrop.",
+      "tags": [
+        "webgl",
+        "shader",
+        "gradient",
+        "background",
+        "noise",
+        "gpu"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [
+          "keydown",
+          "mousedown",
+          "mouseup",
+          "resize",
+          "scroll"
+        ],
+        "explicitKeyboardHandler": true,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": [
+          "window.innerWidth"
+        ]
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "hyperspace-background",
+      "title": "Hyperspace Background",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/backgrounds/hyperspace-background.mdx",
+        "sha256": "2bf813bf909bc12472c675bf346236a05a9d4c72ab4f37f5545930a13b1b740a",
+        "bytes": 2624
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/hyperspace-background.tsx",
+          "sha256": "cf33a29df0acf91bb7e0fc714c46d6ccf57a38793a673a8dcc061a79d4d4e463",
+          "bytes": 4622
+        }
+      ],
+      "examplePreviewIds": [
+        "hyperspace-background-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/hyperspace-background-demo.tsx",
+          "sha256": "c1f5a4b0a60649c810f96036616bbfef8b3802b04410fa14aaa14b4fc995ccc4",
+          "bytes": 573
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "directImports": [
+        "react"
+      ],
+      "propsAndDefaults": "starTrailOpacity .5, starSpeed 1.01, starColor #FFFFFF, starSize .5.",
+      "visualDescription": "canvas field of star streaks radiating outward from the center; configurable trail persistence, speed, color and size.",
+      "motionAndInteraction": "custom Canvas 2D star state advances and draws every RAF. Resize is debounced by 100ms. RAF is canceled and resize listener removed at unmount.",
+      "limitations": "perpetual canvas work, no reduced-motion or hidden-tab pause; requires a sized host and a simple #hex input. Reject for general Flozio background; use only for a relevant, contained launch moment.",
+      "flozioFit": "perpetual canvas work, no reduced-motion or hidden-tab pause; requires a sized host and a simple #hex input. Reject for general Flozio background; use only for a relevant, contained launch moment.",
+      "tags": [
+        "canvas",
+        "stars",
+        "background",
+        "loop",
+        "ambient"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [
+          "resize"
+        ],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "blur-reveal",
+      "title": "Blur Reveal",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/text-effects/blur-reveal.mdx",
+        "sha256": "fb7778648493a8a94c0216b0eb615ea6d1c9137cab34d42b78dfa293e42f1d73",
+        "bytes": 2334
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/blur-reveal.tsx",
+          "sha256": "cbbb63bfe6e5ca600eb79f190768c31c12c8931d97e07c3e12f69db3dc2c35ca",
+          "bytes": 851
+        }
+      ],
+      "examplePreviewIds": [
+        "blur-reveal-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/blur-reveal-demo.tsx",
+          "sha256": "42366aa47e69ec436157e579f72ce5608c7c0a28d30213fb2dbdd2e67d6d8295",
+          "bytes": 937
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge",
+        "motion"
+      ],
+      "directImports": [
+        "motion/react",
+        "react"
+      ],
+      "propsAndDefaults": "children required, duration and delay.",
+      "visualDescription": "inline text starts transparent, blurred 10px and 20% below its final position.",
+      "motionAndInteraction": "Motion `useInView(once)` starts opacity/filter/y transition on entry; duration defaults to 1s, delay 0.",
+      "limitations": "span wrapper is for phrasing content; there is no reduced-motion branch or retrigger. Candidate for one short lead-in only, not every heading.",
+      "flozioFit": "span wrapper is for phrasing content; there is no reduced-motion branch or retrigger. Candidate for one short lead-in only, not every heading.",
+      "tags": [
+        "text",
+        "blur",
+        "reveal",
+        "scroll",
+        "headline"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1",
+        "motion": "^12.12.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "fade-up-word",
+      "title": "Fade Up Word",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/text-effects/fade-up-word.mdx",
+        "sha256": "4de9ed516b1acdf69c9d07d392c8ea55a51380e094067c290f8480f77cd24ec6",
+        "bytes": 2124
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/fade-up-word.tsx",
+          "sha256": "fff751fd0707b4f1f343cc7b8a503a3264ccb21a98d7b8e306a100fdb68c82ca",
+          "bytes": 1209
+        }
+      ],
+      "examplePreviewIds": [
+        "fade-up-word-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/fade-up-word-demo.tsx",
+          "sha256": "dd35e8f1adc52c0d808a6af91c2de560380d2ac5299a1ec6c595b693116840c5",
+          "bytes": 270
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge",
+        "motion"
+      ],
+      "directImports": [
+        "motion/react",
+        "react"
+      ],
+      "propsAndDefaults": "`as=h2`; children must be a string; other heading motion props forwarded.",
+      "visualDescription": "semantic h1-h4 heading split into a flex-wrapped row of words with 0.5rem gaps.",
+      "motionAndInteraction": "once on entering view, words move y20 to zero and opacity 0 to 1; each takes .5s with .1s index delay and ease [0.33,1,.68,1].",
+      "limitations": "literal-space split creates empty items for repeated spaces and prevents inline markup; no reduced-motion branch. Candidate for a single feature heading.",
+      "flozioFit": "literal-space split creates empty items for repeated spaces and prevents inline markup; no reduced-motion branch. Candidate for a single feature heading.",
+      "tags": [
+        "text",
+        "heading",
+        "word-stagger",
+        "scroll",
+        "reveal"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1",
+        "motion": "^12.12.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "stagger-blur-effect",
+      "title": "Stagger Blur Effect",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/text-effects/stagger-blur-effect.mdx",
+        "sha256": "caae1af471162a85d6eb80ac57f8dff57e50c2772c7becbceb739f1eba452139",
+        "bytes": 2438
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/stagger-blur-effect.tsx",
+          "sha256": "73295cf8bae311f84b03f00e53955231eab727f11bbd9d0b9f50d88d22646a7d",
+          "bytes": 3857
+        }
+      ],
+      "examplePreviewIds": [
+        "stagger-blur-effect-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/stagger-blur-effect-demo.tsx",
+          "sha256": "84a1efca08ca01ebc103e656bbf5f3ce23a5a4a4a3f6c4afd41c0606eac0d9de",
+          "bytes": 240
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge",
+        "motion"
+      ],
+      "directImports": [
+        "motion/react",
+        "react"
+      ],
+      "propsAndDefaults": "duration .3, staggerDelay .05, height 56px; children are stringified and split into characters.",
+      "visualDescription": "characters have front/back faces like a line of small flip reels.",
+      "motionAndInteraction": "each mouse enter toggles state; Motion staggers X rotation to 80deg while the front blurs to 6px/fades out and the back clears/fades in. Reverse values run on the next toggle; duration .3s and delay .05s per character.",
+      "limitations": "no mouse-leave reset or keyboard trigger, so it toggles on entry instead of following hover. Screen-reader text is retained and visual characters are aria-hidden. Reject for core labels; at most use as an accent.",
+      "flozioFit": "no mouse-leave reset or keyboard trigger, so it toggles on entry instead of following hover. Screen-reader text is retained and visual characters are aria-hidden. Reject for core labels; at most use as an accent.",
+      "tags": [
+        "text",
+        "letter-flip",
+        "blur",
+        "hover",
+        "stagger"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [
+          "onMouseEnter"
+        ],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1",
+        "motion": "^12.12.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "glowing-button",
+      "title": "Glowing Button",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/buttons/glowing-button.mdx",
+        "sha256": "5709300d5339d7031b5cba7793f2fa991b0aa4ab463a89ab40208ce17a0bd594",
+        "bytes": 2238
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/glowing-button.tsx",
+          "sha256": "65792f5558d1fe9385202b7267e09b36a07ce4f68b5363886fb4259e8afad19b",
+          "bytes": 2171
+        }
+      ],
+      "examplePreviewIds": [
+        "glowing-button-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/glowing-button-demo.tsx",
+          "sha256": "f45664ea4bcf26ac36e5ef8ddb4a61672508731665ba377c7b75ebfa388580d8",
+          "bytes": 371
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "directImports": [],
+      "propsAndDefaults": "required children, optional className, glowColor #a3e635.",
+      "visualDescription": "compact neutral button with tinted sweep and narrow luminous bar at the right edge.",
+      "motionAndInteraction": "CSS pseudo-elements provide glow; hover translates the bar right. There is no JS animation.",
+      "limitations": "wraps the shared Button but does not expose native button props, size or variant; color parser handles 3/6-digit hex and logs/falls back black on invalid values. Conditional for one real CTA after brand adaptation.",
+      "flozioFit": "wraps the shared Button but does not expose native button props, size or variant; color parser handles 3/6-digit hex and logs/falls back black on invalid values. Conditional for one real CTA after brand adaptation.",
+      "tags": [
+        "button",
+        "glow",
+        "hover",
+        "cta"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "swipe-button",
+      "title": "Swipe Button",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/buttons/swipe-button.mdx",
+        "sha256": "32551db54a9a15dd4d2e2a67607ec00194de7807c01e0af5ef9d60a7140839ca",
+        "bytes": 3202
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/swipe-button.tsx",
+          "sha256": "a692d1382d845cb59b16d53f1e770d3d28c2868e798976a6915edb83c7ac5c38",
+          "bytes": 4987
+        }
+      ],
+      "examplePreviewIds": [
+        "swipe-button-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/swipe-button-demo.tsx",
+          "sha256": "ce927ba3f152fb144e6f39cd80cb9ca9ee1cfec600f4a25a2584add99ee0c872",
+          "bytes": 414
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx tailwind-merge",
+        "canvas-confetti",
+        "@types/canvas-confetti"
+      ],
+      "directImports": [
+        "lucide-react",
+        "react"
+      ],
+      "propsAndDefaults": "text \"Swipe to validate\", gap 3, validationDuration 2000ms, optional onSwipeComplete.",
+      "visualDescription": "rounded track with draggable thumb and instruction text; completion shows a check.",
+      "motionAndInteraction": "mouse and touch start/move/end update thumb position. Completion threshold is within 10px of the computed track end, calls callback, holds validated state for 2s, then resets.",
+      "limitations": "no keyboard completion; aria-label is fixed even when text changes. Not a generic CTA. Consider only for deliberate confirmation after adding accessible keyboard and focus handling.",
+      "flozioFit": "no keyboard completion; aria-label is fixed even when text changes. Not a generic CTA. Consider only for deliberate confirmation after adding accessible keyboard and focus handling.",
+      "tags": [
+        "button",
+        "swipe",
+        "drag",
+        "touch",
+        "confirmation"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [
+          "onMouseDown",
+          "onMouseLeave",
+          "onMouseMove",
+          "onMouseUp",
+          "onTouchEnd",
+          "onTouchMove",
+          "onTouchStart"
+        ],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": true,
+        "touchEventPath": true,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx tailwind-merge": "version not found in root package manifest",
+        "canvas-confetti": "^1.9.3",
+        "@types/canvas-confetti": "^1.9.0"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "gradient-slide-button",
+      "title": "Gradient Slide Button",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/buttons/gradient-slide.mdx",
+        "sha256": "6364c6887c64ef45b4d93f361d7c97469eba39508929e6cacd10903baf327320",
+        "bytes": 2260
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/gradient-slide-button.tsx",
+          "sha256": "af9da366026da35b321f98e11f1058bb08e888be595adc495aeb02ed4cd8c668",
+          "bytes": 1305
+        }
+      ],
+      "examplePreviewIds": [
+        "gradient-slide-button-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/gradient-slide-button-demo.tsx",
+          "sha256": "abc838e2e902a219f2f7864cc86280ff3323815b0c5c7f30b2a468c395ebd1a7",
+          "bytes": 286
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "directImports": [
+        "react"
+      ],
+      "propsAndDefaults": "colorFrom #F54900, colorTo #FF8904; native button props forwarded.",
+      "visualDescription": "neutral pill with colored gradient panel sweeping in from left and white label above it.",
+      "motionAndInteraction": "CSS pseudo-layer moves from -100% to 0 on hover in .2s; button scales to 105% with .3s transition.",
+      "limitations": "decorative hover only, no reduced-motion alternative; verify contrast after brand color replacement. Conditional CTA reference.",
+      "flozioFit": "decorative hover only, no reduced-motion alternative; verify contrast after brand color replacement. Conditional CTA reference.",
+      "tags": [
+        "button",
+        "gradient",
+        "hover",
+        "cta"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": true,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "star-button",
+      "title": "Star Button",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/buttons/star-button.mdx",
+        "sha256": "bc0d08212a135a5ebd6aa95c8a207ea45863a8ba9316b3cfbdaea1771c452d87",
+        "bytes": 3360
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/star-button.tsx",
+          "sha256": "34e44f2173c00a5a01b9bc81e7ba53de7146c5d49a7f7fe6e58225e969fe290e",
+          "bytes": 7840
+        }
+      ],
+      "examplePreviewIds": [
+        "star-button-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/star-button-demo.tsx",
+          "sha256": "25d92544ffadd53a9d95f7a2990cc0de0c8ef13868e47fb3b0446b898d6018f7",
+          "bytes": 559
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "directImports": [
+        "react"
+      ],
+      "propsAndDefaults": "lightWidth 110px, duration 3s, lightColor #FAFAFA, backgroundColor currentColor, borderWidth 2px.",
+      "visualDescription": "pill with static speckled SVG layer and a moving radial glint that travels along a masked outline.",
+      "motionAndInteraction": "calculates a rectangular CSS path from button dimensions on mount/window resize; Motion animates offsetDistance 0-100% linearly forever.",
+      "limitations": "requires offset-path/mask support; no reduced motion; fixed SVG clip ID can collide across multiple instances. Use at most once as an accent CTA.",
+      "flozioFit": "requires offset-path/mask support; no reduced motion; fixed SVG clip ID can collide across multiple instances. Use at most once as an accent CTA.",
+      "tags": [
+        "button",
+        "starfield",
+        "border-beam",
+        "loop",
+        "cta"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": true,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "confetti-button",
+      "title": "Confetti Button",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/buttons/confetti-button.mdx",
+        "sha256": "d7eef4cf3d3e55137e36d93ba386a7c0b9643788966c50eefb693e222259432e",
+        "bytes": 2505
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/confetti-button.tsx",
+          "sha256": "2744c41cee72383123736cedf7e1a651fad795608d2d607c66fee1b1d626275a",
+          "bytes": 1764
+        }
+      ],
+      "examplePreviewIds": [
+        "confetti-button-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/confetti-button-demo.tsx",
+          "sha256": "66fd3eeee0cb5a83740e017b89f45daa9fc70b2f71b7e7a4cc34674990aaafe6",
+          "bytes": 179
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx tailwind-merge canvas-confetti @types/canvas-confetti"
+      ],
+      "directImports": [
+        "canvas-confetti",
+        "react"
+      ],
+      "propsAndDefaults": "angle 90, particleCount 75, startVelocity 35, spread 70; native button props forwarded.",
+      "visualDescription": "conventional themed button; click bursts canvas confetti from its center.",
+      "motionAndInteraction": "calls canvas-confetti once with normalized button center, then forwards the click callback. Native button semantics retain keyboard activation.",
+      "limitations": "global canvas effect and no reduced-motion branch. Only trigger on a real success/milestone, not routine form submission.",
+      "flozioFit": "global canvas effect and no reduced-motion branch. Only trigger on a real success/milestone, not routine form submission.",
+      "tags": [
+        "button",
+        "confetti",
+        "success",
+        "celebration",
+        "click"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [
+          "onClick"
+        ],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": true,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": [
+          "window.innerWidth"
+        ]
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx tailwind-merge canvas-confetti @types/canvas-confetti": "version not found in root package manifest"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "shuffle-button",
+      "title": "Shuffle Button",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/buttons/shuffle-button.mdx",
+        "sha256": "3df6b43b6557113702c5fdb3a0e71af0c96eedee0a669fdd6393aac6d2a24bcc",
+        "bytes": 2641
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/shuffle-button.tsx",
+          "sha256": "12ac7efa3c72bd9c45a04f4600d1a35c617456a37559d7bb494a7e8632159259",
+          "bytes": 3180
+        }
+      ],
+      "examplePreviewIds": [
+        "shuffle-button-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/shuffle-button-demo.tsx",
+          "sha256": "b25dbdf7b4bf564c289dfb310f1249a736db94edb399400102bcf49b6ee15ad6",
+          "bytes": 176
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "directImports": [
+        "react"
+      ],
+      "propsAndDefaults": "children string; duration 1s.",
+      "visualDescription": "text label scrambles through random lowercase letters before restoring the authored string.",
+      "motionAndInteraction": "on hover, each non-space character gets a 25ms interval, then restores at an index-scaled timeout. On leave, the effect starts the timing in reverse order. Timers are held in refs and cleaned up by the effect.",
+      "limitations": "temporary alphabet is lowercase English regardless of original case/script; empty text divides by zero; no focus-trigger path. Conditional only for short noncritical label.",
+      "flozioFit": "temporary alphabet is lowercase English regardless of original case/script; empty text divides by zero; no focus-trigger path. Conditional only for short noncritical label.",
+      "tags": [
+        "button",
+        "text-scramble",
+        "hover",
+        "letters"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [
+          "onMouseEnter",
+          "onMouseLeave"
+        ],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": true,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "stagger-button",
+      "title": "Stagger Button",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/buttons/stagger-button.mdx",
+        "sha256": "8eb019e449cd9ed4c5f29d5c0c26032381b198eaaf129613b9ac84ce0b40210f",
+        "bytes": 2414
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/stagger-button.tsx",
+          "sha256": "c5d92e10f6b7e174c314a577c7ccf2653466072001fb96c36468b311b6c03a08",
+          "bytes": 3636
+        }
+      ],
+      "examplePreviewIds": [
+        "stagger-button-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/stagger-button-demo.tsx",
+          "sha256": "ee2ae8dee8e3f138ac065b2c1091346121b6b1bd41103e3ce1d3a2affb70d851",
+          "bytes": 258
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx tailwind-merge",
+        "motion"
+      ],
+      "directImports": [
+        "motion/react",
+        "react"
+      ],
+      "propsAndDefaults": "duration .2, staggerDelay .05, height 26px; native button attributes forwarded.",
+      "visualDescription": "each label character is a front/back face on a small vertical reel; screen-reader text remains a single string.",
+      "motionAndInteraction": "mouse enter rotates front faces 90deg and back pseudo-faces 90deg with stagger; mouse leave animates them back. Motion defaults to .2s per character, .05s stagger.",
+      "limitations": "no focus-trigger animation; consumer should preserve sufficient line height and not rely on motion to convey meaning. Conditional as a restrained label treatment.",
+      "flozioFit": "no focus-trigger animation; consumer should preserve sufficient line height and not rely on motion to convey meaning. Conditional as a restrained label treatment.",
+      "tags": [
+        "button",
+        "text-flip",
+        "stagger",
+        "hover"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [
+          "onMouseEnter",
+          "onMouseLeave"
+        ],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": true,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx tailwind-merge": "version not found in root package manifest",
+        "motion": "^12.12.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "like-button",
+      "title": "Like Button",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": {
+        "path": "content/docs/buttons/like-button.mdx",
+        "sha256": "2339e85ce8a5b7b77665968ccce7c6cfc3cc6b4e1dec88b331bacbb0b62010ee",
+        "bytes": 2084
+      },
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/like-button.tsx",
+          "sha256": "a1dc4cd803713717bb7d23fa8a537bec679d550353c597d60594cf3cc50156e9",
+          "bytes": 3106
+        }
+      ],
+      "examplePreviewIds": [
+        "like-button-demo"
+      ],
+      "exampleFiles": [
+        {
+          "path": "registry/new-york-v4/examples/like-button-demo.tsx",
+          "sha256": "8aee9dc3cd38a02a8db81bfb7fe091a4b425592f004c5c0c6a2dcaa3b63fd0d5",
+          "bytes": 239
+        }
+      ],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx tailwind-merge",
+        "motion"
+      ],
+      "directImports": [
+        "motion/react",
+        "react"
+      ],
+      "propsAndDefaults": "iconCount 20; children optional; remaining native button props are spread.",
+      "visualDescription": "gray/red heart with optional text; a burst of small hearts disperses around the control on first activation.",
+      "motionAndInteraction": "local boolean toggles on click. First transition to liked runs iconCount random x/y particles, scaling/fading each to zero over .7s; toggling off does not replay a reverse burst.",
+      "limitations": "local-only state is not persisted/controlled, and no aria-pressed is set. Treat as illustrative unless connected to real stored reaction state and accessibility is added.",
+      "flozioFit": "local-only state is not persisted/controlled, and no aria-pressed is set. Treat as illustrative unless connected to real stored reaction state and accessibility is added.",
+      "tags": [
+        "button",
+        "like",
+        "heart",
+        "particles",
+        "reaction"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [
+          "onClick"
+        ],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": true,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx tailwind-merge": "version not found in root package manifest",
+        "motion": "^12.12.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    },
+    {
+      "id": "button",
+      "title": "Base Button (registry primitive)",
+      "kind": "component",
+      "availability": "free-public",
+      "license": "See root custom MIT-like license note",
+      "reviewStatus": "source-reviewed",
+      "documentationFile": null,
+      "sourceFiles": [
+        {
+          "path": "registry/new-york-v4/ui/button.tsx",
+          "sha256": "563988dcb65733c4e7c953e86265ae869e1372d8703d4db0bd70f7429a7e536d",
+          "bytes": 2182
+        }
+      ],
+      "examplePreviewIds": [],
+      "exampleFiles": [],
+      "publishedFlavors": [
+        "Single React/TypeScript + Tailwind registry implementation"
+      ],
+      "flavorComparison": "One published React/TypeScript + Tailwind source implementation; examples are configuration/composition variants, not separate flavors.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "directImports": [
+        "@radix-ui/react-slot",
+        "class-variance-authority",
+        "react"
+      ],
+      "propsAndDefaults": "default variant/size; variants default, destructive, outline, secondary, ghost, link; sizes default, sm, lg, icon.",
+      "visualDescription": "compact theme-aware button with six visual variants and four size presets.",
+      "motionAndInteraction": "standard native button. With `asChild=true`, Radix Slot renders the child as the host element.",
+      "limitations": "imports `@radix-ui/react-slot`, which is missing from this registry item's dependency array. Also depends on local `cn` helper and host theme CSS tokens. Candidate primitive after adapting tokens and checking license.",
+      "flozioFit": "imports `@radix-ui/react-slot`, which is missing from this registry item's dependency array. Also depends on local `cn` helper and host theme CSS tokens. Candidate primitive after adapting tokens and checking license.",
+      "tags": [
+        "button",
+        "primitive",
+        "focus",
+        "theme",
+        "variants"
+      ],
+      "evidence": [
+        "pinned implementation",
+        "official MDX",
+        "official registry example TSX"
+      ],
+      "liveVerified": false,
+      "interactionAudit": {
+        "sourceEventHandlers": [],
+        "explicitKeyboardHandler": false,
+        "nativeButtonOrLinkMarkup": false,
+        "touchEventPath": false,
+        "pointerEventPath": false,
+        "explicitReducedMotionBranch": false,
+        "responsiveSourceSignals": []
+      },
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "dependencyVersions": {
+        "clsx": "^2.1.1",
+        "tailwind-merge": "^3.0.1"
+      },
+      "externalExampleAssets": [],
+      "contentRequirements": "No external media requirement inferred from the public component API."
+    }
+  ],
+  "examples": [
+    {
+      "id": "mode-toggle",
+      "kind": "example",
+      "componentId": null,
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/mode-toggle.tsx",
+        "sha256": "9e46970456a8c00c90bd800ced80e5811d732ed2fa43e57b677c487be267598f",
+        "bytes": 1284
+      },
+      "dependencies": [],
+      "summary": "Supporting theme selector uses Next Themes and dropdown menu primitives; not a Badtz UI component.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "cursor-card-demo",
+      "kind": "example",
+      "componentId": "cursor-cards",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/cursor-card-demo.tsx",
+        "sha256": "d80555fc23197c29e08088e1ae6b47ff312cc0ca6bc6d8dc6262e5abe0d16acc",
+        "bytes": 2870
+      },
+      "dependencies": [],
+      "summary": "Notification content nested inside CursorCard.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "animated-keyboard-demo",
+      "kind": "example",
+      "componentId": "animated-keyboard",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/animated-keyboard-demo.tsx",
+        "sha256": "dd7d9d042b68431c2d4bae29c4f27d090906b386c10289b4e638fc434da29e8f",
+        "bytes": 5530
+      },
+      "dependencies": [],
+      "summary": "Full authored keyboard layout.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "animated-keyboard-rgb-demo",
+      "kind": "example",
+      "componentId": "animated-keyboard",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/animated-keyboard-rgb-demo.tsx",
+        "sha256": "a0167b48a3f1e71ba26f6e1d5f0acfe70c8096e278ff5281dd16e76a71c42c99",
+        "bytes": 6387
+      },
+      "dependencies": [],
+      "summary": "Same layout with RGB mode.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "mini-keyboard-demo",
+      "kind": "example",
+      "componentId": "animated-keyboard",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/mini-keyboard-demo.tsx",
+        "sha256": "b97dd0bb8d8a0915d0f6f89a6843326199e1a99f202301d88250a2333bb5cfe7",
+        "bytes": 1222
+      },
+      "dependencies": [],
+      "summary": "Reduced keyboard/shortcut composition.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "flipping-card-demo",
+      "kind": "example",
+      "componentId": "flipping-card",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/flipping-card-demo.tsx",
+        "sha256": "a8445a09b22a01ebed624059c4b678dc9810b0bc1011eeefafc40b17b34ad892",
+        "bytes": 3035
+      },
+      "dependencies": [],
+      "summary": "Two-sided themed sample cards.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": true
+      }
+    },
+    {
+      "id": "animated-list-demo",
+      "kind": "example",
+      "componentId": "animated-list",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/animated-list-demo.tsx",
+        "sha256": "5fb43cf6ddab2bca8d392ddd972504a8b135cf63633db3fe1e9498ada96c6ffd",
+        "bytes": 3785
+      },
+      "dependencies": [],
+      "summary": "Notification cards as looping children.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "particles-demo",
+      "kind": "example",
+      "componentId": "particles",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/particles-demo.tsx",
+        "sha256": "7d210d615c51b1b419681465ec8cfb8835e96f41c53d9e705ae801ce2386217e",
+        "bytes": 482
+      },
+      "dependencies": [],
+      "summary": "Default, snow and stars presets, respectively.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "particles-snow-demo",
+      "kind": "example",
+      "componentId": "particles",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/particles-snow-demo.tsx",
+        "sha256": "f395ab9559b6acd5c2de69bceb59ebcfa03f819c26909c0a4c42cb8afa726088",
+        "bytes": 478
+      },
+      "dependencies": [],
+      "summary": "Default, snow and stars presets, respectively.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "particles-stars-demo",
+      "kind": "example",
+      "componentId": "particles",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/particles-stars-demo.tsx",
+        "sha256": "14d155febbb6e37245c6a3fd2fcc9aa738c7f4a090dde20acf733610d56b8be0",
+        "bytes": 481
+      },
+      "dependencies": [],
+      "summary": "Default, snow and stars presets, respectively.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "marquee-demo",
+      "kind": "example",
+      "componentId": "marquee",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/marquee-demo.tsx",
+        "sha256": "babaef1f2272af00f33709aa45afc519f14b32da8e1d8b14902dfc0ac2396e35",
+        "bytes": 3062
+      },
+      "dependencies": [],
+      "summary": "Repeated testimonial-card content; not verified claims.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "social-proof-avatars-demo",
+      "kind": "example",
+      "componentId": "social-proof-avatars",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/social-proof-avatars-demo.tsx",
+        "sha256": "f7b1e90c1c797dbed8a0d6a2446c52eaa11ba72544257d229f1901e035faa59e",
+        "bytes": 977
+      },
+      "dependencies": [],
+      "summary": "Sample avatar/count/stars configuration; not factual Flozio proof.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "border-beam-demo",
+      "kind": "example",
+      "componentId": "border-beam",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/border-beam-demo.tsx",
+        "sha256": "a8583cb30bd9e9d7bd9146c0bfbeacd8499dcd0e843fed2259a082b5430059b8",
+        "bytes": 899
+      },
+      "dependencies": [],
+      "summary": "Border path with theme color context.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "cloud-orbit-demo",
+      "kind": "example",
+      "componentId": "cloud-orbit",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/cloud-orbit-demo.tsx",
+        "sha256": "23f1895570a18dddc8f7e24dc75d8432e95d4df674b2b68d01ebe383d9ababbb",
+        "bytes": 3589
+      },
+      "dependencies": [],
+      "summary": "Center/orbit image arrays.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "dock-demo",
+      "kind": "example",
+      "componentId": "dock",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/dock-demo.tsx",
+        "sha256": "1f24f9b2c6e6378f8bad6504f86cf8929cab9df53786cec14e6756316720dbea",
+        "bytes": 1389
+      },
+      "dependencies": [],
+      "summary": "Named icon links with external images.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "expandable-card-demo",
+      "kind": "example",
+      "componentId": "expandable-card",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/expandable-card-demo.tsx",
+        "sha256": "9fa20b3e5818a660a2a114eee9e0ab98344d048b28d776da9dc8580506a8d3d4",
+        "bytes": 2910
+      },
+      "dependencies": [],
+      "summary": "Card image plus expanded description content.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "image-split-demo",
+      "kind": "example",
+      "componentId": "image-split",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/image-split-demo.tsx",
+        "sha256": "a43b826312e986fe556324de2293c89b6011f5f972582cf2f20f113d7893d7e4",
+        "bytes": 1307
+      },
+      "dependencies": [],
+      "summary": "A single image as scroll-sliced content.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "image-trail-demo",
+      "kind": "example",
+      "componentId": "image-trail",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/image-trail-demo.tsx",
+        "sha256": "4fee98c99ca3d455163227e85a6586a9a8f3a1589f69d44cbfc80101972a1298",
+        "bytes": 1385
+      },
+      "dependencies": [],
+      "summary": "Array of images used as trail frames.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "infinite-ribbon-demo",
+      "kind": "example",
+      "componentId": "infinite-ribbon",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/infinite-ribbon-demo.tsx",
+        "sha256": "da9f290b9efb59966cd368a73d0397936ab0e94f6991e6cfe0d71c1956cf7c95",
+        "bytes": 701
+      },
+      "dependencies": [],
+      "summary": "Forward and reverse/rotated strips.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "infinite-ribbon-demo-2",
+      "kind": "example",
+      "componentId": "infinite-ribbon",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/infinite-ribbon-demo-2.tsx",
+        "sha256": "3f501eb624bcbd852afe40288be7e96cbd17ae2650de42e091373ee825af04b6",
+        "bytes": 663
+      },
+      "dependencies": [],
+      "summary": "Forward and reverse/rotated strips.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "3d-wrapper-demo",
+      "kind": "example",
+      "componentId": "3d-wrapper",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/3d-wrapper-demo.tsx",
+        "sha256": "4e69e68797360f0d87007d14cc7f3ac63b481bf5f0e950e530463e72b1f68393",
+        "bytes": 2254
+      },
+      "dependencies": [],
+      "summary": "Form/card composition inside a tilting wrapper.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "pixel-distorsion-demo",
+      "kind": "example",
+      "componentId": "pixel-distorsion",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/pixel-distorsion-demo.tsx",
+        "sha256": "8b8616fe12fde5bb3e8912a79cdc873e23cce957aa89d0e882ba7c317946a848",
+        "bytes": 602
+      },
+      "dependencies": [],
+      "summary": "Dynamic import of the respective scene with sample image.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "pulse-shader-demo",
+      "kind": "example",
+      "componentId": "pulse-shader",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/pulse-shader-demo.tsx",
+        "sha256": "06f41dd6e803dcc3ba29bc8b9c8f2680be147754f0128a9b0c26a3e0974925db",
+        "bytes": 595
+      },
+      "dependencies": [],
+      "summary": "Dynamic import of the respective scene with sample image.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "mouse-wave-demo",
+      "kind": "example",
+      "componentId": "mouse-wave",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/mouse-wave-demo.tsx",
+        "sha256": "fb43059fca11d40f0f6792ee5c4c0c06649f5e4c68e39d5f024e0d3b00b86095",
+        "bytes": 578
+      },
+      "dependencies": [],
+      "summary": "Dynamic import of the respective scene with sample image.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "animated-card-1-demo",
+      "kind": "example",
+      "componentId": "animated-card-1",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/animated-card-1-demo.tsx",
+        "sha256": "6dafa4c93b22aa732ad090be3e8923a223575f8e62f104b2715c7cd2530e6a90",
+        "bytes": 621
+      },
+      "dependencies": [],
+      "summary": "The three separate abstract visual sources and hover treatments.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "animated-card-2-demo",
+      "kind": "example",
+      "componentId": "animated-card-2",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/animated-card-2-demo.tsx",
+        "sha256": "42b92a5e676cf9b166361afe687a913e4f0a043a43cb69cc57fb6959046ac8c0",
+        "bytes": 621
+      },
+      "dependencies": [],
+      "summary": "The three separate abstract visual sources and hover treatments.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "animated-card-3-demo",
+      "kind": "example",
+      "componentId": "animated-card-3",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/animated-card-3-demo.tsx",
+        "sha256": "08acbbc3b0854d2e2ade60f15378edebeb21d1ed1bbbda7ae8ca4c8c0521c17b",
+        "bytes": 621
+      },
+      "dependencies": [],
+      "summary": "The three separate abstract visual sources and hover treatments.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "stripe-animated-gradient-demo",
+      "kind": "example",
+      "componentId": "stripe-animated-gradient",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/stripe-animated-gradient-demo.tsx",
+        "sha256": "7d0039250ed90963c202c48c27e7e1efb7f5b749bbdb78ad086672e58298c3b4",
+        "bytes": 659
+      },
+      "dependencies": [],
+      "summary": "Default four-color WebGL canvas.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "hyperspace-background-demo",
+      "kind": "example",
+      "componentId": "hyperspace-background",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/hyperspace-background-demo.tsx",
+        "sha256": "c1f5a4b0a60649c810f96036616bbfef8b3802b04410fa14aaa14b4fc995ccc4",
+        "bytes": 573
+      },
+      "dependencies": [],
+      "summary": "Canvas star background in a bounded host.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "blur-reveal-demo",
+      "kind": "example",
+      "componentId": "blur-reveal",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/blur-reveal-demo.tsx",
+        "sha256": "42366aa47e69ec436157e579f72ce5608c7c0a28d30213fb2dbdd2e67d6d8295",
+        "bytes": 937
+      },
+      "dependencies": [],
+      "summary": "Viewport blur, word entrance and character flip examples.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": true
+      }
+    },
+    {
+      "id": "fade-up-word-demo",
+      "kind": "example",
+      "componentId": "fade-up-word",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/fade-up-word-demo.tsx",
+        "sha256": "dd35e8f1adc52c0d808a6af91c2de560380d2ac5299a1ec6c595b693116840c5",
+        "bytes": 270
+      },
+      "dependencies": [],
+      "summary": "Viewport blur, word entrance and character flip examples.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "stagger-blur-effect-demo",
+      "kind": "example",
+      "componentId": "stagger-blur-effect",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/stagger-blur-effect-demo.tsx",
+        "sha256": "84a1efca08ca01ebc103e656bbf5f3ce23a5a4a4a3f6c4afd41c0606eac0d9de",
+        "bytes": 240
+      },
+      "dependencies": [],
+      "summary": "Viewport blur, word entrance and character flip examples.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "glowing-button-demo",
+      "kind": "example",
+      "componentId": "glowing-button",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/glowing-button-demo.tsx",
+        "sha256": "f45664ea4bcf26ac36e5ef8ddb4a61672508731665ba377c7b75ebfa388580d8",
+        "bytes": 371
+      },
+      "dependencies": [],
+      "summary": "Default glow, gradient and star CTA treatments.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "swipe-button-demo",
+      "kind": "example",
+      "componentId": "swipe-button",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/swipe-button-demo.tsx",
+        "sha256": "ce927ba3f152fb144e6f39cd80cb9ca9ee1cfec600f4a25a2584add99ee0c872",
+        "bytes": 414
+      },
+      "dependencies": [],
+      "summary": "Swipe validation with a callback.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "gradient-slide-button-demo",
+      "kind": "example",
+      "componentId": "gradient-slide-button",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/gradient-slide-button-demo.tsx",
+        "sha256": "abc838e2e902a219f2f7864cc86280ff3323815b0c5c7f30b2a468c395ebd1a7",
+        "bytes": 286
+      },
+      "dependencies": [],
+      "summary": "Default glow, gradient and star CTA treatments.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "star-button-demo",
+      "kind": "example",
+      "componentId": "star-button",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/star-button-demo.tsx",
+        "sha256": "25d92544ffadd53a9d95f7a2990cc0de0c8ef13868e47fb3b0446b898d6018f7",
+        "bytes": 559
+      },
+      "dependencies": [],
+      "summary": "Default glow, gradient and star CTA treatments.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "confetti-button-demo",
+      "kind": "example",
+      "componentId": "confetti-button",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/confetti-button-demo.tsx",
+        "sha256": "66fd3eeee0cb5a83740e017b89f45daa9fc70b2f71b7e7a4cc34674990aaafe6",
+        "bytes": 179
+      },
+      "dependencies": [],
+      "summary": "Default one-shot celebration.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "shuffle-button-demo",
+      "kind": "example",
+      "componentId": "shuffle-button",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/shuffle-button-demo.tsx",
+        "sha256": "b25dbdf7b4bf564c289dfb310f1249a736db94edb399400102bcf49b6ee15ad6",
+        "bytes": 176
+      },
+      "dependencies": [],
+      "summary": "Scramble and flip label effects.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "stagger-button-demo",
+      "kind": "example",
+      "componentId": "stagger-button",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/stagger-button-demo.tsx",
+        "sha256": "ee2ae8dee8e3f138ac065b2c1091346121b6b1bd41103e3ce1d3a2affb70d851",
+        "bytes": 258
+      },
+      "dependencies": [],
+      "summary": "Scramble and flip label effects.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    },
+    {
+      "id": "like-button-demo",
+      "kind": "example",
+      "componentId": "like-button",
+      "sourceFile": {
+        "path": "registry/new-york-v4/examples/like-button-demo.tsx",
+        "sha256": "8aee9dc3cd38a02a8db81bfb7fe091a4b425592f004c5c0c6a2dcaa3b63fd0d5",
+        "bytes": 239
+      },
+      "dependencies": [],
+      "summary": "Local heart reaction/particle visual.",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "sourceReviewedAtRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "interactionAudit": {
+        "nativeButtonOrLinkMarkup": false
+      }
+    }
+  ],
+  "supportRecords": [
+    {
+      "id": "shared-styles",
+      "role": "Global animation CSS used by marquee, ribbon and star button",
+      "source": {
+        "path": "styles/globals.css",
+        "sha256": "0337d5b0607bd593982f51dd7c9d4e349eba951a18949f8b9182704c11854984",
+        "bytes": 16556
+      }
+    },
+    {
+      "id": "registry-utils",
+      "role": "cn helper used by registry components",
+      "source": {
+        "path": "registry/new-york-v4/lib/utils.ts",
+        "sha256": "74a147991a119f1c4cdc25a4d9b22713632fa32eb136e55ab6939b006d71b9d6",
+        "bytes": 172
+      }
+    },
+    {
+      "id": "use-mobile-hook",
+      "role": "Registry hook record; no UI item imports it",
+      "source": {
+        "path": "registry/new-york-v4/hooks/use-mobile.ts",
+        "sha256": "d2377fbad5ad2bdf7fa896a68c36ac8bf4aa74a974b2061f77b41ae58d623001",
+        "bytes": 584
+      }
+    }
+  ],
+  "unavailableAndPaid": [
+    {
+      "id": "Bento Grid",
+      "availability": "unreleased",
+      "reason": "Official docs show Soon; no source implementation in pinned registry."
+    },
+    {
+      "id": "Radiant Edge",
+      "availability": "unreleased",
+      "reason": "Official docs show Soon; no source implementation in pinned registry."
+    },
+    {
+      "id": "Spotlight Box",
+      "availability": "unreleased",
+      "reason": "Official docs show Soon; no source implementation in pinned registry."
+    },
+    {
+      "id": "Glass Distortion",
+      "availability": "unreleased",
+      "reason": "Official docs show Soon; no source implementation in pinned registry."
+    },
+    {
+      "id": "Globe",
+      "availability": "unreleased",
+      "reason": "Official docs show Soon; no source implementation in pinned registry."
+    },
+    {
+      "id": "Liquid Shader",
+      "availability": "unreleased",
+      "reason": "Official docs show Soon; no source implementation in pinned registry."
+    },
+    {
+      "id": "Animated Card 4",
+      "availability": "unreleased",
+      "reason": "Official docs show Soon; no source implementation in pinned registry."
+    },
+    {
+      "id": "Animated Card 5",
+      "availability": "unreleased",
+      "reason": "Official docs show Soon; no source implementation in pinned registry."
+    },
+    {
+      "id": "template-01",
+      "availability": "paid",
+      "reason": "Pro starter template; excluded from free component denominator."
+    },
+    {
+      "id": "template-02",
+      "availability": "paid",
+      "reason": "Pro starter template; excluded from free component denominator."
+    }
+  ],
+  "status": "source-goal complete; inventory, source, examples, and documentation reconciled"
+}

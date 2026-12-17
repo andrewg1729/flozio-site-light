@@ -1,0 +1,36 @@
+{
+  "status": "private-preview-placeholders",
+  "publishBlocked": true,
+  "requiredScreens": [
+    "daily-task queue",
+    "flows and email",
+    "power dialer",
+    "conversation review",
+    "deal intelligence",
+    "Sales Floor",
+    "daily-task execution",
+    "routing and scheduling"
+  ],
+  "placeholders": [
+    {
+      "file": "placeholders/workspace.png",
+      "source": "Hirael App Shell 04, unadapted published example",
+      "capture": ".component-lab-cache/homepage-v3/source-captures/source-workspace-1280.png"
+    },
+    {
+      "file": "placeholders/outreach.png",
+      "source": "Hirael App Shell 03, unadapted published example",
+      "capture": ".component-lab-cache/homepage-v3/source-captures/source-outreach-1280.png"
+    },
+    {
+      "file": "placeholders/sales-floor.webp",
+      "source": "https://www.orum.com/platform/salesfloor",
+      "asset": "https://cdn.sanity.io/images/w0eqmudi/production/b579515ad86f1fee4ed7be7e3184dca43dfda68f-1312x1400.heif?fm=webp&w=1312"
+    }
+  ],
+  "launchDependencies": [
+    "Replace every third-party screenshot with an approved Flozio capture",
+    "Verify actual external CRM connectors and sync claims",
+    "Founder design acceptance"
+  ]
+}

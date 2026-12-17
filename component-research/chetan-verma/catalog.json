@@ -1,0 +1,658 @@
+﻿{
+    "library":  "Chetan Verma UI",
+    "creator":  "Chetan Verma (@chetanverma16)",
+    "officialSite":  "https://ui.chetanverma.com/",
+    "marketplaceProfile":  "https://preview.21st.dev/%40chetanverma16",
+    "sourceRevision":  "027a1fed586a998af70f72735b0d0dac5cff2041",
+    "sourcePinMethod":  "Official public GitHub repository cloned into ignored isolated cache; implementations, docs/examples, LICENSE and package metadata pinned to one commit.",
+    "officialCounts":  {
+                           "marketplaceProfile":  18,
+                           "officialSiteNavigation":  14
+                       },
+    "inventoryNote":  "21st.dev profile lists 18 items. Official component site\u0027s navigation exposes 14 pages. Four items (Calendar, Badge, Header One Components, Floating Menu Action) need page/source reconciliation; all remain in the denominator pending direct verification.",
+    "components":  [
+                       {
+                           "id":  "stacking-navbar",
+                           "name":  "Stacking Navbar",
+                           "order":  1,
+                           "sourceUrl":  "https://ui.chetanverma.com/components/stacking-navbar",
+                           "license":  "MIT",
+                           "licenseStatus":  "verified-from-pinned-repository-LICENSE",
+                           "sourceStatus":  "official-repository-pinned",
+                           "reviewStatus":  "source-reviewed",
+                           "sourceSnapshot":  ".component-lab-cache/chetanverma-ui-repo/components/main/StackingNavbar/index.tsx",
+                           "sourceHash":  "sha256:fc6d6917385debb773501cbbd19198a4f335b8a3ba39fbad1812d7a8c68c45f5",
+                           "liveVerified":  false,
+                           "sourceCommit":  "027a1fed586a998af70f72735b0d0dac5cff2041",
+                           "sourceFiles":  [
+                                               {
+                                                   "path":  "components/main/StackingNavbar/index.tsx",
+                                                   "sha256":  "fc6d6917385debb773501cbbd19198a4f335b8a3ba39fbad1812d7a8c68c45f5",
+                                                   "bytes":  1694
+                                               }
+                                           ],
+                           "exampleFiles":  [
+                                                {
+                                                    "kind":  "official-docs-and-code-example",
+                                                    "path":  "contents/components/stacking-navbar/index.mdx",
+                                                    "sha256":  "5db7a604646682a22a73f174ba0d1cb701ee935236a8da683973d46773a308af",
+                                                    "bytes":  3834
+                                                }
+                                            ],
+                           "sourcePinNote":  "Pinned official MIT repository implementation; example/docs hashes recorded where present. Single TSX implementation flavor; props/demos provide configurations, not alternate source flavors."
+                       },
+                       {
+                           "id":  "dropdown-menu",
+                           "name":  "Dropdown Menu",
+                           "order":  2,
+                           "sourceUrl":  "https://ui.chetanverma.com/components/dropdown-menu",
+                           "license":  "MIT",
+                           "licenseStatus":  "verified-from-pinned-repository-LICENSE",
+                           "sourceStatus":  "official-repository-pinned",
+                           "reviewStatus":  "source-reviewed",
+                           "sourceSnapshot":  ".component-lab-cache/chetanverma-ui-repo/components/main/DropdownMenu/index.tsx",
+                           "sourceHash":  "sha256:e7bcdf9bd12acd63bda20868e43ae3583b58b7b8181891739dc8676863adc521",
+                           "liveVerified":  false,
+                           "sourceCommit":  "027a1fed586a998af70f72735b0d0dac5cff2041",
+                           "sourceFiles":  [
+                                               {
+                                                   "path":  "components/main/DropdownMenu/index.tsx",
+                                                   "sha256":  "e7bcdf9bd12acd63bda20868e43ae3583b58b7b8181891739dc8676863adc521",
+                                                   "bytes":  3517
+                                               }
+                                           ],
+                           "exampleFiles":  [
+                                                {
+                                                    "kind":  "official-docs-and-code-example",
+                                                    "path":  "contents/components/dropdown-menu/index.mdx",
+                                                    "sha256":  "d62283b5c55cb876c85cefbe1a9f82563e2de2d034e18d8b3682c1583611fe87",
+                                                    "bytes":  8086
+                                                },
+                                                {
+                                                    "kind":  "official-demo",
+                                                    "path":  "components/main/DropdownMenu/renderer.tsx",
+                                                    "sha256":  "4e83e077f3975080a4392b2ac710880ecc00eb000bc36f4852dd741cd1f4c412",
+                                                    "bytes":  779
+                                                }
+                                            ],
+                           "sourcePinNote":  "Pinned official MIT repository implementation; example/docs hashes recorded where present. Single TSX implementation flavor; props/demos provide configurations, not alternate source flavors."
+                       },
+                       {
+                           "id":  "input-with-tags",
+                           "name":  "Input With Tags",
+                           "order":  3,
+                           "sourceUrl":  "https://ui.chetanverma.com/components/input-with-tags",
+                           "license":  "MIT",
+                           "licenseStatus":  "verified-from-pinned-repository-LICENSE",
+                           "sourceStatus":  "official-repository-pinned",
+                           "reviewStatus":  "source-reviewed",
+                           "sourceSnapshot":  ".component-lab-cache/chetanverma-ui-repo/components/main/InputWithTags/index.tsx",
+                           "sourceHash":  "sha256:2de19c6174326457668b5944461f866b8f2fb30bbbb108291cd52b167612ea48",
+                           "liveVerified":  false,
+                           "sourceCommit":  "027a1fed586a998af70f72735b0d0dac5cff2041",
+                           "sourceFiles":  [
+                                               {
+                                                   "path":  "components/main/InputWithTags/index.tsx",
+                                                   "sha256":  "2de19c6174326457668b5944461f866b8f2fb30bbbb108291cd52b167612ea48",
+                                                   "bytes":  3282
+                                               }
+                                           ],
+                           "exampleFiles":  [
+                                                {
+                                                    "kind":  "official-docs-and-code-example",
+                                                    "path":  "contents/components/input-with-tags/index.mdx",
+                                                    "sha256":  "4f55427db7d1019beec45d1d8e03df69870c0fe5906b1b374aa0c7b741d75ed3",
+                                                    "bytes":  7088
+                                                }
+                                            ],
+                           "sourcePinNote":  "Pinned official MIT repository implementation; example/docs hashes recorded where present. Single TSX implementation flavor; props/demos provide configurations, not alternate source flavors."
+                       },
+                       {
+                           "id":  "stacked-cards-interaction",
+                           "name":  "Stacked Cards Interaction",
+                           "order":  4,
+                           "sourceUrl":  "https://ui.chetanverma.com/components/stacked-cards-interaction",
+                           "license":  "MIT",
+                           "licenseStatus":  "verified-from-pinned-repository-LICENSE",
+                           "sourceStatus":  "official-repository-pinned",
+                           "reviewStatus":  "source-reviewed",
+                           "sourceSnapshot":  ".component-lab-cache/chetanverma-ui-repo/components/main/StackedCardsInteraction/index.tsx",
+                           "sourceHash":  "sha256:2b0cb0cc9db1c71ec30a65f6e451a26506416b777259ae986dc4104d3983fa8e",
+                           "liveVerified":  false,
+                           "sourceCommit":  "027a1fed586a998af70f72735b0d0dac5cff2041",
+                           "sourceFiles":  [
+                                               {
+                                                   "path":  "components/main/StackedCardsInteraction/index.tsx",
+                                                   "sha256":  "2b0cb0cc9db1c71ec30a65f6e451a26506416b777259ae986dc4104d3983fa8e",
+                                                   "bytes":  3225
+                                               }
+                                           ],
+                           "exampleFiles":  [
+                                                {
+                                                    "kind":  "official-docs-and-code-example",
+                                                    "path":  "contents/components/stacked-cards-interaction/index.mdx",
+                                                    "sha256":  "a5d0e8103fb4b65c361d1a1498f90fa47a3c5aaa16829b479aa26576a616c02f",
+                                                    "bytes":  8110
+                                                },
+                                                {
+                                                    "kind":  "official-demo",
+                                                    "path":  "components/main/StackedCardsInteraction/renderer.tsx",
+                                                    "sha256":  "0f362e6707fe96188df2568a0582071cb106cc724a7fb0f14a8b96c5bc98d6e0",
+                                                    "bytes":  1144
+                                                }
+                                            ],
+                           "sourcePinNote":  "Pinned official MIT repository implementation; example/docs hashes recorded where present. Single TSX implementation flavor; props/demos provide configurations, not alternate source flavors."
+                       },
+                       {
+                           "id":  "animated-tabs",
+                           "name":  "Animated Tabs",
+                           "order":  5,
+                           "sourceUrl":  "https://ui.chetanverma.com/components/animated-tabs",
+                           "license":  "MIT",
+                           "licenseStatus":  "verified-from-pinned-repository-LICENSE",
+                           "sourceStatus":  "official-repository-pinned",
+                           "reviewStatus":  "source-reviewed",
+                           "sourceSnapshot":  ".component-lab-cache/chetanverma-ui-repo/components/main/AnimatedTabs/index.tsx",
+                           "sourceHash":  "sha256:a5da4f1fa862b62c62b41753f30a376f0d44c23e437357bec9f216acf311b00d",
+                           "liveVerified":  false,
+                           "sourceCommit":  "027a1fed586a998af70f72735b0d0dac5cff2041",
+                           "sourceFiles":  [
+                                               {
+                                                   "path":  "components/main/AnimatedTabs/index.tsx",
+                                                   "sha256":  "a5da4f1fa862b62c62b41753f30a376f0d44c23e437357bec9f216acf311b00d",
+                                                   "bytes":  5012
+                                               }
+                                           ],
+                           "exampleFiles":  [
+                                                {
+                                                    "kind":  "official-docs-and-code-example",
+                                                    "path":  "contents/components/animated-tabs/index.mdx",
+                                                    "sha256":  "f72cf68eeb4d7df924e4d96b142e5f5f78cb8abc65a4806c5db6739d21570afd",
+                                                    "bytes":  10854
+                                                }
+                                            ],
+                           "sourcePinNote":  "Pinned official MIT repository implementation; example/docs hashes recorded where present. Single TSX implementation flavor; props/demos provide configurations, not alternate source flavors."
+                       },
+                       {
+                           "id":  "video-player",
+                           "name":  "Video Player",
+                           "order":  6,
+                           "sourceUrl":  "https://ui.chetanverma.com/components/video-player",
+                           "license":  "MIT",
+                           "licenseStatus":  "verified-from-pinned-repository-LICENSE",
+                           "sourceStatus":  "official-repository-pinned",
+                           "reviewStatus":  "source-reviewed",
+                           "sourceSnapshot":  ".component-lab-cache/chetanverma-ui-repo/components/main/VideoPlayer/index.tsx",
+                           "sourceHash":  "sha256:3efc0308beba280f9b766e9ba27f960657a6de2a2df3b1bbc3b40882f31086b9",
+                           "liveVerified":  false,
+                           "sourceCommit":  "027a1fed586a998af70f72735b0d0dac5cff2041",
+                           "sourceFiles":  [
+                                               {
+                                                   "path":  "components/main/VideoPlayer/index.tsx",
+                                                   "sha256":  "3efc0308beba280f9b766e9ba27f960657a6de2a2df3b1bbc3b40882f31086b9",
+                                                   "bytes":  7764
+                                               }
+                                           ],
+                           "exampleFiles":  [
+                                                {
+                                                    "kind":  "official-docs-and-code-example",
+                                                    "path":  "contents/components/video-player/index.mdx",
+                                                    "sha256":  "0136020b0c9e12d582acf39d05595ea1bb428900897269cea8bd475d35847a10",
+                                                    "bytes":  16036
+                                                },
+                                                {
+                                                    "kind":  "official-demo",
+                                                    "path":  "components/main/VideoPlayer/demo.tsx",
+                                                    "sha256":  "506f9f7041f6d33403b5dc8d67a73456fbc8005dcaf23c1083d6f8def478b30f",
+                                                    "bytes":  235
+                                                }
+                                            ],
+                           "sourcePinNote":  "Pinned official MIT repository implementation; example/docs hashes recorded where present. Single TSX implementation flavor; props/demos provide configurations, not alternate source flavors."
+                       },
+                       {
+                           "id":  "audio-player",
+                           "name":  "Audio Player",
+                           "order":  7,
+                           "sourceUrl":  "https://ui.chetanverma.com/components/audio-player",
+                           "license":  "MIT",
+                           "licenseStatus":  "verified-from-pinned-repository-LICENSE",
+                           "sourceStatus":  "official-repository-pinned",
+                           "reviewStatus":  "source-reviewed",
+                           "sourceSnapshot":  ".component-lab-cache/chetanverma-ui-repo/components/main/AudioPlayer/index.tsx",
+                           "sourceHash":  "sha256:4ce3ac10d6bb0a2d3d467dab93361cff79e5a207a3a2f67db5c8f00707c93825",
+                           "liveVerified":  false,
+                           "sourceCommit":  "027a1fed586a998af70f72735b0d0dac5cff2041",
+                           "sourceFiles":  [
+                                               {
+                                                   "path":  "components/main/AudioPlayer/index.tsx",
+                                                   "sha256":  "4ce3ac10d6bb0a2d3d467dab93361cff79e5a207a3a2f67db5c8f00707c93825",
+                                                   "bytes":  8775
+                                               }
+                                           ],
+                           "exampleFiles":  [
+                                                {
+                                                    "kind":  "official-docs-and-code-example",
+                                                    "path":  "contents/components/audio-player/index.mdx",
+                                                    "sha256":  "59d2fa48827ec9be272d6509937906fc238808fa42c263b40a6329aa2b6858da",
+                                                    "bytes":  18498
+                                                },
+                                                {
+                                                    "kind":  "official-demo",
+                                                    "path":  "components/main/AudioPlayer/demo.tsx",
+                                                    "sha256":  "bc6266324fe861b98cee25bb4f3b3f96a563ed240738535e71fe34763fbb3fba",
+                                                    "bytes":  424
+                                                }
+                                            ],
+                           "sourcePinNote":  "Pinned official MIT repository implementation; example/docs hashes recorded where present. Single TSX implementation flavor; props/demos provide configurations, not alternate source flavors."
+                       },
+                       {
+                           "id":  "floating-action-menu",
+                           "name":  "Floating Action Menu",
+                           "order":  9,
+                           "sourceUrl":  "https://ui.chetanverma.com/components/floating-action-menu",
+                           "license":  "MIT",
+                           "licenseStatus":  "verified-from-pinned-repository-LICENSE",
+                           "sourceStatus":  "official-repository-pinned",
+                           "reviewStatus":  "source-reviewed",
+                           "sourceSnapshot":  ".component-lab-cache/chetanverma-ui-repo/components/main/FloatingActionMenu/index.tsx",
+                           "sourceHash":  "sha256:61c6c7dc59f3fb75dd6378d1e6c6050aa92f0fb7d4530efcd9582665d3688efc",
+                           "liveVerified":  false,
+                           "sourceCommit":  "027a1fed586a998af70f72735b0d0dac5cff2041",
+                           "sourceFiles":  [
+                                               {
+                                                   "path":  "components/main/FloatingActionMenu/index.tsx",
+                                                   "sha256":  "61c6c7dc59f3fb75dd6378d1e6c6050aa92f0fb7d4530efcd9582665d3688efc",
+                                                   "bytes":  2811
+                                               }
+                                           ],
+                           "exampleFiles":  [
+                                                {
+                                                    "kind":  "official-docs-and-code-example",
+                                                    "path":  "contents/components/floating-action-menu/index.mdx",
+                                                    "sha256":  "7470a8b5fc6552b71d593dfa80b4baa4a45bd614f0719e9d5641bfe9910f024a",
+                                                    "bytes":  6756
+                                                },
+                                                {
+                                                    "kind":  "official-demo",
+                                                    "path":  "components/main/FloatingActionMenu/demo.tsx",
+                                                    "sha256":  "585b4b1f6bdee528833cbca1a8bc6f9d761ad60391553d9c1044c7710e5d1245",
+                                                    "bytes":  792
+                                                }
+                                            ],
+                           "sourcePinNote":  "Pinned official MIT repository implementation; example/docs hashes recorded where present. Single TSX implementation flavor; props/demos provide configurations, not alternate source flavors."
+                       },
+                       {
+                           "id":  "notification-popover",
+                           "name":  "Notification Popover",
+                           "order":  10,
+                           "sourceUrl":  "https://ui.chetanverma.com/components/notification-popover",
+                           "license":  "MIT",
+                           "licenseStatus":  "verified-from-pinned-repository-LICENSE",
+                           "sourceStatus":  "official-repository-pinned",
+                           "reviewStatus":  "source-reviewed",
+                           "sourceSnapshot":  ".component-lab-cache/chetanverma-ui-repo/components/main/NotificationPopover/index.tsx",
+                           "sourceHash":  "sha256:a7c7aca813a540c4aa13aa1ee05475266b2220d11ebccde6d1aed54885053e4f",
+                           "liveVerified":  false,
+                           "sourceCommit":  "027a1fed586a998af70f72735b0d0dac5cff2041",
+                           "sourceFiles":  [
+                                               {
+                                                   "path":  "components/main/NotificationPopover/index.tsx",
+                                                   "sha256":  "a7c7aca813a540c4aa13aa1ee05475266b2220d11ebccde6d1aed54885053e4f",
+                                                   "bytes":  6485
+                                               }
+                                           ],
+                           "exampleFiles":  [
+                                                {
+                                                    "kind":  "official-docs-and-code-example",
+                                                    "path":  "contents/components/notification-popover/index.mdx",
+                                                    "sha256":  "69217f361180f6d1287d34d52edbbd08ddb1005bbcaf7e85194cc68b9b8de1b9",
+                                                    "bytes":  14414
+                                                }
+                                            ],
+                           "sourcePinNote":  "Pinned official MIT repository implementation; example/docs hashes recorded where present. Single TSX implementation flavor; props/demos provide configurations, not alternate source flavors."
+                       },
+                       {
+                           "id":  "word-loader",
+                           "name":  "Word Loader",
+                           "order":  14,
+                           "sourceUrl":  "https://ui.chetanverma.com/components/word-loader",
+                           "license":  "MIT",
+                           "licenseStatus":  "verified-from-pinned-repository-LICENSE",
+                           "sourceStatus":  "official-repository-pinned",
+                           "reviewStatus":  "source-reviewed",
+                           "sourceSnapshot":  ".component-lab-cache/chetanverma-ui-repo/components/main/WordLoader/index.tsx",
+                           "sourceHash":  "sha256:edb2202ad2cb60f06980044a795ff6a476761d36a0bfb02416f3ac2494fad25e",
+                           "liveVerified":  false,
+                           "sourceCommit":  "027a1fed586a998af70f72735b0d0dac5cff2041",
+                           "sourceFiles":  [
+                                               {
+                                                   "path":  "components/main/WordLoader/index.tsx",
+                                                   "sha256":  "edb2202ad2cb60f06980044a795ff6a476761d36a0bfb02416f3ac2494fad25e",
+                                                   "bytes":  2256
+                                               }
+                                           ],
+                           "exampleFiles":  [
+                                                {
+                                                    "kind":  "official-docs-and-code-example",
+                                                    "path":  "contents/components/word-loader/index.mdx",
+                                                    "sha256":  "1d6358535f9a71db1fa75203349de875142cfef66e3e25841b1883579b2eb847",
+                                                    "bytes":  5662
+                                                }
+                                            ],
+                           "sourcePinNote":  "Pinned official MIT repository implementation; example/docs hashes recorded where present. Single TSX implementation flavor; props/demos provide configurations, not alternate source flavors."
+                       },
+                       {
+                           "id":  "switch",
+                           "name":  "Switch",
+                           "order":  11,
+                           "sourceUrl":  "https://ui.chetanverma.com/components/switch-component",
+                           "license":  "MIT",
+                           "licenseStatus":  "verified-from-pinned-repository-LICENSE",
+                           "sourceStatus":  "official-repository-pinned",
+                           "reviewStatus":  "source-reviewed",
+                           "sourceSnapshot":  ".component-lab-cache/chetanverma-ui-repo/components/main/Switch/index.tsx",
+                           "sourceHash":  "sha256:77a7528c6d4776481a72687fc93a969f807a2a14f092bd804f91bb4a7adf8373",
+                           "liveVerified":  false,
+                           "officialSiteName":  "Switch (route: switch-component)",
+                           "sourceCommit":  "027a1fed586a998af70f72735b0d0dac5cff2041",
+                           "sourceFiles":  [
+                                               {
+                                                   "path":  "components/main/Switch/index.tsx",
+                                                   "sha256":  "77a7528c6d4776481a72687fc93a969f807a2a14f092bd804f91bb4a7adf8373",
+                                                   "bytes":  1871
+                                               }
+                                           ],
+                           "exampleFiles":  [
+                                                {
+                                                    "kind":  "official-docs-and-code-example",
+                                                    "path":  "contents/components/switch-component/index.mdx",
+                                                    "sha256":  "44234558f7240116ffd5fbd742edd1740a13b4a20b1eef9445c1f9f9eadab9b3",
+                                                    "bytes":  4559
+                                                }
+                                            ],
+                           "sourcePinNote":  "Pinned official MIT repository implementation; example/docs hashes recorded where present. Single TSX implementation flavor; props/demos provide configurations, not alternate source flavors."
+                       },
+                       {
+                           "id":  "alert",
+                           "name":  "Alert",
+                           "order":  12,
+                           "sourceUrl":  "https://ui.chetanverma.com/components/alert",
+                           "license":  "MIT",
+                           "licenseStatus":  "verified-from-pinned-repository-LICENSE",
+                           "sourceStatus":  "official-repository-pinned",
+                           "reviewStatus":  "source-reviewed",
+                           "sourceSnapshot":  ".component-lab-cache/chetanverma-ui-repo/components/main/Alert/index.tsx",
+                           "sourceHash":  "sha256:2bccc9e455d50742f9c8ba217532e7238e93f1732128ce540b7b218969b07a33",
+                           "liveVerified":  false,
+                           "sourceCommit":  "027a1fed586a998af70f72735b0d0dac5cff2041",
+                           "sourceFiles":  [
+                                               {
+                                                   "path":  "components/main/Alert/index.tsx",
+                                                   "sha256":  "2bccc9e455d50742f9c8ba217532e7238e93f1732128ce540b7b218969b07a33",
+                                                   "bytes":  1642
+                                               }
+                                           ],
+                           "exampleFiles":  [
+                                                {
+                                                    "kind":  "official-docs-and-code-example",
+                                                    "path":  "contents/components/alert/index.mdx",
+                                                    "sha256":  "5718a3e2201f192aa199b25bfd0249868782160532d31262c9dad379348454f5",
+                                                    "bytes":  4636
+                                                },
+                                                {
+                                                    "kind":  "official-demo",
+                                                    "path":  "components/main/Alert/demo.tsx",
+                                                    "sha256":  "e484e688017b3c8ab67204feccffed3e87c7298caeafbbdc38a12e8651f6334f",
+                                                    "bytes":  447
+                                                }
+                                            ],
+                           "sourcePinNote":  "Pinned official MIT repository implementation; example/docs hashes recorded where present. Single TSX implementation flavor; props/demos provide configurations, not alternate source flavors."
+                       },
+                       {
+                           "id":  "avatar-group",
+                           "name":  "Avatar Group",
+                           "order":  13,
+                           "sourceUrl":  "https://ui.chetanverma.com/components/avatar-group",
+                           "license":  "MIT",
+                           "licenseStatus":  "verified-from-pinned-repository-LICENSE",
+                           "sourceStatus":  "official-repository-pinned",
+                           "reviewStatus":  "source-reviewed",
+                           "sourceSnapshot":  ".component-lab-cache/chetanverma-ui-repo/components/main/AvatarGroup/index.tsx",
+                           "sourceHash":  "sha256:e11df63200daa3b1918a62347458178dca28fbe1eca6474723af1121d80829d4",
+                           "liveVerified":  false,
+                           "sourceCommit":  "027a1fed586a998af70f72735b0d0dac5cff2041",
+                           "sourceFiles":  [
+                                               {
+                                                   "path":  "components/main/AvatarGroup/index.tsx",
+                                                   "sha256":  "e11df63200daa3b1918a62347458178dca28fbe1eca6474723af1121d80829d4",
+                                                   "bytes":  3954
+                                               }
+                                           ],
+                           "exampleFiles":  [
+                                                {
+                                                    "kind":  "official-docs-and-code-example",
+                                                    "path":  "contents/components/avatar-group/index.mdx",
+                                                    "sha256":  "15499e8045f64183a93005c4d493034e91546dfdda5e2131b7c7462938b47f49",
+                                                    "bytes":  10249
+                                                },
+                                                {
+                                                    "kind":  "official-demo",
+                                                    "path":  "components/main/AvatarGroup/demo.tsx",
+                                                    "sha256":  "ed05eeaa6d1e639eccc16fbe5aaa042edb928d685d1016fc3921fa33fb4df43b",
+                                                    "bytes":  1189
+                                                }
+                                            ],
+                           "sourcePinNote":  "Pinned official MIT repository implementation; example/docs hashes recorded where present. Single TSX implementation flavor; props/demos provide configurations, not alternate source flavors."
+                       },
+                       {
+                           "id":  "status-cycle-button",
+                           "name":  "Status Cycle Button",
+                           "order":  8,
+                           "sourceUrl":  "https://ui.chetanverma.com/components/status-cycle-button",
+                           "license":  "MIT",
+                           "licenseStatus":  "verified-from-pinned-repository-LICENSE",
+                           "sourceStatus":  "official-repository-pinned",
+                           "reviewStatus":  "source-reviewed",
+                           "sourceSnapshot":  ".component-lab-cache/chetanverma-ui-repo/components/main/CycleStatusButton/index.tsx",
+                           "sourceHash":  "sha256:f690dc4fc2e49818f8f390be0b5283f951fff42a36ff96d3a3a4ab56b93dac43",
+                           "liveVerified":  false,
+                           "officialSiteName":  "Cycle Status Button",
+                           "sourceCommit":  "027a1fed586a998af70f72735b0d0dac5cff2041",
+                           "sourceFiles":  [
+                                               {
+                                                   "path":  "components/main/CycleStatusButton/index.tsx",
+                                                   "sha256":  "f690dc4fc2e49818f8f390be0b5283f951fff42a36ff96d3a3a4ab56b93dac43",
+                                                   "bytes":  1751
+                                               }
+                                           ],
+                           "exampleFiles":  [
+                                                {
+                                                    "kind":  "official-demo",
+                                                    "path":  "components/main/CycleStatusButton/demo.tsx",
+                                                    "sha256":  "43d33f234ddee505dbfce0afc7bf6ccaabc51551bcc5a43fdab5a24aa0f33071",
+                                                    "bytes":  819
+                                                }
+                                            ],
+                           "sourcePinNote":  "Pinned official MIT repository implementation; example/docs hashes recorded where present. Single TSX implementation flavor; props/demos provide configurations, not alternate source flavors."
+                       },
+                       {
+                           "id":  "calendar",
+                           "name":  "Calendar",
+                           "order":  15,
+                           "sourceUrl":  "https://ui.chetanverma.com/components/calendar",
+                           "license":  "MIT",
+                           "licenseStatus":  "verified-from-pinned-repository-LICENSE",
+                           "sourceStatus":  "official-repository-pinned",
+                           "reviewStatus":  "source-reviewed",
+                           "sourceSnapshot":  ".component-lab-cache/chetanverma-ui-repo/components/main/Calendar/index.tsx",
+                           "sourceHash":  "sha256:d909c6c3bcd9988d2e9c9b64f91c348396f37f42547907f0161a18caa24a7631",
+                           "liveVerified":  false,
+                           "sourceCommit":  "027a1fed586a998af70f72735b0d0dac5cff2041",
+                           "sourceFiles":  [
+                                               {
+                                                   "path":  "components/main/Calendar/index.tsx",
+                                                   "sha256":  "d909c6c3bcd9988d2e9c9b64f91c348396f37f42547907f0161a18caa24a7631",
+                                                   "bytes":  6210
+                                               }
+                                           ],
+                           "exampleFiles":  [
+
+                                            ],
+                           "sourcePinNote":  "Pinned official MIT repository implementation; example/docs hashes recorded where present. Single TSX implementation flavor; props/demos provide configurations, not alternate source flavors.",
+                           "officialExampleUrl":  "https://21st.dev/@chetanverma16/components/calendar",
+                           "exampleStatus":  "Marketplace usage example only; no official docs route or local demo file at pinned revision."
+                       },
+                       {
+                           "id":  "badge",
+                           "name":  "Badge",
+                           "order":  16,
+                           "sourceUrl":  "https://preview.21st.dev/@chetanverma16/components/cvui-badge",
+                           "license":  null,
+                           "licenseStatus":  "unknown; item implementation absent from pinned repository",
+                           "sourceStatus":  "marketplace-record-only; implementation-not-retrieved",
+                           "reviewStatus":  "source-missing",
+                           "sourceSnapshot":  null,
+                           "sourceHash":  null,
+                           "liveVerified":  false,
+                           "sourcePinNote":  "Profile entry is confirmed on 21st.dev, but its item page/source could not be retrieved; no implementation exists in the pinned author repo or official documentation routes. Behavior and item-level license remain unknown."
+                       },
+                       {
+                           "id":  "header-one-components",
+                           "name":  "Header One Components",
+                           "order":  17,
+                           "sourceUrl":  "https://preview.21st.dev/@chetanverma16/components/header-one-components",
+                           "license":  null,
+                           "licenseStatus":  "unknown; item implementation absent from pinned repository",
+                           "sourceStatus":  "marketplace-record-only; implementation-not-retrieved",
+                           "reviewStatus":  "source-missing",
+                           "sourceSnapshot":  null,
+                           "sourceHash":  null,
+                           "liveVerified":  false,
+                           "sourcePinNote":  "Profile entry is confirmed on 21st.dev, but its item page/source could not be retrieved; no implementation exists in the pinned author repo or official documentation routes. Behavior and item-level license remain unknown."
+                       },
+                       {
+                           "id":  "floating-menu-action",
+                           "name":  "Floating Menu Action",
+                           "order":  18,
+                           "sourceUrl":  "https://preview.21st.dev/@chetanverma16/components/floating-menu-action",
+                           "license":  null,
+                           "licenseStatus":  "unknown; item implementation absent from pinned repository",
+                           "sourceStatus":  "marketplace-record-only; implementation-not-retrieved",
+                           "reviewStatus":  "source-missing",
+                           "sourceSnapshot":  null,
+                           "sourceHash":  null,
+                           "liveVerified":  false,
+                           "sourcePinNote":  "Profile entry is confirmed on 21st.dev, but its item page/source could not be retrieved; no implementation exists in the pinned author repo or official documentation routes. Behavior and item-level license remain unknown."
+                       }
+                   ],
+    "officialRepository":  "https://github.com/chetanverma16/chetanverma-ui",
+    "isolatedCheckout":  ".component-lab-cache/chetanverma-ui-repo",
+    "retrievedAt":  "2026-10-29",
+    "sourceReviewedCount":  15,
+    "cursor":  null,
+    "liveVerifiedCount":  0,
+    "inventoryCounts":  {
+                            "marketplaceProfile":  18,
+                            "officialSiteNavigation":  14,
+                            "repositoryComponentSources":  16,
+                            "documentedRoutes":  14,
+                            "sourceReviewedPublicRecords":  15,
+                            "profileOnlySourceMissing":  3,
+                            "unlistedSourceOnly":  1,
+                            "liveVerified":  0
+                        },
+    "sourceControlFiles":  [
+                               {
+                                   "path":  "LICENSE",
+                                   "sha256":  "9417c1331e44f02efae5dd4f827551bc874b6af88246ec91ca2d208c07fc7fc8",
+                                   "bytes":  1089
+                               },
+                               {
+                                   "path":  "package.json",
+                                   "sha256":  "b92e9b93036834427af1e5c4043ffb98ac55646e3cb5404071ca57a1a60d873d",
+                                   "bytes":  1911
+                               },
+                               {
+                                   "path":  "package-lock.json",
+                                   "sha256":  "f9770675eeda8c293bc5aaa4a429b1cd3af28e2d5774bc7542d25c407c66273a",
+                                   "bytes":  392701
+                               },
+                               {
+                                   "path":  "lib/routes-config.ts",
+                                   "sha256":  "4bedc6ccf3614d4e5c88819339fcfb7205e2a876319d8d22f82f2dea7bd8b51a",
+                                   "bytes":  3939
+                               },
+                               {
+                                   "path":  "components/ui/button.tsx",
+                                   "sha256":  "cb22d2ce3a7ab3f3348618ba97cffa5d8e47b4c8bc0bd69a2fd1fcc6a39e6fd7",
+                                   "bytes":  1898
+                               },
+                               {
+                                   "path":  "lib/utils.ts",
+                                   "sha256":  "87accb8a48449eaea00122e9c2a9d4c2d30fe5151ecb69fbd015de00c19b57a6",
+                                   "bytes":  2030
+                               }
+                           ],
+    "unlistedSourceItems":  [
+                                {
+                                    "id":  "text-reveal-effect",
+                                    "name":  "Text Reveal Effect",
+                                    "sourceStatus":  "repository-source-only-not-in-public-route-or-profile",
+                                    "reviewStatus":  "source-reviewed",
+                                    "sourceCommit":  "027a1fed586a998af70f72735b0d0dac5cff2041",
+                                    "sourceFiles":  [
+                                                        {
+                                                            "path":  "components/main/TextRevealEffect/index.tsx",
+                                                            "sha256":  "51b61009e800d296e95b201699449bd9f979f85ba49a8c1c11ba447c3bdafb67",
+                                                            "bytes":  3634
+                                                        }
+                                                    ],
+                                    "sourceSnapshot":  ".component-lab-cache/chetanverma-ui-repo/components/main/TextRevealEffect/index.tsx",
+                                    "sourceHash":  "sha256:51b61009e800d296e95b201699449bd9f979f85ba49a8c1c11ba447c3bdafb67",
+                                    "exampleFiles":  [
+
+                                                     ],
+                                    "license":  "MIT",
+                                    "licenseStatus":  "verified-from-pinned-repository-LICENSE",
+                                    "countedInPublicRecordDenominator":  false
+                                }
+                            ],
+    "dependencyLicenses":  [
+                               {
+                                   "package":  "gsap / @gsap/react",
+                                   "licenseStatus":  "separate GreenSock standard no-charge license; not covered by the repository MIT license",
+                                   "sourceUrl":  "https://github.com/greensock/react"
+                               }
+                           ],
+    "sourceGaps":  [
+                       "badge",
+                       "header-one-components",
+                       "floating-menu-action"
+                   ],
+    "sourceGapEvidence":  [
+                              {
+                                  "id":  "badge",
+                                  "name":  "Badge",
+                                  "result":  "Official 21st.dev preview URL was opened with available web retrieval; payload unavailable (two inaccessible URLs, one timeout). No implementation source or license evidence retrieved; no behavior inferred.",
+                                  "attempted":  "2026-10-31",
+                                  "url":  "https://preview.21st.dev/@chetanverma16/components/cvui-badge",
+                                  "status":  "source-missing"
+                              },
+                              {
+                                  "id":  "header-one-components",
+                                  "name":  "Header One Components",
+                                  "result":  "Official 21st.dev preview URL was opened with available web retrieval; payload unavailable (two inaccessible URLs, one timeout). No implementation source or license evidence retrieved; no behavior inferred.",
+                                  "attempted":  "2026-10-31",
+                                  "url":  "https://preview.21st.dev/@chetanverma16/components/header-one-components",
+                                  "status":  "source-missing"
+                              },
+                              {
+                                  "id":  "floating-menu-action",
+                                  "name":  "Floating Menu Action",
+                                  "result":  "Official 21st.dev preview URL was opened with available web retrieval; payload unavailable (two inaccessible URLs, one timeout). No implementation source or license evidence retrieved; no behavior inferred.",
+                                  "attempted":  "2026-10-31",
+                                  "url":  "https://preview.21st.dev/@chetanverma16/components/floating-menu-action",
+                                  "status":  "source-missing"
+                              }
+                          ]
+}

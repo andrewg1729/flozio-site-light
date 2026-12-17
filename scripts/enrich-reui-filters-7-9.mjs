@@ -1,0 +1,41 @@
+import { readFile, writeFile } from 'node:fs/promises';
+const url = new URL('../component-research/reui/catalog.json', import.meta.url);
+const catalog = JSON.parse(await readFile(url, 'utf8'));
+const entries = {
+  7: {
+    summary: 'A filter bar drives a six-column staff table through a compiled nested query tree, with custom multi-value renderers and ranked sorting.',
+    appearance: 'Compact filter chips sit above a dense staff grid. The table shows avatar/name/email, occupation, priority star, status badge, availability dot, and country flag. Multi-selected statuses/availability collapse to overlapping colored dots plus a count; priorities use colored outline stars. Seeded query selects Active or Invited. Five rows per page and a record pager appear below; the table is wider than narrow preview frames and horizontally scrolls.',
+    interactionAndMotion: 'Fields cover staff text, occupation, priority, status, availability, and country. Multi-value operators open checklists; occupation/status/availability hide search, while priority and locations retain it. Changing the query filters local rows and resets pagination to page one; table headers sort and pager changes rows/page. The example compiles every catalog operator recursively across AND/OR groups, ignores incomplete rules and empty selections, and handles negation. No animation; avatar and flag images load remotely.',
+    propsAndDefaults: 'Six `FilterField` definitions map directly to rendered columns. Occupation/status/availability/priority/location default to `is_any_of`; status and availability use compact dot stacks, priority uses a star stack, locations sort alphabetically. Query initialized with status in active/invited. TanStack table defaults name ascending, page size 5; selectable sizes 5/10/25. Custom `readField` makes staff text search both visible name and email; rank columns sort by explicit ladder order.',
+    dependenciesAndAssets: 'ReUI Filters/query/types, DataGrid components and feature bundle; TanStack Table; Avatar, Badge, Card, icon placeholder; Unsplash portraits and flagcdn SVGs. Staff dataset is 12 local records; no backend.',
+    limitations: 'Filtering is a small local demonstration, not a server query implementation; compiler is example-specific. Remote portraits/flag assets can fail offline. At narrow widths some columns require horizontal scrolling, and pagination stacks under viewport 640px. Empty-array multi-select is deliberately treated as no constraint. Base/Radix example sources match after import rewrite; shared filter and DataGrid behavior still needs separate primitive audit.',
+    flozioFit: 'Useful as an operations/team directory with truthful staff records, access/status filters, and real table sorting/paging. Keep the filter predicate aligned with backend semantics and support server-side pagination for large datasets.',
+    tags: ['filters', 'data-grid', 'staff-directory', 'query-tree', 'multi-select', 'table', 'source-reviewed', 'no-live-render']
+  },
+  8: {
+    summary: 'A set of five custom filter editors shows how a field schema can replace built-in controls with compact, task-specific choices.',
+    appearance: 'Filter chips for Channel, Plan, Permissions, Region, and 2FA. Their popovers use segmented channel toggles, a three-option radio list with plan hints, permission checkboxes with selected-count/clear footer, native region select, and a boolean switch. Picked multi-values display the first label plus a +N count. Four seeded chips are chosen to fit the example toolbar.',
+    interactionAndMotion: 'Channel toggles and permission checkboxes commit each change immediately and remain open; permissions can be cleared in one action. Choosing a plan radio, region option, or 2FA switch commits and closes. Native select delegates its popup to the OS and becomes a system picker on phones. No animation; edits update local query state.',
+    propsAndDefaults: 'Custom `FilterEditorProps` editors are attached to five field schemas. Channel has four options; Plan has Free/Pro/Ultimate plus explanatory hints; Permissions has five options; Region has four; 2FA is boolean. `renderValue` shows label plus count for multi-select and on/off for boolean. Initial query selects Web+iOS, Pro, EMEA, and 2FA true. The four chip seed is intentionally selected for toolbar fit; Permissions remains addable from the menu.',
+    dependenciesAndAssets: 'ReUI Filters/query/types; Button, Checkbox, Label, NativeSelect, RadioGroup, Switch, ToggleGroup; icon placeholder. All data is local.',
+    limitations: 'No records or filtering predicate are connected, so chips demonstrate editor configuration only. Labels/hints are hard-coded English. Base and Radix differ materially in ToggleGroup multiple-selection prop (`multiple` vs `type="multiple"`), empty RadioGroup value (`null` vs empty string), and coercion of Checkbox callback to strict boolean in Radix; confirm the primitive API when porting an editor.',
+    flozioFit: 'Useful for compact plan, permissions, channel, region, and security settings. Bind filters to actual records or settings; use native selects where platform picker behavior is desirable and keep immediate-commit semantics clear.',
+    tags: ['filters', 'custom-filter-editor', 'toggle-group', 'permissions', 'native-select', 'boolean', 'source-reviewed', 'no-live-render']
+  },
+  9: {
+    summary: 'Four custom editors demonstrate validated numbers, pasted keyword lists, fixed-length access codes, and domain inputs.',
+    appearance: 'Chips for Monthly spend, Keywords, Access code, and Domain open purpose-built panels. Spend uses currency input groups with $ and /mo adornments and one or two numeric inputs by operator arity. Keywords is a four-row textarea with a one-per-line hint. Access code uses six OTP slots split 3+3, displayed in monospaced tracked text. Domain input shows an inline example or validation message and Apply/Discard actions. Three chips are seeded to preserve toolbar fit.',
+    interactionAndMotion: 'Spend accepts comma-separated numeric text; Enter or Apply commits and Escape/Discard cancels. Range commits only when both bounds parse. Keyword lines trim and drop blanks; Ctrl/Cmd+Enter commits because plain Enter inserts a newline. Access code uppercases input and commits automatically at six alphanumeric characters. Domain accepts dotted host-like text, normalizes to lowercase, and refuses blank/invalid commits; its polite live hint announces the validation state. No animation.',
+    propsAndDefaults: 'Monthly spend is a number field defaulting to `between`, seeded $500–$2,500, with formatted chip labels. Keywords is a multiselect with `has_any_of`, newline placeholder, and first value + overflow count. Access code limits operators to is/is-not, uses six alphanumeric uppercase characters. Domain defaults to exact `is`, placeholder `acme.com`, and regex requiring at least one dot. Custom editors use shared apply/discard labels where relevant.',
+    dependenciesAndAssets: 'ReUI Filters/query/types; Button, Input/InputGroup, Textarea, InputOTP and icon placeholder. Local React draft state only; no API or assets.',
+    limitations: 'No query execution or backend validation is wired. Number editor uses JavaScript Number parsing and does not enforce nonnegative currency or spend bounds; domain regex is a simple hostname-like check, not full DNS/IDN validation. Some custom draft updates call `onValueChange` before commit, so ensure host primitive treats edits as draft state. Base/Radix sources match after import rewriting.',
+    flozioFit: 'Useful for billing/reporting filters, bulk keyword entry, invitation codes, and organization-domain filters. Define real numeric ranges and server validation; do not treat the example regex as authoritative domain verification.',
+    tags: ['filters', 'custom-filter-editor', 'numeric-range', 'keyword-list', 'otp', 'validation', 'source-reviewed', 'no-live-render']
+  }
+};
+for (const [n, data] of Object.entries(entries)) {
+  const item = catalog.examples.find((example) => example.id === `filters/c-filters-${n}`);
+  Object.assign(item, data, { sourceReview: 'complete', flavorComparison: 'complete' });
+}
+await writeFile(url, JSON.stringify(catalog, null, 2) + '\n');
+console.log('Enriched ReUI Filters examples 7-9.');

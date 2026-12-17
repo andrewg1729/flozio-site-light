@@ -1,0 +1,485 @@
+{
+    "library":  "Spectrum HQ",
+    "purpose":  "Pinned external dependency source used to infer drawer interactions and transition behavior; no vendor source is redistributed.",
+    "source":  {
+                   "tag":  "v1.1.2",
+                   "repository":  "https://github.com/emilkowalski/vaul",
+                   "licenseSource":  "https://github.com/emilkowalski/vaul/blob/73d06cdd3fd990bf4b83214cfe240c246908af0d/LICENSE.md",
+                   "files":  [
+                                 {
+                                     "path":  "LICENSE.md",
+                                     "sha256":  "95a32dad9f9e5077def9080b75cd0ec46775750df6e762a1c07e10f6db6ca5b7",
+                                     "bytes":  1079
+                                 },
+                                 {
+                                     "path":  "package.json",
+                                     "sha256":  "89b4c9e03d8c9ff4095b776160ef033cd770ddc17133babe5dacac8afcc43b29",
+                                     "bytes":  1816
+                                 },
+                                 {
+                                     "path":  "src/index.tsx",
+                                     "sha256":  "c9f02d76f1eaebe1aa319ea0fa6b5ec781969d5c026508a02b553eeb92728e58",
+                                     "bytes":  39466
+                                 },
+                                 {
+                                     "path":  "src/context.ts",
+                                     "sha256":  "42b928220fb9079ad12b3112f458c25ae5126603a486c8ed390ebbfabcb61a37",
+                                     "bytes":  2443
+                                 },
+                                 {
+                                     "path":  "src/constants.ts",
+                                     "sha256":  "a9d9a74d889286bbcb375760b920e2fde06051302566b2c47fc59c714edd3a4c",
+                                     "bytes":  369
+                                 },
+                                 {
+                                     "path":  "src/helpers.ts",
+                                     "sha256":  "f7b1d60407122866aeea2884165ac8b4b1fcb47f7216c32a026b026539e0cdcd",
+                                     "bytes":  3184
+                                 },
+                                 {
+                                     "path":  "src/use-prevent-scroll.ts",
+                                     "sha256":  "42dfbed1ce35d2e35bf5825558273ec1be43b296519830700bd5e30261320f7a",
+                                     "bytes":  11719
+                                 },
+                                 {
+                                     "path":  "src/use-controllable-state.ts",
+                                     "sha256":  "a7b3492e12211f81814a3fe41e77e27dd20f52a949e7f9040b7e289b5d1be7f7",
+                                     "bytes":  2141
+                                 },
+                                 {
+                                     "path":  "src/use-composed-refs.ts",
+                                     "sha256":  "b0cc1943b36987b9f83770e2ab4e37cb7c372f7e0c3502cea00d2e099b5f2a36",
+                                     "bytes":  1093
+                                 },
+                                 {
+                                     "path":  "src/style.css",
+                                     "sha256":  "6995fd5a877453a5f9df221c53d2c5109cbd03b2d91e03365e28c6b3b7c63916",
+                                     "bytes":  6334
+                                 }
+                             ],
+                   "license":  "MIT",
+                   "revision":  "73d06cdd3fd990bf4b83214cfe240c246908af0d",
+                   "version":  "1.1.2"
+               },
+    "lockfile":  {
+                     "path":  ".component-lab-cache/spectrum-hq-source/package-lock.json",
+                     "sha256":  "95d029021e2d4f2b6702f9ac2ca67da00562b3c1d100f356c9f9aabd7c46fbbd",
+                     "vaulVersion":  "1.1.2",
+                     "vaulIntegrity":  "sha512-ZFkClGpWyI2WUQjdLJ/BaGuV6AVQiJ3uELGk3OYtP+B6yCO7Cmn9vPFXVJkRaGkOJu3m8bQMgtyzNHixULceQA==",
+                     "otherLockedDependencies":  [
+                                                     {
+                                                         "license":  "MIT",
+                                                         "name":  "motion",
+                                                         "version":  "12.43.0"
+                                                     },
+                                                     {
+                                                         "license":  "MIT",
+                                                         "name":  "react-use-measure",
+                                                         "version":  "2.1.7"
+                                                     },
+                                                     {
+                                                         "license":  "ISC",
+                                                         "name":  "lucide-react",
+                                                         "version":  "0.511.0"
+                                                     },
+                                                     {
+                                                         "license":  "MIT",
+                                                         "name":  "@radix-ui/react-dialog",
+                                                         "version":  "1.1.23"
+                                                     }
+                                                 ]
+                 },
+    "sourceFindings":  [
+                           "Drawer.Root defaults to bottom direction, modal behavior, dismissible true, and handleOnly false; without snapPoints, content can be dragged from non-interactive regions.",
+                           "Downward release closes when velocity exceeds 0.4 px/ms or the drag reaches 25% of the drawer dimension; otherwise it resets. The context constants set Vaul transform/overlay duration to 0.5s with cubic-bezier(0.32,0.72,0,1).",
+                           "Vaul wraps Radix Dialog primitives, handles outside/Escape dismissal and focus/modal semantics, locks body scroll, and uses touch-action:none while dragging. The Spectrum code supplies no Drawer.Title/Description.",
+                           "Vaul source has no prefers-reduced-motion detection in the inspected root/content/CSS path. Its data-vaul-animate switch handles initialization timing, not system reduced-motion preference."
+                       ],
+    "remoteAssets":  [
+                         {
+                             "component":  "3D Event Badge",
+                             "asset":  "GLTF badge model",
+                             "url":  "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/5huRVDzcoDwnbgrKUo1Lzs/53b6dd7d6b4ffcdbd338fa60265949e1/tag.glb",
+                             "sourceLocation":  "Hard-coded in app/(docs)/docs/badge/badgedemo.tsx and app/registry/badge/badgedemo.tsx",
+                             "licenseStatus":  "Not identified in the Spectrum repository or component page; do not assume the repository Apache-2.0 license covers this remote Vercel-hosted asset."
+                         },
+                         {
+                             "component":  "3D Event Badge",
+                             "asset":  "Lanyard band texture",
+                             "url":  "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/SOT1hmCesOHxEYxL7vkoZ/c57b29c85912047c414311723320c16b/band.jpg",
+                             "sourceLocation":  "Hard-coded in app/(docs)/docs/badge/badgedemo.tsx and app/registry/badge/badgedemo.tsx",
+                             "licenseStatus":  "Not identified in the Spectrum repository or component page; do not assume the repository Apache-2.0 license covers this remote Vercel-hosted asset."
+                         }
+                     ],
+    "lockedPackages":  {
+                           "path":  ".component-lab-cache/spectrum-hq-source/package-lock.json",
+                           "sha256":  "95d029021e2d4f2b6702f9ac2ca67da00562b3c1d100f356c9f9aabd7c46fbbd",
+                           "packages":  [
+                                            {
+                                                "name":  "three",
+                                                "version":  "0.185.1",
+                                                "license":  "MIT"
+                                            },
+                                            {
+                                                "name":  "@react-three/fiber",
+                                                "version":  "9.7.0",
+                                                "license":  "MIT"
+                                            },
+                                            {
+                                                "name":  "@react-three/drei",
+                                                "version":  "10.7.7",
+                                                "license":  "MIT"
+                                            },
+                                            {
+                                                "name":  "@react-three/rapier",
+                                                "version":  "2.2.0",
+                                                "license":  "Not stated in Spectrum package-lock.json"
+                                            },
+                                            {
+                                                "name":  "meshline",
+                                                "version":  "3.3.1",
+                                                "license":  "MIT"
+                                            },
+                                            {
+                                                "name":  "framer-motion",
+                                                "version":  "12.43.0",
+                                                "license":  "MIT"
+                                            },
+                                            {
+                                                "name":  "lucide-react",
+                                                "version":  "0.511.0",
+                                                "license":  "ISC"
+                                            },
+                                            {
+                                                "name":  "border-beam",
+                                                "version":  "1.3.0",
+                                                "license":  "MIT"
+                                            },
+                                            {
+                                                "name":  "@radix-ui/react-slot",
+                                                "version":  "1.3.3",
+                                                "license":  "MIT"
+                                            },
+                                            {
+                                                "name":  "class-variance-authority",
+                                                "version":  "0.7.1",
+                                                "license":  "Apache-2.0"
+                                            },
+                                            {
+                                                "name":  "@remixicon/react",
+                                                "version":  "4.9.0",
+                                                "license":  "Remix Icon License 1.0"
+                                            },
+                                            {
+                                                "name":  "clsx",
+                                                "version":  "2.1.1",
+                                                "license":  "MIT"
+                                            },
+                                            {
+                                                "name":  "tailwind-merge",
+                                                "version":  "2.6.1",
+                                                "license":  "MIT"
+                                            },
+                                            {
+                                                "name":  "next-auth",
+                                                "version":  "5.0.0-beta.32",
+                                                "license":  "ISC"
+                                            },
+                                            {
+                                                "name":  "@radix-ui/react-avatar",
+                                                "version":  "1.2.6",
+                                                "license":  "MIT"
+                                            },
+                                            {
+                                                "name":  "@radix-ui/react-label",
+                                                "version":  "2.1.15",
+                                                "license":  "MIT"
+                                            },
+                                            {
+                                                "name":  "@radix-ui/react-progress",
+                                                "version":  "1.1.16",
+                                                "license":  "MIT"
+                                            },
+                                            {
+                                                "name":  "@radix-ui/react-select",
+                                                "version":  "2.3.7",
+                                                "license":  "MIT"
+                                            },
+                                            {
+                                                "name":  "@radix-ui/react-switch",
+                                                "version":  "1.3.7",
+                                                "license":  "MIT"
+                                            },
+                                            {
+                                                "name":  "@tabler/icons-react",
+                                                "version":  "3.46.0",
+                                                "license":  "MIT"
+                                            }
+                                        ]
+                       },
+    "externalPackages":  [
+                             {
+                                 "name":  "border-beam",
+                                 "version":  "1.3.0",
+                                 "repository":  "https://github.com/Jakubantalik/border-beam",
+                                 "sourcePin":  "v1.3.0",
+                                 "license":  "MIT (as recorded in Spectrum package-lock.json)",
+                                 "lockfilePath":  ".component-lab-cache/spectrum-hq-source/package-lock.json",
+                                 "lockfileSha256":  "95d029021e2d4f2b6702f9ac2ca67da00562b3c1d100f356c9f9aabd7c46fbbd",
+                                 "resolved":  "https://registry.npmjs.org/border-beam/-/border-beam-1.3.0.tgz",
+                                 "integrity":  "sha512-oZSISp3aQau4ASTmzm5pzxeBinO6Fh2HW0gyEixJgtpUZvRiU0vNpP+IwGRrNpIyqPjA7Rf5EBnVqDSJ49cm5w==",
+                                 "sourceFiles":  [
+                                                     "https://github.com/Jakubantalik/border-beam/blob/v1.3.0/src/BorderBeam.tsx",
+                                                     "https://github.com/Jakubantalik/border-beam/blob/v1.3.0/src/styles.ts",
+                                                     "https://github.com/Jakubantalik/border-beam/blob/v1.3.0/src/pulseDriver.ts",
+                                                     "https://github.com/Jakubantalik/border-beam/blob/v1.3.0/src/types.ts",
+                                                     "https://github.com/Jakubantalik/border-beam/blob/v1.3.0/README.md"
+                                                 ],
+                                 "sourceFindings":  [
+                                                        "Traveling modes use CSS conic-gradient border layers; pulse modes use a shared requestAnimationFrame loop capped near 30fps.",
+                                                        "Pulse work pauses when inactive, beyond 256px intersection margin, or prefers-reduced-motion; no reduced-motion stylesheet rule was found for rotating modes.",
+                                                        "README documents pulse-outside requires opaque content and room for overflow; its halo sits behind content and relies on the child border as idle hairline."
+                                                    ]
+                             },
+                             {
+                                 "name":  "framer-motion",
+                                 "version":  "12.43.0",
+                                 "repository":  "https://github.com/motiondivision/motion",
+                                 "sourcePin":  "npm framer-motion@12.43.0",
+                                 "license":  "MIT (as recorded in Spectrum package-lock.json)",
+                                 "lockfilePath":  ".component-lab-cache/spectrum-hq-source/package-lock.json",
+                                 "lockfileSha256":  "95d029021e2d4f2b6702f9ac2ca67da00562b3c1d100f356c9f9aabd7c46fbbd",
+                                 "resolved":  "https://registry.npmjs.org/framer-motion/-/framer-motion-12.43.0.tgz",
+                                 "integrity":  "sha512-1eaL3RvR/kAlbG7UYcpMptEyzPoENO0c6w7ZnB3/hh2vSAz/6uGAFn6fdoqTBguNstf3MsFhJHsD/0DHiclG+g==",
+                                 "sourceFiles":  [],
+                                 "sourceFindings":  [
+                                     "Spectrum uses Framer Motion for drag-driven knob travel/press stretch, spring return, icon presence/rotation/scale, and reduced-motion instant transitions. The track background still has a Tailwind 200ms color transition outside the Framer reduced-motion branch."
+                                 ]
+                             },
+                             {
+                                 "name":  "motion",
+                                 "version":  "12.43.0",
+                                 "repository":  "https://github.com/motiondivision/motion",
+                                 "sourcePin":  "npm motion@12.43.0",
+                                 "license":  "MIT (as recorded in Spectrum package-lock.json)",
+                                 "lockfilePath":  ".component-lab-cache/spectrum-hq-source/package-lock.json",
+                                 "lockfileSha256":  "95d029021e2d4f2b6702f9ac2ca67da00562b3c1d100f356c9f9aabd7c46fbbd",
+                                 "resolved":  "https://registry.npmjs.org/motion/-/motion-12.43.0.tgz",
+                                 "integrity":  "sha512-BQgQbSa9Hn3/mtbib0MK53y6JSANa+YKUKlaYnWzAVDH424RYQ5LVpV3pNiWH00BA2z4ojsSdMzqT7g2FQwjuQ==",
+                                 "sourceFiles":  [],
+                                 "sourceFindings":  [
+                                     "Command Search imports AnimatePresence, motion, and useInView from motion/react. The package pins motion 12.43.0 and depends on framer-motion 12.43.0 in the same lockfile."
+                                 ]
+                             },
+                             {
+                                 "name":  "lucide-react",
+                                 "version":  "0.511.0",
+                                 "repository":  "https://github.com/lucide-icons/lucide",
+                                 "sourcePin":  "npm lucide-react@0.511.0",
+                                 "license":  "ISC (as recorded in Spectrum package-lock.json)",
+                                 "lockfilePath":  ".component-lab-cache/spectrum-hq-source/package-lock.json",
+                                 "lockfileSha256":  "95d029021e2d4f2b6702f9ac2ca67da00562b3c1d100f356c9f9aabd7c46fbbd",
+                                 "resolved":  "https://registry.npmjs.org/lucide-react/-/lucide-react-0.511.0.tgz",
+                                 "integrity":  "sha512-VK5a2ydJ7xm8GvBeKLS9mu1pVK6ucef9780JVUjw6bAjJL/QXnd4Y0p7SPeOUMC27YhzNCZvm5d/QX0Tp3rc0w==",
+                                 "sourceFiles":  [],
+                                 "sourceFindings":  [
+                                     "Command Search uses Search, SearchX, ArrowRight, ArrowUp, ArrowDown, and CornerDownLeft icons; no bespoke icon assets are required."
+                                 ]
+                             },
+                             {
+                                 "name":  "date-fns",
+                                 "version":  "4.4.0",
+                                 "repository":  "https://github.com/date-fns/date-fns",
+                                 "sourcePin":  "npm date-fns@4.4.0",
+                                 "license":  "MIT (as recorded in Spectrum package-lock.json)",
+                                 "lockfilePath":  ".component-lab-cache/spectrum-hq-source/package-lock.json",
+                                 "lockfileSha256":  "95d029021e2d4f2b6702f9ac2ca67da00562b3c1d100f356c9f9aabd7c46fbbd",
+                                 "resolved":  "https://registry.npmjs.org/date-fns/-/date-fns-4.4.0.tgz",
+                                 "integrity":  "sha512-+1UMbeh68lH1SegH83CGWwpb6OHHbpSgr3+s5Eww5M4CAgswBpoWS0AjTOfEJ33HiYKz1hdj/KTFprzXHmq/6w==",
+                                 "sourceFiles":  [],
+                                 "sourceFindings":  [
+                                     "Core DateTimePicker uses date-fns format/add and Locale types; local date formatting and day arithmetic use the pinned 4.4.0 package."
+                                 ]
+                             },
+                             {
+                                 "name":  "react-day-picker",
+                                 "version":  "9.14.0",
+                                 "repository":  "https://github.com/gpbl/react-day-picker",
+                                 "sourcePin":  "npm react-day-picker@9.14.0",
+                                 "license":  "MIT (as recorded in Spectrum package-lock.json)",
+                                 "lockfilePath":  ".component-lab-cache/spectrum-hq-source/package-lock.json",
+                                 "lockfileSha256":  "95d029021e2d4f2b6702f9ac2ca67da00562b3c1d100f356c9f9aabd7c46fbbd",
+                                 "resolved":  "https://registry.npmjs.org/react-day-picker/-/react-day-picker-9.14.0.tgz",
+                                 "integrity":  "sha512-tBaoDWjPwe0M5pGrum4H0SR6Lyk+BO9oHnp9JbKpGKW2mlraNPgP9BMfsg5pWpwrssARmeqk7YBl2oXutZTaHA==",
+                                 "sourceFiles":  [],
+                                 "sourceFindings":  [
+                                     "The calendar grid, date selection, month model and calendar accessibility are provided by the local DayPicker wrapper over pinned react-day-picker 9.14.0."
+                                 ]
+                             },
+                             {
+                                 "name":  "@radix-ui/react-popover",
+                                 "version":  "1.1.23",
+                                 "repository":  "https://github.com/radix-ui/primitives",
+                                 "sourcePin":  "npm @radix-ui/react-popover@1.1.23",
+                                 "license":  "MIT (as recorded in Spectrum package-lock.json)",
+                                 "lockfilePath":  ".component-lab-cache/spectrum-hq-source/package-lock.json",
+                                 "lockfileSha256":  "95d029021e2d4f2b6702f9ac2ca67da00562b3c1d100f356c9f9aabd7c46fbbd",
+                                 "resolved":  "https://registry.npmjs.org/@radix-ui/react-popover/-/react-popover-1.1.23.tgz",
+                                 "integrity":  "sha512-mw58MrBlyHWFisTOYignD0vf/3gdcgAR+9of1s9G/38CbFiUwH1nCDkc0AUM9IrXFgN5Ue8n45j9WCgyM1sbiQ==",
+                                 "sourceFiles":  [],
+                                 "sourceFindings":  [
+                                     "Spectrum's local Popover wrapper supplies the trigger/content portal, dismissal and data-state animation used by the picker."
+                                 ]
+                             },
+                             {
+                                 "name":  "@radix-ui/react-select",
+                                 "version":  "2.3.7",
+                                 "repository":  "https://github.com/radix-ui/primitives",
+                                 "sourcePin":  "npm @radix-ui/react-select@2.3.7",
+                                 "license":  "MIT (as recorded in Spectrum package-lock.json)",
+                                 "lockfilePath":  ".component-lab-cache/spectrum-hq-source/package-lock.json",
+                                 "lockfileSha256":  "95d029021e2d4f2b6702f9ac2ca67da00562b3c1d100f356c9f9aabd7c46fbbd",
+                                 "resolved":  "https://registry.npmjs.org/@radix-ui/react-select/-/react-select-2.3.7.tgz",
+                                 "integrity":  "sha512-WFGImkmbzcfxeIwq/+4HvRN0pizBwbwQUED4I13ezQsDdfl38ZntN6TmR8XaSzPBqoCToe8rF75j6NPNDSzhbg==",
+                                 "sourceFiles":  [],
+                                 "sourceFindings":  [
+                                     "Spectrum's local Select wrapper provides the month/year, hour-cycle and AM/PM selection menus."
+                                 ]
+                             },
+                             {
+                                 "name":  "@hookform/resolvers",
+                                 "version":  "3.10.0",
+                                 "repository":  "https://github.com/react-hook-form/resolvers",
+                                 "sourcePin":  "npm @hookform/resolvers@3.10.0",
+                                 "license":  "MIT (as recorded in Spectrum package-lock.json)",
+                                 "lockfilePath":  ".component-lab-cache/spectrum-hq-source/package-lock.json",
+                                 "lockfileSha256":  "95d029021e2d4f2b6702f9ac2ca67da00562b3c1d100f356c9f9aabd7c46fbbd",
+                                 "resolved":  "https://registry.npmjs.org/@hookform/resolvers/-/resolvers-3.10.0.tgz",
+                                 "integrity":  "sha512-79Dv+3mDF7i+2ajj7SkypSKHhl1cbln1OGavqrsF7p6mbUv11xpqpacPsGDCTRvCSjEEIez2ef1NveSVL3b0Ag==",
+                                 "sourceFiles":  [],
+                                 "sourceFindings":  [
+                                     "Used only by the optional React Hook Form/Zod form example, not by the DateTimePicker core."
+                                 ]
+                             },
+                             {
+                                 "name":  "react-hook-form",
+                                 "version":  "7.84.0",
+                                 "repository":  "https://github.com/react-hook-form/react-hook-form",
+                                 "sourcePin":  "npm react-hook-form@7.84.0",
+                                 "license":  "MIT (as recorded in Spectrum package-lock.json)",
+                                 "lockfilePath":  ".component-lab-cache/spectrum-hq-source/package-lock.json",
+                                 "lockfileSha256":  "95d029021e2d4f2b6702f9ac2ca67da00562b3c1d100f356c9f9aabd7c46fbbd",
+                                 "resolved":  "https://registry.npmjs.org/react-hook-form/-/react-hook-form-7.84.0.tgz",
+                                 "integrity":  "sha512-+hWvQP6GLco56mDwrbU4XnHix8t1z90ltZsDIrREl+jnQFQxYLX8oAzqe/Xn8nHpmoXTY5M6oEXrAhbP1qevNQ==",
+                                 "sourceFiles":  [],
+                                 "sourceFindings":  [
+                                     "Used only by the optional form example and submission toast; it does not add persistence or a server action."
+                                 ]
+                             },
+                             {
+                                 "name":  "zod",
+                                 "version":  "3.25.76",
+                                 "repository":  "https://github.com/colinhacks/zod",
+                                 "sourcePin":  "npm zod@3.25.76",
+                                 "license":  "MIT (as recorded in Spectrum package-lock.json)",
+                                 "lockfilePath":  ".component-lab-cache/spectrum-hq-source/package-lock.json",
+                                 "lockfileSha256":  "95d029021e2d4f2b6702f9ac2ca67da00562b3c1d100f356c9f9aabd7c46fbbd",
+                                 "resolved":  "https://registry.npmjs.org/zod/-/zod-3.25.76.tgz",
+                                 "integrity":  "sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==",
+                                 "sourceFiles":  [],
+                                 "sourceFindings":  [
+                                     "The optional form example validates an optional Date with z.date(); this package is not imported by the picker core."
+                                 ]
+                             },
+                             {
+                                 "name":  "@radix-ui/react-slider",
+                                 "version":  "1.4.7",
+                                 "repository":  "https://github.com/radix-ui/primitives",
+                                 "sourcePin":  "npm @radix-ui/react-slider@1.4.7",
+                                 "license":  "MIT (as recorded in Spectrum package-lock.json)",
+                                 "lockfilePath":  ".component-lab-cache/spectrum-hq-source/package-lock.json",
+                                 "lockfileSha256":  "95d029021e2d4f2b6702f9ac2ca67da00562b3c1d100f356c9f9aabd7c46fbbd",
+                                 "resolved":  "https://registry.npmjs.org/@radix-ui/react-slider/-/react-slider-1.4.7.tgz",
+                                 "integrity":  "sha512-mTSLf1GC/C0moWjTbvCM6Qn/gBjvlFt1azuWF2v7MN5C3Zq2U2J2lN3ZEYkpujuOU5Ro7A28wkviSxaKnG0BYg==",
+                                 "sourceFiles":  [],
+                                 "sourceFindings":  [
+                                     "Dual Range Slider delegates pointer, keyboard, value-range and slider accessibility behavior to Radix Slider 1.4.7; Spectrum supplies the track, two-thumb composition, labels and theme styling."
+                                 ]
+                             },
+                             {
+                                 "name":  "clsx",
+                                 "version":  "2.1.1",
+                                 "repository":  "https://github.com/lukeed/clsx",
+                                 "sourcePin":  "npm clsx@2.1.1",
+                                 "license":  "MIT (as recorded in Spectrum package-lock.json)",
+                                 "lockfilePath":  ".component-lab-cache/spectrum-hq-source/package-lock.json",
+                                 "lockfileSha256":  "95d029021e2d4f2b6702f9ac2ca67da00562b3c1d100f356c9f9aabd7c46fbbd",
+                                 "resolved":  "https://registry.npmjs.org/clsx/-/clsx-2.1.1.tgz",
+                                 "integrity":  "sha512-eYm0QWBtUrBWZWG0d386OGAw16Z995PiOVo2B7bjWSbHedGl5e0ZWaq65kOGgUSNesEIDkB9ISbTg/JK9dhCZA==",
+                                 "sourceFiles":  [],
+                                 "sourceFindings":  [
+                                     "The local cn helper uses clsx 2.1.1 to combine conditional class strings."
+                                 ]
+                             },
+                             {
+                                 "name":  "tailwind-merge",
+                                 "version":  "2.6.1",
+                                 "repository":  "https://github.com/dcastil/tailwind-merge",
+                                 "sourcePin":  "npm tailwind-merge@2.6.1",
+                                 "license":  "MIT (as recorded in Spectrum package-lock.json)",
+                                 "lockfilePath":  ".component-lab-cache/spectrum-hq-source/package-lock.json",
+                                 "lockfileSha256":  "95d029021e2d4f2b6702f9ac2ca67da00562b3c1d100f356c9f9aabd7c46fbbd",
+                                 "resolved":  "https://registry.npmjs.org/tailwind-merge/-/tailwind-merge-2.6.1.tgz",
+                                 "integrity":  "sha512-Oo6tHdpZsGpkKG88HJ8RR1rg/RdnEkQEfMoEk2x1XRI3F1AxeU+ijRXpiVUF4UbLfcxxRGw6TbUINKYdWVsQTQ==",
+                                 "sourceFiles":  [],
+                                 "sourceFindings":  [
+                                     "The local cn helper uses tailwind-merge 2.6.1 to resolve conflicting utility classes."
+                                 ]
+                             },
+                             {
+                                 "name":  "@radix-ui/react-slot",
+                                 "version":  "1.3.3",
+                                 "repository":  "https://github.com/radix-ui/primitives",
+                                 "sourcePin":  "npm @radix-ui/react-slot@1.3.3",
+                                 "license":  "MIT (as recorded in Spectrum package-lock.json)",
+                                 "lockfilePath":  ".component-lab-cache/spectrum-hq-source/package-lock.json",
+                                 "lockfileSha256":  "95d029021e2d4f2b6702f9ac2ca67da00562b3c1d100f356c9f9aabd7c46fbbd",
+                                 "resolved":  "https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.3.3.tgz",
+                                 "integrity":  "sha512-qx7oqnYbxnK9kYI9m317qmFmEgo6ywqWvbTogdj7cL9p3/yx4M48p7Rnw5z3H890cL/ow/EeWJsuTykeZVXP5Q==",
+                                 "sourceFiles":  [],
+                                 "sourceFindings":  [
+                                     "The optional form example's local LoadingButton uses Radix Slot when rendered with asChild."
+                                 ]
+                             },
+                             {
+                                 "name":  "class-variance-authority",
+                                 "version":  "0.7.1",
+                                 "repository":  "https://github.com/joe-bell/cva",
+                                 "sourcePin":  "npm class-variance-authority@0.7.1",
+                                 "license":  "Apache-2.0 (as recorded in Spectrum package-lock.json)",
+                                 "lockfilePath":  ".component-lab-cache/spectrum-hq-source/package-lock.json",
+                                 "lockfileSha256":  "95d029021e2d4f2b6702f9ac2ca67da00562b3c1d100f356c9f9aabd7c46fbbd",
+                                 "resolved":  "https://registry.npmjs.org/class-variance-authority/-/class-variance-authority-0.7.1.tgz",
+                                 "integrity":  "sha512-Ka+9Trutv7G8M6WT6SeiRWz792K5qEqIGEGzXKhAE6xOWAY6pPH8U+9IY3oCMv6kqTmLsv7Xh/2w2RigkePMsg==",
+                                 "sourceFiles":  [],
+                                 "sourceFindings":  [
+                                     "The form example's optional LoadingButton uses CVA for variant/size styling."
+                                 ]
+                             },
+                             {
+                                 "name":  "@radix-ui/react-label",
+                                 "version":  "2.1.15",
+                                 "repository":  "https://github.com/radix-ui/primitives",
+                                 "sourcePin":  "npm @radix-ui/react-label@2.1.15",
+                                 "license":  "MIT (as recorded in Spectrum package-lock.json)",
+                                 "lockfilePath":  ".component-lab-cache/spectrum-hq-source/package-lock.json",
+                                 "lockfileSha256":  "95d029021e2d4f2b6702f9ac2ca67da00562b3c1d100f356c9f9aabd7c46fbbd",
+                                 "resolved":  "https://registry.npmjs.org/@radix-ui/react-label/-/react-label-2.1.15.tgz",
+                                 "integrity":  "sha512-o/rdYEwZTTo5tjknnPeyQFU45kUC4i/XyeDPP+HGyi6XqpOP6Zf5Ya5vh/Yfe9Id5JiuWnnAx2XqIeD3UYZt0g==",
+                                 "sourceFiles":  [],
+                                 "sourceFindings":  [
+                                     "The floating label wrapper composes Spectrum's local Label over Radix Label 2.1.15."
+                                 ]
+                             }
+                         ]
+}

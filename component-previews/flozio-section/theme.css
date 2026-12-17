@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@source "./entry.tsx";
+@source "../../.component-lab-cache/flozio-section-library/pipeline.tsx";
+@source "../../.component-lab-cache/motiq-source/packages/registry/registry/backgrounds/workflow-topology-field.tsx";
+@source "../../.component-lab-cache/motiq-source/packages/registry/registry/media/orbital-gallery.tsx";
+@source "../../.component-lab-cache/kokonutui-source/components/kokonutui/synced-transcript.tsx";
+@source "../../.component-lab-cache/kokonutui-source/components/kokonutui/ai-citations.tsx";
+@custom-variant dark (&:where(.dark, .dark *));
+@theme inline {
+ --font-sans:inherit;
+ --color-background: #fff;
+ --color-foreground:#202020;
+ --color-muted-foreground:#647080;
+ --color-primary:#1676e8;
+ --color-primary-foreground:#fff;
+ --color-card:#fff;
+ --color-border:#dce5ee;
+ --color-ring:#1676e8;
+}
+:host{display:block;font-family:inherit;color:#202020;font-size:16px;line-height:1.5}
+.library-theme{--color-bg:#fff;--color-bg-elevated:#f7f9fc;--color-fg:#142b47;--color-muted:#667889;--color-accent:#1676e8;--color-secondary-accent:#28b4d0;--color-info:#1676e8;--color-surface:#fff;--color-surface-2:#f5f8fc;--color-border:#dce5ee;--color-border-strong:#bbcee1;--color-success:#1676e8;--color-warning:#78899a;--color-error:#b74040;font-family:inherit}
+button,a,input{font-family:inherit}
+.pipeline-instance [data-slot=integrations]{padding-block:0}
+.pipeline-instance [data-slot=integrations]>div:first-child{display:none}
+.pipeline-instance [data-slot=integrations-pipeline]{margin-top:0}
+/* Header is supplied by the existing homepage section. The vendor's pipeline
+ * geometry, tile styling, cubic paths, SMIL timing and hover/focus remain. */

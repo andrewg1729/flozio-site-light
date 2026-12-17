@@ -1,0 +1,87 @@
+﻿{
+    "schemaVersion":  1,
+    "library":  "Babelize Elements",
+    "officialSite":  "https://elements.babelize.co/",
+    "sourceRepository":  "https://github.com/babelize/babelize-elements",
+    "reviewDate":  "2026-11-01",
+    "inventoryStatus":  "readme-docs-reviewed-source-payload-unavailable",
+    "sourceRevision":  null,
+    "license":  "MIT",
+    "records":  [
+                    {
+                        "name":  "LanguageSwitcher",
+                        "tags":  [
+                                     "i18n",
+                                     "locale",
+                                     "navigation",
+                                     "dropdown"
+                                 ],
+                        "docsReviewed":  true,
+                        "notes":  "Controlled or uncontrolled. Callback returns selected locale code. Suitable for a language switcher in site header.",
+                        "kind":  "locale selector",
+                        "props":  {
+                                      "value":  "controlled locale",
+                                      "defaultValue":  "first locale",
+                                      "showFlags":  false,
+                                      "locales":  "Locale[] (code required; label/flag/RTL auto-detected)",
+                                      "label":  "english (native optional)",
+                                      "onValueChange":  "fired once per selection"
+                                  },
+                        "sourceReviewed":  false
+                    },
+                    {
+                        "name":  "PhoneInput",
+                        "tags":  [
+                                     "i18n",
+                                     "phone",
+                                     "form",
+                                     "country"
+                                 ],
+                        "docsReviewed":  true,
+                        "notes":  "Ref targets native input; name/required and other input attributes pass through, so it can participate in plain forms. Callback fires while typing and when country changes.",
+                        "kind":  "phone number input",
+                        "props":  {
+                                      "onValueChange":  "phone string and country object",
+                                      "defaultValue":  "",
+                                      "defaultCountry":  "US",
+                                      "value":  "controlled",
+                                      "showFlags":  true
+                                  },
+                        "sourceReviewed":  false
+                    },
+                    {
+                        "name":  "NavBar",
+                        "tags":  [
+                                     "navigation",
+                                     "locale",
+                                     "marketing",
+                                     "header"
+                                 ],
+                        "docsReviewed":  true,
+                        "notes":  "Renders plain anchor elements by default; optional linkComponent provides client-side router navigation. Supports logo, links, locale selection, current value, change handler and CTA.",
+                        "kind":  "navigation block",
+                        "sourceReviewed":  false
+                    },
+                    {
+                        "name":  "Unreconciled site item",
+                        "tags":  [
+                                     "inventory-gap"
+                                 ],
+                        "docsReviewed":  false,
+                        "notes":  "A third-party directory reports four library entries, while the accessible official README documents three named components. Do not invent the fourth name or behavior.",
+                        "kind":  "unresolved inventory record",
+                        "sourceReviewed":  false
+                    }
+                ],
+    "excludedRecords":  [
+
+                        ],
+    "completion":  {
+                       "liveVerified":  0,
+                       "sourceTotal":  3,
+                       "docsReviewed":  3,
+                       "sourceReviewed":  0,
+                       "sourceGoalStatus":  "blocked-implementation-source-unavailable-inventory-reconciliation-pending"
+                   },
+    "accessNotes":  "Official README documents LanguageSwitcher, PhoneInput, NavBar and MIT license. Third-party directory reports four components; official documentation site is inaccessible and exact live inventory cannot be reconciled. GitHub source tree/blob payload requests fail with cache misses and local git networking is blocked. No implementation source/hash inspected."
+}

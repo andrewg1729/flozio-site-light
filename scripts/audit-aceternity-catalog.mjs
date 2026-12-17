@@ -73,7 +73,7 @@ try {
     }
     const name = viewport.width < 500 ? "lab-catalog-mobile.png" : "lab-catalog-desktop.png";
     await capture(name);
-    const layout = await evaluate(`(() => { const input=document.querySelector('input[type=search]'); return {viewport:innerWidth,documentWidth:document.documentElement.scrollWidth,main:document.querySelector('main')?.getBoundingClientRect().toJSON(),search:input?.getBoundingClientRect().toJSON(),count:document.querySelector('main')?.innerText.match(/\\d+ of 114 components/)?.[0]||null,previewSummary:[...document.querySelectorAll('main > p')][1]?.innerText||null}; })()`);
+    const layout = await evaluate(`(() => { const input=document.querySelector('input[type=search]'); return {viewport:innerWidth,documentWidth:document.documentElement.scrollWidth,main:document.querySelector('main')?.getBoundingClientRect().toJSON(),search:input?.getBoundingClientRect().toJSON(),count:document.querySelector('main')?.innerText.match(/\\d+ of \\d+ official catalog records/)?.[0]||null,previewSummary:[...document.querySelectorAll('main > p')][1]?.innerText||null}; })()`);
     if (!layout.search) throw new Error(`Catalog search field not found at ${viewport.width}px.`);
     if (viewport.width < 500) {
       await evaluate(`(() => {const input=document.querySelector('input[type=search]');const setter=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set;setter.call(input,'learning-loop');input.dispatchEvent(new Event('input',{bubbles:true}));return true})()`);
@@ -82,6 +82,9 @@ try {
       layout.searchQuery = "learning-loop";
       layout.searchResultText = await evaluate("document.querySelector('main ul')?.innerText.slice(0,300)||''");
       await capture("lab-catalog-search-mobile.png");
+      await evaluate(`(() => {const input=document.querySelector('input[type=search]');const setter=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set;setter.call(input,'Expandable Card On Click');input.dispatchEvent(new Event('input',{bubbles:true}));return true})()`);
+      await new Promise((resolve) => setTimeout(resolve, 100));
+      layout.paidRecordSearch = await evaluate(`(() => {const row=document.querySelector('main ul li'); const link=[...(row?.querySelectorAll('a')||[])].find(a=>a.textContent.includes('Official details')); return {title:row?.querySelector('h2')?.textContent||null,status:row?.innerText.includes('blocked-paid-source-access-required')||false,officialDetails:link?.href||null};})()`);
     }
     console.log(JSON.stringify(layout));
   }

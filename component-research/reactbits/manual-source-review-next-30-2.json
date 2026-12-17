@@ -1,0 +1,600 @@
+[
+  {
+    "id": "reactbits/Micro/FlipCard",
+    "description": "Two-faced card with perspective, optional shadow and pointer-positioned glare.",
+    "interaction": "Click or keyboard activation flips; drag maps pointer travel to rotation and release snaps to a face. Pointer hover tilts and lifts.",
+    "motion": "Spring-smooth half-turn and drag settling; reduced motion removes tilt/drag and substitutes a face fade.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "One editorial or campaign image reveal with front/back content.",
+      "limits": "Requires meaningful front and back content. Keep essential copy outside the moving plane; source-derived, not live-confirmed."
+    },
+    "searchTags": [
+      "3d-card",
+      "flip",
+      "drag",
+      "pointer-tilt",
+      "glare",
+      "editorial",
+      "campaign"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/BranchedMenu",
+    "description": "Compact vertical tree navigation with a trunk, rounded SVG branches, active path and side marker.",
+    "interaction": "Section buttons toggle open sections; item buttons update active selection and invoke callbacks. Multiple sections can be open.",
+    "motion": "Branch stroke draws to the active item and rows fold open/closed; CSS reduces those transitions for reduced motion.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Shallow process or feature navigation with a few levels.",
+      "limits": "Fixed row geometry and indentation suit short labels and shallow trees, not dense or deeply nested navigation."
+    },
+    "searchTags": [
+      "tree-navigation",
+      "branch-lines",
+      "active-path",
+      "menu",
+      "process-index"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/FolderFloat",
+    "description": "Folder illustration opens to reveal a staggered spread of paper notes.",
+    "interaction": "Hover or press opens according to trigger mode; selecting a note calls a callback and may close the folder.",
+    "motion": "Flap rotation and note lift/spread can use Matter.js physics and drift; reduced-motion handling exists in source.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A small cluster of feedback notes, saved ideas, or annotations.",
+      "limits": "Matter.js dependency; illustrative folder does not imply persistence or real file management. Mobile behavior is source-derived."
+    },
+    "searchTags": [
+      "folder",
+      "paper-notes",
+      "physics",
+      "feedback",
+      "saved-items"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/RefineFrame",
+    "description": "Fixed-aspect media frame that reveals a child image from a pixel mosaic through horizontal bands.",
+    "interaction": "Caller-supplied status selects queued, generating, refining, complete, or error presentation; retry delegates to callback.",
+    "motion": "Canvas RAF progressively increases image resolution, with optional glint; reduced motion jumps to the target image and suppresses glint.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Clearly labeled illustrative media-processing preview.",
+      "limits": "Needs a child image and externally controlled status; it does not generate or process imagery itself."
+    },
+    "searchTags": [
+      "image-mosaic",
+      "processing-status",
+      "canvas",
+      "media-preview",
+      "illustrative-ui"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/ThoughtLine",
+    "description": "Compact work-status header with glyph, changing label, elapsed clock and optional expandable step trace.",
+    "interaction": "Caller controls working state or settle timeout; optional header toggles steps; settle callback reports elapsed time.",
+    "motion": "Breathing/shimmer while working, label/timer crossfade on settle, optional trace fold; reduced motion removes shimmer and blur and slows pulse.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Truthful progress display for a task with user-facing steps.",
+      "limits": "Steps are supplied by the caller, not generated reasoning. Do not imply model activity or expose private reasoning."
+    },
+    "searchTags": [
+      "task-status",
+      "elapsed-time",
+      "step-trace",
+      "assistant-ui",
+      "progress"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/VoicePill",
+    "description": "Mic control expands into a capsule with a timer and a scrolling canvas waveform. In simulated mode, a hard-coded syllable envelope drives bars; mic mode uses getUserMedia and Web Audio frequency bins only.",
+    "interaction": "Pointer down starts; release stops only in hold mode or after a long auto hold. A short auto tap leaves capture active; the next press ends it. Leftward drag cancels after the threshold. Space/Enter toggles and Escape stops. Mic mode requests permission and samples low/mid/high bands; it does not record audio or transcribe. Blur/visibility listeners are attached only while the pointer is pressed, so a tap-started session can remain active after tab switch or blur.",
+    "motion": "CSS expands the capsule, crossfades mic/stop and reveals timer/wave; bars scroll left and envelope uses attack/release smoothing. CSS reduced-motion removes most transforms/filters but does not disable the waveform RAF or mic analysis. `onStart` reports the reactive source; `onStop` reports reason and duration.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Voice-input control only after integrating real capture and transcription callbacks.",
+      "limits": "Permission/error is collapsed into `mic-denied`; no transcription, recording storage, or robust tab-hidden cleanup after tap-start. Prefer fixing lifecycle cleanup before using reactive mic mode."
+    },
+    "searchTags": [
+      "voice-input",
+      "microphone",
+      "simulated-waveform",
+      "web-audio-analyser",
+      "hold-to-record",
+      "slide-to-cancel",
+      "lifecycle"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/SloshGauge",
+    "description": "A glass-shaped vertical meter/slider clips a solid liquid layer to a percentage level, with a separate value label so text remains legible above and below the liquid.",
+    "interaction": "Meter mode is display-only by default. Interactive mode captures pointer drag anywhere in the vessel, supports arrow/page/home/end keys, and has an ARIA slider. Grabbing within 10px of the current liquid line offsets the level to avoid a jump; clicking elsewhere maps pointer Y directly. Controlled value changes animate toward the new target; Escape restores the drag-start value.",
+    "motion": "A custom 120Hz-bounded spring simulation updates liquid height and slope. Velocity tilts the surface; boundary collisions can rebound with splash energy. Reduced motion removes tilt and splash and changes damping, but the level still animates. RAF sleeps after settling.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A single bounded capacity/volume control or status meter where the numeric value is explicit.",
+      "limits": "It always uses a 0–100 scale; `unit` only changes label text. Not a generic arbitrary-range slider or data chart. Interactive use disables touch panning over the gauge."
+    },
+    "searchTags": [
+      "liquid-meter",
+      "vertical-slider",
+      "custom-spring",
+      "value-label",
+      "capacity",
+      "keyboard-control"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/PromptBar",
+    "description": "Locally stateful prompt composer with textarea, attachment chips, source/command suggestions, model picker, effort slider, dictation callback and send/stop control.",
+    "interaction": "A terminal @ or / token filters source or command options; arrows move selection and Enter/Tab picks. Escape dismisses. Plus opens the source list; attachment callback may return file labels. Model selection is local from defaultModel; effort changes call back. Enter sends unless composing or Shift is held; busy switches the action to onStop. Dictation is entirely callback-driven and inserts returned text.",
+    "motion": "Menus pop above the field, active-row highlight glides, send SVG morphs arrow to square for busy and effort Max enables a spark canvas whose particles accelerate with typing. Reduced motion removes menu/chip animation, send squash and press transforms, effort motion; it also prevents the spark RAF.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Strong starting pattern for a real Flozio assistant composer when its callbacks are wired to actual features.",
+      "limits": "Default model/source names are fictional demo data. No backend, file picker, microphone or model is built in. Model choice is not controlled after mount; max-effort sparks loop continuously until mode changes. Effort help text makes an unsubstantiated faster/smarter claim unless product behavior supports it."
+    },
+    "searchTags": [
+      "prompt-composer",
+      "slash-commands",
+      "source-picker",
+      "model-menu",
+      "effort-slider",
+      "dictation-callback",
+      "attachment-callback",
+      "assistant-ui"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/SwipeToast",
+    "description": "Status card with a time-fuse and downward dismiss gesture; the component remains inline and delegates dismissal to onClose.",
+    "interaction": "WAAPI fuse closes at duration; pauses for mouse hover, card/button focus, active drag, or hidden tab. Pointer drag down dismisses at distance or flick-speed threshold; upward pull rubber-bands. Action callback runs before action close. Escape closes; close/action keyboard path is instant. Controlled open false closes, true rescues/restarts fuse. `dismissible=false` disables swiping/Escape but not timer/action/close button.",
+    "motion": "MotionValue Y/fade controls swipe; failed swipe springs home; successful swipe fades and exits. CSS controls phase slide. Reduced motion uses shorter Y snap and suppresses exit translation, while fuse time continues. `inline` delays onClose until collapse but does not portal.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Brief reversible feedback with explicit action callback, such as Undo.",
+      "limits": "Parent owns state change/undo. Fuse can be paused by focus/hover/interacting and hidden tab. Reopening controlled toast restarts duration. `dismissible` does not disable every close path."
+    },
+    "searchTags": [
+      "toast",
+      "down-swipe",
+      "waapi-fuse",
+      "pause-on-focus",
+      "controlled-open",
+      "undo-action"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/SlingButton",
+    "description": "Semantically a native button in a well, with SVG elastic-band geometry, armed arc and optional WAAPI particle burst.",
+    "interaction": "Drag starts on the pad; movement is rubber-banded on the disallowed axis, mapped through asymptotic pull distance, and arms at threshold. Release fires when armed; tap calls onSend if tapSends. Pointer cancel recoils without send. Native keyboard click sends regardless of tapSends; Escape cancels active drag. With tapSends=false, pointer tap is suppressed and only drag sends.",
+    "motion": "Pointer values repaint band/arc in RAF. Drag release computes/clamps velocity and springs pad back with recoil. Fire launches randomized dots in the opposite pull direction; reduced motion skips particles, fades tension and resets pad after 200ms, but preserves send callback.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Playful send action in a noncritical composer where a normal button action remains discoverable.",
+      "limits": "`disabled` sets aria-disabled but not native disabled, so it remains focusable; click handler guards send. tapSends=false blocks pointer taps but keyboard activation still sends. Keep accessible label and standard action expectations."
+    },
+    "searchTags": [
+      "send-button",
+      "slingshot-drag",
+      "armed-threshold",
+      "recoil",
+      "particle-burst",
+      "keyboard-activation"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/BellToggle",
+    "description": "Native button and aria-pressed state inside a pill; label width is measured for a clipping mask, with optional icon, clapper, waves and capped 9+ badge.",
+    "interaction": "Controlled `pressed` or internal default toggles on click; callback receives the inverse. Pointer-on activation runs ring/clapper keyframes and wave arcs, while keyboard toggles jump the pill state without ringing. Count increments can trigger a small pointer-independent wobble when enabled.",
+    "motion": "Motion value clips the two labels to animate width/color; spring bounce is optional. Web Animations API shakes bell/clapper with decaying alternating angles and staggered waves. Reduced motion disables the pointer animation path and CSS transitions; state remains immediate.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A notification preference with a count only when it reflects real unread items.",
+      "limits": "`label` overrides both state names with one aria-label; it does not announce a different label per state. Keyboard does not ring. Avoid presenting demo counts as real notifications."
+    },
+    "searchTags": [
+      "notification-toggle",
+      "aria-pressed",
+      "bell-ring",
+      "label-mask",
+      "unread-badge",
+      "keyboard-parity"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/CallChip",
+    "description": "Status chip with tool icon, name/argument, elapsed timer, estimated fill, and terminal check/retry glyph.",
+    "interaction": "Caller changes status. Running fills to 90% over expectedMs, then waits for parent status; done fills fully, error freezes current fill and may expose a retry button. Timer counts actual elapsed time, but the bar is only an estimate.",
+    "motion": "Status glyphs roll in/out; running fill transitions toward estimated 90%. Error adds a short WAAPI shake unless reduced motion; timer changes to 100ms interval under reduced motion instead of RAF. Mount effect initializes the initial status without/with the running entrance as configured.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A real discrete tool operation with parent-supplied running/done/error state.",
+      "limits": "`expectedMs` never measures task progress and 90% can persist indefinitely until parent status changes. Name/argument and status are announced; timer is visually hidden from assistive tech. Retry is a small icon button."
+    },
+    "searchTags": [
+      "tool-call-status",
+      "estimated-progress",
+      "elapsed-timer",
+      "retry-button",
+      "status-live-region",
+      "reduced-motion"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/StatusMark",
+    "description": "SVG status indicator with a dashed idle ring, progress arc, check/cross and optional struck-through label.",
+    "interaction": "External status selects pending/running/done/failed/cancelled; finite running progress is clamped to 0–1, otherwise running is indeterminate.",
+    "motion": "Motion values interpolate ring mode/arc and rotate dash offset continuously while indeterminate. Determinate uses the supplied progress; completed fills the ring, failed/cancelled display cross. Reduced motion jumps values and removes indeterminate rotation.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Compact status beside a task label when caller has real status/progress.",
+      "limits": "No timing or work is computed internally. `progress` affects only running. A label makes the SVG hidden and adds hidden spoken state, so visible text alone is not announced as the state."
+    },
+    "searchTags": [
+      "svg-status",
+      "determinate-progress",
+      "indeterminate-spinner",
+      "check-cross",
+      "task-state"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/GlideSelect",
+    "description": "A button combobox opens an anchored listbox; a positioned pill slides behind the active option, with optional tag and check per row.",
+    "interaction": "Pointer hover/drag changes active row; pointer-up selects. Keyboard opens with arrows/Enter/Space, clamps movement, supports Home/End and single-character typeahead, Escape/Tab close. Outside pointerdown closes; menu flips top/bottom if it would overflow at open time. Controlled/default value supported.",
+    "motion": "Menu clips/scales from its origin; active pill glides; selection briefly swaps label. Reduced-motion CSS removes menu transform, pill glide, chevron transition and label swap, retaining brief opacity/background fades.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Short view/filter choice with a few options.",
+      "limits": "Custom combobox uses a div listbox and pointer capture; verify assistive tech before shipping. Placement is measured on open, not repositioned continuously. Native select may be safer for forms."
+    },
+    "searchTags": [
+      "combobox",
+      "listbox",
+      "typeahead",
+      "pointer-scrub",
+      "active-pill",
+      "select"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/SwipeRow",
+    "description": "A clipped row surface slides over a revealed action rail. First action is the primary full-swipe/keyboard commit; remaining actions sit behind it.",
+    "interaction": "Horizontal drag wins only after 10px and when horizontal movement exceeds vertical; rubber resistance applies beyond bounds. Flick threshold is 110px/s; projected release chooses open/closed. Toggle button opens/closes with arrows/Enter/Space, Escape closes, Delete/Backspace commits primary if full-swipe allowed. Drag commit calls onCommit and action.onSelect after collapse, while action-button activation first calls onAction. Touch commit can vibrate. Controlled open state is supported.",
+    "motion": "Motion values map and unmap damped overscroll; spring settles row and reveals/spreads primary action. Reduced motion uses shorter 200ms travel and snaps spread. Committing enters committing/collapsing phases and stays locked until parent removes/replaces the row; callback is delayed by collapseMs.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Actionable list rows where explicit buttons and undo accompany swipe shortcuts.",
+      "limits": "Default primary is Delete. Drag commit does not call onAction; it calls onCommit and action.onSelect. Consumer must handle row removal/reset after commit or this instance remains non-idle. Destructive swipe needs a visible alternative."
+    },
+    "searchTags": [
+      "swipe-actions",
+      "list-row",
+      "full-swipe-commit",
+      "rubber-resistance",
+      "keyboard-shortcut",
+      "haptic"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/JellyRadio",
+    "description": "Radiogroup of rounded buttons; selected chip expands and pushes neighbors along the row, with widths measured to reserve overflow space.",
+    "interaction": "Roving-tabindex radios support arrows (wrap and skip disabled items), Home/End, Enter/Space. Controlled/default selection calls onChange(value,index); pointer uses animated transition, keyboard and prop updates jump immediately. RTL reverses push direction.",
+    "motion": "Per-chip x/scale motion values use distance-weighted springs and stagger; selection swells the active chip, shrinks others, and barges them away. ResizeObserver and font readiness remeasure; reduced motion jumps values.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Small mutually exclusive setting or effort scale.",
+      "limits": "Unknown controlled value visually selects first radio due index fallback; ensure value matches an option. Preserve group labeling and accessible names; max-width behavior should be checked for long labels."
+    },
+    "searchTags": [
+      "radio-group",
+      "roving-tabindex",
+      "spring-displacement",
+      "rtl",
+      "preference-control"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/CometDial",
+    "description": "SVG partial-ring slider places a lit progress arc and head by value, then renders a twelve-segment fading comet behind the head only while moving.",
+    "interaction": "Pointer down outside the 44px dead center immediately sets value; drag starts after 10px, maps angle through a 320-degree sweep, and snaps to step. Gap-side hysteresis stabilizes endpoints. Release velocity projects with inertial decay; stale/cancelled gestures have zero flick velocity. Arrow keys step, Shift multiplies by ten, Page keys by ten steps, Home/End bound the range.",
+    "motion": "RAF reads Motion spring value, draws arc/head and a direction-sensitive velocity-scaled comet tail, then sleeps at rest. Reduced motion jumps values and sets computed velocity to zero, so no comet tail or spring settle. Controlled prop changes spring/jump toward target.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Expressive single numeric control where radial layout helps and exact value is also shown.",
+      "limits": "No clickable label outside the ring; drag begins anywhere outside the dead center and can change value on pointer-down. Requires CSS/render audit for touch target, but source exposes slider ARIA and keyboard."
+    },
+    "searchTags": [
+      "radial-slider",
+      "svg-arc",
+      "flick-inertia",
+      "comet-tail",
+      "keyboard-range",
+      "numeric-control"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/WakeSlider",
+    "description": "Full-width slider track contains 32 default thin bars and a full-track transparent slider button; lit bars encode value while a speed wake changes bar heights behind the moving value.",
+    "interaction": "Pointer down immediately maps X to range and captures pointer; drag continues, RTL reverses mapping. Arrow keys step, Page keys jump ten steps, Home/End set bounds. Snap includes a short final partial step at max.",
+    "motion": "Motion spring smooths head percentage; smoothed velocity controls a directional cosine-squared bar wake and optional crest. Reduced motion renders bars at rest height and suppresses wake; bar fill still tracks value. Pointer is not a thumb drag target; the whole track is the target.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Labeled creative range where a visible numeric value accompanies the control.",
+      "limits": "Without showValue the exact value is hidden visually though exposed in ARIA. Reduced motion flattens bars. Slider button spans the track, so interaction target is broad; touch-action is none."
+    },
+    "searchTags": [
+      "range-slider",
+      "bar-field",
+      "velocity-wake",
+      "rtl",
+      "step-snap",
+      "keyboard-control"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/CodeSlots",
+    "description": "One-time-code editor uses a single visually hidden numeric input and draws each digit into separate animated slots.",
+    "interaction": "Typing, paste and one-time-code autofill filter digits; arrows/Home/End move active slot, Backspace/Delete clear, mouse-down selects a slot. onChange fires for code edits; onComplete only on incomplete-to-full transition. Success locks input; error drains filled digits from right to left then clears the value.",
+    "motion": "Digits spring-rise with per-slot cascade; caret follows active slot and compensates for still-moving digits. Success washes a veil across slots, sinks digits and raises a check; leaving success reverses. Reduced motion jumps slot/caret/check values and removes cascade; error clear still waits 300ms.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Secure authentication entry when server validation, expiry and resend are implemented by parent.",
+      "limits": "No verification/service lifecycle here. Slot text is aria-hidden; one-time input count/accepted message is live. Mask option substitutes bullets in visible slots. Treat values as secrets."
+    },
+    "searchTags": [
+      "otp-input",
+      "one-time-code",
+      "paste",
+      "autofill",
+      "slot-cascade",
+      "verification-callback"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/DodgeField",
+    "description": "Wrapper around a child in a fixed-height field; the child flees pointer proximity along both axes or one axis.",
+    "interaction": "Only active when media query reports fine hover pointer; listens globally to pointermove/scroll. Radius and reach shape flee vector with clamped or reflected walls. Dodge count increments once per entry into inner 55% radius; leaving full radius rearms. At patience it relents; click catches it for 760ms then resets count. Touch/coarse pointer gets no dodge and optional notice.",
+    "motion": "RAF measures pointer-to-field-center then Motion springs mover away and back. Reduced motion jumps to center; disabled/caught/relented stop fleeing. CSS removes child label blur/press transforms for reduced motion.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Nonessential desktop-only game or playful demo with an ordinary accessible action.",
+      "limits": "It intentionally evades pointer and touch does not trigger it. Function-child renders must provide semantics; default button keeps click-to-catch. Avoid CTAs/forms."
+    },
+    "searchTags": [
+      "desktop-pointer-dodge",
+      "fine-pointer-only",
+      "patience-state",
+      "catch-reset",
+      "wrapper",
+      "playful-demo"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/LatticeLoader",
+    "description": "A status row pairs a text label, 3×3/4×4 patterned cell lattice and stopwatch; named patterns define cell order, loop, scale and terminal check/cross masks.",
+    "interaction": "Caller supplies working/done/error status and optional elapsed seconds. Without elapsed, interval measures time from entry into working. The animation conveys activity, not percent complete. Grid values normalize to 3 or 4; custom patterns can specify cells and timing.",
+    "motion": "CSS cell opacity animations repeat on pattern delays while working; terminal state hides running layer and shows fixed mark cells. Reduced motion still loops but synchronizes delays and slows cells to 1.4s; it does not freeze animation. No JS motion hook.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Compact honest task-status row with label and elapsed time.",
+      "limits": "`markRef.current` maps working to previous terminal state; expected statuses are working/done/error. Pattern/marks are decorative and must not be read as progress. Ensure caller does not pass unsupported status or custom grid."
+    },
+    "searchTags": [
+      "status-loader",
+      "patterned-grid",
+      "stopwatch",
+      "done-error-mark",
+      "css-loop",
+      "reduced-motion-slowdown"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/ScrubField",
+    "description": "Compact labeled chip with live numeric input, optional progress fill and transient delta badge; drag bends display outside bounds while committed value clamps.",
+    "interaction": "Pointer drag starts after 3px mouse/8px touch, maps horizontal delta to step/sensitivity, Shift coarse-multiplies and Alt fine-multiplies. Pointer cancel/Escape restore drag-start value; release commits only if moved. Click without movement focuses editable decimal input. Arrow/Page/Home/End commit by keyboard; blur parses typed number and commits.",
+    "motion": "A MotionValue display can rubber-band logarithmically past min/max then spring back on release; chip leans toward overshoot and delta ghost follows pointer. Reduced motion removes lean and snaps return; fill/value remain. `showDirty` compares current value to defaultValue.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Short numeric parameter control with drag plus direct typing.",
+      "limits": "Controlled mode still updates local value and then adopts changed prop; parent must echo changes. Drag sensitivity is unit/pixel and no RTL branch. Input parser strips nonnumeric chars; use only numeric ranges and clear labels."
+    },
+    "searchTags": [
+      "numeric-scrubber",
+      "inline-spinbutton",
+      "drag-and-type",
+      "rubber-band",
+      "fine-coarse-modifier",
+      "parameter-control"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/FuseButton",
+    "description": "Two overlaid native button faces switch idle→armed→settled while WAAPI drains either a line or SVG outline fuse.",
+    "interaction": "Idle click calls onCommit('press') by default and opens Undo; commitOn='fuseEnd' delays callback until timer ends. Undo calls onUndo, stops fuse and returns idle. Escape undoes. Hover pause arms only after leaving once; hidden tab pauses. Expiry calls onFuseEnd, optionally commits, then resets or stays settled.",
+    "motion": "Fuse is a linear WAAPI animation with duration undoWindow; labels crossfade. Keyboard input sets instant state to suppress some face transition. No reduced-motion check; fuse still drains and focus moves to undo.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Real reversible action with parent-owned undo/commit semantics.",
+      "limits": "Default commit happens immediately on press; Undo must truly reverse it. `settle='stay'` locks wrapper. No timeout pause for blur, only hidden visibility and mouse hover."
+    },
+    "searchTags": [
+      "undo-window",
+      "waapi-fuse",
+      "reversible-action",
+      "escape-undo",
+      "focus-transfer",
+      "commit-policy"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/WarmTooltip",
+    "description": "Tooltip group portals one shared tooltip into document.body; it measures content, anchors to trigger and positions/clamps it within viewport. Arrow follows anchor point.",
+    "interaction": "Mouse hover waits cold delay; siblings open instantly while group is warm. Leaving gets 80ms grace; outside press, blur or Escape hides. Focus-visible opens instantly. Touch press opens after longPress; movement >10px cancels and fired long-press suppresses click. Group warm window begins at closing.",
+    "motion": "Cold tooltip fades/scales from configured side; moving between group triggers springs position and swaps content directionally. Pointer travel velocity leans it. Reduced motion removes transform/lean/blur and sets content swap duration zero, but cold tooltip still animates opacity via presence.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Short supplemental hint on an already understandable control.",
+      "limits": "Must receive one element child to clone for aria-describedby. Tooltip portal is outside trigger subtree, so interacting/clicking the tooltip counts as outside. Essential instructions cannot depend on hover; side is not auto-flipped, only position is clamped."
+    },
+    "searchTags": [
+      "grouped-tooltip",
+      "warm-delay",
+      "portal-positioning",
+      "focus-visible",
+      "touch-long-press",
+      "velocity-lean"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/SlideCommit",
+    "description": "Full-width track with a draggable clipped capsule; slide to the end invokes async-capable confirmation and transitions to pending/done/error.",
+    "interaction": "Pointer can start anywhere on track; drag captures pointer. End key commits; arrows move 10% and right at endpoint commits; Home/Escape reset. No Enter/Space handler. onConfirm may return Promise or throw; pending displays at least 300ms, success calls onDone, rejection calls onError(reason).",
+    "motion": "Incomplete drag springs home with velocity/bounce. Pending spins. Success returns the handle while expanding content into a done pill; error shakes and returns home after delay. Reduced motion shortens travel, removes swell/dip and some scaling but spinner CSS may continue.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Deliberate, async-confirmed action if the product has a clear conventional alternative.",
+      "limits": "Current key bindings omit Space/Enter despite role=slider; source uses End to commit. Success depends on promise resolution, not merely reaching endpoint. Error state permits another attempt."
+    },
+    "searchTags": [
+      "slide-to-confirm",
+      "async-action",
+      "promise-state",
+      "keyboard-range",
+      "pending-spinner",
+      "success-pill"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/RubberSegment",
+    "description": "Segmented choice with a clipped capsule thumb that stretches across the destination gap, then lands with optional squash; supports direct choice and optional thumb drag.",
+    "interaction": "Each item is a native button in a radiogroup with roving tab stop. Arrow keys clamp to first/last, Home/End jump; selection calls onChange(value,index). With draggable=true only the selected thumb is draggable; movement starts after 4px and tracks with edge rubber-band, then picks the nearest slot using velocity-projected landing. Pointer cancel returns to the committed slot. ResizeObserver and font readiness remeasure item bounds.",
+    "motion": "A clipped overlay reveals the active item. Click/keyboard selection dilates the travel shape then lands with optional squash; drag release can use a momentum spring and directional squash. speed scales durations; stretch, squash and glide tune travel. Reduced motion jumps for click/keyboard, clamps drag without rubber, and jumps on release; pointer press scale is suppressed.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A small mutually exclusive set of view modes or filters where direct selection is more useful than a native select.",
+      "limits": "Arrows do not wrap and disabled disables the whole group. Controlled callers must echo value. Items need stable unique values; keep the choices short enough to fit."
+    },
+    "searchTags": [
+      "segmented-control",
+      "radiogroup",
+      "draggable-thumb",
+      "flick-selection",
+      "spring-physics",
+      "view-mode"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/PulseHeart",
+    "description": "Like/favorite button with heart-to-dot contraction, color change, pill pulse and optional rolling numeric count.",
+    "interaction": "Native pressed-state button toggles controlled/default liked state and increments/decrements local count; count prop changes resynchronize it. onChange receives (nextLiked,nextCount). Disabled blocks pointer and click. Pointer activation runs animation; keyboard/assistive activation changes instantly. Visible count is aria-hidden and a hidden label announces label plus current count.",
+    "motion": "Pointer toggle uses requestAnimationFrame to contract icon toward a dot, switch liked state near 40% progress, pulse pill, then expand; optional count rolls only when exactly one formatted digit changes. Outline/solid and heart/star/thumb icons are supported. Reduced motion skips pointer animation and CSS transitions, including count roll. Overlapping clicks are ignored until active animation finishes; changes during the animation reconcile at completion.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A favorite action on a user-owned item when a meaningful persisted count or personal state exists.",
+      "limits": "Count is local state initialized/synchronized from count; this is not backend persistence. Provide a meaningful label and truthful count; avoid implying social proof from demo values."
+    },
+    "searchTags": [
+      "like-button",
+      "favorite",
+      "heart-pulse",
+      "pill-feedback",
+      "count-roll",
+      "pressed-state"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/SpringCheck",
+    "description": "Task row checkbox whose box fills, tick draws, label dims, and directional strike line crosses the text.",
+    "interaction": "One native button is given checkbox role and aria-checked; click toggles controlled/default state and calls onChange(next). Keyboard activation comes from button behavior. Pointer activation springs; keyboard activation is instant. Disabled uses native disabled. Visible label is button text; ariaLabel can override it.",
+    "motion": "A shared Motion value drives box swell, fill scale, SVG path draw, label opacity and delayed strike line with left/center/right/none origin. Spring damping derives from bounce; visual duration is 200ms. useReducedMotion jumps to the endpoint; CSS also removes press scaling but retains ring opacity hover transition.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A lightweight task-completion row or checklist item.",
+      "limits": "Supply a visible label. Strike and dimming are decoration; checked state is aria-checked. Do not use as a substitute for form checkbox group semantics."
+    },
+    "searchTags": [
+      "checkbox",
+      "task-row",
+      "check-draw",
+      "strike-through",
+      "spring-feedback",
+      "completion"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/PeekRating",
+    "description": "Star/heart/bolt rating whose pointer preview lights and lifts a wave of values with an optional label tip.",
+    "interaction": "Radiogroup with roving-tabindex radio buttons (or read-only img). Mouse hover previews; pointer capture lets mouse/touch drag across values then commit on release. Touch clears preview afterward. Arrow keys adjust, Home/End choose bounds, Delete/Backspace clears if allowed, Space/Enter toggles focused value. onPreview reports null or 1-based value; onChange reports committed value. Window blur/hidden resets preview. RTL reverses pointer mapping.",
+    "motion": "Preview lights values through hovered one, lifts them visually and magnifies hovered glyph; optional tip follows hovered slot. Commit uses a 300ms WAAPI pop on final selected glyph. Star/heart/bolt or custom icon supported. Reduced motion disables lift/pop; tip still fades. Coarse pointer slots enforce at least 44px targets.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "A compact satisfaction rating or feedback form where visitors have a clear scale and labels.",
+      "limits": "Supply meaningful group text and scale labels. Disabled sets pointer-events:none. Read-only label is generated as value of count; hover tip is aria-hidden. Not customer-proof data by itself."
+    },
+    "searchTags": [
+      "rating",
+      "radiogroup",
+      "star-preview",
+      "drag-to-rate",
+      "feedback-form",
+      "read-only-rating"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  },
+  {
+    "id": "reactbits/Micro/HoldButton",
+    "description": "Hold-to-confirm button with rightward or upward clipped fill, optional wave crest/glow, and a completed state.",
+    "interaction": "Primary pointer or Space/Enter starts a hold; early release drains and calls onTap only if under 250ms and not drift-cancelled. Pointer leaving a 10px padded boundary, cancel, lost capture, blur, hidden tab, or keyboard Escape cancels. Completion after holdTime calls onHold and enters done; resetAfter returns idle. Context menu suppressed; disabled is native.",
+    "motion": "A JS RAF drives CSS progress linearly over holdTime; release eases back over releaseTime. Clipped fill may move right/up with repeating SVG-mask wave crest, optional glow and done pulse. ResizeObserver measures button for wave geometry. Reduced-motion CSS removes press transform and crest, replacing fill sweep with opacity; hold duration and RAF remain.",
+    "flozioFit": {
+      "judgment": "conditional",
+      "use": "Deliberate high-friction confirmation when accidental activation has meaningful consequences.",
+      "limits": "Use the built-in duration hint and offer an equivalent accessible action where needed. No live progress/state is announced; onHold must implement the actual operation. Reduced-motion mode does not shorten hold duration."
+    },
+    "searchTags": [
+      "hold-to-confirm",
+      "progress-fill",
+      "long-press",
+      "destructive-action",
+      "keyboard-hold",
+      "wave-crest"
+    ],
+    "method": "Direct inspection of the pinned JS-CSS component implementation and paired stylesheet, tracing props/state, pointer and keyboard handlers, rendering/animation loop, lifecycle, and reduced-motion behavior. The other three flavor hashes are recorded but their behavior-bearing source has not yet been compared. Findings are source-derived expectations, not live observations."
+  }
+]

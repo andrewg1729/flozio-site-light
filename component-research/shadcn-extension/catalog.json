@@ -1,0 +1,1288 @@
+{
+  "schemaVersion": 1,
+  "library": "shadcn-extension",
+  "officialSite": "https://github.com/BelkacemYerfa/shadcn-extension",
+  "sourceRepository": "https://github.com/BelkacemYerfa/shadcn-extension",
+  "reviewDate": "2026-11-01",
+  "inventoryStatus": "source-reviewed-pinned",
+  "sourceRevision": "d678d7f5493aa480615b4e0200c0255ba92ad8c9",
+  "license": "MIT (apps/extension/LICENSE.md)",
+  "records": [
+    {
+      "id": "timeline",
+      "name": "Timeline",
+      "type": "published extension component",
+      "status": "source-reviewed",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "sourceRevision": "d678d7f5493aa480615b4e0200c0255ba92ad8c9",
+      "officialDocs": "https://shadcn-extension.vercel.app/docs/timeline",
+      "registryEntry": {
+        "name": "timeline",
+        "dependencies": [
+          "class-variance-authority",
+          "lucide-react"
+        ],
+        "files": [
+          {
+            "path": "extension/timeline.tsx",
+            "type": "components:example"
+          }
+        ],
+        "type": "components:extension"
+      },
+      "flavors": [
+        {
+          "name": "default",
+          "sourceFile": "src/registry/default/extension/timeline.tsx",
+          "sourceHash": "502a191fcd09243d98e0fdaa7328547d0c41eb8c8e70a29d02406f53b7c3b4f4"
+        },
+        {
+          "name": "new-york",
+          "sourceFile": "src/registry/new-york/extension/timeline.tsx",
+          "sourceHash": "502a191fcd09243d98e0fdaa7328547d0c41eb8c8e70a29d02406f53b7c3b4f4"
+        }
+      ],
+      "sourceFiles": [
+        "src/registry/default/extension/timeline.tsx",
+        "src/registry/new-york/extension/timeline.tsx",
+        "content/docs/timeline.mdx",
+        "src/registry/default/example/timeline-demo.tsx"
+      ],
+      "sourceHashes": {
+        "src/registry/default/extension/timeline.tsx": "502a191fcd09243d98e0fdaa7328547d0c41eb8c8e70a29d02406f53b7c3b4f4",
+        "src/registry/new-york/extension/timeline.tsx": "502a191fcd09243d98e0fdaa7328547d0c41eb8c8e70a29d02406f53b7c3b4f4",
+        "content/docs/timeline.mdx": "f522b8f7effe8cd9c9c8aadf2456ee02694be20bdbb6b752a1c0079298a3a9a7",
+        "src/registry/default/example/timeline-demo.tsx": "6dbcc274ab139f8ad43b8b0f75e5255dcf1698b187e6fd8efd118cfb621c0332"
+      },
+      "appearanceAndBehavior": "Composable vertical event/status list with left/right/center layouts, done/current/default/error/custom dots, primary/secondary headings and connecting done line.",
+      "propsDefaults": "positions left default; item status done/default; dot default/current/done/error/custom and customIcon; heading side right + primary; content side right. Static.",
+      "runtimeDependencies": [
+        "class-variance-authority",
+        "lucide-react"
+      ],
+      "localUiDependencies": [],
+      "registryDependencies": [],
+      "limitations": "Analysis is source-grounded, not runtime verified. Radix/base shadcn semantics delegated to imported dependencies.",
+      "flozioFit": "candidate: genuine project milestones or onboarding progress.",
+      "tags": [
+        "timeline",
+        "react",
+        "shadcn-extension"
+      ]
+    },
+    {
+      "id": "tree-view",
+      "name": "Tree View",
+      "type": "published extension component",
+      "status": "source-reviewed",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "sourceRevision": "d678d7f5493aa480615b4e0200c0255ba92ad8c9",
+      "officialDocs": "https://shadcn-extension.vercel.app/docs/tree-view",
+      "registryEntry": {
+        "name": "tree-view",
+        "dependencies": [
+          "@tanstack/react-virtual",
+          "use-resize-observer"
+        ],
+        "registryDependencies": [
+          "tree-view-api"
+        ],
+        "files": [
+          {
+            "path": "extension/tree-view.tsx",
+            "type": "components:example"
+          }
+        ],
+        "type": "components:extension"
+      },
+      "flavors": [
+        {
+          "name": "default",
+          "sourceFile": "src/registry/default/extension/tree-view.tsx",
+          "sourceHash": "0e0b7bbee91c7a1e3fd8cb31aa9416a629fe619470abff9cb4ab36c0dcea9402"
+        },
+        {
+          "name": "new-york",
+          "sourceFile": "src/registry/new-york/extension/tree-view.tsx",
+          "sourceHash": "0e0b7bbee91c7a1e3fd8cb31aa9416a629fe619470abff9cb4ab36c0dcea9402"
+        }
+      ],
+      "sourceFiles": [
+        "src/registry/default/extension/tree-view.tsx",
+        "src/registry/new-york/extension/tree-view.tsx",
+        "content/docs/tree-view.mdx",
+        "src/registry/default/example/tree-view-demo.tsx"
+      ],
+      "sourceHashes": {
+        "src/registry/default/extension/tree-view.tsx": "0e0b7bbee91c7a1e3fd8cb31aa9416a629fe619470abff9cb4ab36c0dcea9402",
+        "src/registry/new-york/extension/tree-view.tsx": "0e0b7bbee91c7a1e3fd8cb31aa9416a629fe619470abff9cb4ab36c0dcea9402",
+        "content/docs/tree-view.mdx": "d70cd1cdd2404f3916c07302c41b1b581d84ae5b12b706744ff2fe4d9e555420",
+        "src/registry/default/example/tree-view-demo.tsx": "b82386afe880d13efb4a4fa0bfb4c16a53715a84c876775893359f89eae55420"
+      },
+      "appearanceAndBehavior": "Virtualized hierarchical file/tree browser with folders/files, nested expansion, selection, optional active indicator, expand-all; root row estimate 40px, overscan 5.",
+      "propsDefaults": "elements required; initialSelectedId; misspelled initialExpendedItems; expandAll; indicator defaults false.",
+      "runtimeDependencies": [
+        "@tanstack/react-virtual",
+        "use-resize-observer"
+      ],
+      "localUiDependencies": [],
+      "registryDependencies": [
+        "tree-view-api"
+      ],
+      "limitations": "Analysis is source-grounded, not runtime verified. Radix/base shadcn semantics delegated to imported dependencies.",
+      "flozioFit": "conditional: genuine nested file/asset navigation; state props are initialization values.",
+      "tags": [
+        "tree-view",
+        "react",
+        "shadcn-extension"
+      ]
+    },
+    {
+      "id": "tree-view-api",
+      "name": "Tree View Api",
+      "type": "tree-view support module",
+      "status": "source-reviewed",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "sourceRevision": "d678d7f5493aa480615b4e0200c0255ba92ad8c9",
+      "officialDocs": null,
+      "registryEntry": {
+        "name": "tree-view-api",
+        "dependencies": [
+          "@radix-ui/react-accordion"
+        ],
+        "uiDependencies": [
+          "button",
+          "scroll-area"
+        ],
+        "files": [
+          {
+            "path": "extension/tree-view-api.tsx",
+            "type": "components:example"
+          }
+        ],
+        "type": "components:extension"
+      },
+      "flavors": [
+        {
+          "name": "default",
+          "sourceFile": "src/registry/default/extension/tree-view-api.tsx",
+          "sourceHash": "4fc4232cf12a3ddcbd994d41f28154be341e50151ce4149cce84f2b65f13eb71"
+        },
+        {
+          "name": "new-york",
+          "sourceFile": "src/registry/new-york/extension/tree-view-api.tsx",
+          "sourceHash": "0aac30c1a62fec11760c3ac0d5864157c70898b883e6e1f3ef2de4967eb5b96d"
+        }
+      ],
+      "sourceFiles": [
+        "src/registry/default/extension/tree-view-api.tsx",
+        "src/registry/new-york/extension/tree-view-api.tsx"
+      ],
+      "sourceHashes": {
+        "src/registry/default/extension/tree-view-api.tsx": "4fc4232cf12a3ddcbd994d41f28154be341e50151ce4149cce84f2b65f13eb71",
+        "src/registry/new-york/extension/tree-view-api.tsx": "0aac30c1a62fec11760c3ac0d5864157c70898b883e6e1f3ef2de4967eb5b96d"
+      },
+      "appearanceAndBehavior": "Supporting tree-state composition: Radix accordion folders, selected items, expand/collapse controls, file rows and optional active indicator.",
+      "propsDefaults": "TreeViewElement id/name/isSelectable/children; initial selection/expanded IDs; icons; dir.",
+      "runtimeDependencies": [
+        "@radix-ui/react-accordion"
+      ],
+      "localUiDependencies": [
+        "button",
+        "scroll-area"
+      ],
+      "registryDependencies": [],
+      "limitations": "Internal support API, not a separately documented component.",
+      "flozioFit": "support utility for TreeView, not standalone docs component.",
+      "tags": [
+        "tree-view-api",
+        "react",
+        "shadcn-extension"
+      ]
+    },
+    {
+      "id": "file-upload",
+      "name": "File Upload",
+      "type": "published extension component",
+      "status": "source-reviewed",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "sourceRevision": "d678d7f5493aa480615b4e0200c0255ba92ad8c9",
+      "officialDocs": "https://shadcn-extension.vercel.app/docs/file-upload",
+      "registryEntry": {
+        "name": "file-upload",
+        "dependencies": [
+          "react-dropzone",
+          "sonner"
+        ],
+        "uiDependencies": [
+          "button",
+          "input"
+        ],
+        "files": [
+          {
+            "path": "extension/file-upload.tsx",
+            "type": "components:example"
+          }
+        ],
+        "type": "components:extension"
+      },
+      "flavors": [
+        {
+          "name": "default",
+          "sourceFile": "src/registry/default/extension/file-upload.tsx",
+          "sourceHash": "daa9920ca3ef897fb0a1d34d7f9c700a49df434bb82d18690208e358b8510067"
+        },
+        {
+          "name": "new-york",
+          "sourceFile": "src/registry/new-york/extension/file-upload.tsx",
+          "sourceHash": "2384f19dfce1fe59ab1b1eb1fe12993d65fba25e7a826d35e1b31884f05f5972"
+        }
+      ],
+      "sourceFiles": [
+        "src/registry/default/extension/file-upload.tsx",
+        "src/registry/new-york/extension/file-upload.tsx",
+        "content/docs/file-upload.mdx",
+        "src/registry/default/example/file-upload-demo.tsx"
+      ],
+      "sourceHashes": {
+        "src/registry/default/extension/file-upload.tsx": "daa9920ca3ef897fb0a1d34d7f9c700a49df434bb82d18690208e358b8510067",
+        "src/registry/new-york/extension/file-upload.tsx": "2384f19dfce1fe59ab1b1eb1fe12993d65fba25e7a826d35e1b31884f05f5972",
+        "content/docs/file-upload.mdx": "7cee687995e4f53fe95f51238232862a929ad8ab7a0f50532387b21a30d4201d",
+        "src/registry/default/example/file-upload-demo.tsx": "50acf15411f3ce1c0d817292442ff35f7446465491e81a43577a22e9e6448dde"
+      },
+      "appearanceAndBehavior": "Controlled drag/drop multi-file upload with file list/previews, keyboard-active item navigation, per-file removal and error toasts.",
+      "propsDefaults": "value:File[]|null; onValueChange required; dropzoneOptions; accept defaults image extensions; maxSize 4MiB; maxFiles 0/unlimited; multiple true; reSelect false; orientation vertical.",
+      "runtimeDependencies": [
+        "react-dropzone",
+        "sonner"
+      ],
+      "localUiDependencies": [
+        "button",
+        "input"
+      ],
+      "registryDependencies": [],
+      "limitations": "Analysis is source-grounded, not runtime verified. Radix/base shadcn semantics delegated to imported dependencies.",
+      "flozioFit": "candidate: real media attachment with upload/storage/error behavior.",
+      "tags": [
+        "file-upload",
+        "react",
+        "shadcn-extension"
+      ]
+    },
+    {
+      "id": "multi-select",
+      "name": "Multi Select",
+      "type": "published extension component",
+      "status": "source-reviewed",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "sourceRevision": "d678d7f5493aa480615b4e0200c0255ba92ad8c9",
+      "officialDocs": "https://shadcn-extension.vercel.app/docs/multi-select",
+      "registryEntry": {
+        "name": "multi-select",
+        "dependencies": [
+          "command",
+          "cmdk"
+        ],
+        "uiDependencies": [
+          "badge",
+          "command"
+        ],
+        "files": [
+          {
+            "path": "extension/multi-select.tsx",
+            "type": "components:example"
+          }
+        ],
+        "type": "components:extension"
+      },
+      "flavors": [
+        {
+          "name": "default",
+          "sourceFile": "src/registry/default/extension/multi-select.tsx",
+          "sourceHash": "a3db6dfe49e9d4afc3243255ecd848df84c81caf9407dc980f8f1cb0a418ca62"
+        },
+        {
+          "name": "new-york",
+          "sourceFile": "src/registry/new-york/extension/multi-select.tsx",
+          "sourceHash": "c3ec62ea9403db504fa220a21b9f99c342428c02e27203de7ad1149aaf2d0b50"
+        }
+      ],
+      "sourceFiles": [
+        "src/registry/default/extension/multi-select.tsx",
+        "src/registry/new-york/extension/multi-select.tsx",
+        "content/docs/multi-select.mdx",
+        "src/registry/default/example/multi-select-demo.tsx"
+      ],
+      "sourceHashes": {
+        "src/registry/default/extension/multi-select.tsx": "a3db6dfe49e9d4afc3243255ecd848df84c81caf9407dc980f8f1cb0a418ca62",
+        "src/registry/new-york/extension/multi-select.tsx": "c3ec62ea9403db504fa220a21b9f99c342428c02e27203de7ad1149aaf2d0b50",
+        "content/docs/multi-select.mdx": "4338a27715821cd8a5c578d6577c1a237bcb09247db8a26c9f780a691e6f6b1f",
+        "src/registry/default/example/multi-select-demo.tsx": "f278dc2a4bf57fff44e1056e84bbfa6d43cbc05485bffdb41eaba078ae402558"
+      },
+      "appearanceAndBehavior": "Searchable multi-value command palette/popover; selected options become removable badges, query filters list and keyboard navigates/selects/removes.",
+      "propsDefaults": "values: MultiSelectValue[]; onValuesChange required; loop defaults false; MultiSelectValue is {value,label}.",
+      "runtimeDependencies": [
+        "command",
+        "cmdk"
+      ],
+      "localUiDependencies": [
+        "badge",
+        "command"
+      ],
+      "registryDependencies": [],
+      "limitations": "Analysis is source-grounded, not runtime verified. Radix/base shadcn semantics delegated to imported dependencies.",
+      "flozioFit": "candidate: actual filters/recipients with clear label and max behavior.",
+      "tags": [
+        "multi-select",
+        "react",
+        "shadcn-extension"
+      ]
+    },
+    {
+      "id": "otp-input",
+      "name": "Otp Input",
+      "type": "published extension component",
+      "status": "source-reviewed",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "sourceRevision": "d678d7f5493aa480615b4e0200c0255ba92ad8c9",
+      "officialDocs": "https://shadcn-extension.vercel.app/docs/otp-input",
+      "registryEntry": {
+        "name": "otp-input",
+        "dependencies": [
+          "react-otp-input"
+        ],
+        "uiDependencies": [
+          "input"
+        ],
+        "files": [
+          {
+            "path": "extension/otp-input.tsx",
+            "type": "components:example"
+          }
+        ],
+        "type": "components:extension"
+      },
+      "flavors": [
+        {
+          "name": "default",
+          "sourceFile": "src/registry/default/extension/otp-input.tsx",
+          "sourceHash": "9344ec74f6f9e2da4c754d2e8fb5e953c369dc5a43addf3dfb1267b9874aeacf"
+        },
+        {
+          "name": "new-york",
+          "sourceFile": "src/registry/new-york/extension/otp-input.tsx",
+          "sourceHash": "8296d3dae04383feb487303e56792ca79265e594a8b365f13ab56f62a4d52455"
+        }
+      ],
+      "sourceFiles": [
+        "src/registry/default/extension/otp-input.tsx",
+        "src/registry/new-york/extension/otp-input.tsx",
+        "content/docs/otp-input.mdx",
+        "src/registry/default/example/otp-input-demo.tsx"
+      ],
+      "sourceHashes": {
+        "src/registry/default/extension/otp-input.tsx": "9344ec74f6f9e2da4c754d2e8fb5e953c369dc5a43addf3dfb1267b9874aeacf",
+        "src/registry/new-york/extension/otp-input.tsx": "8296d3dae04383feb487303e56792ca79265e594a8b365f13ab56f62a4d52455",
+        "content/docs/otp-input.mdx": "e426d1fb76b761dbf564baf018d61dc69bc807f9121405d842dbe3c6a14c280d",
+        "src/registry/default/example/otp-input-demo.tsx": "45fcbc36ab3897e4de3c47ce6fbc8a4b2a0b1891e49c33a9ce938aec4003a102"
+      },
+      "appearanceAndBehavior": "Fixed verification-code inputs delegated to react-otp-input and rendered through shared shadcn Input; wraps responsively.",
+      "propsDefaults": "OTPInputProps except renderInput plus className; default cell width 40px in default, 36px new-york.",
+      "runtimeDependencies": [
+        "react-otp-input"
+      ],
+      "localUiDependencies": [
+        "input"
+      ],
+      "registryDependencies": [],
+      "limitations": "Analysis is source-grounded, not runtime verified. Radix/base shadcn semantics delegated to imported dependencies.",
+      "flozioFit": "conditional: real verification flow only.",
+      "tags": [
+        "otp-input",
+        "react",
+        "shadcn-extension"
+      ]
+    },
+    {
+      "id": "carousel",
+      "name": "Carousel",
+      "type": "published extension component",
+      "status": "source-reviewed",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "sourceRevision": "d678d7f5493aa480615b4e0200c0255ba92ad8c9",
+      "officialDocs": "https://shadcn-extension.vercel.app/docs/carousel",
+      "registryEntry": {
+        "name": "carousel",
+        "dependencies": [
+          "embla-carousel-react",
+          "embla-carousel",
+          "@radix-ui/react-icons"
+        ],
+        "uiDependencies": [
+          "button"
+        ],
+        "files": [
+          {
+            "path": "extension/carousel.tsx",
+            "type": "components:example"
+          }
+        ],
+        "type": "components:extension"
+      },
+      "flavors": [
+        {
+          "name": "default",
+          "sourceFile": "src/registry/default/extension/carousel.tsx",
+          "sourceHash": "a1f2c9d1d946f8c3fb277ada35c2fc29516a45603996854ef50c7601c7c509f2"
+        },
+        {
+          "name": "new-york",
+          "sourceFile": "src/registry/new-york/extension/carousel.tsx",
+          "sourceHash": "4cd1d190d6bb7743b2d56c9cdba0a2fa696242a2022f758f7754f35fc48f3806"
+        }
+      ],
+      "sourceFiles": [
+        "src/registry/default/extension/carousel.tsx",
+        "src/registry/new-york/extension/carousel.tsx",
+        "content/docs/carousel.mdx",
+        "src/registry/default/example/carousel-demo.tsx"
+      ],
+      "sourceHashes": {
+        "src/registry/default/extension/carousel.tsx": "a1f2c9d1d946f8c3fb277ada35c2fc29516a45603996854ef50c7601c7c509f2",
+        "src/registry/new-york/extension/carousel.tsx": "4cd1d190d6bb7743b2d56c9cdba0a2fa696242a2022f758f7754f35fc48f3806",
+        "content/docs/carousel.mdx": "2f8f5e4b5ba5242600723032862af6e3f684da01d579bea4f5e7196c31e6536c",
+        "src/registry/default/example/carousel-demo.tsx": "854cdcb0261d602d4f0430872aa8f34fae5c4c5fda95cd59805c819776f87533"
+      },
+      "appearanceAndBehavior": "Embla carousel context with main rail and synchronized thumbnails, next/previous, active index and selectable thumbs/dots; horizontal/vertical and RTL.",
+      "propsDefaults": "carouselOptions, orientation horizontal default, dir, plugins.",
+      "runtimeDependencies": [
+        "embla-carousel-react",
+        "embla-carousel",
+        "@radix-ui/react-icons"
+      ],
+      "localUiDependencies": [
+        "button"
+      ],
+      "registryDependencies": [],
+      "limitations": "Analysis is source-grounded, not runtime verified. Radix/base shadcn semantics delegated to imported dependencies.",
+      "flozioFit": "candidate: browsable truthful product imagery/screenshots with controls.",
+      "tags": [
+        "carousel",
+        "react",
+        "shadcn-extension"
+      ]
+    },
+    {
+      "id": "breadcrumb",
+      "name": "Breadcrumb",
+      "type": "published extension component",
+      "status": "source-reviewed",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "sourceRevision": "d678d7f5493aa480615b4e0200c0255ba92ad8c9",
+      "officialDocs": "https://shadcn-extension.vercel.app/docs/breadcrumb",
+      "registryEntry": {
+        "name": "breadcrumb",
+        "dependencies": [
+          "@radix-ui/react-popover"
+        ],
+        "uiDependencies": [
+          "button",
+          "popover"
+        ],
+        "files": [
+          {
+            "path": "extension/breadcrumb.tsx",
+            "type": "components:example"
+          }
+        ],
+        "type": "components:extension"
+      },
+      "flavors": [
+        {
+          "name": "default",
+          "sourceFile": "src/registry/default/extension/breadcrumb.tsx",
+          "sourceHash": "f9715c8d62306b04200a35e00efe1549297d0111c1924dbb22af383b7d66df97"
+        },
+        {
+          "name": "new-york",
+          "sourceFile": "src/registry/new-york/extension/breadcrumb.tsx",
+          "sourceHash": "eda83ed348dbed7e98adde8a04378c9a554c874240eee1d0fb5fc41553124440"
+        }
+      ],
+      "sourceFiles": [
+        "src/registry/default/extension/breadcrumb.tsx",
+        "src/registry/new-york/extension/breadcrumb.tsx",
+        "content/docs/breadcrumb.mdx",
+        "src/registry/default/example/breadcrumb-demo.tsx"
+      ],
+      "sourceHashes": {
+        "src/registry/default/extension/breadcrumb.tsx": "f9715c8d62306b04200a35e00efe1549297d0111c1924dbb22af383b7d66df97",
+        "src/registry/new-york/extension/breadcrumb.tsx": "eda83ed348dbed7e98adde8a04378c9a554c874240eee1d0fb5fc41553124440",
+        "content/docs/breadcrumb.mdx": "d4c4ff75cc582cdd212ac6ac719239eac2ba63b4bdf3a463d1bd2dcc0c4a1bda",
+        "src/registry/default/example/breadcrumb-demo.tsx": "99f6a8a77742bd1786f45518f4a9619932a26628adff5c4b9f193a898471545d"
+      },
+      "appearanceAndBehavior": "Hierarchical breadcrumb with collapsed overflow popover and active path selection; horizontal/vertical, direction and button visual variant.",
+      "propsDefaults": "orientation horizontal default; button variant/size, children; path held internally; arrow navigation.",
+      "runtimeDependencies": [
+        "@radix-ui/react-popover"
+      ],
+      "localUiDependencies": [
+        "button",
+        "popover"
+      ],
+      "registryDependencies": [],
+      "limitations": "Analysis is source-grounded, not runtime verified. Radix/base shadcn semantics delegated to imported dependencies.",
+      "flozioFit": "candidate: real nested navigation context.",
+      "tags": [
+        "breadcrumb",
+        "react",
+        "shadcn-extension"
+      ]
+    },
+    {
+      "id": "smart-datetime-input",
+      "name": "Smart Datetime Input",
+      "type": "published extension component",
+      "status": "source-reviewed",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "sourceRevision": "d678d7f5493aa480615b4e0200c0255ba92ad8c9",
+      "officialDocs": "https://shadcn-extension.vercel.app/docs/smart-datetime-input",
+      "registryEntry": {
+        "name": "smart-datetime-input",
+        "dependencies": [
+          "chrono-node",
+          "react-day-picker"
+        ],
+        "uiDependencies": [
+          "popover",
+          "calendar",
+          "input",
+          "button",
+          "scroll-area"
+        ],
+        "files": [
+          {
+            "path": "extension/smart-datetime-input.tsx",
+            "type": "components:example"
+          }
+        ],
+        "type": "components:extension"
+      },
+      "flavors": [
+        {
+          "name": "default",
+          "sourceFile": "src/registry/default/extension/smart-datetime-input.tsx",
+          "sourceHash": "a2821e6e3354e4ab5d357856d69af79dc398e167d3e597a44bacf7149919f887"
+        },
+        {
+          "name": "new-york",
+          "sourceFile": "src/registry/new-york/extension/smart-datetime-input.tsx",
+          "sourceHash": "028b7de815c8b3f12a2a6aec6375d75ed1fb371b67377790edcf4eb5e7824ec9"
+        }
+      ],
+      "sourceFiles": [
+        "src/registry/default/extension/smart-datetime-input.tsx",
+        "src/registry/new-york/extension/smart-datetime-input.tsx",
+        "content/docs/smart-datetime-input.mdx",
+        "src/registry/default/example/smart-datetime-input-demo.tsx"
+      ],
+      "sourceHashes": {
+        "src/registry/default/extension/smart-datetime-input.tsx": "a2821e6e3354e4ab5d357856d69af79dc398e167d3e597a44bacf7149919f887",
+        "src/registry/new-york/extension/smart-datetime-input.tsx": "028b7de815c8b3f12a2a6aec6375d75ed1fb371b67377790edcf4eb5e7824ec9",
+        "content/docs/smart-datetime-input.mdx": "28de364a545b6a6d298dc3fbcaadb6a67abb0e5a327d6724d1b373341f599908",
+        "src/registry/default/example/smart-datetime-input-demo.tsx": "b32500e787c655a1dadd27f3ce53f5e779991b7610ad509ddf1c69424dbe90b8"
+      },
+      "appearanceAndBehavior": "Composite date/time entry with natural-language parse, calendar selection and hour/minute controls; disabled date matcher and local date/time sync.",
+      "propsDefaults": "value?:Date; onValueChange required; disabled?: boolean | (date)=>boolean; placeholder and other input attrs.",
+      "runtimeDependencies": [
+        "chrono-node",
+        "react-day-picker"
+      ],
+      "localUiDependencies": [
+        "popover",
+        "calendar",
+        "input",
+        "button",
+        "scroll-area"
+      ],
+      "registryDependencies": [],
+      "limitations": "Analysis is source-grounded, not runtime verified. Radix/base shadcn semantics delegated to imported dependencies.",
+      "flozioFit": "conditional: real scheduling; timezone and natural language parser semantics must fit product policy.",
+      "tags": [
+        "smart-datetime-input",
+        "react",
+        "shadcn-extension"
+      ]
+    },
+    {
+      "id": "datetime-picker",
+      "name": "Datetime Picker",
+      "type": "published extension component",
+      "status": "source-reviewed",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "sourceRevision": "d678d7f5493aa480615b4e0200c0255ba92ad8c9",
+      "officialDocs": "https://shadcn-extension.vercel.app/docs/datetime-picker",
+      "registryEntry": {
+        "name": "datetime-picker",
+        "dependencies": [
+          "timescape"
+        ],
+        "uiDependencies": [
+          "input"
+        ],
+        "files": [
+          {
+            "path": "extension/datetime-picker.tsx",
+            "type": "components:example"
+          }
+        ],
+        "type": "components:extension"
+      },
+      "flavors": [
+        {
+          "name": "default",
+          "sourceFile": "src/registry/default/extension/datetime-picker.tsx",
+          "sourceHash": "3cb21dae7412d0682eec1546985cbed05f60a470a1f658435ea1dfc388733a41"
+        },
+        {
+          "name": "new-york",
+          "sourceFile": "src/registry/new-york/extension/datetime-picker.tsx",
+          "sourceHash": "2d512b765d78bca69ee374471474f673a28ff8f9bec20db6a2d99303ffda0352"
+        }
+      ],
+      "sourceFiles": [
+        "src/registry/default/extension/datetime-picker.tsx",
+        "src/registry/new-york/extension/datetime-picker.tsx",
+        "content/docs/datetime-picker.mdx",
+        "src/registry/default/example/datetime-picker-demo.tsx"
+      ],
+      "sourceHashes": {
+        "src/registry/default/extension/datetime-picker.tsx": "3cb21dae7412d0682eec1546985cbed05f60a470a1f658435ea1dfc388733a41",
+        "src/registry/new-york/extension/datetime-picker.tsx": "2d512b765d78bca69ee374471474f673a28ff8f9bec20db6a2d99303ffda0352",
+        "content/docs/datetime-picker.mdx": "ea4961af32543330e3fb29faea2ed09f568f107439157c86ea514a9e9896b544",
+        "src/registry/default/example/datetime-picker-demo.tsx": "40b827cad26883482517da2a2ddb83508b3cfa763d41b81871dbbe7468534245"
+      },
+      "appearanceAndBehavior": "Segmented date/time field with month/day/year and hour/minute/AM-PM inputs, slash/colon separators and active-segment highlight.",
+      "propsDefaults": "Date value; default date format month/day/year, time hour/minute/AM-PM; placeholders; onChange; dtOptions defaults now/hour12.",
+      "runtimeDependencies": [
+        "timescape"
+      ],
+      "localUiDependencies": [
+        "input"
+      ],
+      "registryDependencies": [],
+      "limitations": "Analysis is source-grounded, not runtime verified. Radix/base shadcn semantics delegated to imported dependencies.",
+      "flozioFit": "candidate: real date-time setting with timezone/validation policy.",
+      "tags": [
+        "datetime-picker",
+        "react",
+        "shadcn-extension"
+      ]
+    },
+    {
+      "id": "tags-input",
+      "name": "Tags Input",
+      "type": "published extension component",
+      "status": "source-reviewed",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "sourceRevision": "d678d7f5493aa480615b4e0200c0255ba92ad8c9",
+      "officialDocs": "https://shadcn-extension.vercel.app/docs/tags-input",
+      "registryEntry": {
+        "name": "tags-input",
+        "dependencies": [
+          "badge"
+        ],
+        "uiDependencies": [
+          "input",
+          "badge"
+        ],
+        "files": [
+          {
+            "path": "extension/tags-input.tsx",
+            "type": "components:example"
+          }
+        ],
+        "type": "components:extension"
+      },
+      "flavors": [
+        {
+          "name": "default",
+          "sourceFile": "src/registry/default/extension/tags-input.tsx",
+          "sourceHash": "1af13f39e86fdb7b4a123fa57b5640f60613a44b76df526a0d29841ea653db59"
+        },
+        {
+          "name": "new-york",
+          "sourceFile": "src/registry/new-york/extension/tags-input.tsx",
+          "sourceHash": "dd4d26a86518995682839f19488c908781c7197c045d04f3e33938393dd8386d"
+        }
+      ],
+      "sourceFiles": [
+        "src/registry/default/extension/tags-input.tsx",
+        "src/registry/new-york/extension/tags-input.tsx",
+        "content/docs/tags-input.mdx",
+        "src/registry/default/example/tags-input-demo.tsx"
+      ],
+      "sourceHashes": {
+        "src/registry/default/extension/tags-input.tsx": "1af13f39e86fdb7b4a123fa57b5640f60613a44b76df526a0d29841ea653db59",
+        "src/registry/new-york/extension/tags-input.tsx": "dd4d26a86518995682839f19488c908781c7197c045d04f3e33938393dd8386d",
+        "content/docs/tags-input.mdx": "10a101a279758692bd9bd347f8d107a5f885c264048863bce6ce71e12e5fd8b2",
+        "src/registry/default/example/tags-input-demo.tsx": "2c785dac08be08fa9c944d9dc0371a169a3aa6e612c5a7a7eed50f4bbe147703"
+      },
+      "appearanceAndBehavior": "Editable chip field with removable badges, text input and keyboard add/remove/navigation; can disable input/button at configured limits.",
+      "propsDefaults": "value:string[] and onValueChange required; minItems defaults 0; maxItems defaults Infinity; placeholder optional.",
+      "runtimeDependencies": [
+        "badge"
+      ],
+      "localUiDependencies": [
+        "input",
+        "badge"
+      ],
+      "registryDependencies": [],
+      "limitations": "Analysis is source-grounded, not runtime verified. Radix/base shadcn semantics delegated to imported dependencies.",
+      "flozioFit": "candidate: user-defined labels/tags when actual workflow needs them.",
+      "tags": [
+        "tags-input",
+        "react",
+        "shadcn-extension"
+      ]
+    }
+  ],
+  "excludedRecords": [],
+  "completion": {
+    "sourceReviewed": 11,
+    "sourceTotal": 11,
+    "docsComponents": 10,
+    "liveVerified": 0,
+    "sourceGoalStatus": "10/10 documentation extension components plus 1/1 supporting tree-view-api entry reviewed; default/new-york variants compared. Registry dependencies, local UI imports, examples and source hashes captured. MIT; live verification 0."
+  },
+  "accessNotes": "Pinned checkout d678d7f5493aa480615b4e0200c0255ba92ad8c9; official docs and generated registry reconcile to 10 documented components and 11 registry extension payloads (tree-view-api is a TreeView prerequisite). Default/new-york flavors compared; source/style differences recorded.",
+  "inventory": {
+    "docsComponents": 10,
+    "registryExtensionEntries": 11,
+    "treeViewSupportEntries": 1,
+    "sourceReviewed": 11,
+    "flavors": [
+      "default",
+      "new-york"
+    ],
+    "liveVerified": 0
+  },
+  "sharedSourceFiles": [
+    {
+      "path": "LICENSE.md",
+      "sha256": "7de7830285f429ca67994ae75c8d0e5911b95f80cf0930a2668298d291c1cadf",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/LICENSE.md"
+    },
+    {
+      "path": "package.json",
+      "sha256": "8ef8b04d8a0dbf2e68375cfb4b68aa0f4bf1c008181f72dd6e3b074cf6837635",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/package.json"
+    },
+    {
+      "path": "public/registry/index.json",
+      "sha256": "6ffd8ea02976067df08df5120fc98557c597377b6eeae318cace40b4914537b2",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/public/registry/index.json"
+    },
+    {
+      "path": "public/registry/tree-view.json",
+      "sha256": "4afb75f3de13c649d2df4ff0d538bd3555ed363d296040619baba2ab8d50fd1c",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/public/registry/tree-view.json"
+    },
+    {
+      "path": "public/registry/tree-view-api.json",
+      "sha256": "3bbfbae7793941f3e8b607c4980a50674ed184e834a7cd8b441b51ec8a84c217",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/public/registry/tree-view-api.json"
+    },
+    {
+      "path": "src/__registry__/index.tsx",
+      "sha256": "619f2b1da8aeff034ad6e29d95f3846f32bdd054ef4ba24581c1858d276fa9dc",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/__registry__/index.tsx"
+    },
+    {
+      "path": "src/config/docs-config.ts",
+      "sha256": "a8f6b77e3fcd6c1ae24bf0d3f2c698ffb83bc6fd146a242c952ac79f95324b63",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/config/docs-config.ts"
+    },
+    {
+      "path": "src/registry/default/ui/accordion.tsx",
+      "sha256": "cb67646b7b928abbbb7e2d9c8198717389577a70b4dc1e65a0c09d86e1d8dd9f",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/accordion.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/alert.tsx",
+      "sha256": "0474ee4d0a0f95ed578ada1ba19637205d468843bbf8fd81388b3e77d7d564e5",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/alert.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/aspect-ratio.tsx",
+      "sha256": "51a7b96294ad49ffaf6f46a952e706e2b040c0ecad107460a9919f1cdc781530",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/aspect-ratio.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/badge.tsx",
+      "sha256": "5b776e29cf74523d0ec1b6be0ce33840097e89d34c901f831afb07ff53bd6fe8",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/badge.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/button.tsx",
+      "sha256": "99643e9b826017f904002578aaf37b79eefc74fd3dae35c361c54aff1124586a",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/button.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/calendar.tsx",
+      "sha256": "e1dad2a86309da6883956356caa43aebdcabcfed408eb642622215e1b1acdd65",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/calendar.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/card.tsx",
+      "sha256": "07ee2d6876d086bb8b5992f6513a8c92963ff08d2d68c09d098bd8a3f1f746c9",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/card.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/collapsible.tsx",
+      "sha256": "0be1d5082be6ce6a06e0f67accb38ef50e981f111187e3954d0a1bca062f52e1",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/collapsible.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/command.tsx",
+      "sha256": "7581750a2ffc0be4668aca9acd40045f43229bf1c9f8413c890f8f6e6e76ec34",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/command.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/dialog.tsx",
+      "sha256": "7e57c206f4fa38db6bfaec5d4e48dfb9236946c077c864e22af1047eac2d954f",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/dialog.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/drawer.tsx",
+      "sha256": "8ea479337ddcf9bcc294a1e146cc3388ee45d5e2efaa86f92ce0573a5c5a28a9",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/drawer.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/dropdown-menu.tsx",
+      "sha256": "3fc3b8daa2446858077266604170ba060de35db32f78842cdbac599e265ce00c",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/dropdown-menu.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/form.tsx",
+      "sha256": "d6c62f128eb83d5b59290198ddd282414623bf9fc66724685485dd13d1f89a8e",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/form.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/input.tsx",
+      "sha256": "3b09ee25c1c65e8890236eb3df0bb7b664f21ca694481815b955cbe6fdf25b22",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/input.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/label.tsx",
+      "sha256": "beb4ba14b00e7aec2920c4bf7fa7568214ec2cd49b160cb8af7d8aa791d25a35",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/label.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/popover.tsx",
+      "sha256": "b6b8b11c2f56b275b4f27404dc5abfc9f95ff9acd7fc4e43c758de023f15790b",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/popover.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/resizable.tsx",
+      "sha256": "c8174ed8a32e800ae44a9c0e42de073d782f44059b70cd79601e5beddcbb860f",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/resizable.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/scroll-area.tsx",
+      "sha256": "7a1ffc9b5983bd0b77d2c58693f98e3c4c4f776aa25c1768aecbb96843182efb",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/scroll-area.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/select.tsx",
+      "sha256": "42add9f016b36d9a19a229ee02a3ecfe409eaf69ca540226e0362387426a43ac",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/select.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/sheet.tsx",
+      "sha256": "807ff30563f337fdd0607d16ac485601e91e6e2c1d575d358ee541973a4156bb",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/sheet.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/skeleton.tsx",
+      "sha256": "72f65ca8c456b0e33367d8e636d75ec4938c0d4020971385fee40b135662b5d1",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/skeleton.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/sonner.tsx",
+      "sha256": "9eefb21954cb036d002e68ec2f521b2c09ddc7889f6bf69b2e7cb406b0003a34",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/sonner.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/table.tsx",
+      "sha256": "13654854370395b823de016d73b39b7d664f5aee877268a4cc3a1f3c449fb63d",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/table.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/tabs.tsx",
+      "sha256": "db5a6531fe3817d22f7312d8dbbb62750eeee70f5340327a01beeb3d5b628946",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/tabs.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/textarea.tsx",
+      "sha256": "9267c076024e72c8e56cfe65c3d0afcfc24cf0556f4669f9f2be17c05d04ecc9",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/textarea.tsx"
+    },
+    {
+      "path": "src/registry/default/ui/tooltip.tsx",
+      "sha256": "f3f9ed45df76c5ba001b8135c11f83926372518530b21d25cc1f29d33910c537",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/ui/tooltip.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/accordion.tsx",
+      "sha256": "b0666613d85baa4aed16af814655767ce9977b4a80f4930e4a6f6566b3e22306",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/accordion.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/alert.tsx",
+      "sha256": "de641f164f2b14d328dd54acb4dd249cc72e55b5c01d4a67bcec991b1f297338",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/alert.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/aspect-ratio.tsx",
+      "sha256": "51a7b96294ad49ffaf6f46a952e706e2b040c0ecad107460a9919f1cdc781530",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/aspect-ratio.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/badge.tsx",
+      "sha256": "3ae831f631bc3bd177fc4ecdfdfdf963bdf9b6e3c9bee0a353b2463b5bafd64e",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/badge.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/button.tsx",
+      "sha256": "252a4a469fed71c6ed59229add04f42fe0ba1bd34aea420e5709748255b21aba",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/button.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/calendar.tsx",
+      "sha256": "ec1d37ed2f59e11c06b544eb807463411fc4d69288e7f2534a285aed992eba55",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/calendar.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/card.tsx",
+      "sha256": "a241894ca231537d3be9f104c0171b2f07db21a84b6ac65964150b129169ce08",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/card.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/collapsible.tsx",
+      "sha256": "0be1d5082be6ce6a06e0f67accb38ef50e981f111187e3954d0a1bca062f52e1",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/collapsible.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/command.tsx",
+      "sha256": "90e1d52c8b9cb7b371cee72761ec15aaa609a72911cc866174d7ec7a175c127f",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/command.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/dialog.tsx",
+      "sha256": "4f31580047d7418fb3e566c16028658ac951d2cee045ff12bae09f2e6825c7dc",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/dialog.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/drawer.tsx",
+      "sha256": "8ea479337ddcf9bcc294a1e146cc3388ee45d5e2efaa86f92ce0573a5c5a28a9",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/drawer.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/dropdown-menu.tsx",
+      "sha256": "456c7528292036aa0fdb8da0d66815dfb1a5e99569e11924080e5f615f792854",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/dropdown-menu.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/form.tsx",
+      "sha256": "598c2be876b8fbb278d0817b9926d62d4934a7ead287d127b422762879466ddd",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/form.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/input.tsx",
+      "sha256": "4ee1c239851691038ddef07a1cac8f3d348a35ff5816ecc296d20c9803b1c3de",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/input.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/label.tsx",
+      "sha256": "beb4ba14b00e7aec2920c4bf7fa7568214ec2cd49b160cb8af7d8aa791d25a35",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/label.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/popover.tsx",
+      "sha256": "514384a02d8d04b5b28316ba84b41fd2c442bcf626ae8e0ad93f5b07cffe5dcd",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/popover.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/resizable.tsx",
+      "sha256": "c8174ed8a32e800ae44a9c0e42de073d782f44059b70cd79601e5beddcbb860f",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/resizable.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/scroll-area.tsx",
+      "sha256": "7a1ffc9b5983bd0b77d2c58693f98e3c4c4f776aa25c1768aecbb96843182efb",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/scroll-area.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/select.tsx",
+      "sha256": "2e9ab624dea6f63bd425d228be763f04e5ab779c85f15e93c91bb5b165be5165",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/select.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/sheet.tsx",
+      "sha256": "3452e0886f5fc709710099b4b3e9aeb3542a828017eb52f82cc91e572aced8ef",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/sheet.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/skeleton.tsx",
+      "sha256": "ce9816d91223d72ebe913ec0b6c1fa35324136a7fa34f75cdebb756a355316fe",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/skeleton.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/sonner.tsx",
+      "sha256": "9eefb21954cb036d002e68ec2f521b2c09ddc7889f6bf69b2e7cb406b0003a34",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/sonner.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/table.tsx",
+      "sha256": "b6aaaca1d4d7e11253a51cb3f8bb73e7342dc40f5510e191e5d74b3b56ded3c1",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/table.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/tabs.tsx",
+      "sha256": "97b34c500340ce702502e13ddad77f87e79a9dd14f8df7ec0c32396019c8b301",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/tabs.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/textarea.tsx",
+      "sha256": "82fe63f5316fc0d37f287574cc86d9ad7bf01948c99723e954217007687eafb3",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/textarea.tsx"
+    },
+    {
+      "path": "src/registry/new-york/ui/tooltip.tsx",
+      "sha256": "e61d5fa00dc1b8b0b4c714288cfd16f9a128e605464680e3ab45186bed3fefbe",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/ui/tooltip.tsx"
+    },
+    {
+      "path": "src/registry/default/extension/timeline.tsx",
+      "sha256": "502a191fcd09243d98e0fdaa7328547d0c41eb8c8e70a29d02406f53b7c3b4f4",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/extension/timeline.tsx"
+    },
+    {
+      "path": "src/registry/new-york/extension/timeline.tsx",
+      "sha256": "502a191fcd09243d98e0fdaa7328547d0c41eb8c8e70a29d02406f53b7c3b4f4",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/extension/timeline.tsx"
+    },
+    {
+      "path": "content/docs/timeline.mdx",
+      "sha256": "f522b8f7effe8cd9c9c8aadf2456ee02694be20bdbb6b752a1c0079298a3a9a7",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/content/docs/timeline.mdx"
+    },
+    {
+      "path": "src/registry/default/example/timeline-demo.tsx",
+      "sha256": "6dbcc274ab139f8ad43b8b0f75e5255dcf1698b187e6fd8efd118cfb621c0332",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/example/timeline-demo.tsx"
+    },
+    {
+      "path": "src/registry/default/extension/tree-view.tsx",
+      "sha256": "0e0b7bbee91c7a1e3fd8cb31aa9416a629fe619470abff9cb4ab36c0dcea9402",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/extension/tree-view.tsx"
+    },
+    {
+      "path": "src/registry/new-york/extension/tree-view.tsx",
+      "sha256": "0e0b7bbee91c7a1e3fd8cb31aa9416a629fe619470abff9cb4ab36c0dcea9402",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/extension/tree-view.tsx"
+    },
+    {
+      "path": "content/docs/tree-view.mdx",
+      "sha256": "d70cd1cdd2404f3916c07302c41b1b581d84ae5b12b706744ff2fe4d9e555420",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/content/docs/tree-view.mdx"
+    },
+    {
+      "path": "src/registry/default/example/tree-view-demo.tsx",
+      "sha256": "b82386afe880d13efb4a4fa0bfb4c16a53715a84c876775893359f89eae55420",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/example/tree-view-demo.tsx"
+    },
+    {
+      "path": "src/registry/default/extension/tree-view-api.tsx",
+      "sha256": "4fc4232cf12a3ddcbd994d41f28154be341e50151ce4149cce84f2b65f13eb71",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/extension/tree-view-api.tsx"
+    },
+    {
+      "path": "src/registry/new-york/extension/tree-view-api.tsx",
+      "sha256": "0aac30c1a62fec11760c3ac0d5864157c70898b883e6e1f3ef2de4967eb5b96d",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/extension/tree-view-api.tsx"
+    },
+    {
+      "path": "src/registry/default/extension/file-upload.tsx",
+      "sha256": "daa9920ca3ef897fb0a1d34d7f9c700a49df434bb82d18690208e358b8510067",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/extension/file-upload.tsx"
+    },
+    {
+      "path": "src/registry/new-york/extension/file-upload.tsx",
+      "sha256": "2384f19dfce1fe59ab1b1eb1fe12993d65fba25e7a826d35e1b31884f05f5972",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/extension/file-upload.tsx"
+    },
+    {
+      "path": "content/docs/file-upload.mdx",
+      "sha256": "7cee687995e4f53fe95f51238232862a929ad8ab7a0f50532387b21a30d4201d",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/content/docs/file-upload.mdx"
+    },
+    {
+      "path": "src/registry/default/example/file-upload-demo.tsx",
+      "sha256": "50acf15411f3ce1c0d817292442ff35f7446465491e81a43577a22e9e6448dde",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/example/file-upload-demo.tsx"
+    },
+    {
+      "path": "src/registry/default/extension/multi-select.tsx",
+      "sha256": "a3db6dfe49e9d4afc3243255ecd848df84c81caf9407dc980f8f1cb0a418ca62",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/extension/multi-select.tsx"
+    },
+    {
+      "path": "src/registry/new-york/extension/multi-select.tsx",
+      "sha256": "c3ec62ea9403db504fa220a21b9f99c342428c02e27203de7ad1149aaf2d0b50",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/extension/multi-select.tsx"
+    },
+    {
+      "path": "content/docs/multi-select.mdx",
+      "sha256": "4338a27715821cd8a5c578d6577c1a237bcb09247db8a26c9f780a691e6f6b1f",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/content/docs/multi-select.mdx"
+    },
+    {
+      "path": "src/registry/default/example/multi-select-demo.tsx",
+      "sha256": "f278dc2a4bf57fff44e1056e84bbfa6d43cbc05485bffdb41eaba078ae402558",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/example/multi-select-demo.tsx"
+    },
+    {
+      "path": "src/registry/default/extension/otp-input.tsx",
+      "sha256": "9344ec74f6f9e2da4c754d2e8fb5e953c369dc5a43addf3dfb1267b9874aeacf",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/extension/otp-input.tsx"
+    },
+    {
+      "path": "src/registry/new-york/extension/otp-input.tsx",
+      "sha256": "8296d3dae04383feb487303e56792ca79265e594a8b365f13ab56f62a4d52455",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/extension/otp-input.tsx"
+    },
+    {
+      "path": "content/docs/otp-input.mdx",
+      "sha256": "e426d1fb76b761dbf564baf018d61dc69bc807f9121405d842dbe3c6a14c280d",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/content/docs/otp-input.mdx"
+    },
+    {
+      "path": "src/registry/default/example/otp-input-demo.tsx",
+      "sha256": "45fcbc36ab3897e4de3c47ce6fbc8a4b2a0b1891e49c33a9ce938aec4003a102",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/example/otp-input-demo.tsx"
+    },
+    {
+      "path": "src/registry/default/extension/carousel.tsx",
+      "sha256": "a1f2c9d1d946f8c3fb277ada35c2fc29516a45603996854ef50c7601c7c509f2",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/extension/carousel.tsx"
+    },
+    {
+      "path": "src/registry/new-york/extension/carousel.tsx",
+      "sha256": "4cd1d190d6bb7743b2d56c9cdba0a2fa696242a2022f758f7754f35fc48f3806",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/extension/carousel.tsx"
+    },
+    {
+      "path": "content/docs/carousel.mdx",
+      "sha256": "2f8f5e4b5ba5242600723032862af6e3f684da01d579bea4f5e7196c31e6536c",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/content/docs/carousel.mdx"
+    },
+    {
+      "path": "src/registry/default/example/carousel-demo.tsx",
+      "sha256": "854cdcb0261d602d4f0430872aa8f34fae5c4c5fda95cd59805c819776f87533",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/example/carousel-demo.tsx"
+    },
+    {
+      "path": "src/registry/default/extension/breadcrumb.tsx",
+      "sha256": "f9715c8d62306b04200a35e00efe1549297d0111c1924dbb22af383b7d66df97",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/extension/breadcrumb.tsx"
+    },
+    {
+      "path": "src/registry/new-york/extension/breadcrumb.tsx",
+      "sha256": "eda83ed348dbed7e98adde8a04378c9a554c874240eee1d0fb5fc41553124440",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/extension/breadcrumb.tsx"
+    },
+    {
+      "path": "content/docs/breadcrumb.mdx",
+      "sha256": "d4c4ff75cc582cdd212ac6ac719239eac2ba63b4bdf3a463d1bd2dcc0c4a1bda",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/content/docs/breadcrumb.mdx"
+    },
+    {
+      "path": "src/registry/default/example/breadcrumb-demo.tsx",
+      "sha256": "99f6a8a77742bd1786f45518f4a9619932a26628adff5c4b9f193a898471545d",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/example/breadcrumb-demo.tsx"
+    },
+    {
+      "path": "src/registry/default/extension/smart-datetime-input.tsx",
+      "sha256": "a2821e6e3354e4ab5d357856d69af79dc398e167d3e597a44bacf7149919f887",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/extension/smart-datetime-input.tsx"
+    },
+    {
+      "path": "src/registry/new-york/extension/smart-datetime-input.tsx",
+      "sha256": "028b7de815c8b3f12a2a6aec6375d75ed1fb371b67377790edcf4eb5e7824ec9",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/extension/smart-datetime-input.tsx"
+    },
+    {
+      "path": "content/docs/smart-datetime-input.mdx",
+      "sha256": "28de364a545b6a6d298dc3fbcaadb6a67abb0e5a327d6724d1b373341f599908",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/content/docs/smart-datetime-input.mdx"
+    },
+    {
+      "path": "src/registry/default/example/smart-datetime-input-demo.tsx",
+      "sha256": "b32500e787c655a1dadd27f3ce53f5e779991b7610ad509ddf1c69424dbe90b8",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/example/smart-datetime-input-demo.tsx"
+    },
+    {
+      "path": "src/registry/default/extension/datetime-picker.tsx",
+      "sha256": "3cb21dae7412d0682eec1546985cbed05f60a470a1f658435ea1dfc388733a41",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/extension/datetime-picker.tsx"
+    },
+    {
+      "path": "src/registry/new-york/extension/datetime-picker.tsx",
+      "sha256": "2d512b765d78bca69ee374471474f673a28ff8f9bec20db6a2d99303ffda0352",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/extension/datetime-picker.tsx"
+    },
+    {
+      "path": "content/docs/datetime-picker.mdx",
+      "sha256": "ea4961af32543330e3fb29faea2ed09f568f107439157c86ea514a9e9896b544",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/content/docs/datetime-picker.mdx"
+    },
+    {
+      "path": "src/registry/default/example/datetime-picker-demo.tsx",
+      "sha256": "40b827cad26883482517da2a2ddb83508b3cfa763d41b81871dbbe7468534245",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/example/datetime-picker-demo.tsx"
+    },
+    {
+      "path": "src/registry/default/extension/tags-input.tsx",
+      "sha256": "1af13f39e86fdb7b4a123fa57b5640f60613a44b76df526a0d29841ea653db59",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/extension/tags-input.tsx"
+    },
+    {
+      "path": "src/registry/new-york/extension/tags-input.tsx",
+      "sha256": "dd4d26a86518995682839f19488c908781c7197c045d04f3e33938393dd8386d",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/new-york/extension/tags-input.tsx"
+    },
+    {
+      "path": "content/docs/tags-input.mdx",
+      "sha256": "10a101a279758692bd9bd347f8d107a5f885c264048863bce6ce71e12e5fd8b2",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/content/docs/tags-input.mdx"
+    },
+    {
+      "path": "src/registry/default/example/tags-input-demo.tsx",
+      "sha256": "2c785dac08be08fa9c944d9dc0371a169a3aa6e612c5a7a7eed50f4bbe147703",
+      "sourceUrl": "https://github.com/BelkacemYerfa/shadcn-extension/blob/d678d7f5493aa480615b4e0200c0255ba92ad8c9/apps/extension/src/registry/default/example/tags-input-demo.tsx"
+    }
+  ]
+}

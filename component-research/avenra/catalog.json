@@ -1,0 +1,591 @@
+{
+  "schemaVersion": 1,
+  "library": "Avenra",
+  "officialSite": "https://docs.avenra.online/",
+  "sourceRepository": "https://github.com/DevSam7t3/liquid-glass",
+  "reviewDate": "2026-11-01",
+  "inventoryStatus": "source-complete",
+  "sourceRevision": "3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b",
+  "license": "MIT (package.json and LICENSE at pinned revision); package reports zero runtime dependencies",
+  "scope": {
+    "inScope": "14 unique exported package UI factories (Button, Switch, Slider, Cursor, Input, Textarea, Select, Checkbox, Radio, FileUpload, DatePicker, Dial, Tooltip, Progress) plus all 3 public React registry wrappers as a compared flavor; shared glass engine and initializer reviewed as support code.",
+    "adjacentPackageApis": "The package README also documents DOM factory APIs that are lower-level imperative widgets, recorded separately below and not counted as the React registry denominator.",
+    "otherEcosystemProducts": [
+      "React Step Form",
+      "MetadataX"
+    ],
+    "sourceAccess": "Official public repository cloned read-only and checked out detached at 3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b. Direct source, package metadata, CSS, registry, and official consolidated demo reviewed; SHA-256 hashes recorded."
+  },
+  "records": [
+    {
+      "id": "liquid-button",
+      "name": "Button",
+      "type": "react-shadcn-registry-component",
+      "freeStatus": "public registry item",
+      "status": "source-reviewed",
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/registry/components/button/index.tsx",
+      "sourceFile": "registry/components/button/index.tsx",
+      "sourceHash": "5f1666d234cb2c9badc6f71bc35612e664ad4830d15e50b8e7ce63dbf04a2113",
+      "sourceReviewNotes": "Client-side forwardRef wrapper around createLiquidButton. Requires label; accepts native button attrs except onClick, options, and typed events map. Initializes engine once on mount and destroys on cleanup; label changes call setLabel. Native onClick is omitted from props, so interaction callbacks go through events. options are mount-only. Engine source confirms a native button host, glass layers/SVG refraction when supported, CSS fallback, spring hover/press response and no reduced-motion branch.",
+      "officialDocs": "https://docs.avenra.online/docs/liquid-glass/components",
+      "registryUrl": "https://avenra.online/r/liquid-button.json",
+      "registrySourcePath": "registry/components/button/index.tsx",
+      "descriptionFromOfficialDocs": "Glass button with a refractive bezel and specular highlights.",
+      "documentedCommonOptions": {
+        "bezelWidth": 20,
+        "glassThickness": 80,
+        "refractiveIndex": 1.5,
+        "profile": "convexSquircle",
+        "blur": 0.5,
+        "saturation": 1.3,
+        "specularSlope": 0.8,
+        "filterMode": "screen",
+        "width": "auto",
+        "height": "auto",
+        "radius": "null reads CSS"
+      },
+      "evidenceType": "pinned-source-official-demo-and-docs",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "flozioFit": "conditional: restrained CTA only where a glass material fits the product visual language; avoid as default homepage styling",
+      "tags": [
+        "button",
+        "glass",
+        "refraction",
+        "specular",
+        "CTA",
+        "physics"
+      ],
+      "sourceRevision": "3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b"
+    },
+    {
+      "id": "liquid-slider",
+      "name": "Slider",
+      "type": "react-shadcn-registry-component",
+      "freeStatus": "public registry item",
+      "status": "source-reviewed",
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/registry/components/slider/index.tsx",
+      "sourceFile": "registry/components/slider/index.tsx",
+      "sourceHash": "74496501996dd0e3fb8905c906029b49c351253fc84230d50f351db8792b99ae",
+      "sourceReviewNotes": "Client-side forwardRef wrapper around createLiquidSlider in a div host. min/max/value are required; options are applied at mount with blur forced to 0 unless overridden later in spread order. It skips engine initialization if the host already has children. value prop updates the engine; min/max updates clamp the current value. Event handlers are attached/detached by identity. The engine draws a fixed 330px track and 90?60 thumb, supports pointer capture drag only, emits input while moving/change on release, and lacks keyboard/ARIA semantics.",
+      "officialDocs": "https://docs.avenra.online/docs/liquid-glass/components",
+      "registryUrl": "https://avenra.online/r/liquid-slider.json",
+      "registrySourcePath": "registry/components/slider/index.tsx",
+      "descriptionFromOfficialDocs": "Controlled range slider with a liquid-glass track and thumb.",
+      "documentedCommonOptions": {
+        "bezelWidth": 20,
+        "glassThickness": 80,
+        "refractiveIndex": 1.5,
+        "profile": "convexSquircle",
+        "blur": 0.5,
+        "saturation": 1.3,
+        "specularSlope": 0.8,
+        "filterMode": "screen"
+      },
+      "evidenceType": "pinned-source-official-demo-and-docs",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "flozioFit": "conditional: direct manipulation of a real continuous setting; not suitable for decorative pseudo-controls",
+      "tags": [
+        "slider",
+        "range",
+        "drag",
+        "glass",
+        "spring",
+        "control"
+      ],
+      "sourceRevision": "3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b"
+    },
+    {
+      "id": "liquid-switch",
+      "name": "Switch",
+      "type": "react-shadcn-registry-component",
+      "freeStatus": "public registry item",
+      "status": "source-reviewed",
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/registry/components/switch/index.tsx",
+      "sourceFile": "registry/components/switch/index.tsx",
+      "sourceHash": "966151f8226d76b08003a43b04afc03660e137b3406c1378bc0ea122c5e15166",
+      "sourceReviewNotes": "Client-side React forwardRef wrapper around createLiquidSwitch in a div. Supports controlled checked or uncontrolled defaultChecked=false, calls onCheckedChange from the engine change event, syncs controlled checked, and destroys the instance on cleanup. Ref exposes the engine handle rather than the host DOM node. The engine draws a dark inset track and oversized refractive thumb; mouse/touch drag and track tap toggle springs, but the div exposes no keyboard/ARIA semantics.",
+      "officialDocs": "https://docs.avenra.online/docs/liquid-glass/components",
+      "registryUrl": "https://avenra.online/r/liquid-switch.json",
+      "registrySourcePath": "registry/components/switch/index.tsx",
+      "descriptionFromOfficialDocs": "Toggle switch with fluid on/off animation and a glass effect.",
+      "documentedCommonOptions": {
+        "bezelWidth": 20,
+        "glassThickness": 80,
+        "refractiveIndex": 1.5,
+        "profile": "convexSquircle",
+        "blur": 0.5,
+        "saturation": 1.3,
+        "specularSlope": 0.8,
+        "filterMode": "screen"
+      },
+      "evidenceType": "pinned-source-official-demo-and-docs",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "flozioFit": "conditional: genuine binary preference control where distinctive surface styling is justified",
+      "tags": [
+        "switch",
+        "toggle",
+        "binary-state",
+        "glass",
+        "spring",
+        "control"
+      ],
+      "sourceRevision": "3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b"
+    }
+  ],
+  "adjacentPackageApis": [
+    {
+      "name": "createLiquidGlass",
+      "kind": "imperative DOM effect",
+      "status": "source-reviewed-shared-engine; source-reviewed"
+    },
+    {
+      "name": "createLiquidButton",
+      "kind": "imperative DOM widget",
+      "status": "source-reviewed-shared-with-React-flavor"
+    },
+    {
+      "name": "createLiquidSlider",
+      "kind": "imperative DOM widget",
+      "status": "source-reviewed-shared-with-React-flavor"
+    },
+    {
+      "name": "createLiquidSwitch",
+      "kind": "imperative DOM widget",
+      "status": "source-reviewed-shared-with-React-flavor"
+    },
+    {
+      "name": "createLiquidCursor",
+      "kind": "imperative DOM widget",
+      "status": "source-reviewed"
+    },
+    {
+      "name": "createLiquidInput",
+      "kind": "imperative DOM widget",
+      "status": "source-reviewed"
+    },
+    {
+      "name": "createLiquidDial",
+      "kind": "imperative DOM widget",
+      "status": "source-reviewed"
+    },
+    {
+      "name": "createLiquidTooltip",
+      "kind": "imperative DOM widget",
+      "status": "source-reviewed"
+    },
+    {
+      "name": "createLiquidProgress",
+      "kind": "imperative DOM widget",
+      "status": "source-reviewed"
+    },
+    {
+      "name": "createLiquidTextarea",
+      "kind": "imperative DOM widget",
+      "status": "source-reviewed"
+    },
+    {
+      "name": "createLiquidSelect",
+      "kind": "imperative DOM widget",
+      "status": "source-reviewed"
+    },
+    {
+      "name": "createLiquidCheckbox",
+      "kind": "imperative DOM widget",
+      "status": "source-reviewed"
+    },
+    {
+      "name": "createLiquidRadio",
+      "kind": "imperative DOM widget",
+      "status": "source-reviewed"
+    },
+    {
+      "name": "createLiquidFileUpload",
+      "kind": "imperative DOM widget",
+      "status": "source-reviewed"
+    },
+    {
+      "name": "createLiquidDatePicker",
+      "kind": "imperative DOM widget",
+      "status": "source-reviewed"
+    },
+    {
+      "name": "init",
+      "kind": "data-attribute DOM initializer",
+      "status": "source-reviewed-support-utility"
+    }
+  ],
+  "factoryReviews": [
+    {
+      "name": "createLiquidCursor",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/src/components.ts",
+      "sourceHash": "8768d49c9621f0adb251533b16d04e833ca983aa546f4d222350867d0ddcef9c",
+      "propsDefaults": {
+        "size": 90
+      },
+      "behavior": "Hides the system cursor inside a container and draws a 90px glass orb at mouse coordinates. Spring-interpolates x/y; grows to 1.6x on container enter and shrinks to .7 on mousedown; hides on mouseleave. Mouse-only source path; destroy restores cursor style and removes orb.",
+      "limits": "No touch cursor path; hiding the native cursor can be confusing if the overlay is obscured or initialization fails.",
+      "flozioFit": "reject as general site decoration; conditional only in a dedicated desktop interactive canvas",
+      "tags": [
+        "cursor",
+        "glass",
+        "mouse-follow",
+        "spring",
+        "desktop-only"
+      ],
+      "sourceRevision": "3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b",
+      "evidenceType": "pinned-source-and-official-demo"
+    },
+    {
+      "name": "createLiquidInput",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/src/components.ts",
+      "sourceHash": "8768d49c9621f0adb251533b16d04e833ca983aa546f4d222350867d0ddcef9c",
+      "propsDefaults": {
+        "placeholder": "",
+        "value": "",
+        "type": "text",
+        "host": "340x60px"
+      },
+      "behavior": "Builds a glass wrapper and native input. Focus springs to 1.05 scale; blur settles to 1. Typing adds x/y spring velocity for a brief micro-vibration and emits input with current value. Handle also exposes value/focus/blur.",
+      "limits": "No label/id/required/disabled/autocomplete/name options of its own; caller can wire the native input only if exposed through source handle (not shown). Fixed 340px styling. No reduced-motion branch.",
+      "flozioFit": "conditional: real short form field only after confirming form attributes and labels can be supplied",
+      "tags": [
+        "input",
+        "form",
+        "micro-motion",
+        "focus",
+        "glass"
+      ],
+      "sourceRevision": "3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b",
+      "evidenceType": "pinned-source-and-official-demo"
+    },
+    {
+      "name": "createLiquidTextarea",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/src/components.ts",
+      "sourceHash": "8768d49c9621f0adb251533b16d04e833ca983aa546f4d222350867d0ddcef9c",
+      "propsDefaults": {
+        "placeholder": "",
+        "value": "",
+        "rows": 4,
+        "width": "340px"
+      },
+      "behavior": "Native textarea in a glass wrapper. Grows/shrinks from rows-based min height using scrollHeight; syncs a CSS ghost data attribute. Focus scales 1.02; typing adds small spring wobble and resizes; blur emits change. Handle exposes value/focus/blur.",
+      "limits": "Fixed 340px CSS width; no label/name/required props; content measurement forces synchronous reflow on every input; no reduced-motion branch.",
+      "flozioFit": "conditional: compact feedback/message field where fixed width is acceptable and semantics are supplied by host integration",
+      "tags": [
+        "textarea",
+        "form",
+        "autosize",
+        "micro-motion",
+        "glass"
+      ],
+      "sourceRevision": "3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b",
+      "evidenceType": "pinned-source-and-official-demo"
+    },
+    {
+      "name": "createLiquidSelect",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/src/components.ts",
+      "sourceHash": "8768d49c9621f0adb251533b16d04e833ca983aa546f4d222350867d0ddcef9c",
+      "propsDefaults": {
+        "options": [],
+        "value": "",
+        "placeholder": "Select…",
+        "host": "340x60px"
+      },
+      "behavior": "Composes a native select with an overlaid display label and chevron. Native select remains the actual control; focus grows wrapper to 1.03 and rotates chevron 180deg, blur resets it. Change updates label/value and emits value+label. Native keyboard selection is retained.",
+      "limits": "No label/id/name/disabled props; custom overlay and native control need caller-provided accessible labeling. Fixed width; no reduced-motion branch.",
+      "flozioFit": "candidate for genuine constrained-choice settings if integrated with labels and form submission",
+      "tags": [
+        "select",
+        "native-control",
+        "form",
+        "chevron",
+        "glass"
+      ],
+      "sourceRevision": "3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b",
+      "evidenceType": "pinned-source-and-official-demo"
+    },
+    {
+      "name": "createLiquidCheckbox",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/src/components.ts",
+      "sourceHash": "8768d49c9621f0adb251533b16d04e833ca983aa546f4d222350867d0ddcef9c",
+      "propsDefaults": {
+        "checked": false,
+        "label": "",
+        "box": "36x36px"
+      },
+      "behavior": "36px rounded glass box with spring-scaled checkmark and optional adjacent label. Sets role=checkbox, tabindex=0, aria-checked; click, Space and Enter toggle and emit change. Handle setter changes state without emitting.",
+      "limits": "Custom div rather than native checkbox; no name/form submission or indeterminate/disabled state. No reduced-motion branch.",
+      "flozioFit": "candidate for a preference or acknowledgement toggle when form semantics are supplied",
+      "tags": [
+        "checkbox",
+        "keyboard",
+        "aria",
+        "spring",
+        "form"
+      ],
+      "sourceRevision": "3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b",
+      "evidenceType": "pinned-source-and-official-demo"
+    },
+    {
+      "name": "createLiquidRadio",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/src/components.ts",
+      "sourceHash": "8768d49c9621f0adb251533b16d04e833ca983aa546f4d222350867d0ddcef9c",
+      "propsDefaults": {
+        "options": [],
+        "value": "",
+        "layout": "vertical"
+      },
+      "behavior": "Vertical list of 28px glass circles with spring-animated selection dots and text labels. Items have role=radio, roving tabindex, aria-checked; click/Space/Enter select; arrow keys move focus cyclically; handle supports value and replacing options.",
+      "limits": "Source sets option roles but the outer group role is not apparent in inspected block; no native form submission/name; empty options yield no controls. No reduced-motion branch.",
+      "flozioFit": "candidate for mutually exclusive onboarding/configurator choices if form semantics are added",
+      "tags": [
+        "radio-group",
+        "keyboard",
+        "aria",
+        "spring",
+        "form"
+      ],
+      "sourceRevision": "3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b",
+      "evidenceType": "pinned-source-and-official-demo"
+    },
+    {
+      "name": "createLiquidFileUpload",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/src/components.ts",
+      "sourceHash": "8768d49c9621f0adb251533b16d04e833ca983aa546f4d222350867d0ddcef9c",
+      "propsDefaults": {
+        "accept": "",
+        "multiple": false,
+        "placeholder": "Drop files here or click to browse",
+        "host": "min(340px,100%) x 160px"
+      },
+      "behavior": "Glass dropzone with upload SVG, instruction text and selected filenames; full-size transparent native file input provides click-to-browse. accept/multiple pass to input. Drag enter highlights and scales 1.04; drop/input change show filenames and emit FileList. Handle exposes files and clear().",
+      "limits": "No file size/count validation or upload progress; filename display concatenates names; app must implement actual upload. No explicit visible focus styling in inspected CSS.",
+      "flozioFit": "candidate for user-provided image/document upload if backed by a real Flozio workflow",
+      "tags": [
+        "file-upload",
+        "dropzone",
+        "drag-drop",
+        "native-input",
+        "glass"
+      ],
+      "sourceRevision": "3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b",
+      "evidenceType": "pinned-source-and-official-demo"
+    },
+    {
+      "name": "createLiquidDatePicker",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/src/components.ts",
+      "sourceHash": "8768d49c9621f0adb251533b16d04e833ca983aa546f4d222350867d0ddcef9c",
+      "propsDefaults": {
+        "value": "",
+        "placeholder": "Select date",
+        "min": "",
+        "max": "",
+        "calendarWidth": "304px"
+      },
+      "behavior": "Glass date field opens a seven-column monthly calendar dialog; prev/next buttons change month; day buttons choose date and emit ISO value+Date; min/max dates disable out-of-range days; outside document click closes. Popup springs from slight upward offset/97% scale to full opacity/scale and settles; aria-expanded tracks open state.",
+      "limits": "Display is a div with aria-haspopup/expanded but no tabindex or explicit trigger role in inspected source; no keyboard open path or focus management; fixed-width popup may need overflow handling. No reduced-motion branch.",
+      "flozioFit": "conditional for a real date field only after keyboard and focus behavior are addressed",
+      "tags": [
+        "date-picker",
+        "calendar",
+        "dialog",
+        "spring",
+        "form"
+      ],
+      "sourceRevision": "3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b",
+      "evidenceType": "pinned-source-and-official-demo"
+    },
+    {
+      "name": "createLiquidDial",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/src/components.ts",
+      "sourceHash": "8768d49c9621f0adb251533b16d04e833ca983aa546f4d222350867d0ddcef9c",
+      "propsDefaults": {
+        "value": 0,
+        "knob": "140x140px"
+      },
+      "behavior": "Circular glass knob with small indicator dot. Pointer drag computes angular deltas around center, corrects wrap across ±180, accumulates unrestricted degrees, springs rotation, slightly scales while dragging; each movement emits change.",
+      "limits": "No min/max/step, keyboard semantics, ARIA value or touch-specific branch beyond pointer events. Caller must map angle to meaningful range.",
+      "flozioFit": "reject for standard product controls; conditional for a specialized audio/visual parameter control",
+      "tags": [
+        "dial",
+        "rotary",
+        "pointer-drag",
+        "spring",
+        "glass"
+      ],
+      "sourceRevision": "3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b",
+      "evidenceType": "pinned-source-and-official-demo"
+    },
+    {
+      "name": "createLiquidTooltip",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/src/components.ts",
+      "sourceHash": "8768d49c9621f0adb251533b16d04e833ca983aa546f4d222350867d0ddcef9c",
+      "propsDefaults": {
+        "trigger": "required",
+        "text": "",
+        "panel": "140x46px"
+      },
+      "behavior": "Absolute glass pill above trigger, starts at opacity 0, y+20px and half scale. Trigger mouseenter/focus shows; mouseleave/blur hides; spring settles to y0/scale1 or hidden pose. Handle provides show/hide/toggle/setText and lifecycle events.",
+      "limits": "Requires caller-positioned parent; fixed dimensions and nowrap can clip long text; no tooltip role/id/aria-describedby wiring visible; no touch-specific activation or reduced-motion branch.",
+      "flozioFit": "conditional for short supplemental help tied to a real focusable trigger with accessible description wiring",
+      "tags": [
+        "tooltip",
+        "focus",
+        "hover",
+        "spring",
+        "glass"
+      ],
+      "sourceRevision": "3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b",
+      "evidenceType": "pinned-source-and-official-demo"
+    },
+    {
+      "name": "createLiquidProgress",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/src/components.ts",
+      "sourceHash": "8768d49c9621f0adb251533b16d04e833ca983aa546f4d222350867d0ddcef9c",
+      "propsDefaults": {
+        "value": 0,
+        "range": "0-100"
+      },
+      "behavior": "Glass overlay with fill width reflecting 0–100. Programmatic value setter clamps, targets a spring and injects velocity for vertical squish; emits change. RAF stops after springs settle.",
+      "limits": "Noninteractive div; no role=progressbar, aria-valuenow/min/max or label in inspected source; caller must provide accessible status. No reduced-motion branch.",
+      "flozioFit": "conditional for truthful task/upload progress with semantic progress attributes added",
+      "tags": [
+        "progress",
+        "status",
+        "spring",
+        "glass",
+        "data-driven"
+      ],
+      "sourceRevision": "3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b",
+      "evidenceType": "pinned-source-and-official-demo"
+    }
+  ],
+  "excludedRecords": [
+    {
+      "name": "React Step Form",
+      "status": "adjacent-product-not-yet-inventoried",
+      "reason": "Avenra ecosystem package, not documented as part of the Liquid Glass component registry."
+    },
+    {
+      "name": "MetadataX",
+      "status": "adjacent-product-not-yet-inventoried",
+      "reason": "SEO metadata utility package, outside the UI component library scope."
+    }
+  ],
+  "completion": {
+    "docsInventoried": 3,
+    "sourceReviewed": 14,
+    "sourceTotal": 14,
+    "sourceReviewAccounting": "14/14 unique exported UI factories, all 3 React registry wrappers compared against their shared factories, shared glass engine, spring, emitter, initializer, styles, package metadata and official consolidated demo reviewed at one pinned commit. The demo uses all 14 factories and illustrates configuration, state changes, and exposed events. Live verification remains 0.",
+    "liveVerified": 0,
+    "sourceGoalStatus": "source-complete: 14/14 unique package UI factories and 3/3 React registry wrappers; pinned revision, source hashes, official demo/flavor comparisons, license/dependencies, behavior/limits/Flozio fit/tags recorded. Live verification 0."
+  },
+  "standout": {
+    "name": "Liquid Slider",
+    "evidence": "Pinned source and official demo show a 330px blue-gradient track with a 90?60 refractive thumb, pointer-captured dragging, spring squash/stretch, continuous input events, release change, and a demo programmatic value update. It has no keyboard/ARIA semantics and fixed width.",
+    "likelyFlozioUse": "A true adjustable setting in a product configurator or preference panel only after adapting responsive geometry and adding accessible slider semantics.",
+    "evidenceLimit": "Source and official demo configuration reviewed; no local runtime/browser verification."
+  },
+  "sourceCheckout": ".component-lab-cache/avenra-git (detached at 3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b)",
+  "sharedSourceFiles": [
+    {
+      "path": "src/components.ts",
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/src/components.ts",
+      "sha256": "8768d49c9621f0adb251533b16d04e833ca983aa546f4d222350867d0ddcef9c"
+    },
+    {
+      "path": "src/core.ts",
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/src/core.ts",
+      "sha256": "3d0ab7dded3ee76c73f2dc99840aac598f067a29838b7654911ad5ca803f678c"
+    },
+    {
+      "path": "src/math.ts",
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/src/math.ts",
+      "sha256": "fac4ee4ae6c2554bf8f1746319e098e6e023db7042c97111a9b4a31dce59d6ea"
+    },
+    {
+      "path": "src/filter.ts",
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/src/filter.ts",
+      "sha256": "91051e7a5ad068091722311c1c79860d9ff5bc41de7b325ec5e6d7bdfef735a7"
+    },
+    {
+      "path": "src/spring.ts",
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/src/spring.ts",
+      "sha256": "cf572222d783dfe848a68d82321128522d74a4a6e95f8a9f81fb20d9c2a04007"
+    },
+    {
+      "path": "src/emitter.ts",
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/src/emitter.ts",
+      "sha256": "60e8a3aa4de3c181d24224f1d9555c1f9c5f2db444679f92dc76f7a16eb6ed51"
+    },
+    {
+      "path": "src/types.ts",
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/src/types.ts",
+      "sha256": "6ff5eeb35964055d55f27975efe83af0ed9929b83d728dc07e3eec86f65f39a7"
+    },
+    {
+      "path": "src/index.ts",
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/src/index.ts",
+      "sha256": "2016b3f598d6ceb91efdf2fe9b4430944e2cec535fb0923d8686ed6ae71f5822"
+    },
+    {
+      "path": "src/init.ts",
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/src/init.ts",
+      "sha256": "5dda7cdcd07ece8e73137f5675130eeef6b87322efd1b564df3b154308d0ae85"
+    },
+    {
+      "path": "registry.json",
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/registry.json",
+      "sha256": "dc30463863124fb2c383cfa667fee9887d1a5628fddfd07f7a57f29a7c4f21a6"
+    },
+    {
+      "path": "registry/components/button/index.tsx",
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/registry/components/button/index.tsx",
+      "sha256": "5f1666d234cb2c9badc6f71bc35612e664ad4830d15e50b8e7ce63dbf04a2113"
+    },
+    {
+      "path": "registry/components/slider/index.tsx",
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/registry/components/slider/index.tsx",
+      "sha256": "74496501996dd0e3fb8905c906029b49c351253fc84230d50f351db8792b99ae"
+    },
+    {
+      "path": "registry/components/switch/index.tsx",
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/registry/components/switch/index.tsx",
+      "sha256": "966151f8226d76b08003a43b04afc03660e137b3406c1378bc0ea122c5e15166"
+    },
+    {
+      "path": "styles/liquid-glass.css",
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/styles/liquid-glass.css",
+      "sha256": "95b58019449d95fcae8ae6533fab7a790064fb853c3513870bf1443f87c2247d"
+    },
+    {
+      "path": "package.json",
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/package.json",
+      "sha256": "244dfb865472e967a569dd964242d31395c2dcc41f4db9ef64f5fd9cbbb89f54"
+    },
+    {
+      "path": "LICENSE",
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/LICENSE",
+      "sha256": "a413edae31b752aeb6b3f04e058d57abee5d72c01105662d223350d8b03377b5"
+    },
+    {
+      "path": "demo/index.html",
+      "sourceUrl": "https://github.com/DevSam7t3/liquid-glass/blob/3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b/demo/index.html",
+      "sha256": "3857e0fa78fa6081b624e61f1b82a3b5dc3368b4c0045f6a0c5358d7492da8c2"
+    }
+  ]
+}

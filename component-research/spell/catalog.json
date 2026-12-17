@@ -1,0 +1,1409 @@
+{
+    "officialRegistryUrl":  "https://spell.sh/r/registry.json",
+    "repository":  "https://github.com/xxtomm/spell-ui",
+    "officialDocsInventoryUrl":  "https://spell.sh/docs/components",
+    "licensePath":  "LICENSE",
+    "items":  [
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Interactive line chart with a cursor-tracked tooltip card, snap-to-point hover, and built-in X-axis labels.",
+                      "category":  "display",
+                      "registryPath":  "registry/spell-ui/chart.tsx",
+                      "sourceSha256":  "0d33586bb76218b5f35cbedda3264451822cc5c7adb687204535db55b31eb022",
+                      "localDocFiles":  [
+                                            "demo-color.tsx",
+                                            "demo-custom.tsx",
+                                            "demo-reveal.tsx",
+                                            "demo-static.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "summary":  "Responsive SVG single-series line chart with gradient area fill, cursor, active point dot, value tooltip, and optional X-axis ticks. It maps data into a fixed 640 by 220 viewBox and rounds corners with quadratic segments.",
+                                       "appearanceEvidence":  "Source-derived; official demos use BTC, ETH, AAPL, and NVDA sample series. The chart has a thin colored line, pale gradient fill, gray cursor, highlighted point, and compact tooltip card.",
+                                       "interactionMotion":  "Pointer mouse movement over the chart snaps to the nearest data index; cursor, dot, tooltip, and reveal clip transition over 200ms with cubic-bezier(0.16,1,0.3,1), or 0ms when animated=false. Active point defaults to last datum. No click, touch, keyboard, focus, scroll, reduced-motion, or autonomous loop path is implemented. Reveal mode keeps the unrevealed line gray and clips the colored line to the active X position.",
+                                       "propsDefaults":  "data required; labels optional; name optional; color #0090FD; width 640px max; formatValue defaults to locale number formatting; defaultIndex defaults to final item; showXAxis true; tickCount 6; reveal false; showFill true; showDot true; animated true; className optional. formatValue receives value and index.",
+                                       "variants":  "All five official examples use the same implementation: default BTC/USD series; ETH/USD custom integer currency formatting; reveal-enabled BTC; gold-colored AAPL; purple NVDA with animated=false. No implementation flavor split.",
+                                       "dependenciesAssets":  "React, ResizeObserver, inline SVG; imports project cn helper. No charting package or bundled data/assets. Client component.",
+                                       "limitations":  "Mouse-only interaction; touch-none is set and there is no pointer/touch equivalent, making the tooltip inaccessible to touch users. No accessible chart summary or keyboard navigation. Empty data returns null. Labels are not validated against data length. A single point centers correctly; equal values use a fallback range. Y-axis has no scale/ticks, and visual values can be misleading without context. Tooltip can extend beyond chart edges. Uses local-time demo date generation. Assumes ResizeObserver.",
+                                       "flozioFit":  "Conditional candidate for a real, clearly sourced product trend or usage series in a dashboard/example section; reject as invented homepage proof or for sparse unsupported metrics. Requires actual Flozio data, labeled timeframe, and non-mouse access improvements.",
+                                       "tags":  [
+                                                    "chart",
+                                                    "line-graph",
+                                                    "data-visualization",
+                                                    "hover",
+                                                    "tooltip",
+                                                    "cursor",
+                                                    "business-metrics",
+                                                    "dashboard",
+                                                    "conditional"
+                                                ]
+                                   },
+                      "title":  "Chart",
+                      "name":  "chart",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/chart.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/chart"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Animated text reveal with blur effect.",
+                      "category":  "animation",
+                      "registryPath":  "registry/spell-ui/blur-reveal.tsx",
+                      "sourceSha256":  "49b0c7562688812199246ac570bbbc839cd559e9e6d42dabd43f5b60075fd0df",
+                      "localDocFiles":  [
+                                            "demo-speed.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Default and FAST (speedReveal=2) official examples. Same implementation; speedReveal controls stagger and speedSegment controls each character transition duration.",
+                                       "summary":  "Motion-powered text reveal that splits a string into words/characters and staggers each character from blurred, translucent, slightly lowered state to crisp baseline.",
+                                       "tags":  [
+                                                    "text-animation",
+                                                    "blur-reveal",
+                                                    "character-stagger",
+                                                    "entrance",
+                                                    "viewport-trigger",
+                                                    "headline",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived, with default and two-speed demos; reveals sentence line by line at character granularity.",
+                                       "interactionMotion":  "Automatic animation by default; delay applies before parent stagger. Per-character delay is 0.03/speedReveal seconds and duration 0.3/speedSegment seconds. inView=true switches to Motion whileInView with once default true. trigger=false removes content; exit reverses stagger order and fades/blurs/downshifts.",
+                                       "limitations":  "Each character becomes an inline span; whitespace split only on ordinary spaces; long words are nowrap spans and can overflow narrow widths. No explicit reduced-motion branch. Semantics use hidden text once plus aria-hidden animated glyphs. trigger toggling uses AnimatePresence exit.",
+                                       "dependenciesAssets":  "React and motion/react AnimatePresence/motion; client component.",
+                                       "flozioFit":  "Conditional candidate for one short, intentional headline reveal; not body copy, repeated cards, or motion-only explanation. Honor reduced motion at integration.",
+                                       "propsDefaults":  "children string required; className; delay=0; speedReveal=1.5; speedSegment=0.5; trigger=true; onAnimationStart/onAnimationComplete; as=\"p\"; style; inView=false; once=true; letterSpacing optional."
+                                   },
+                      "title":  "Blur Reveal",
+                      "name":  "blur-reveal",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/blur-reveal.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+                                           "motion"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/blur-reveal"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "A 3D book component with hover animation and customizable appearance.",
+                      "category":  "display",
+                      "registryPath":  "registry/spell-ui/perspective-book.tsx",
+                      "sourceSha256":  "2e9d250110e9cedf78dbb436e8cf5db26920b1e1da89f8473cc38716055db0d8",
+                      "localDocFiles":  [
+                                            "demo-textured.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Two official demos: standard cover and textured Hamming-book cover. Size variants are implementation props, not separate source flavors; textured only toggles the bundled AVIF overlay.",
+                                       "summary":  "CSS 3D book mockup with front cover, narrow simulated spine, empty back panel, cover content slot, and optional baked AVIF texture overlay.",
+                                       "tags":  [
+                                                    "3d",
+                                                    "book-cover",
+                                                    "hover",
+                                                    "perspective",
+                                                    "resource-card",
+                                                    "feature-guide",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived, using included structured cover content and two official demos (plain and textured). Fixed 49:60 cover proportions with paper-like highlights/shadows.",
+                                       "interactionMotion":  "Hover rotates the cover about -20 degrees on Y, scales to 1.066 and nudges left over 300ms ease-out; hover exit returns flat. Texture is static.",
+                                       "limitations":  "Hover-only affordance; no semantic link/button itself; helper title renders h1 by default. Back face is blank, spine dimensions/translation are hard-coded per size. Texture is baked imagery and color behavior relies on Tailwind/dark theme. No reduced motion.",
+                                       "dependenciesAssets":  "React, project cn helper, Tailwind arbitrary 3D transforms; embedded AVIF data URL. No motion package.",
+                                       "flozioFit":  "Conditional candidate for a feature guide/resource card that truly represents a guide or playbook; add semantic link/focus behavior and supply authentic cover content. Reject as decorative 3D filler.",
+                                       "propsDefaults":  "children required; size default (sm=150px, default=196px, lg=300px); className empty; textured=false. BookHeader, BookTitle, BookDescription are content helpers."
+                                   },
+                      "title":  "Perspective Book",
+                      "name":  "perspective-book",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/perspective-book.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/perspective-book"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "A badge component with multiple color variants and sizes.",
+                      "category":  "display",
+                      "registryPath":  "registry/spell-ui/badge.tsx",
+                      "sourceSha256":  "1cf21845ea7fc5389fbe7154b73612ff3885ad803552c39364f1df2a947a3e53",
+                      "localDocFiles":  [
+                                            "demo-colors.tsx",
+                                            "demo-sizes.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Three demos cover semantic variants, color palette, and sm/default sizing. One implementation; variants alter only styling.",
+                                       "summary":  "Compact inline status/label pill built with CVA variants, Radix Slot composition, and theme-aware Tailwind colors.",
+                                       "tags":  [
+                                                    "badge",
+                                                    "label",
+                                                    "status",
+                                                    "inline",
+                                                    "static",
+                                                    "color-variants",
+                                                    "conditional-ui"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived and cross-checked across default/secondary/outline/destructive, 16 named color treatments, and two sizes in the official demos.",
+                                       "interactionMotion":  "Static label; no motion or internal interaction. asChild delegates attributes/classes to its child via Radix Slot.",
+                                       "limitations":  "Root is visually span-like and not an interactive control; color-only status can lack meaning for color-blind users. No label vocabulary or accessible status semantics supplied.",
+                                       "dependenciesAssets":  "React, @radix-ui/react-slot, class-variance-authority, project cn helper.",
+                                       "flozioFit":  "Candidate for concise factual labels such as draft/planned or workflow state when paired with text and real state; avoid using badges as invented performance claims.",
+                                       "propsDefaults":  "variant default (also secondary, outline, destructive, red, blue, green, yellow, purple, pink, orange, cyan, indigo, violet, rose, amber, lime, emerald, sky, slate, fuchsia); size default or sm; asChild=false; className and standard HTML attributes."
+                                   },
+                      "title":  "Badge",
+                      "name":  "badge",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/badge.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+                                           "@radix-ui/react-slot",
+                                           "class-variance-authority"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/badge"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Interactive color picker component.",
+                      "category":  "input",
+                      "registryPath":  "registry/spell-ui/color-selector.tsx",
+                      "sourceSha256":  "b2a67a19ea8e5f395f408f2a273ff293dd969d8cafca5a143d7f0acf3d724cbe",
+                      "localDocFiles":  [
+                                            "demo-callback.tsx",
+                                            "demo-sizes.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Default five-color row; size demo covers small/default/large; callback demo echoes selection. Same implementation.",
+                                       "summary":  "Row of clickable circular color swatches with selected ring/shadow, keyboard activation and an optional hidden form value.",
+                                       "tags":  [
+                                                    "color-picker",
+                                                    "swatches",
+                                                    "form-input",
+                                                    "selection",
+                                                    "keyboard-enter-space",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived; demos cover five basic colors, three swatch sizes, and callback reporting.",
+                                       "interactionMotion":  "Click or Enter/Space selects, invokes onColorSelect and applies 200ms scale transition (active scale .9); selection starts at defaultValue. No arrow-key roving pattern.",
+                                       "limitations":  "Uncontrolled after initialization; no controlled value, reset sync, radiogroup role, tab roving, or visible text labels. Every swatch is tabIndex 0 role button; color-only aria label is name. Hidden input submits selected color.",
+                                       "dependenciesAssets":  "React useState and project cn; named color strings map to CSS variables, otherwise passed as CSS color.",
+                                       "flozioFit":  "Conditional for choosing a visual theme or user-defined color when accompanied by label and form context; not for statuses whose meaning relies only on hue.",
+                                       "propsDefaults":  "colors string[] required; defaultValue required; size=default (sm 16px/default 20px/lg 24px); optional name, callback, className."
+                                   },
+                      "title":  "Color Selector",
+                      "name":  "color-selector",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/color-selector.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/color-selector"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Animated text with scramble effect.",
+                      "category":  "animation",
+                      "registryPath":  "registry/spell-ui/special-text.tsx",
+                      "sourceSha256":  "048417a665eabc4098785528314d026f7290f5fb6f2cb0e8b473c6c9ae90224e",
+                      "localDocFiles":  [
+                                            "demo-speed.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Default SPELL UI; demo-speed compares 20ms and 40ms intervals. Shared implementation.",
+                                       "summary":  "Monospace scramble-text effect: progressively fills positions with random symbols, then resolves characters left to right into the supplied string.",
+                                       "tags":  [
+                                                    "text-animation",
+                                                    "scramble",
+                                                    "random-characters",
+                                                    "timer",
+                                                    "viewport",
+                                                    "headline",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived, default and normal/slow demos. Width is held by inline-flex monospace characters while symbols cycle.",
+                                       "interactionMotion":  "Starts on mount unless inView waits for Motion useInView at -100px margin; delay seconds. Interval ticks every speed ms (20 default). Phase one builds random prefix for 2x text length steps; phase two resolves left-to-right, one character every two ticks, then stops.",
+                                       "limitations":  "Updates React state each tick and effect restarts interval each animation step, so timing is render-driven and can jitter. Random symbols are fixed ASCII set. No reduced motion, aria-hidden/source accessible label, cancellation toggle, or replay control; once false can retrigger viewport start but hasStarted remains true after completion. Empty string edge case not specially handled.",
+                                       "dependenciesAssets":  "React hooks and motion/react useInView; no other assets.",
+                                       "flozioFit":  "Conditional for one brief branded/hero phrase with static accessible text available; avoid instructional or changing product copy where transient scrambled text harms comprehension.",
+                                       "propsDefaults":  "children string; speed=20ms; delay=0s; className=\"\"; inView=false; once=true."
+                                   },
+                      "title":  "Special Text",
+                      "name":  "special-text",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/special-text.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/special-text"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Text with animated shimmer highlight effect.",
+                      "category":  "animation",
+                      "registryPath":  "registry/spell-ui/shimmer-text.tsx",
+                      "sourceSha256":  "99e53b2bd3e66623a297416815c11e2226c5986b9c9e714702373b558f6cdfa3",
+                      "localDocFiles":  [
+                                            "demo-colors.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Default and blue/green/purple/rose color demos; style-only. 20 variants map text colors.",
+                                       "summary":  "Text clipped from a moving horizontal highlight band that repeatedly sweeps across glyphs.",
+                                       "tags":  [
+                                                    "text-animation",
+                                                    "shimmer",
+                                                    "infinite-loop",
+                                                    "color-variants",
+                                                    "attention",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived; default and four-color docs demos show repeated sheen on a single text phrase.",
+                                       "interactionMotion":  "Motion animates backgroundPositionX from -100% to 250% linearly over duration=1.5s after delay=1.5s, repeats forever with 1.5s repeatDelay. No user trigger or reduced-motion condition.",
+                                       "limitations":  "Perpetual attention-seeking motion; no pause, reduced-motion, focus or viewport lifecycle. spread prop is documented in type but ignored. Parent overflow-hidden may clip multiline text. Text fill transparent depends on background-clip support.",
+                                       "dependenciesAssets":  "motion/react and project cn; CSS background clipping and currentColor/contrast CSS variables.",
+                                       "flozioFit":  "Reject for routine Flozio text; conditional only for an intentionally animated short label with reduced-motion/static alternative, never to suggest AI is thinking or processing unless that state is real.",
+                                       "propsDefaults":  "children ReactNode; className; variant=default with secondary/destructive and named color variants; duration=1.5; delay=1.5. spread appears in declared interface/docs nowhere and is not destructured/used."
+                                   },
+                      "title":  "Shimmer Text",
+                      "name":  "shimmer-text",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/shimmer-text.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+                                           "motion"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/shimmer-text"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Text with sliding background highlight animation using mix-blend-mode.",
+                      "category":  "animation",
+                      "registryPath":  "registry/spell-ui/highlighted-text.tsx",
+                      "sourceSha256":  "132ad7dd20dfea1a48d3c4768a0e7f8d77ad0f58b9b961f78e2e2a432f75f8b7",
+                      "localDocFiles":  [
+                                            "demo-direction.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Direction docs examples show right/top/bottom and default; main example also uses left. One implementation with direction mapping.",
+                                       "summary":  "Inline text wrapped by a black/white background strip that springs into view behind the text, using mix-blend-difference to invert the foreground.",
+                                       "tags":  [
+                                                    "text-highlight",
+                                                    "background-wipe",
+                                                    "spring",
+                                                    "directional",
+                                                    "headline",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived; default inline phrase and four directional demo variants.",
+                                       "interactionMotion":  "Background slides from left/right/top/bottom to zero with spring damping 30 and stiffness 300, optional delay. Automatic on mount or Motion viewport reveal when inView=true; once=true.",
+                                       "limitations":  "No reduced-motion path. Mix blend result depends on surrounding background and can reduce contrast; wrapping/overflow and custom inline content may change appearance. Not keyboard interactive.",
+                                       "dependenciesAssets":  "motion/react, project cn, CSS mix-blend-difference; no images.",
+                                       "flozioFit":  "Conditional for a brief emphasis in a feature headline when contrast and surrounding surface are controlled; avoid repeating highlights or conveying state only through inversion.",
+                                       "propsDefaults":  "children ReactNode; from=bottom; delay=0s; inView=false; once=true; className."
+                                   },
+                      "title":  "Highlighted Text",
+                      "name":  "highlighted-text",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/highlighted-text.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+                                           "motion"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/highlighted-text"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "A button component with rich styling and color variants.",
+                      "category":  "button",
+                      "registryPath":  "registry/spell-ui/rich-button.tsx",
+                      "sourceSha256":  "13bb1c5739a2ef325d413d35855c274ee5c0b21cf4551df5bc1dc7868bb94763",
+                      "localDocFiles":  [
+                                            "demo-colored.tsx",
+                                            "demo-sizes.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Default, color, and size demos; color map + text shadow map change styling. asChild delegates behavior/attributes to child.",
+                                       "summary":  "Raised gradient button with inset highlight, shadow, text-shadow, hover brightness and active brightness, available in many solid hues.",
+                                       "tags":  [
+                                                    "button",
+                                                    "gradient",
+                                                    "raised",
+                                                    "hover",
+                                                    "active",
+                                                    "focus-visible",
+                                                    "action",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived; official demos show neutral default, zinc/amber/purple colors, and three sizes.",
+                                       "interactionMotion":  "Native button by default, supports Radix Slot asChild. Hover brightness increases; active brightness lowers; 200ms filter transition. Focus-visible ring and disabled styling included.",
+                                       "limitations":  "No loading state or built-in icon animation. Need ensure semantic child when asChild. Color contrast varies by chosen hue and text remains white except default dark mode; no explicit token guarantees.",
+                                       "dependenciesAssets":  "React, @radix-ui/react-slot, project cn; Tailwind gradient, shadow, focus styles.",
+                                       "flozioFit":  "Candidate for a real primary action in a product surface after theme and contrast check; homepage CTAs must follow Flozio design system rather than import this ornate gradient style wholesale.",
+                                       "propsDefaults":  "children required; color=default across 23 choices; size=default (sm/default/lg); asChild=false; standard button props/className."
+                                   },
+                      "title":  "Rich Button",
+                      "name":  "rich-button",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/rich-button.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+                                           "@radix-ui/react-slot"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/rich-button"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Display keyboard shortcuts with proper key symbols.",
+                      "category":  "display",
+                      "registryPath":  "registry/spell-ui/kbd.tsx",
+                      "sourceSha256":  "561eb6aae12d38369ccb888faa5393eff6895caf522fed59d44244247e0c8e91",
+                      "localDocFiles":  [
+                                            "demo-custom.tsx",
+                                            "demo-symbols.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Official examples cover single/modifier/arrow symbols, multi-key combinations, and custom display text mapped to a separate physical hotkey. One implementation.",
+                                       "summary":  "Keyboard keycap display with optional global hotkey listener that depresses the visual key while a configured shortcut is pressed.",
+                                       "tags":  [
+                                                    "keyboard",
+                                                    "shortcut",
+                                                    "keycap",
+                                                    "pressed-state",
+                                                    "onboarding",
+                                                    "help",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived; standard, platform-symbol, and custom-display examples show inset keycaps and key groups.",
+                                       "interactionMotion":  "When listenToKeyboard=true, use-hotkeys sets pressed state on keydown; any window keyup or blur resets it. CSS 100ms transition changes inset shadow and translates down. active prop forces the depressed appearance. No focusable control.",
+                                       "limitations":  "Global listeners may conflict with application shortcuts; keyup handler resets on any released key, not only the chord. No per-instance scoping, cleanup for hotkey package itself, aria-description, or real interactive target. Source contains mojibake-looking key glyph literals in checkout encoding; verify actual repository UTF-8 before reuse.",
+                                       "dependenciesAssets":  "React, use-hotkeys, project cn helper. Key labels map command/control/alt/space/arrows to glyphs; other keys uppercase.",
+                                       "flozioFit":  "Conditional candidate for product onboarding/help content that teaches a real Flozio shortcut. Do not display as an active shortcut until an actual feature binds it; isolate listener to a deliberate context.",
+                                       "propsDefaults":  "keys array required by type but destructured default []; entries can be strings or {display,key}; active=false; listenToKeyboard=false; className optional."
+                                   },
+                      "title":  "Keyboard Shortcuts",
+                      "name":  "kbd",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/kbd.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+                                           "react-hotkeys-hook"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/kbd"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Input field with floating label and password visibility toggle.",
+                      "category":  "input",
+                      "registryPath":  "registry/spell-ui/label-input.tsx",
+                      "sourceSha256":  "3c11f21138deb069ceff9c8427d3ad97390be0baa37667180680315a9009927d",
+                      "localDocFiles":  [
+                                            "demo-colors.tsx",
+                                            "demo-password.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Three docs demos: username, password with blue ring and eye toggle, ring color samples. Same implementation.",
+                                       "summary":  "Floating-label native input with focus-ring color presets and a password visibility toggle.",
+                                       "tags":  [
+                                                    "input",
+                                                    "floating-label",
+                                                    "password",
+                                                    "form",
+                                                    "focus-ring",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived; demos show username, password, and primary/orange/blue ring colors.",
+                                       "interactionMotion":  "CSS peer selectors move/scale label on focus or non-empty placeholder state; password eye button toggles input type text/password. No JS animation beyond CSS transition.",
+                                       "limitations":  "Label has no htmlFor/id association and input has no aria-labelledby; placeholder defaults empty while float relies on placeholder-shown selector. className is applied to outer container, not input. Password toggle is accessible by aria-label/pressed but no autocomplete policy.",
+                                       "dependenciesAssets":  "React state, lucide-react Eye/EyeOff, project cn; Tailwind peer/focus/autofill styles.",
+                                       "flozioFit":  "Conditional candidate for an actual form field after connecting label semantics and verifying design tokens; useful for login/settings forms, not as a visual-only form mock.",
+                                       "propsDefaults":  "standard input attributes; label=\"\"; ringColor=muted; containerClassName optional; className optional; type=text; placeholder=\"\"."
+                                   },
+                      "title":  "Label Input",
+                      "name":  "label-input",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/label-input.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+                                           "lucide-react"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/label-input"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "A loading spinner component with customizable size and color.",
+                      "category":  "feedback",
+                      "registryPath":  "registry/spell-ui/spinner.tsx",
+                      "sourceSha256":  "b35654ba1f80047954f608cbf3e6bbf40e29e7999bfc948abc542e2906af4b6e",
+                      "localDocFiles":  [
+                                            "demo-colors.tsx",
+                                            "demo-sizes.tsx",
+                                            "demo-speeds.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Base; size, inherited color, speed demos. One SVG implementation with utility class presets.",
+                                       "summary":  "Two-segment SVG loader with gradient opacity, rotated continuously by an animation class.",
+                                       "tags":  [
+                                                    "spinner",
+                                                    "loading",
+                                                    "svg",
+                                                    "infinite-rotation",
+                                                    "status",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived; docs demonstrate four sizes, six colors and three speeds.",
+                                       "interactionMotion":  "CSS spin loop linear infinite; normal animate-spin, slow 2s, fast .5s per rotation. SVG has two tapered gradient arcs; color inherits currentColor.",
+                                       "limitations":  "No reduced-motion handling, no accessible live status wrapper (SVG is presentation/aria-hidden despite aria-label), no loading text. ClassName is placed on span and may override size. Infinite motion.",
+                                       "dependenciesAssets":  "React, SVG gradients/currentColor, project cn; no external animation package.",
+                                       "flozioFit":  "Candidate as a small pending indicator only when paired with concise accessible status text and reduced-motion fallback; avoid standalone decorative motion.",
+                                       "propsDefaults":  "size=md (sm 16px, default 20px, md 24px, lg 32px); speed=normal; className and SVG props."
+                                   },
+                      "title":  "Spinner",
+                      "name":  "spinner",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/spinner.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/spinner"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "A loading spinner with rotating bars animation.",
+                      "category":  "feedback",
+                      "registryPath":  "registry/spell-ui/bars-spinner.tsx",
+                      "sourceSha256":  "8d7851e90ef7a7b2b0215bb638275b0148faece3670abcfa46d95440a299ffb3",
+                      "localDocFiles":  [
+                                            "demo-sizes.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Default and size variants; all share the same CSS and 1.2s cycle.",
+                                       "summary":  "Twelve radial bars form a circular loader; each bar fades from opaque to faint with a staggered negative delay, producing a rotating chase.",
+                                       "tags":  [
+                                                    "spinner",
+                                                    "bars",
+                                                    "loading",
+                                                    "radial",
+                                                    "opacity-cycle",
+                                                    "infinite-motion",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived; docs show 16/20/24/32px sizes and default.",
+                                       "interactionMotion":  "CSS 1.2s linear infinite opacity cycle per bar, with 100ms phase spacing around the 12 bars. Not geometric rotation: opacity phase advances around fixed radial bars.",
+                                       "limitations":  "No role/accessible label or reduced-motion handling. Animation is perpetual; size changes wrapper but bar geometry percentages remain fixed. Custom className lands on wrapper.",
+                                       "dependenciesAssets":  "React, scoped styled-jsx CSS; twelve divs and custom CSS properties.",
+                                       "flozioFit":  "Candidate for a short loading state only with adjacent accessible status and reduced-motion path; no decorative use.",
+                                       "propsDefaults":  "size=20px; color=currentColor; className and div HTML attributes/ref."
+                                   },
+                      "title":  "Bars Spinner",
+                      "name":  "bars-spinner",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/bars-spinner.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/bars-spinner"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "A button with animated flowing dashed border on hover.",
+                      "category":  "button",
+                      "registryPath":  "registry/spell-ui/flow-button.tsx",
+                      "sourceSha256":  "7d7eeb4c77d101c5ddcff051c2b7d695142fdec662d2ddd73cf410944ae5fd96",
+                      "localDocFiles":  [
+                                            "demo-colors.tsx",
+                                            "demo-sizes.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Docs show three sizes and primary/red/blue/purple/green outline colors. One implementation.",
+                                       "summary":  "Native/Radix-slotted pill button with an animated dashed SVG outline that appears on hover and flows around the perimeter.",
+                                       "tags":  [
+                                                    "button",
+                                                    "dashed-outline",
+                                                    "hover",
+                                                    "continuous-border-motion",
+                                                    "cta",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived; default, three sizes and five border colors in official demos.",
+                                       "interactionMotion":  "Wrapper measures child offsetWidth/offsetHeight after mount/children change. On hover overlay expands from inset 2px to full bounds and fades in over 200ms; SVG dashoffset continuously moves -10 at 1s linear while hovered.",
+                                       "limitations":  "Size is read only on mount or children change; no ResizeObserver for responsive width/font changes. Initial SVG dimensions are 0 until effect. No reduced-motion preference. Pointer event handling is native button; aria-hidden SVG.",
+                                       "dependenciesAssets":  "React, Radix Slot, project cn, inline SVG/path, CSS keyframes.",
+                                       "flozioFit":  "Conditional for a real CTA if a subtle animated border fits Flozio visual system; avoid continuous outline motion on multiple buttons. Candidate after resizing/reduced-motion checks.",
+                                       "propsDefaults":  "children; size=default (sm/default/lg); borderColor CSS var(--rotating-border-color); className; asChild=false; standard button attrs."
+                                   },
+                      "title":  "Flow Button",
+                      "name":  "flow-button",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/flow-button.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/flow-button"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Text animation that slides up from bottom with stagger effect.",
+                      "category":  "animation",
+                      "registryPath":  "registry/spell-ui/slide-up-text.tsx",
+                      "sourceSha256":  "29b7b5ceba1db12657a192a77f0a1b4dce456fad92ec649f14a2db4cb7fa1c15",
+                      "localDocFiles":  [
+                                            "demo-split.tsx",
+                                            "demo-stagger.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Official examples cover words/characters/lines and first/last/center ordering. One implementation. Grapheme segmentation uses Intl.Segmenter when available, Array.from fallback.",
+                                       "summary":  "Splits supplied text into words, grapheme characters, or lines; clips each segment and translates it upward into view with configurable order, timing, callbacks, and imperative ref controls.",
+                                       "tags":  [
+                                                    "text-animation",
+                                                    "slide-up",
+                                                    "word-stagger",
+                                                    "character-stagger",
+                                                    "line-split",
+                                                    "viewport",
+                                                    "headline",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived, three docs demos: default word split, split modes, and stagger from last/center.",
+                                       "interactionMotion":  "Default tween duration .5s with custom ease; each unit translates y=100% to 0. Delay + transition delay + stagger order (first/last/center). Starts automatically unless autoStart=false; inView delegates reveal to whileInView and sets animating on animation start. Ref exposes startAnimation/reset. Completion callback is attached only to last rendered character.",
+                                       "limitations":  "Non-string children converted with toString, which loses rendered structure; line mode uses newline-separated text, not measured visual lines. Splitting by literal spaces may preserve odd spacing. No reduced-motion branch. With inView and imperative reset/ref, viewport state can be hard to replay consistently. Accessible sr-only full text plus aria-hidden animated text.",
+                                       "dependenciesAssets":  "React forwardRef/hooks, motion/react, project cn; client component.",
+                                       "flozioFit":  "Conditional for concise hero or section title, with static reduced-motion alternative; reject for dense copy. Check callbacks and replay lifecycle in host.",
+                                       "propsDefaults":  "children ReactNode; split=words; delay=0; stagger=.1s; from=first; transition default tween; autoStart=true; inView=false; once=true; className/wordClass/charClass; onStart/onComplete; forwarded ref."
+                                   },
+                      "title":  "Slide Up Text",
+                      "name":  "slide-up-text",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/slide-up-text.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+                                           "motion"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/slide-up-text"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "A copy-to-clipboard button with blur transition effect.",
+                      "category":  "button",
+                      "registryPath":  "registry/spell-ui/copy-button.tsx",
+                      "sourceSha256":  "d4921d14ede951cd93e87423554ae017561f5db2a40636dee7905d504a1bc633",
+                      "localDocFiles":  [
+                                            "demo-custom.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Base value example and three sizes. No implementation flavor split.",
+                                       "summary":  "Icon-only copy control that attempts to write a supplied string to clipboard and transitions from overlapping copy icon to checkmark.",
+                                       "tags":  [
+                                                    "copy",
+                                                    "clipboard",
+                                                    "icon-button",
+                                                    "success-feedback",
+                                                    "product-detail",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived; default and three-size examples.",
+                                       "interactionMotion":  "Click attempts clipboard write if value is truthy, then immediately marks copied for 1.5s; icons crossfade/scale/blur in 200ms and button scales on active. Button disabled during copied feedback.",
+                                       "limitations":  "Clipboard rejection is swallowed but still reports Copied; no secure-context/API check, timer cleanup, or live announcement. Empty string still shows success while doing no copy. Button disabled for feedback period.",
+                                       "dependenciesAssets":  "React, lucide-react Copy/Check, project cn, Clipboard API.",
+                                       "flozioFit":  "Candidate for real copyable identifiers/links in a product detail UI; ensure feedback reflects success and accessible status is announced.",
+                                       "propsDefaults":  "value optional; size default (sm 32, default 36, lg 48px); standard button props, className."
+                                   },
+                      "title":  "Copy Button",
+                      "name":  "copy-button",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/copy-button.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+                                           "lucide-react"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/copy-button"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Animated text marquee component with vertical scrolling.",
+                      "category":  "animation",
+                      "registryPath":  "registry/spell-ui/text-marquee.tsx",
+                      "sourceSha256":  "d1a801eaea2ded6c9cd6026b374ff69e0d858ee818d863004cc43f85127e3325",
+                      "localDocFiles":  [
+                                            "demo-speed.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Default username list and speed=2 comparison; one vertical renderer. Height configurable but demos use default.",
+                                       "summary":  "Vertical conveyor of text items, each individually translated through a fixed-height masked window; optional static prefix.",
+                                       "tags":  [
+                                                    "vertical-marquee",
+                                                    "text",
+                                                    "continuous-motion",
+                                                    "rotating-list",
+                                                    "names",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived; official demo shows usernames prefixed by spell.sh/ and speed comparison.",
+                                       "interactionMotion":  "Each item animates from a count-dependent origin to a negative destination with linear CSS animation; duration is speed times itemCount seconds and negative staggered delays create a cycling stream. No pause or reduced-motion path.",
+                                       "limitations":  "No duplication/measurement; cycle math assumes evenly spaced 40px rows and enough items; empty list divides by zero via CSS variables. Fixed vertical effect, no controls/accessibility/reduced motion; child type says array although JSX children are accepted at runtime.",
+                                       "dependenciesAssets":  "React.Children, scoped inline keyframes, CSS custom properties and mask gradient, project cn.",
+                                       "flozioFit":  "Reject for core product information; conditional only for a short secondary list where continuous motion adds real meaning and pause/static alternatives are provided.",
+                                       "propsDefaults":  "children documented as ReactNode[]; speed=1; height=200px; prefix optional; className."
+                                   },
+                      "title":  "Text Marquee",
+                      "name":  "text-marquee",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/text-marquee.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/text-marquee"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Word-by-word text animation with blur, transform, and opacity effects.",
+                      "category":  "animation",
+                      "registryPath":  "registry/spell-ui/words-stagger.tsx",
+                      "sourceSha256":  "bb1105c69dbca54f7dc7a28687795998d530040657dfeaf077d99fb770bbd4e6",
+                      "localDocFiles":  [
+                                            "demo-speed.tsx",
+                                            "demo-stagger.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Default sentence, speed comparison .5s/.3s, stagger comparison .1s/.2s. Same word-level implementation.",
+                                       "summary":  "Words fade in from a 10px lower position with 10px blur, staggered within a flex-wrapped text block.",
+                                       "tags":  [
+                                                    "text-animation",
+                                                    "word-stagger",
+                                                    "blur",
+                                                    "viewport",
+                                                    "headline",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived; base, speed and stagger examples reviewed.",
+                                       "interactionMotion":  "Motion tween easeOut defaults .5s per word, .1s stagger and optional delay. Runs on mount when autoStart=true, or whileInView when inView=true; once=true. Calls callbacks on container animation events.",
+                                       "limitations":  "It filters React children to string nodes then joins with no separator before splitting on spaces; markup/non-string children disappear, and split JSX text can lose whitespace. No sr-only source text or reduced-motion. In-view and autoStart logic separate.",
+                                       "dependenciesAssets":  "React, motion/react, project cn.",
+                                       "flozioFit":  "Conditional for a concise headline or onboarding sentence when child text is plain string; avoid rich text and dense explanatory copy. Add reduced-motion/static branch.",
+                                       "propsDefaults":  "children ReactNode; delay=0; stagger=.1; speed=.5; autoStart=true; inView=false; once=true; className; onStart/onComplete."
+                                   },
+                      "title":  "Words Stagger",
+                      "name":  "words-stagger",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/words-stagger.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+                                           "motion"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/words-stagger"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Interactive 3D tilt card with perspective hover effect and spotlight.",
+                      "category":  "interactive",
+                      "registryPath":  "registry/spell-ui/tilt-card.tsx",
+                      "sourceSha256":  "93f6e54fc544700dd0df885b3b7f577429154e661331fe825010bfb55d0d95c3",
+                      "localDocFiles":  [
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "One example, with two direction modes and spotlight toggle as API variants.",
+                                       "summary":  "Pointer-driven 3D card tilt with optional large soft spotlight that tracks the pointer.",
+                                       "tags":  [
+                                                    "3d",
+                                                    "tilt",
+                                                    "pointer-tracking",
+                                                    "spotlight",
+                                                    "hover",
+                                                    "product-card",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived; one official payment-card example. Child surface retains supplied visual design.",
+                                       "interactionMotion":  "Pointer move maps normalized x/y to rotateX/rotateY up to tiltLimit (15 degrees), scales to 1.05 and updates spotlight; transform eases .2s. effect gravitate follows pointer or evade reverses; pointer leave resets and spotlight fades .3s.",
+                                       "limitations":  "State update on each pointer event; no reduced motion, keyboard/focus, or touch-specific path (pointer APIs may include touch). No bound/clamped pointer value. Spotlight child overlays at z-10. Example uses fictional card data, not real info.",
+                                       "dependenciesAssets":  "React useState/useCallback and project cn; CSS transforms and radial gradient.",
+                                       "flozioFit":  "Conditional candidate for a product visual where tilt clarifies physical depth; use reduced motion and ensure pointer interaction does not impair card controls. Do not reuse payment details.",
+                                       "propsDefaults":  "tiltLimit=15; scale=1.05; perspective=1200px; effect=evade; spotlight=true; className/style/children."
+                                   },
+                      "title":  "Tilt Card",
+                      "name":  "tilt-card",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/tilt-card.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/tilt-card"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Infinite scrolling marquee component with customizable speed and direction.",
+                      "category":  "display",
+                      "registryPath":  "registry/spell-ui/marquee.tsx",
+                      "sourceSha256":  "acef130da58c5b6c7b42e921c8f08d110b6a0c0756a860d63b54aa6e103e7ee5",
+                      "localDocFiles":  [
+                                            "demo-pause.tsx",
+                                            "demo-vertical.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Three official demos: horizontal logos at 40s, horizontal user rows with hover pause, vertical feed. Same duplicated-track implementation; orientation changes flex axis, fade axis, and keyframe direction.",
+                                       "summary":  "Infinite CSS marquee that duplicates children once and translates the resulting track by half its width/height; optional masked fade at edges.",
+                                       "tags":  [
+                                                    "marquee",
+                                                    "infinite-scroll",
+                                                    "logos",
+                                                    "feed",
+                                                    "horizontal",
+                                                    "vertical",
+                                                    "hover-pause",
+                                                    "continuous-motion",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived and docs demos: horizontally scrolling logo strip, hover-pausing testimonial/user rows, and vertical notification feed.",
+                                       "interactionMotion":  "CSS keyframes loop linearly forever. Duration defaults 20s; directions map to normal/reverse horizontal or vertical keyframes. pauseOnHover uses mouse enter/leave to set animation-play-state paused. No reduced-motion or keyboard/touch pause path.",
+                                       "limitations":  "Seamless loop assumes the doubled content width/height and spacing fit the container; no measurement/fill-count logic. Pointer-only pause; no pause toggle or reduced-motion handling; duplicated interactive children can duplicate tab stops/IDs. Vertical demo requires explicit host height. Gradient masks may have browser support constraints.",
+                                       "dependenciesAssets":  "React, project cn helper, scoped styled-jsx CSS keyframes; logo demo additionally uses Next Image and external/local logo assets.",
+                                       "flozioFit":  "Conditional for a small, truthful logo/partner row only when logos are authorized, or restrained live activity feed with pause/accessibility work. Reject decorative perpetual motion and unverified customer/logo proof.",
+                                       "propsDefaults":  "children; duration=20 seconds; pauseOnHover=false; direction=left (left/right/up/down); fade=true; fadeAmount=10 percent; className and div attributes."
+                                   },
+                      "title":  "Marquee",
+                      "name":  "marquee",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/marquee.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+                                           "motion"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/marquee"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Animated signature component with handwriting effect using custom fonts.",
+                      "category":  "animation",
+                      "registryPath":  "registry/spell-ui/signature.tsx",
+                      "sourceSha256":  "74e1db91488a9445d6468c39eaabc59cb72cbd5040a336ccab7d8ed31f6e7d52",
+                      "localDocFiles":  [
+                                            "demo-contrast.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Two text/color demos; same renderer; OTF bundled.",
+                                       "summary":  "Converts glyphs from bundled Lastoria OTF into SVG paths, then reveals handwriting strokes.",
+                                       "tags":  [
+                                                    "signature",
+                                                    "handwriting",
+                                                    "svg-path",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source demos show Spell Studio and blue Tomm. signature.",
+                                       "interactionMotion":  "Fetch/cache font and opentype.js paths; pathLength draws each glyph over 1.5s with .2s stagger and delay; auto or inView once=true.",
+                                       "limitations":  "Font failure yields empty paths; no accessible text or reduced motion; unsupported glyphs can map to .notdef.",
+                                       "dependenciesAssets":  "motion/react, opentype.js, public OTF, SVG mask.",
+                                       "flozioFit":  "Conditional for genuine signature context; never imply approval.",
+                                       "propsDefaults":  "text Signature; color #000; fontSize14; duration1.5; delay0; inView=false; once=true; className."
+                                   },
+                      "title":  "Signature",
+                      "name":  "signature",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/signature.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+                                           "motion",
+                                           "opentype.js",
+                                           "@types/opentype.js"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/signature"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Text component with randomized character reveal animation.",
+                      "category":  "animation",
+                      "registryPath":  "registry/spell-ui/randomized-text.tsx",
+                      "sourceSha256":  "3ff68f70d3ea1344c63c7a0d17a1f349c14c6c7a38cf3ce2a1837057389ad886",
+                      "localDocFiles":  [
+                                            "demo-split.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Character headline and word paragraph.",
+                                       "summary":  "Fades words or UTF-16 code units into view with randomized start delays.",
+                                       "tags":  [
+                                                    "text-animation",
+                                                    "random-delay",
+                                                    "fade-in",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source demos compare character headline and word paragraph.",
+                                       "interactionMotion":  "1.2s exponential-out opacity transition; each delay base .2s plus random up to .23s; mount or whileInView once=true.",
+                                       "limitations":  "split(\"\") breaks emoji surrogate pairs; delay memo keys only on item count/delay, so same-length text reuses timing. No reduced motion/replay.",
+                                       "dependenciesAssets":  "React useMemo, motion/react.",
+                                       "flozioFit":  "Conditional for short decorative heading with static alternative.",
+                                       "propsDefaults":  "children string; split words/chars; delay .2; className; inView=false; once=true."
+                                   },
+                      "title":  "Randomized Text",
+                      "name":  "randomized-text",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/randomized-text.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+                                           "motion"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/randomized-text"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "A playful 3D-style button with push-down animation effect.",
+                      "category":  "button",
+                      "registryPath":  "registry/spell-ui/pop-button.tsx",
+                      "sourceSha256":  "46bfa8ac9d056482a918e28e5f8f8e18ce778c5c9ae0c504e743eb36f48a2d12",
+                      "localDocFiles":  [
+                                            "demo-sizes.tsx",
+                                            "demo-variant.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Default, amber/purple/violet examples; size demo sm/default/lg; color map controls fill/border/text.",
+                                       "summary":  "Chunky rounded button with thick bottom/side borders that visually compresses on active press.",
+                                       "tags":  [
+                                                    "button",
+                                                    "press-feedback",
+                                                    "chunky",
+                                                    "color-variants",
+                                                    "playful",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived; default, three hues and three sizes in docs demos.",
+                                       "interactionMotion":  "Native button or Radix Slot; hover swaps color; active border-bottom shrinks to 2px and scaleY=.95. CSS transition-all. Focus-visible ring and disabled styling.",
+                                       "limitations":  "No explicit loading or reduced-motion path. Named color combinations may not meet contrast; custom font requires host token. Slot child must support button semantics.",
+                                       "dependenciesAssets":  "React, Radix Slot, project cn; Tailwind classes, font-pop custom font token.",
+                                       "flozioFit":  "Conditional for playful low-stakes action in a contained experience; likely reject for Flozio professional marketing visual language and critical actions.",
+                                       "propsDefaults":  "children required; color=default + 22 hues; size=default (sm h9, default h10, lg h14); asChild=false; standard button props."
+                                   },
+                      "title":  "Pop Button",
+                      "name":  "pop-button",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/pop-button.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/pop-button"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Embed Twitter/X posts with custom styling.",
+                      "category":  "display",
+                      "registryPath":  "registry/spell-ui/tweet.tsx",
+                      "sourceSha256":  "db8b178d2acead9718b92f176cd67a5837263de423e51d53756a26afe8a03a3d",
+                      "localDocFiles":  [
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Single official demo. Props independently hide date, like link, and copy action. Failure to fetch/enrich renders centered Tweet not found state.",
+                                       "summary":  "X/Twitter post card that loads a post by ID, renders author, linked entities, media, date, like-intent link, and copy-link action, with loading and not-found states.",
+                                       "tags":  [
+                                                    "social-embed",
+                                                    "x-twitter",
+                                                    "third-party-data",
+                                                    "remote-media",
+                                                    "loading-state",
+                                                    "external-dependency",
+                                                    "reject"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived; one official demo requests a specific post ID. Card is capped at 590px, compact avatar/name header, body, media, and action footer.",
+                                       "interactionMotion":  "react-tweet useTweet handles loading/fetch state. Skeleton bars pulse while loading. Copy link writes clipboard then shows check state for 1.5s; video media is autoplay, muted, inline, and looping. No other animation; no reduced-motion handling.",
+                                       "limitations":  "External X service/data and remote media availability required; embeds third-party content and copies X-like interface. Clipboard failure is swallowed while success state still appears. Format uses browser local timezone. Video autoplay has no pause control. Entity text uses dangerouslySetInnerHTML for text entities from enrichment. No reduced-motion handling; legal/brand fit needs careful review.",
+                                       "dependenciesAssets":  "react-tweet useTweet/enrichTweet, lucide-react, @icons-pack/react-simple-icons, project cn helper; remote syndication data, profile/photo/video URLs.",
+                                       "flozioFit":  "Reject for Flozio product UI and homepage because it imports third-party social branding/content and depends on external post data. Could only fit an explicitly authorized social-proof area with verified account/content and consent.",
+                                       "propsDefaults":  "id required; className optional; showDate=true; showLikeButton=true; showCopyLink=true."
+                                   },
+                      "title":  "Tweet",
+                      "name":  "tweet",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/tweet.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+                                           "react-tweet",
+                                           "@icons-pack/react-simple-icons"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/tweet"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Display Spotify tracks with album art and blurred background.",
+                      "category":  "display",
+                      "registryPath":  "registry/spell-ui/spotify-card.tsx",
+                      "sourceSha256":  "68aa64cc971287290b0d11b66ad673cf1a2f35fc40505ed92abd422d66d9790f",
+                      "localDocFiles":  [
+                                            "demo-carousel.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Single track or Embla autoplay carousel; audio optional.",
+                                       "summary":  "Fetches Spotify preview metadata and renders artwork with blurred backdrop, title/artist, Spotify link, optional preview audio.",
+                                       "tags":  [
+                                                    "spotify",
+                                                    "remote-api",
+                                                    "audio-preview",
+                                                    "third-party-brand",
+                                                    "reject"
+                                                ],
+                                       "appearanceEvidence":  "Single-track and carousel demos; art reveals spinning halo during play.",
+                                       "interactionMotion":  "Local /api/spotify fetch; skeleton/error states. Artwork toggles audio at .3 volume; halo rotates 3s; ended resets.",
+                                       "limitations":  "Not standalone. Fetch lacks abort/stale guard; play promise ignored; button lacks explicit type and play/pause accessible label; no reduced motion; third-party service required.",
+                                       "dependenciesAssets":  "React, simple-icons, spotify-url-info, Next API, Audio, remote assets, Embla demo.",
+                                       "flozioFit":  "Reject absent authorized Spotify integration.",
+                                       "propsDefaults":  "url required; className optional; companion Next API uses spotify-url-info."
+                                   },
+                      "title":  "Spotify Card",
+                      "name":  "spotify-card",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/spotify-card.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+                                           "@icons-pack/react-simple-icons",
+                                           "spotify-url-info"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/spotify-card"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Animated light rays effect using WebGL shaders.",
+                      "category":  "background",
+                      "registryPath":  "registry/spell-ui/light-rays.tsx",
+                      "sourceSha256":  "b1c467779799578bf33d314d3136e3af2be33dbc9c20c10d38387813af7753d0",
+                      "localDocFiles":  [
+                                            "demo-multi.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Single/multi demos; random and pause/speed config. rays affects oscillation speed, not count.",
+                                       "summary":  "Three.js WebGL background with two translucent beams emerging above canvas.",
+                                       "tags":  [
+                                                    "webgl",
+                                                    "threejs",
+                                                    "shader",
+                                                    "background",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Default blue and multicolor demos.",
+                                       "interactionMotion":  "RAF continuous; shader time advances when animate=true; false freezes time but still renders. Intensity/reach/position/colors update uniforms.",
+                                       "limitations":  "No resize observer, fallback or reduced motion; continuous RAF even paused. Absolute fill z-index -1.",
+                                       "dependenciesAssets":  "three, WebGL, GLSL; sized positioned host.",
+                                       "flozioFit":  "Reject as generic decoration; conditional focused hero with fallback/motion control.",
+                                       "propsDefaults":  "intensity13, rays32, reach16, position50, radius0, background black, animation speed10/true, raysColor single/multi/random."
+                                   },
+                      "title":  "Light Rays",
+                      "name":  "light-rays",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/light-rays.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+                                           "three"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/light-rays"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Animated gradient background with presets and customizable swirl effects using WebGL.",
+                      "category":  "background",
+                      "registryPath":  "registry/spell-ui/animated-gradient.tsx",
+                      "sourceSha256":  "3885013668b3c18cba51196ba02b9f69ee5ea91db3f093edba3bbf54542beffc",
+                      "localDocFiles":  [
+                                            "demo-presets.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Six presets, three shapes, custom config, theme color changes.",
+                                       "summary":  "WebGL2 canvas with moving gradients, checks/stripes/edge patterns, swirl, distortion and tiled noise.",
+                                       "tags":  [
+                                                    "webgl2",
+                                                    "shader",
+                                                    "canvas",
+                                                    "gradient",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Six presets Prism/Lava/Plasma/Pulse/Vortex/Mist and light theme variants.",
+                                       "interactionMotion":  "Continuous RAF; speed scales shader time; ResizeObserver tracks size/DPR; config/theme changes rebuild shader; noise overlay static.",
+                                       "limitations":  "No WebGL fallback, pause or reduced motion. Absolute-fill positioned host; config identity can rebuild resources.",
+                                       "dependenciesAssets":  "React, next-themes, WebGL2 GLSL, canvas, ResizeObserver, embedded PNG.",
+                                       "flozioFit":  "Reject general decoration; conditional with GPU fallback and motion controls.",
+                                       "propsDefaults":  "Prism; custom three colors plus rotation0/proportion35/scale1/speed25/distortion12/swirl80/iterations10/softness100/offset0/Checks/size10; optional noise/radius/style."
+                                   },
+                      "title":  "Animated Gradient",
+                      "name":  "animated-gradient",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/animated-gradient.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/animated-gradient"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Animated checkbox with spring transitions and strike-through text effect.",
+                      "category":  "input",
+                      "registryPath":  "registry/spell-ui/animated-checkbox.tsx",
+                      "sourceSha256":  "1723558d12a7f3ff593c82164937f403e9e707401b335ce9483a220caf9b7483",
+                      "localDocFiles":  [
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Only initial checked state and title differ in docs; one implementation. State is uncontrolled.",
+                                       "summary":  "Task row with checkbox-like square, animated SVG check stroke, muted title and springing strikethrough when toggled.",
+                                       "tags":  [
+                                                    "checkbox",
+                                                    "task-list",
+                                                    "checkmark-animation",
+                                                    "strikethrough",
+                                                    "interaction",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived; three demo rows with one initially checked.",
+                                       "interactionMotion":  "Click anywhere on wrapper toggles local checked state and callback. Check pathLength animates over .3s easeOut; text line width/opacity springs (.4s, bounce .2); colors transition .2s.",
+                                       "limitations":  "Entire control is non-focusable div without checkbox role, checked state, keyboard handling, label semantics or disabled/controlled prop. No reduced-motion preference. Clicking inner content bubbles to wrapper.",
+                                       "dependenciesAssets":  "React useState, motion/react, project cn, inline SVG.",
+                                       "flozioFit":  "Reject as a real form control until semantic checkbox/keyboard/state support is added; conditional as a decorative task-list mock only if static/inert and clearly illustrative.",
+                                       "propsDefaults":  "title=\"Implement Checkbox\"; defaultChecked=false; onCheckedChange optional; className."
+                                   },
+                      "title":  "Animated Checkbox",
+                      "name":  "animated-checkbox",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/animated-checkbox.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+                                           "motion"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/animated-checkbox"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Input component that spawns particle effects when typing.",
+                      "category":  "input",
+                      "registryPath":  "registry/spell-ui/exploding-input.tsx",
+                      "sourceSha256":  "aef0df3b8e72d1b2465c73ff24a14a7a16ca1704a773dd29abf7d9d130bec5a4",
+                      "localDocFiles":  [
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Emoji particle demo with left/up spread, gravity .5, duration3, count3; defaults render indigo squares; scale and rotation configuration are API options.",
+                                       "summary":  "Invisible zero-size helper that listens for input events on the nearest parent label input and emits physics-driven particles from the current text edge.",
+                                       "tags":  [
+                                                    "input-decoration",
+                                                    "particles",
+                                                    "physics",
+                                                    "raf",
+                                                    "emoji",
+                                                    "continuous-loop",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived; demo places it inside a label and supplies emoji particles; empty content falls back to small indigo squares.",
+                                       "interactionMotion":  "Input event spawns 1 to 5 particles with randomized horizontal/vertical velocity, gravity and optional scale/rotation; RAF integrates position and fades final 30 percent. Default life 3s, gravity .7.",
+                                       "limitations":  "Not an input itself; only discovers an input inside closest label at mount. Zero-size absolute-positioning container must be arranged as label sibling. RAF loop runs continuously even empty; each particle uses timeout and dynamic React root removal without unmount; no reduced motion or resource cap besides per-event count. Input text width ignores letter spacing and complex shaping.",
+                                       "dependenciesAssets":  "React hooks; canvas text measurement; DOM-created elements; requestAnimationFrame; dynamically imports react-dom/client createRoot for each supplied particle.",
+                                       "flozioFit":  "Reject for Flozio forms due to intrusive motion and fragile DOM coupling; conditional only for an explicitly playful, noncritical input with reduced-motion and lifecycle/performance fixes.",
+                                       "propsDefaults":  "content=[]; count=1, clamped 1 to 5; direction center/top; gravity=.7 clamped -1 to 1; duration=3s; scale value1/randomize false/randomVariation0; rotation value0/animate false; style/className."
+                                   },
+                      "title":  "Exploding Input",
+                      "name":  "exploding-input",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/exploding-input.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/exploding-input"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Apple-style animated gradient text with wave effect.",
+                      "category":  "animation",
+                      "registryPath":  "registry/spell-ui/gradient-wave-text.tsx",
+                      "sourceSha256":  "ed5a501b81793d56bda055401f72e194aa476a8ff5f424682f4232a79f2846ee",
+                      "localDocFiles":  [
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Radial/linear, colors/bands, alignment, repeat/viewport API; only default demo.",
+                                       "summary":  "Text clipped to moving multiband radial/linear gradient wave.",
+                                       "tags":  [
+                                                    "gradient-wave",
+                                                    "text-animation",
+                                                    "raf",
+                                                    "headline",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived default multicolor headline demo.",
+                                       "interactionMotion":  "RAF moves --gi across 200 units; repeat false sweeps once, true wraps; speed, delay, pause and IntersectionObserver trigger.",
+                                       "limitations":  "No reduced motion; paused still RAF; bottomOffset layout trick; div not keyboard interactive, role img only with ariaLabel.",
+                                       "dependenciesAssets":  "React, RAF, IntersectionObserver, CSS text clipping.",
+                                       "flozioFit":  "Conditional single expressive heading with static accessible alternative.",
+                                       "propsDefaults":  "align center; speed1; paused=false; delay0; repeat=false; inView=false; once=true; radial=true; bottomOffset20; bandGap4; bandCount8; customColors; callbacks; ariaLabel."
+                                   },
+                      "title":  "Gradient Wave Text",
+                      "name":  "gradient-wave-text",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/gradient-wave-text.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/gradient-wave-text"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "Animated carousel component that cycles through sets of logos with staggered animations.",
+                      "category":  "display",
+                      "registryPath":  "registry/spell-ui/logos-carousel.tsx",
+                      "sourceSha256":  "fa8dccbd0c9932826788244bf2bb89962f14ad112fd633aa467fed1942b736af",
+                      "localDocFiles":  [
+                                            "demo-count.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Two official demos: count=4 and count=3; same group/transition logic. No active-group controls.",
+                                       "summary":  "A grouped carousel that staggers logo tiles vertically into view while the previous group exits upward with blur/fade.",
+                                       "tags":  [
+                                                    "logo-carousel",
+                                                    "stagger",
+                                                    "vertical-enter-exit",
+                                                    "autoplay",
+                                                    "brand-assets",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived; default demo shows four-logo groups and count demo shows three per group; official assets are recognizable third-party brand marks.",
+                                       "interactionMotion":  "Initial animation begins after 500ms. Interval 2500ms changes active group; tile delay is index times .14s and enter/exit duration 600ms. Enter moves y=40px to 0 and blur4 to 0; exit moves y=0 to -40px with blur/fade.",
+                                       "limitations":  "Autoplay perpetual, no pause/reduced-motion/focus management/controls or aria carousel semantics. Inactive groups remain mounted; visible group and next are pointer-events auto. Small groups leave layout whitespace. Demo brands are not proof/authorized Flozio logos.",
+                                       "dependenciesAssets":  "React, scoped styled-jsx, project cn, logo content/assets supplied by caller.",
+                                       "flozioFit":  "Reject for logo/customer proof unless logos are genuinely authorized and factual. Conditional for a real integration logo gallery only with clear provenance and pause/static accessibility.",
+                                       "propsDefaults":  "children required; count optional (all children if omitted); stagger=.14 seconds; duration=600ms; interval=2500ms; initialDelay=500ms; className."
+                                   },
+                      "title":  "Logos Carousel",
+                      "name":  "logos-carousel",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/logos-carousel.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/logos-carousel"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "QR code generator with rounded finder patterns and dot-style data modules.",
+                      "category":  "display",
+                      "registryPath":  "registry/spell-ui/qr-code.tsx",
+                      "sourceSha256":  "7d665636db31bc0c7dd696ad45d43510da3fbb74d13f64b055c7be8d52a4163a",
+                      "localDocFiles":  [
+                                            "demo-variants.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Default dark-on-background and custom blue/green foreground demos. Same renderer.",
+                                       "summary":  "Generates QR matrix from string/URL and renders it as SVG with circular data modules and three rounded-square finder patterns.",
+                                       "tags":  [
+                                                    "qr-code",
+                                                    "svg",
+                                                    "static",
+                                                    "url",
+                                                    "sharing",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived; default and two-color demos. Background rectangle has rounded corners; data modules are circular; finder patterns preserve nested target shape.",
+                                       "interactionMotion":  "Static; memoizes qrcode.create by value/error correction. Invalid input catches and returns null. No animation or interaction.",
+                                       "limitations":  "Invalid/unsupported value silently disappears. No quiet-zone margin is added beyond the enclosing rounded background; stylized circular modules and rounded finders can reduce scan robustness; caller controls size/colors/contrast. No download/copy action.",
+                                       "dependenciesAssets":  "qrcode package and inline SVG.",
+                                       "flozioFit":  "Candidate for a real destination such as a verified product URL or app handoff, after scanner validation and preserving contrast/quiet zone; never encode an invented URL.",
+                                       "propsDefaults":  "value required; size=268; fgColor/currentColor token var(--foreground); bgColor var(--background); errorCorrectionLevel=M (L/M/Q/H); className and SVG attrs."
+                                   },
+                      "title":  "QR Code",
+                      "name":  "qr-code",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/qr-code.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+                                           "qrcode"
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/qr-code"
+                  },
+                  {
+                      "registryType":  "registry:component",
+                      "officialDescription":  "A unique gradient avatar generated from a name string.",
+                      "category":  "display",
+                      "registryPath":  "registry/spell-ui/fallback-avatar.tsx",
+                      "sourceSha256":  "5591ebeee94fb6929de43469e5d8635c89ed6b02d7f0bec151d6ce6cd2a9be74",
+                      "localDocFiles":  [
+                                            "demo-sizes.tsx",
+                                            "demo.tsx",
+                                            "doc.mdx"
+                                        ],
+                      "analysis":  {
+                                       "variants":  "Name variations deterministically alter hash-derived colors and geometry; size demo 20/28/36/44px. animated=false disables hover loop.",
+                                       "summary":  "Deterministic, name-derived abstract animated blob avatar rendered with a small WebGL fragment shader into a 2D canvas.",
+                                       "tags":  [
+                                                    "avatar",
+                                                    "generative",
+                                                    "webgl",
+                                                    "canvas",
+                                                    "deterministic-color",
+                                                    "hover-animation",
+                                                    "conditional"
+                                                ],
+                                       "appearanceEvidence":  "Source-derived; demos show five name-dependent palettes/positions and four sizes. Shader mixes three soft colored blobs on black RGB base.",
+                                       "interactionMotion":  "Static frame renders on mount. With animated=true, mouseenter starts RAF; sinusoidal blob positions/breathing animate while hovered, mouseleave cancels RAF and draws final elapsed frame. Name hash seeds colors and blob locations.",
+                                       "limitations":  "No WebGL compile/link/context failure fallback, no reduced motion or touch/keyboard animation trigger, no resize/DPR update after mount. Shared singleton WebGL resources create concurrency/context-loss concerns; each avatar draws through one global GL canvas. Canvas has no accessible text/role (name is color seed only). Perpetual RAF only while hovered.",
+                                       "dependenciesAssets":  "React hooks, WebGL shader compiled once into module-global context/canvas/program/buffer, copied into per-avatar 2D canvas; requires browser WebGL.",
+                                       "flozioFit":  "Conditional for anonymous user avatars where initials/photos unavailable, only after adding accessible name and reliable canvas fallback; avoid mascots/identity where color is not enough.",
+                                       "propsDefaults":  "name required; size=32 CSS px; animated=true (hover only); className."
+                                   },
+                      "title":  "Fallback Avatar",
+                      "name":  "fallback-avatar",
+                      "sourceUrl":  "https://github.com/xxtomm/spell-ui/blob/a6441b7742b47d99932a8d687e895100bdf736be/registry/spell-ui/fallback-avatar.tsx",
+                      "sourceReviewStatus":  "source-reviewed",
+                      "dependencies":  [
+
+                                       ],
+                      "registryDependencies":  [
+
+                                               ],
+                      "docsUrl":  "https://spell.sh/docs/fallback-avatar"
+                  }
+              ],
+    "sourceCheckout":  ".component-lab-cache/spell-ui-source (gitignored)",
+    "retrievedAt":  "2026-10-28",
+    "inventory":  {
+                      "sourceReviewCursor":  null,
+                      "officialDocsItems":  33,
+                      "paidBoundary":  "No paid flags in the public MIT registry; all 33 registry components are included.",
+                      "registryItems":  33,
+                      "templates":  0,
+                      "components":  33,
+                      "blocks":  0,
+                      "sourceReviewed":  "33/33",
+                      "liveVerified":  0
+                  },
+    "registrySha256":  "c2a5c5eb75c20ff7d23330d2ec2a721041eaed38b5c193e880377226131c9a22",
+    "homepage":  "https://spell.sh/",
+    "library":  "Spell UI",
+    "license":  "MIT",
+    "sourceRevision":  "a6441b7742b47d99932a8d687e895100bdf736be",
+    "sourceReviewCursor":  null,
+    "sourceReviewed":  33,
+    "sourceComplete":  true
+}

@@ -1,0 +1,517 @@
+{
+  "library": "Launch UI Components",
+  "officialSite": "https://www.launchuicomponents.com/",
+  "repository": "https://github.com/launch-ui/launch-ui",
+  "checkedAt": "2026-10-28",
+  "sourceRevision": "b0d4d5bce91d13523450416ce1797109076b2787",
+  "license": "MIT",
+  "licenseFile": "LICENSE.md",
+  "licenseSha256": "aa36a0f63ef5b38b54fa3c786338c129a12a93efc149d6ee11818cc77582e5f7",
+  "sourceCheckout": ".component-lab-cache/launch-ui-source/ (ignored local checkout)",
+  "styleFiles": [
+    {
+      "path": "app/globals.css",
+      "sha256": "d3cfeba1ae3a7c628f2a745f08def1ac94e3a449d8f45eedb9ef61390e5342aa",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/app/globals.css"
+    },
+    {
+      "path": "styles/utils.css",
+      "sha256": "94a20c5fa18f5dc78eb64964d060ea985b307c5d54224a8b35797387498cceb8",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/styles/utils.css"
+    }
+  ],
+  "scope": {
+    "inventoryStatus": "pinned-free-repository-inventoried",
+    "freeSections": 9,
+    "uiSupportComponents": 21,
+    "examples": 1,
+    "customAnimations": 4,
+    "paidRecords": "Pro blocks/templates not in repo source and excluded; site advertises 74 Pro blocks, 7 templates",
+    "sourceMissingRecords": 0
+  },
+  "counts": {
+    "records": 31,
+    "freeSections": 9,
+    "uiSupportComponents": 21,
+    "examples": 1,
+    "sourceReviewed": 31,
+    "liveVerified": 0
+  },
+  "cursor": {
+    "phase": "complete",
+    "nextIndex": null,
+    "nextItem": null,
+    "status": "Source pass complete for all pinned public free records; live verification remains 0."
+  },
+  "findings": [
+    "Pinned MIT repository README lists 8 section types, but source and app composition contain 9 including pricing; reconcile docs claims.",
+    "Repository includes 20 reusable components/ui files in addition to the nine free section blocks; classify public primitives versus support.",
+    "Current site pricing says Free includes one template, nine blocks/sections, and four custom animations; Pro source is not in this public repository."
+  ],
+  "records": [
+    {
+      "sourcePath": "components/ui/accordion.tsx",
+      "example": "homepage composition",
+      "type": "components/ui",
+      "category": "ui-support-or-reusable-primitive",
+      "sourceReviewed": true,
+      "variants": [],
+      "name": "accordion",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/accordion.tsx",
+      "sha256": "dab741d98e3fa59fdf5ad6e5b50ae96467fc94cad61649fa593da5562d48a19f",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/ui/badge.tsx",
+      "example": "homepage composition",
+      "type": "components/ui",
+      "category": "ui-support-or-reusable-primitive",
+      "sourceReviewed": true,
+      "variants": [],
+      "name": "badge",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/badge.tsx",
+      "sha256": "6a4141373615baa1adb18b2661b1278dad87f96f6a69a1e7feac46cdbd4d74ac",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/ui/beam.tsx",
+      "example": "homepage composition",
+      "type": "components/ui",
+      "category": "ui-support-or-reusable-primitive",
+      "sourceReviewed": true,
+      "variants": [],
+      "name": "beam",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/beam.tsx",
+      "sha256": "7e47e5b58353914173e3704bb7cdaf7b2de02732ae3ec0520c7e51c4d91e68d4",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/ui/button.tsx",
+      "example": "homepage composition",
+      "type": "components/ui",
+      "category": "ui-support-or-reusable-primitive",
+      "sourceReviewed": true,
+      "variants": [],
+      "name": "button",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/button.tsx",
+      "sha256": "2ea4112845e9c01fb15130af1426129f79feb737d941e5e1663fb0a1af907db5",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/ui/card.tsx",
+      "example": "homepage composition",
+      "type": "components/ui",
+      "category": "ui-support-or-reusable-primitive",
+      "sourceReviewed": true,
+      "variants": [],
+      "name": "card",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/card.tsx",
+      "sha256": "7ef51ca28dd2d4770d4b6d4a83cbdec4f27d3c43b463834b909aada704f26df6",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/ui/dropdown-menu.tsx",
+      "example": "homepage composition",
+      "type": "components/ui",
+      "category": "ui-support-or-reusable-primitive",
+      "sourceReviewed": true,
+      "variants": [],
+      "name": "dropdown-menu",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/dropdown-menu.tsx",
+      "sha256": "81afd9dd112ff36832890a27651b5af7f26161a2c00348a2626d36ae892209c3",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/ui/footer.tsx",
+      "example": "homepage composition",
+      "type": "components/ui",
+      "category": "ui-support-or-reusable-primitive",
+      "sourceReviewed": true,
+      "variants": [],
+      "name": "footer",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/footer.tsx",
+      "sha256": "409850a5220e145d426078adf35e45f80ccf757adc6f62d5debd9654ac992401",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/ui/glow.tsx",
+      "example": "homepage composition",
+      "type": "components/ui",
+      "category": "ui-support-or-reusable-primitive",
+      "sourceReviewed": true,
+      "variants": [],
+      "name": "glow",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/glow.tsx",
+      "sha256": "7e115ee3f6b2ee6175f1a8d126f3aceee30831089a12ffd30dfa0c89940b3167",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/ui/item.tsx",
+      "example": "homepage composition",
+      "type": "components/ui",
+      "category": "ui-support-or-reusable-primitive",
+      "sourceReviewed": true,
+      "variants": [],
+      "name": "item",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/item.tsx",
+      "sha256": "bdd654441a084d0a665cb2bf65e12891bb0ca93fdb476ba8896b2044e4fc6c62",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/ui/layout-lines.tsx",
+      "example": "homepage composition",
+      "type": "components/ui",
+      "category": "ui-support-or-reusable-primitive",
+      "sourceReviewed": true,
+      "variants": [],
+      "name": "layout-lines",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/layout-lines.tsx",
+      "sha256": "3fd980c5e8c0bf162acad98e93d0bcb570a56a05a41922236e4257afca728117",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/ui/link-button.tsx",
+      "example": "homepage composition",
+      "type": "components/ui",
+      "category": "ui-support-or-reusable-primitive",
+      "sourceReviewed": true,
+      "variants": [],
+      "name": "link-button",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/link-button.tsx",
+      "sha256": "0dfb157950be674d9dc36c50762980b7ad76082309423c30d2031bb374e924ce",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/ui/logo.tsx",
+      "example": "homepage composition",
+      "type": "components/ui",
+      "category": "ui-support-or-reusable-primitive",
+      "sourceReviewed": true,
+      "variants": [],
+      "name": "logo",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/logo.tsx",
+      "sha256": "8f32f7b70e7cfd34aeee2ebf2b735609673ccb51b77b6fc6968d09f8576f6791",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/ui/mockup.tsx",
+      "example": "homepage composition",
+      "type": "components/ui",
+      "category": "ui-support-or-reusable-primitive",
+      "sourceReviewed": true,
+      "variants": [],
+      "name": "mockup",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/mockup.tsx",
+      "sha256": "6ae2c597fec8f56cd3ed2206fdbe964c0aec90e0594ca6df99694a581d8fc2d7",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/ui/mode-toggle.tsx",
+      "example": "homepage composition",
+      "type": "components/ui",
+      "category": "ui-support-or-reusable-primitive",
+      "sourceReviewed": true,
+      "variants": [],
+      "name": "mode-toggle",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/mode-toggle.tsx",
+      "sha256": "60ea766d8166eaf3da3c2a07aa5d9cf0e60afebd21056252f9bf004c0edc9a1a",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/ui/navbar.tsx",
+      "example": "homepage composition",
+      "type": "components/ui",
+      "category": "ui-support-or-reusable-primitive",
+      "sourceReviewed": true,
+      "variants": [],
+      "name": "navbar",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/navbar.tsx",
+      "sha256": "6dd30bbe4d16e74ab32aecaac46a28c74537456114d148ce177acfd96b0e58c4",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/ui/navigation-menu.tsx",
+      "example": "homepage composition",
+      "type": "components/ui",
+      "category": "ui-support-or-reusable-primitive",
+      "sourceReviewed": true,
+      "variants": [],
+      "name": "navigation-menu",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/navigation-menu.tsx",
+      "sha256": "304217c1b127b97662aabd1bccd5b0281bd34dd6656d9d692ab83ad125ac5bcb",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/ui/navigation.tsx",
+      "example": "homepage composition",
+      "type": "components/ui",
+      "category": "ui-support-or-reusable-primitive",
+      "sourceReviewed": true,
+      "variants": [],
+      "name": "navigation",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/navigation.tsx",
+      "sha256": "0b5fb09a9774d2a1f94c8fec90909586c685948505e079b393ab81e3005f18f5",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/ui/pricing-column.tsx",
+      "example": "homepage composition",
+      "type": "components/ui",
+      "category": "ui-support-or-reusable-primitive",
+      "sourceReviewed": true,
+      "variants": [],
+      "name": "pricing-column",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/pricing-column.tsx",
+      "sha256": "b7fd397f798fdda9d45491f7a82890d0fffed3e4ad5c51cac2e4debf1b65adf9",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/ui/screenshot.tsx",
+      "example": "homepage composition",
+      "type": "components/ui",
+      "category": "ui-support-or-reusable-primitive",
+      "sourceReviewed": true,
+      "variants": [],
+      "name": "screenshot",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/screenshot.tsx",
+      "sha256": "e35a53bef08b2e34512e61c62450a717d0b039a246dcbf316ea9bee0024b63df",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/ui/section.tsx",
+      "example": "homepage composition",
+      "type": "components/ui",
+      "category": "ui-support-or-reusable-primitive",
+      "sourceReviewed": true,
+      "variants": [],
+      "name": "section",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/section.tsx",
+      "sha256": "04966fa4a2c1b53e07de6dc8ff9117144b7a55184f67769e49579d2b9a13f1d7",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/ui/sheet.tsx",
+      "example": "homepage composition",
+      "type": "components/ui",
+      "category": "ui-support-or-reusable-primitive",
+      "sourceReviewed": true,
+      "variants": [],
+      "name": "sheet",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/sheet.tsx",
+      "sha256": "b043c0fe3c1f889e340ea3c7ad3f51aafc9640f9e0bd1223e86d0674a63ecc66",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/sections/cta/default.tsx",
+      "example": "homepage composition",
+      "type": "components/sections",
+      "category": "free-block-section",
+      "sourceReviewed": true,
+      "variants": [
+        "default"
+      ],
+      "name": "cta-default",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/sections/cta/default.tsx",
+      "sha256": "676843b5960797941916af71cb5cc8d1212a1ebf1e334deb3dc62039f8fc88b6",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/sections/faq/default.tsx",
+      "example": "homepage composition",
+      "type": "components/sections",
+      "category": "free-block-section",
+      "sourceReviewed": true,
+      "variants": [
+        "default"
+      ],
+      "name": "faq-default",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/sections/faq/default.tsx",
+      "sha256": "1cccc07a992071b8f2baa2057dccbd5a7733212b499551c3840c6d8c5b92338a",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/sections/footer/default.tsx",
+      "example": "homepage composition",
+      "type": "components/sections",
+      "category": "free-block-section",
+      "sourceReviewed": true,
+      "variants": [
+        "default"
+      ],
+      "name": "footer-default",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/sections/footer/default.tsx",
+      "sha256": "73fff79f67941d8359d436c023cef7c68f10d4e60d8c6c0d3f33e4cef6871a22",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/sections/hero/default.tsx",
+      "example": "homepage composition",
+      "type": "components/sections",
+      "category": "free-block-section",
+      "sourceReviewed": true,
+      "variants": [
+        "default"
+      ],
+      "name": "hero-default",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/sections/hero/default.tsx",
+      "sha256": "296d577d852ea94c183abc9ab5bc2ca47680938eef61ad845627540333fc869d",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/sections/items/default.tsx",
+      "example": "homepage composition",
+      "type": "components/sections",
+      "category": "free-block-section",
+      "sourceReviewed": true,
+      "variants": [
+        "default"
+      ],
+      "name": "items-default",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/sections/items/default.tsx",
+      "sha256": "d3fa07e22da6a0763f0ccf76bcf507e63eb58aae86101325ccdeb4c52a9784ec",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/sections/logos/default.tsx",
+      "example": "homepage composition",
+      "type": "components/sections",
+      "category": "free-block-section",
+      "sourceReviewed": true,
+      "variants": [
+        "default"
+      ],
+      "name": "logos-default",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/sections/logos/default.tsx",
+      "sha256": "d8794628a9f6b2446d2fcb15374db8520130fed01a21a799ccac3aeb45db31a2",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/sections/navbar/default.tsx",
+      "example": "homepage composition",
+      "type": "components/sections",
+      "category": "free-block-section",
+      "sourceReviewed": true,
+      "variants": [
+        "default"
+      ],
+      "name": "navbar-default",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/sections/navbar/default.tsx",
+      "sha256": "0bf62c9c75afc376b8bf234bf5ff38390bf97f5d34e326afa0dbd5fd04a6c563",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/sections/pricing/default.tsx",
+      "example": "homepage composition",
+      "type": "components/sections",
+      "category": "free-block-section",
+      "sourceReviewed": true,
+      "variants": [
+        "default"
+      ],
+      "name": "pricing-default",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/sections/pricing/default.tsx",
+      "sha256": "633ca2cc94f442d314395932f27b62bfd81534e77cee850c523aab1340892963",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "components/sections/stats/default.tsx",
+      "example": "homepage composition",
+      "type": "components/sections",
+      "category": "free-block-section",
+      "sourceReviewed": true,
+      "variants": [
+        "default"
+      ],
+      "name": "stats-default",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/components/sections/stats/default.tsx",
+      "sha256": "973db1079dc87cdca595d5bfaf1ff54de03952feb6e1f1be8a76e8bb73f5b708",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": []
+    },
+    {
+      "sourcePath": "app/page.tsx",
+      "components": [
+        "cta-default",
+        "faq-default",
+        "footer-default",
+        "hero-default",
+        "items-default",
+        "logos-default",
+        "navbar-default",
+        "pricing-default",
+        "stats-default"
+      ],
+      "type": "app/page.tsx",
+      "category": "official-example",
+      "sourceReviewed": true,
+      "name": "homepage-composition",
+      "sourceUrl": "https://github.com/launch-ui/launch-ui/blob/b0d4d5bce91d13523450416ce1797109076b2787/app/page.tsx",
+      "sha256": "aac54c3aedf0d466ec5578a5876d165e9d17ef3b6c2be229f75af2647b1fb3f2",
+      "liveVerified": false,
+      "status": "source-reviewed",
+      "tags": [
+        "landing-page",
+        "composed-sections"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+﻿# Osmo Supply
+
+- **Status:** Skipped for source-goal completion at the user's direction because the resource implementations are behind the Osmo Vault membership and no Osmo account was provided.
+- **Discovery date:** 2026-10-30. Official sources: [collection](https://www.osmo.supply/collection), [Vault](https://www.osmo.supply/product/vault), [licensing agreement](https://www.osmo.supply/legal/licensing-agreement).
+- **Inventory evidence:** The public collection exposes resource names, categories and preview images, but renders its collection total as `000`; it does not establish an exact current inventory or per-item free/paid status. Osmo says its free demo currently contains 20 resources and requires sign-up; those item implementations and the full code/documentation require Vault access. Public page listing is an inventory lead, not source-reviewed component coverage.
+- **License/access:** Official licensing agreement (updated July 10, 2026) grants a non-exclusive, non-transferable license to integrate resources in personal/commercial projects, while prohibiting redistribution, resale, sublicensing, and recreating items in other platforms/formats for distribution. No source files were retrieved or copied. The public terms support end-product use for licensed users; they do not make the library open source.
+- **Source review:** 0 component implementations, variants, or examples reviewed; live verification 0. Public image/name metadata cannot establish exact visuals, trigger behavior, timing, responsive treatment, source dependencies or individual item license tier.
+- **Cursor:** Skipped; no membership credentials in this workspace. Resume only if the user supplies authorized Vault access.
+- **Standout:** None assigned. Names such as Typewriter Effect and Showcase Slider appear in the public listing, but source-backed motion and behavior are unavailable, so they cannot be responsibly described as standouts.
+- **Evidence details:** [source-reviews.md](source-reviews.md); [catalog.json](catalog.json).

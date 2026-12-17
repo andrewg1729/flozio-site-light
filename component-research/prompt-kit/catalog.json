@@ -1,0 +1,1467 @@
+﻿{
+    "library":  "Prompt Kit",
+    "officialSite":  "https://www.prompt-kit.com/",
+    "status":  "source-goal-complete",
+    "retrievedAt":  "2026-10-30",
+    "sourceRepository":  "https://github.com/ibelick/prompt-kit",
+    "sourceRevision":  "de80375967400aa0c6ebab9d3ba4f9258ab79fcc",
+    "license":  "MIT",
+    "sourceEvidence":  [
+                           {
+                               "path":  "package.json",
+                               "sha256":  "4f1e9ac10e61a030530544f090a003f3a70c9a8c3975bdb335852a693a83d6cc",
+                               "bytes":  2562
+                           },
+                           {
+                               "path":  "LICENCE.md",
+                               "sha256":  "f908f78ee960fd2a64204c376f3c0ce293abcdec5eb478e629fdfc1016558809",
+                               "bytes":  1094
+                           }
+                       ],
+    "scope":  {
+                  "publishedFreeComponents":  21,
+                  "officialDocsPages":  21,
+                  "importedExamples":  52,
+                  "additionalPrimitives":  2,
+                  "framework":  "React",
+                  "styling":  "Tailwind CSS",
+                  "liveVerified":  0
+              },
+    "counts":  {
+                   "components":  21,
+                   "sourceReviewed":  21,
+                   "docsPages":  21,
+                   "examples":  52,
+                   "primitives":  2,
+                   "liveVerified":  0
+               },
+    "researchCursor":  "Complete for published free source scope; see audits. Live verification 0.",
+    "components":  [
+                       {
+                           "id":  "prompt-input",
+                           "name":  "Prompt Input",
+                           "kind":  "Autosizing composer, textarea, submit and optional attachment actions.",
+                           "appearance":  "Autosizing composer, textarea, submit and optional attachment actions.",
+                           "behavior":  "Controlled input/callback; fake submit delay, stop does not cancel, chips do not upload.",
+                           "triggers":  "See implementation props/callbacks; caller drives actions except documented animation, disclosure, stream or drag.",
+                           "propsDefaults":  "Pinned TypeScript interface; defaults and caveats summarized in behavior and official-example-audit.md.",
+                           "dependencies":  [
+                                                "@/components/ui/textarea",
+                                                "@/lib/utils"
+                                            ],
+                           "assets":  [
+                                          "No media bundle; remote avatars/favicons noted in audit."
+                                      ],
+                           "limitations":  "Controlled input/callback; fake submit delay, stop does not cancel, chips do not upload.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Real composer only after send/cancel/upload wiring.",
+                           "tags":  [
+                                        "prompt",
+                                        "composer",
+                                        "textarea",
+                                        "attachment"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "prompt-input-basic",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "prompt-input-with-actions",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           }
+                                       ],
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "sources":  [
+                                           {
+                                               "path":  "components/prompt-kit/prompt-input.tsx",
+                                               "sha256":  "d67c6159737b27dae73c0ee40dbb262bc93c391adb2d8d1a8e40d1ace3cec6bf",
+                                               "bytes":  5650
+                                           },
+                                           {
+                                               "path":  "app/docs/prompt-input/page.mdx",
+                                               "sha256":  "5549e32d06e46166c53b7db90f0de548af5bb4a0e360125327fa23aef4d8babe",
+                                               "bytes":  4892
+                                           },
+                                           {
+                                               "path":  "app/docs/prompt-input/prompt-input-basic.tsx",
+                                               "sha256":  "bb20a329f9302896c479183fb9b97e68f9f8048d33a8eef411d0acc41dc33c6a",
+                                               "bytes":  1559
+                                           },
+                                           {
+                                               "path":  "app/docs/prompt-input/prompt-input-with-actions.tsx",
+                                               "sha256":  "d04641a7326cf88a5aedddc43b27000794606e5184c7a9648e182445ce14e756",
+                                               "bytes":  3420
+                                           }
+                                       ],
+                           "apiReference":  "## Component API\r\n\r\n### PromptInput\r\n\r\n| Prop          | Type                    | Default | Description                                     |\r\n| :------------ | :---------------------- | :------ | :---------------------------------------------- |\r\n| isLoading     | boolean                 | false   | Loading state of the input                      |\r\n| value         | string                  |         | Controlled value of the input                   |\r\n| onValueChange | (value: string) =\u003e void |         | Callback when input value changes               |\r\n| maxHeight     | number \\| string        | 240     | Maximum height of the textarea in pixels        |\r\n| onSubmit      | () =\u003e void              |         | Callback when form is submitted (Enter pressed) |\r\n| children      | React.ReactNode         |         | Child components to render                      |\r\n| className     | string                  |         | Additional CSS classes                          |\r\n\r\n### PromptInputTextarea\r\n\r\n| Prop            | Type                               | Default | Description                            |\r\n| :-------------- | :--------------------------------- | :------ | :------------------------------------- |\r\n| disableAutosize | boolean                            | false   | Disable automatic height adjustment    |\r\n| className       | string                             |         | Additional CSS classes                 |\r\n| onKeyDown       | (e: KeyboardEvent) =\u003e void         |         | Keyboard event handler                 |\r\n| disabled        | boolean                            | false   | Disable the textarea input             |\r\n| ...props        | `React.ComponentProps\u003c\"textarea\"\u003e` |         | All other textarea props are supported |\r\n\r\n### PromptInputActions\r\n\r\n| Prop      | Type                                   | Default | Description                       |\r\n| :-------- | :------------------------------------- | :------ | :-------------------------------- |\r\n| children  | React.ReactNode                        |         | Child components to render        |\r\n| className | string                                 |         | Additional CSS classes            |\r\n| ...props  | `React.HTMLAttributes\u003cHTMLDivElement\u003e` |         | All other div props are supported |\r\n\r\n### PromptInputAction\r\n\r\n| Prop      | Type                                   | Default | Description                                     |\r\n| :-------- | :------------------------------------- | :------ | :---------------------------------------------- |\r\n| tooltip   | React.ReactNode                        |         | Content to show in the tooltip                  |\r\n| children  | React.ReactNode                        |         | Child component to trigger the tooltip          |\r\n| className | string                                 |         | Additional CSS classes for the tooltip          |\r\n| side      | \"top\" \\| \"bottom\" \\| \"left\" \\| \"right\" | \"top\"   | Position of the tooltip relative to the trigger |\r\n| disabled  | boolean                                | false   | Disable the tooltip trigger                     |\r\n| ...props  | `React.ComponentProps\u003ctypeof Tooltip\u003e` |         | All other Tooltip component props are supported |"
+                       },
+                       {
+                           "id":  "code-block",
+                           "name":  "Code Block",
+                           "kind":  "Shiki syntax panel, optional header/language/line numbers/copy.",
+                           "appearance":  "Shiki syntax panel, optional header/language/line numbers/copy.",
+                           "behavior":  "Examples generic CSS Python and themes; Nord label omits its theme prop, so default is used.",
+                           "triggers":  "See implementation props/callbacks; caller drives actions except documented animation, disclosure, stream or drag.",
+                           "propsDefaults":  "Pinned TypeScript interface; defaults and caveats summarized in behavior and official-example-audit.md.",
+                           "dependencies":  [
+                                                "@/lib/utils",
+                                                "react",
+                                                "shiki"
+                                            ],
+                           "assets":  [
+                                          "No media bundle; remote avatars/favicons noted in audit."
+                                      ],
+                           "limitations":  "Examples generic CSS Python and themes; Nord label omits its theme prop, so default is used.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Integration/config snippets with real copy feedback.",
+                           "tags":  [
+                                        "code",
+                                        "Shiki",
+                                        "copy"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "code-block-basic",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "code-block-css",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "code-block-nord",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "code-block-python",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "code-block-themed",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "code-block-with-header",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           }
+                                       ],
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "sources":  [
+                                           {
+                                               "path":  "components/prompt-kit/code-block.tsx",
+                                               "sha256":  "3584f850b49357c0ce3cd4589e6cf81fc9d18cdf3f191db0c1a3089f0610ccc7",
+                                               "bytes":  2130
+                                           },
+                                           {
+                                               "path":  "app/docs/code-block/page.mdx",
+                                               "sha256":  "7bf4a281c6dc6860333c0e69133d6fd582d03ff45496774374af2486d2cf5c2b",
+                                               "bytes":  6726
+                                           },
+                                           {
+                                               "path":  "app/docs/code-block/code-block-basic.tsx",
+                                               "sha256":  "e09a54c20f24932272bd01533cd74c1b2bfbc1be7c26b51731e51ff6d144161a",
+                                               "bytes":  424
+                                           },
+                                           {
+                                               "path":  "app/docs/code-block/code-block-css.tsx",
+                                               "sha256":  "4eca17ecf677367698ecee541a4e064c5482920e703db6043fd1d2ea1a29bf99",
+                                               "bytes":  701
+                                           },
+                                           {
+                                               "path":  "app/docs/code-block/code-block-nord.tsx",
+                                               "sha256":  "67e477123a945f7854a68a9588f91d4b2567f8fa195d5ce40c4e9d6de04dd762",
+                                               "bytes":  1665
+                                           },
+                                           {
+                                               "path":  "app/docs/code-block/code-block-python.tsx",
+                                               "sha256":  "155b356923dd2459c9863be4c43054388634d59d47954c63bf35be261dd61729",
+                                               "bytes":  517
+                                           },
+                                           {
+                                               "path":  "app/docs/code-block/code-block-themed.tsx",
+                                               "sha256":  "afdc8aead4f0bf0aa4f8f96a7145c7fe6a01a47ffd3ea74c66577e85a4a79ba0",
+                                               "bytes":  1735
+                                           },
+                                           {
+                                               "path":  "app/docs/code-block/code-block-with-header.tsx",
+                                               "sha256":  "8245b5a19b424d8529e70f6d821d4d5d3f1f05b5e321a72a99bffc3816d4cc83",
+                                               "bytes":  1675
+                                           }
+                                       ],
+                           "apiReference":  "## Component API\r\n\r\n### CodeBlock\r\n\r\n| Prop      | Type                              | Default | Description                |\r\n| :-------- | :-------------------------------- | :------ | :------------------------- |\r\n| children  | React.ReactNode                   |         | Child components to render |\r\n| className | string                            |         | Additional CSS classes     |\r\n| ...props  | `React.HTMLProps\u003cHTMLDivElement\u003e` |         | All other div props        |\r\n\r\n### CodeBlockCode\r\n\r\n| Prop      | Type                              | Default        | Description                          |\r\n| :-------- | :-------------------------------- | :------------- | :----------------------------------- |\r\n| code      | string                            |                | The code to display and highlight    |\r\n| language  | string                            | \"tsx\"          | The language for syntax highlighting |\r\n| theme     | string                            | \"github-light\" | The theme for syntax highlighting    |\r\n| className | string                            |                | Additional CSS classes               |\r\n| ...props  | `React.HTMLProps\u003cHTMLDivElement\u003e` |                | All other div props                  |\r\n\r\n### CodeBlockGroup\r\n\r\n| Prop      | Type                                   | Default | Description                |\r\n| :-------- | :------------------------------------- | :------ | :------------------------- |\r\n| children  | React.ReactNode                        |         | Child components to render |\r\n| className | string                                 |         | Additional CSS classes     |\r\n| ...props  | `React.HTMLAttributes\u003cHTMLDivElement\u003e` |         | All other div props        |"
+                       },
+                       {
+                           "id":  "markdown",
+                           "name":  "Markdown",
+                           "kind":  "Styled rich text including headings, lists, links, quote and code.",
+                           "appearance":  "Styled rich text including headings, lists, links, quote and code.",
+                           "behavior":  "ReactMarkdown/custom component overrides; custom example cancels all link navigation and changes local theme.",
+                           "triggers":  "See implementation props/callbacks; caller drives actions except documented animation, disclosure, stream or drag.",
+                           "propsDefaults":  "Pinned TypeScript interface; defaults and caveats summarized in behavior and official-example-audit.md.",
+                           "dependencies":  [
+                                                "@/lib/utils",
+                                                "marked",
+                                                "react",
+                                                "react-markdown",
+                                                "remark-breaks",
+                                                "remark-gfm",
+                                                "./code-block"
+                                            ],
+                           "assets":  [
+                                          "No media bundle; remote avatars/favicons noted in audit."
+                                      ],
+                           "limitations":  "ReactMarkdown/custom component overrides; custom example cancels all link navigation and changes local theme.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Assistant prose with safe input, correct links and heading structure.",
+                           "tags":  [
+                                        "markdown",
+                                        "rich-text",
+                                        "prose"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "markdown-basic",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "markdown-custom-components",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           }
+                                       ],
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "sources":  [
+                                           {
+                                               "path":  "components/prompt-kit/markdown.tsx",
+                                               "sha256":  "a72107c33c2e17b8babbb7d04460b6b019dad1671306968c1b25a00f381becb0",
+                                               "bytes":  2810
+                                           },
+                                           {
+                                               "path":  "app/docs/markdown/page.mdx",
+                                               "sha256":  "de5970d072fa64c771f3da44ac2a58620ebb3c8c1078ab51a19ae7d8f3097317",
+                                               "bytes":  6416
+                                           },
+                                           {
+                                               "path":  "app/docs/markdown/markdown-basic.tsx",
+                                               "sha256":  "417045568c2e264c579dfa6a22b0ac25f6f1628d5ee1d2bdf1e2c15dcee32fb9",
+                                               "bytes":  850
+                                           },
+                                           {
+                                               "path":  "app/docs/markdown/markdown-custom-components.tsx",
+                                               "sha256":  "b98b632830b0e24a17f667466fd2873b264ad76bbafafbb2358fa19673812730",
+                                               "bytes":  2289
+                                           }
+                                       ],
+                           "apiReference":  "## Component API\r\n\r\n\u003cCodeBlock code={`npm install -D @tailwindcss/typography`} language=\"bash\" /\u003e\r\n\r\nSee the [Tailwind Typography](#styling-with-tailwind-typography) section for usage details.\r\n\r\n### Markdown\r\n\r\n| Prop       | Type                                         | Default            | Description                                     |\r\n| :--------- | :------------------------------------------- | :----------------- | :---------------------------------------------- |\r\n| children   | string                                       |                    | Markdown content to render                      |\r\n| className  | string                                       |                    | Additional CSS classes                          |\r\n| components | `Partial\u003cComponents\u003e`                        | INITIAL_COMPONENTS | Custom components to override default rendering |\r\n| ...props   | `React.ComponentProps\u003ctypeof ReactMarkdown\u003e` |                    | All other ReactMarkdown props                   |"
+                       },
+                       {
+                           "id":  "message",
+                           "name":  "Message",
+                           "kind":  "Conversation rows with user/assistant layout, Markdown, avatar and actions.",
+                           "appearance":  "Conversation rows with user/assistant layout, Markdown, avatar and actions.",
+                           "behavior":  "Role layout caller-owned; copy fixed answer, ratings local; remote GitHub avatar.",
+                           "triggers":  "See implementation props/callbacks; caller drives actions except documented animation, disclosure, stream or drag.",
+                           "propsDefaults":  "Pinned TypeScript interface; defaults and caveats summarized in behavior and official-example-audit.md.",
+                           "dependencies":  [
+                                                "@/components/ui/avatar",
+                                                "@/lib/utils",
+                                                "./markdown"
+                                            ],
+                           "assets":  [
+                                          "No media bundle; remote avatars/favicons noted in audit."
+                                      ],
+                           "limitations":  "Role layout caller-owned; copy fixed answer, ratings local; remote GitHub avatar.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Chat rows with real actions and persistent history.",
+                           "tags":  [
+                                        "chat",
+                                        "message",
+                                        "avatar",
+                                        "actions"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "message-basic",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "message-with-actions",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "message-with-markdown",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           }
+                                       ],
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "sources":  [
+                                           {
+                                               "path":  "components/prompt-kit/message.tsx",
+                                               "sha256":  "403b20de9320efee4a8c298b04f93afa43a5409896088bd00c768fffd7091fd8",
+                                               "bytes":  2751
+                                           },
+                                           {
+                                               "path":  "app/docs/message/page.mdx",
+                                               "sha256":  "d362c36becfcdf16e48ac607aa4ccf9afced46dd6432b0adb4b222931194158f",
+                                               "bytes":  5055
+                                           },
+                                           {
+                                               "path":  "app/docs/message/message-basic.tsx",
+                                               "sha256":  "94bec60ce3b75ed29673c35cb0e7cbf5daed990c9b3280eb81b8807f9511e041",
+                                               "bytes":  776
+                                           },
+                                           {
+                                               "path":  "app/docs/message/message-with-actions.tsx",
+                                               "sha256":  "d8b376e52eb81f656e8249f3bb6bacb06373f9e27593d12b7a3a3011dd625e96",
+                                               "bytes":  2811
+                                           },
+                                           {
+                                               "path":  "app/docs/message/message-with-markdown.tsx",
+                                               "sha256":  "bfb706b96e1b8f5cdb321ac5a35bbcf67ee30e8ddfcae4492687d15287d45922",
+                                               "bytes":  782
+                                           }
+                                       ],
+                           "apiReference":  "## Component API\r\n\r\n### Message\r\n\r\n| Prop      | Type                              | Default | Description                |\r\n| :-------- | :-------------------------------- | :------ | :------------------------- |\r\n| children  | React.ReactNode                   |         | Child components to render |\r\n| className | string                            |         | Additional CSS classes     |\r\n| ...props  | `React.HTMLProps\u003cHTMLDivElement\u003e` |         | All other div props        |\r\n\r\n### MessageAvatar\r\n\r\n| Prop      | Type   | Default | Description                            |\r\n| :-------- | :----- | :------ | :------------------------------------- |\r\n| src       | string |         | URL of the avatar image                |\r\n| alt       | string |         | Alt text for the avatar image          |\r\n| fallback  | string |         | Text to display if image fails to load |\r\n| delayMs   | number |         | Delay before showing fallback (in ms)  |\r\n| className | string |         | Additional CSS classes                 |\r\n\r\n### MessageContent\r\n\r\n| Prop      | Type                              | Default | Description                           |\r\n| :-------- | :-------------------------------- | :------ | :------------------------------------ |\r\n| children  | React.ReactNode                   |         | Content to display in the message     |\r\n| markdown  | boolean                           | false   | Whether to render content as markdown |\r\n| className | string                            |         | Additional CSS classes                |\r\n| ...props  | `React.HTMLProps\u003cHTMLDivElement\u003e` |         | All other div props                   |\r\n\r\n### MessageActions\r\n\r\n| Prop      | Type                              | Default | Description                |\r\n| :-------- | :-------------------------------- | :------ | :------------------------- |\r\n| children  | React.ReactNode                   |         | Child components to render |\r\n| className | string                            |         | Additional CSS classes     |\r\n| ...props  | `React.HTMLProps\u003cHTMLDivElement\u003e` |         | All other div props        |\r\n\r\n### MessageAction\r\n\r\n| Prop      | Type                                   | Default | Description                                     |\r\n| :-------- | :------------------------------------- | :------ | :---------------------------------------------- |\r\n| tooltip   | React.ReactNode                        |         | Content to show in the tooltip                  |\r\n| children  | React.ReactNode                        |         | Child component to trigger the tooltip          |\r\n| className | string                                 |         | Additional CSS classes for the tooltip          |\r\n| side      | \"top\" \\| \"bottom\" \\| \"left\" \\| \"right\" | \"top\"   | Position of the tooltip relative to the trigger |\r\n| ...props  | `React.ComponentProps\u003ctypeof Tooltip\u003e` |         | All other Tooltip component props               |"
+                       },
+                       {
+                           "id":  "chat-container",
+                           "name":  "Chat Container",
+                           "kind":  "Scrollable messages with stick-to-bottom anchor.",
+                           "appearance":  "Scrollable messages with stick-to-bottom anchor.",
+                           "behavior":  "use-stick-to-bottom 1.1.1; canned/fake stream. Its 70px near-bottom threshold and spring fallback for resize=\u0027smooth\u0027 checked from dependency source.",
+                           "triggers":  "See implementation props/callbacks; caller drives actions except documented animation, disclosure, stream or drag.",
+                           "propsDefaults":  "Pinned TypeScript interface; defaults and caveats summarized in behavior and official-example-audit.md.",
+                           "dependencies":  [
+                                                "@/lib/utils",
+                                                "use-stick-to-bottom"
+                                            ],
+                           "assets":  [
+                                          "No media bundle; remote avatars/favicons noted in audit."
+                                      ],
+                           "limitations":  "use-stick-to-bottom 1.1.1; canned/fake stream. Its 70px near-bottom threshold and spring fallback for resize=\u0027smooth\u0027 checked from dependency source.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Conversation with persistence, cancellation and true stream.",
+                           "tags":  [
+                                        "chat",
+                                        "scroll",
+                                        "stream"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "chat-basic",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "chat-with-custom-scroll",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           }
+                                       ],
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "sources":  [
+                                           {
+                                               "path":  "components/prompt-kit/chat-container.tsx",
+                                               "sha256":  "e52a803070d81319412465b816ed0191daa03658aaaf2982aec80e6d9add2577",
+                                               "bytes":  1481
+                                           },
+                                           {
+                                               "path":  "app/docs/chat-container/page.mdx",
+                                               "sha256":  "b5c0ad1b4433896ee28a3c127f590f111a9dba46adac07ab8cfebc1a0d672371",
+                                               "bytes":  5994
+                                           },
+                                           {
+                                               "path":  "app/docs/chat-container/chat-basic.tsx",
+                                               "sha256":  "8a5994df59d7a99f74c505c2c8b877a1b75cce59aead884b8b2686babd3af466",
+                                               "bytes":  4761
+                                           },
+                                           {
+                                               "path":  "app/docs/chat-container/chat-with-custom-scroll.tsx",
+                                               "sha256":  "66f5ab964af3807f39ae9a2eb6fcf87d56d3f8ea8840a96e08ab761cadb78bba",
+                                               "bytes":  3758
+                                           }
+                                       ],
+                           "apiReference":  "## Component API\r\n\r\nThe ChatContainer is built using three separate components that work together:\r\n\r\n### ChatContainerRoot\r\n\r\nThe main container that provides auto-scrolling functionality using the `use-stick-to-bottom` library.\r\n\r\n| Prop      | Type                                   | Default | Description                                     |\r\n| :-------- | :------------------------------------- | :------ | :---------------------------------------------- |\r\n| children  | React.ReactNode                        |         | Child components to render inside the container |\r\n| className | string                                 |         | Additional CSS classes                          |\r\n| ...props  | React.HTMLAttributes\\\u003cHTMLDivElement\\\u003e |         | All other div props                             |\r\n\r\n### ChatContainerContent\r\n\r\nThe content wrapper that should contain your messages.\r\n\r\n| Prop      | Type                                   | Default | Description                                             |\r\n| :-------- | :------------------------------------- | :------ | :------------------------------------------------------ |\r\n| children  | React.ReactNode                        |         | Child components to render inside the content container |\r\n| className | string                                 |         | Additional CSS classes                                  |\r\n| ...props  | React.HTMLAttributes\\\u003cHTMLDivElement\\\u003e |         | All other div props                                     |\r\n\r\n### ChatContainerScrollAnchor\r\n\r\nAn optional scroll anchor element that can be used for scroll targeting.\r\n\r\n| Prop      | Type                                   | Default | Description                                |\r\n| :-------- | :------------------------------------- | :------ | :----------------------------------------- |\r\n| className | string                                 |         | Additional CSS classes                     |\r\n| ref       | React.RefObject\\\u003cHTMLDivElement\\\u003e      |         | Optional ref for the scroll anchor element |\r\n| ...props  | React.HTMLAttributes\\\u003cHTMLDivElement\\\u003e |         | All other div props                        |"
+                       },
+                       {
+                           "id":  "scroll-button",
+                           "name":  "Scroll Button",
+                           "kind":  "Floating return-to-latest action.",
+                           "appearance":  "Floating return-to-latest action.",
+                           "behavior":  "Default/outline/secondary. Basic demo nests overflow and fails to pass containerRef; custom demo doesn\u0027t show threshold behavior.",
+                           "triggers":  "See implementation props/callbacks; caller drives actions except documented animation, disclosure, stream or drag.",
+                           "propsDefaults":  "Pinned TypeScript interface; defaults and caveats summarized in behavior and official-example-audit.md.",
+                           "dependencies":  [
+                                                "@/components/ui/button",
+                                                "@/lib/utils",
+                                                "class-variance-authority",
+                                                "lucide-react",
+                                                "use-stick-to-bottom"
+                                            ],
+                           "assets":  [
+                                          "No media bundle; remote avatars/favicons noted in audit."
+                                      ],
+                           "limitations":  "Default/outline/secondary. Basic demo nests overflow and fails to pass containerRef; custom demo doesn\u0027t show threshold behavior.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Feed control with real scroll target/visibility.",
+                           "tags":  [
+                                        "scroll",
+                                        "feed",
+                                        "chat"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "scroll-button-basic",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "scroll-button-custom",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "scroll-button-with-chat",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           }
+                                       ],
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "sources":  [
+                                           {
+                                               "path":  "components/prompt-kit/scroll-button.tsx",
+                                               "sha256":  "559a52a8e7d8f9956bb7d9656fea8ac85f8fc8d7e00846541917dd38efe81bcb",
+                                               "bytes":  1187
+                                           },
+                                           {
+                                               "path":  "app/docs/scroll-button/page.mdx",
+                                               "sha256":  "77c703f181ebfdf7ad34758d47e8fdc1359046c8cfab2f262f2b648b179614fd",
+                                               "bytes":  3704
+                                           },
+                                           {
+                                               "path":  "app/docs/scroll-button/scroll-button-basic.tsx",
+                                               "sha256":  "0818f0426785b50558886b7ffcafe3b3c877ed69ffadc240e229dd9db47d12d5",
+                                               "bytes":  1256
+                                           },
+                                           {
+                                               "path":  "app/docs/scroll-button/scroll-button-custom.tsx",
+                                               "sha256":  "57c03356160647a88f6c3c7c4ca59d0d781de444850743bc558206c4cef6449d",
+                                               "bytes":  2360
+                                           },
+                                           {
+                                               "path":  "app/docs/scroll-button/scroll-button-with-chat.tsx",
+                                               "sha256":  "968d662c2adb7680ead54193399b2213830d2584b7462461ec39ae98cfc3105f",
+                                               "bytes":  5436
+                                           }
+                                       ],
+                           "apiReference":  "## Component API\r\n\r\n### ScrollButton\r\n\r\n| Prop         | Type                                            | Default   | Description                                          |\r\n| :----------- | :---------------------------------------------- | :-------- | :--------------------------------------------------- |\r\n| scrollRef    | React.RefObject\\\u003cHTMLElement\\\u003e                  |           | Reference to the element to scroll to                |\r\n| containerRef | React.RefObject\\\u003cHTMLElement\\\u003e                  |           | Reference to the scrollable container                |\r\n| className    | string                                          |           | Additional CSS classes                               |\r\n| threshold    | number                                          | 50        | Distance from bottom (in px) to show/hide the button |\r\n| variant      | \"default\" \\| \"outline\" \\| \"ghost\" \\| etc.       | \"outline\" | Button variant from your UI button component         |\r\n| size         | \"default\" \\| \"sm\" \\| \"lg\" \\| etc.               | \"sm\"      | Button size from your UI button component            |\r\n| ...props     | React.ButtonHTMLAttributes\\\u003cHTMLButtonElement\\\u003e |           | All other button props                               |"
+                       },
+                       {
+                           "id":  "loader",
+                           "name":  "Loader",
+                           "kind":  "Twelve circular/classic/pulse/dot/dots/typing/text animated variants.",
+                           "appearance":  "Twelve circular/classic/pulse/dot/dots/typing/text animated variants.",
+                           "behavior":  "sm/md/lg sizes; text modes; infinite loops not tied to operation.",
+                           "triggers":  "See implementation props/callbacks; caller drives actions except documented animation, disclosure, stream or drag.",
+                           "propsDefaults":  "Pinned TypeScript interface; defaults and caveats summarized in behavior and official-example-audit.md.",
+                           "dependencies":  [
+                                                "@/lib/utils",
+                                                "react"
+                                            ],
+                           "assets":  [
+                                          "No media bundle; remote avatars/favicons noted in audit."
+                                      ],
+                           "limitations":  "sm/md/lg sizes; text modes; infinite loops not tied to operation.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Real pending task with text and reduced motion.",
+                           "tags":  [
+                                        "loader",
+                                        "spinner",
+                                        "typing",
+                                        "shimmer"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "loader-basic",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "loader-sizes",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "loader-with-text",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           }
+                                       ],
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "sources":  [
+                                           {
+                                               "path":  "components/prompt-kit/loader.tsx",
+                                               "sha256":  "d503e90005be662f6b37595abf8555a9906ee8a31744c5b8099eab76dd3e635f",
+                                               "bytes":  10888
+                                           },
+                                           {
+                                               "path":  "app/docs/loader/page.mdx",
+                                               "sha256":  "e1be02a9afba446e1c463f469505b751f65a17493c00080616e48eeddbe1d444",
+                                               "bytes":  5067
+                                           },
+                                           {
+                                               "path":  "app/docs/loader/loader-basic.tsx",
+                                               "sha256":  "b1b0272ee242f865b6eec70661eb36c51f684d9dd420402d361820d8f0ae6f22",
+                                               "bytes":  847
+                                           },
+                                           {
+                                               "path":  "app/docs/loader/loader-sizes.tsx",
+                                               "sha256":  "292f2defd9f9626dbd29ad6ad833368b4eb9e7d6ff32bbdaae43a722af2c7718",
+                                               "bytes":  1644
+                                           },
+                                           {
+                                               "path":  "app/docs/loader/loader-with-text.tsx",
+                                               "sha256":  "c98f9543fb52afb1d01de3b4e073b177e3165991190e758c9a17468000ad1e39",
+                                               "bytes":  1167
+                                           }
+                                       ],
+                           "apiReference":  "## Component API\r\n\r\n### Loader\r\n\r\n| Prop      | Type                                                                                                                                                          | Default    | Description                              |\r\n| :-------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------ | :--------- | :--------------------------------------- |\r\n| variant   | \"circular\" \\| \"classic\" \\| \"pulse\" \\| \"pulse-dot\" \\| \"dots\" \\| \"typing\" \\| \"wave\" \\| \"bars\" \\| \"terminal\" \\| \"text-blink\" \\| \"text-shimmer\" \\| \"loading-dots\" | \"circular\" | The visual style of the loader           |\r\n| size      | \"sm\" \\| \"md\" \\| \"lg\"                                                                                                                                          | \"md\"       | The size of the loader                   |\r\n| text      | string                                                                                                                                                        |            | Text to display (for supported variants) |\r\n| className | string                                                                                                                                                        |            | Additional CSS classes                   |"
+                       },
+                       {
+                           "id":  "response-stream",
+                           "name":  "Response Stream",
+                           "kind":  "Typewriter or word-fade text reveal and segment hook.",
+                           "appearance":  "Typewriter or word-fade text reveal and segment hook.",
+                           "behavior":  "Speed/duration; Markdown and hook examples; completion after final animation; canned fixtures.",
+                           "triggers":  "See implementation props/callbacks; caller drives actions except documented animation, disclosure, stream or drag.",
+                           "propsDefaults":  "Pinned TypeScript interface; defaults and caveats summarized in behavior and official-example-audit.md.",
+                           "dependencies":  [
+                                                "@/lib/utils",
+                                                "react"
+                                            ],
+                           "assets":  [
+                                          "No media bundle; remote avatars/favicons noted in audit."
+                                      ],
+                           "limitations":  "Speed/duration; Markdown and hook examples; completion after final animation; canned fixtures.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Real stream with cancel and accessible announcement.",
+                           "tags":  [
+                                        "stream",
+                                        "typewriter",
+                                        "fade"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "response-stream-fade",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "response-stream-typewriter",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "response-stream-with-markdown",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "use-text-stream-example",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           }
+                                       ],
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "sources":  [
+                                           {
+                                               "path":  "components/prompt-kit/response-stream.tsx",
+                                               "sha256":  "0c36d1a7e5a27d39106d345b544d4dc9a54f9e513e048f60ee43261b0a984bb8",
+                                               "bytes":  10872
+                                           },
+                                           {
+                                               "path":  "app/docs/response-stream/page.mdx",
+                                               "sha256":  "deb0a15c875566a4b1e4fd182433ae4f18d722a88b2fa6c5545bce6c3e3d8b60",
+                                               "bytes":  7482
+                                           },
+                                           {
+                                               "path":  "app/docs/response-stream/response-stream-fade.tsx",
+                                               "sha256":  "39a04aaa7d4056b78e9bc3ddd5997566c798038098dc3ff108211b076f46a24e",
+                                               "bytes":  541
+                                           },
+                                           {
+                                               "path":  "app/docs/response-stream/response-stream-typewriter.tsx",
+                                               "sha256":  "3320112c149cb32ea15174da2d93eba443aefef548fa946656d5270389314784",
+                                               "bytes":  668
+                                           },
+                                           {
+                                               "path":  "app/docs/response-stream/response-stream-with-markdown.tsx",
+                                               "sha256":  "6ba624035d1a6318788e21f1573ad0ca50e69907c4b8faf5744bbaed4dd24ae5",
+                                               "bytes":  1019
+                                           },
+                                           {
+                                               "path":  "app/docs/response-stream/use-text-stream-example.tsx",
+                                               "sha256":  "957371a71efeb9ebb366853e18ba486cbca1745c7cd45f068e9d8a6337b5e18b",
+                                               "bytes":  1978
+                                           }
+                                       ],
+                           "apiReference":  "## Component API\r\n\r\n### ResponseStream\r\n\r\n| Prop               | Type                              | Default      | Description                                                  |\r\n| :----------------- | :-------------------------------- | :----------- | :----------------------------------------------------------- |\r\n| textStream         | string \\| AsyncIterable\\\u003cstring\\\u003e |              | The text to stream or an async iterable of text chunks       |\r\n| mode               | \"typewriter\" \\| \"fade\"            | \"typewriter\" | The animation mode to use                                    |\r\n| speed              | number                            | 20           | Speed from 1-100, where 1 is slowest and 100 is fastest      |\r\n| className          | string                            | \"\"           | Additional CSS classes                                       |\r\n| onComplete         | () =\u003e void                        |              | Callback function when streaming is complete                 |\r\n| as                 | string                            | \"div\"        | Element type to render                                       |\r\n| fadeDuration       | number                            |              | Custom fade duration in ms (overrides speed)                 |\r\n| segmentDelay       | number                            |              | Custom delay between segments in ms (overrides speed)        |\r\n| characterChunkSize | number                            |              | Custom characters per frame for typewriter (overrides speed) |\r\n\r\n### useTextStream Hook\r\n\r\n#### Parameters\r\n\r\n| Parameter          | Type                              | Default      | Description                                                  |\r\n| :----------------- | :-------------------------------- | :----------- | :----------------------------------------------------------- |\r\n| textStream         | string \\| AsyncIterable\\\u003cstring\\\u003e |              | The text to stream or an async iterable of text chunks       |\r\n| speed              | number                            | 20           | Speed from 1-100, where 1 is slowest and 100 is fastest      |\r\n| mode               | \"typewriter\" \\| \"fade\"            | \"typewriter\" | The animation mode to use                                    |\r\n| onComplete         | () =\u003e void                        |              | Callback function when streaming is complete                 |\r\n| fadeDuration       | number                            |              | Custom fade duration in ms (overrides speed)                 |\r\n| segmentDelay       | number                            |              | Custom delay between segments in ms (overrides speed)        |\r\n| characterChunkSize | number                            |              | Custom characters per frame for typewriter (overrides speed) |\r\n| onError            | (error: unknown) =\u003e void          |              | Callback function when an error occurs                       |\r\n\r\n#### Return Value\r\n\r\n| Property        | Type                                | Description                               |\r\n| :-------------- | :---------------------------------- | :---------------------------------------- |\r\n| displayedText   | string                              | The current text being displayed          |\r\n| isComplete      | boolean                             | Whether streaming is complete             |\r\n| segments        | `{ text: string; index: number }[]` | Text segments for fade mode               |\r\n| getFadeDuration | () =\u003e number                        | Function to get the current fade duration |\r\n| getSegmentDelay | () =\u003e number                        | Function to get the current segment delay |\r\n| reset           | () =\u003e void                          | Function to reset the streaming state     |\r\n| startStreaming  | () =\u003e void                          | Function to start or restart streaming    |\r\n| pause           | () =\u003e void                          | Function to pause streaming               |\r\n| resume          | () =\u003e void                          | Function to resume streaming              |"
+                       },
+                       {
+                           "id":  "file-upload",
+                           "name":  "File Upload",
+                           "kind":  "Drop overlay, composer, removable file chips.",
+                           "appearance":  "Drop overlay, composer, removable file chips.",
+                           "behavior":  "Compound context/onFilesAdded; fixture accepts JPG/JPEG/PNG/PDF/DOCX, but fake submit no transfer and stop doesn\u0027t cancel.",
+                           "triggers":  "See implementation props/callbacks; caller drives actions except documented animation, disclosure, stream or drag.",
+                           "propsDefaults":  "Pinned TypeScript interface; defaults and caveats summarized in behavior and official-example-audit.md.",
+                           "dependencies":  [
+                                                "@/lib/utils",
+                                                "react-dom"
+                                            ],
+                           "assets":  [
+                                          "No media bundle; remote avatars/favicons noted in audit."
+                                      ],
+                           "limitations":  "Compound context/onFilesAdded; fixture accepts JPG/JPEG/PNG/PDF/DOCX, but fake submit no transfer and stop doesn\u0027t cancel.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Only with validation, secure upload, progress, removal.",
+                           "tags":  [
+                                        "upload",
+                                        "dropzone",
+                                        "attachment"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "custom-file-upload",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           }
+                                       ],
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "sources":  [
+                                           {
+                                               "path":  "components/prompt-kit/file-upload.tsx",
+                                               "sha256":  "9057ffd1db3c3b78c43a7c773f069f03cd80cb9e964062b1807f8f845968bb0a",
+                                               "bytes":  4807
+                                           },
+                                           {
+                                               "path":  "app/docs/file-upload/page.mdx",
+                                               "sha256":  "0d5d2d033443f82a380540ad448f6394129a55c4910497c856c5470eb99d98ed",
+                                               "bytes":  3363
+                                           },
+                                           {
+                                               "path":  "app/docs/file-upload/custom-file-upload.tsx",
+                                               "sha256":  "f39041daaca69edea17bce2a461a9bc729cfa264e78b54f378d49c8664e4b8c1",
+                                               "bytes":  4563
+                                           }
+                                       ],
+                           "apiReference":  "## Component API\r\n\r\n### FileUpload\r\n\r\n| Prop         | Type                    | Default | Description                              |\r\n| :----------- | :---------------------- | :------ | :--------------------------------------- |\r\n| onFilesAdded | (files: File[]) =\u003e void |         | Function called when files are added     |\r\n| children     | React.ReactNode         |         | Child components                         |\r\n| multiple     | boolean                 | true    | Allow selection of multiple files        |\r\n| accept       | string                  |         | File types to accept (e.g., \".jpg,.png\") |\r\n\r\n### FileUploadTrigger\r\n\r\n| Prop      | Type                                       | Default | Description                      |\r\n| :-------- | :----------------------------------------- | :------ | :------------------------------- |\r\n| asChild   | boolean                                    | false   | Use child element as the trigger |\r\n| className | string                                     |         | Additional CSS classes           |\r\n| children  | React.ReactNode                            |         | Child components                 |\r\n| ...props  | `React.ComponentPropsWithoutRef\u003c\"button\"\u003e` |         | All other button props           |\r\n\r\n### FileUploadContent\r\n\r\n| Prop      | Type                                   | Default | Description            |\r\n| :-------- | :------------------------------------- | :------ | :--------------------- |\r\n| className | string                                 |         | Additional CSS classes |\r\n| ...props  | `React.HTMLAttributes\u003cHTMLDivElement\u003e` |         | All other div props    |"
+                       },
+                       {
+                           "id":  "jsx-preview",
+                           "name":  "JSX Preview",
+                           "kind":  "Parses JSX string into rendered mock-card preview.",
+                           "appearance":  "Parses JSX string into rendered mock-card preview.",
+                           "behavior":  "Static and char stream; no sample safety boundary.",
+                           "triggers":  "See implementation props/callbacks; caller drives actions except documented animation, disclosure, stream or drag.",
+                           "propsDefaults":  "Pinned TypeScript interface; defaults and caveats summarized in behavior and official-example-audit.md.",
+                           "dependencies":  [
+                                                "react",
+                                                "react-jsx-parser"
+                                            ],
+                           "assets":  [
+                                          "No media bundle; remote avatars/favicons noted in audit."
+                                      ],
+                           "limitations":  "Static and char stream; no sample safety boundary.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Trusted or allowlisted input only, never arbitrary model output unsandboxed.",
+                           "tags":  [
+                                        "jsx",
+                                        "preview",
+                                        "parser"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "jsx-preview-basic",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "jsx-preview-streaming",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           }
+                                       ],
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "sources":  [
+                                           {
+                                               "path":  "components/prompt-kit/jsx-preview.tsx",
+                                               "sha256":  "4d8f5836975a966ebadf086a9b4b458095631e73ffc8cf748ac8bbffd6f57919",
+                                               "bytes":  1959
+                                           },
+                                           {
+                                               "path":  "app/docs/jsx-preview/page.mdx",
+                                               "sha256":  "763ac70e70dccb608da90ea43220843c0acefff4157b60aeda63b2dfd5c8df8e",
+                                               "bytes":  2585
+                                           },
+                                           {
+                                               "path":  "app/docs/jsx-preview/jsx-preview-basic.tsx",
+                                               "sha256":  "cca72379516456b025cbc072b1a80539fd72ee2771385af08154f6f88167f225",
+                                               "bytes":  1194
+                                           },
+                                           {
+                                               "path":  "app/docs/jsx-preview/jsx-preview-streaming.tsx",
+                                               "sha256":  "a9d692c224d7f48e2959cd510b63932fd75c9af94c5ab7565e3a5fcf001546ad",
+                                               "bytes":  1740
+                                           }
+                                       ],
+                           "apiReference":  "## Component API\r\n\r\n### JSXPreview\r\n\r\n| Prop        | Type             | Default | Description                                                          |\r\n| :---------- | :--------------- | :------ | :------------------------------------------------------------------- |\r\n| jsx         | string           |         | The JSX string to render                                             |\r\n| isStreaming | boolean          | false   | Whether the JSX is being streamed (enables automatic tag completion) |\r\n| className   | string           |         | Additional CSS classes                                               |\r\n| ...props    | `JsxParserProps` |         | All other props from `react-jsx-parser`                              |"
+                       },
+                       {
+                           "id":  "tool",
+                           "name":  "Tool",
+                           "kind":  "Collapsible invocation/result row with status icon and details.",
+                           "appearance":  "Collapsible invocation/result row with status icon and details.",
+                           "behavior":  "AI SDK input-streaming/input-available/output-available/output-error; default closed; demos don\u0027t execute tools.",
+                           "triggers":  "See implementation props/callbacks; caller drives actions except documented animation, disclosure, stream or drag.",
+                           "propsDefaults":  "Pinned TypeScript interface; defaults and caveats summarized in behavior and official-example-audit.md.",
+                           "dependencies":  [
+                                                "@/components/ui/button",
+                                                "@/lib/utils",
+                                                "react"
+                                            ],
+                           "assets":  [
+                                          "No media bundle; remote avatars/favicons noted in audit."
+                                      ],
+                           "limitations":  "AI SDK input-streaming/input-available/output-available/output-error; default closed; demos don\u0027t execute tools.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Real auditable tool states, protect sensitive output.",
+                           "tags":  [
+                                        "tool",
+                                        "status",
+                                        "ai-sdk"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "tool-basic",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "tool-states",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           }
+                                       ],
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "sources":  [
+                                           {
+                                               "path":  "components/prompt-kit/tool.tsx",
+                                               "sha256":  "6d159e3d0f06e2b8fd2edfe558615d2bcefab21a39093101c496ee713424fd4a",
+                                               "bytes":  6496
+                                           },
+                                           {
+                                               "path":  "app/docs/tool/page.mdx",
+                                               "sha256":  "53b923bc512bd6d0e980634eadbbb9a77f0fecdddb346c0c3bc92d07aaa50964",
+                                               "bytes":  2915
+                                           },
+                                           {
+                                               "path":  "app/docs/tool/tool-basic.tsx",
+                                               "sha256":  "4180aacf048730c6d012c72bce97b25adcf2ce5931ea34e11717a892ac739c61",
+                                               "bytes":  913
+                                           },
+                                           {
+                                               "path":  "app/docs/tool/tool-states.tsx",
+                                               "sha256":  "d84b8f5dc2434f8592e8e3e43bcc4191d68244b761a93878b7aa03e3545ea003",
+                                               "bytes":  1488
+                                           }
+                                       ],
+                           "apiReference":  "## Component API\r\n\r\n### Tool\r\n\r\n| Prop        | Type     | Default | Description                                      |\r\n| :---------- | :------- | :------ | :----------------------------------------------- |\r\n| toolPart    | ToolPart |         | The tool invocation data to display              |\r\n| defaultOpen | boolean  | false   | Whether the tool details are expanded by default |\r\n| className   | string   |         | Additional CSS classes                           |\r\n\r\n### ToolPart\r\n\r\n| Prop       | Type                      | Default | Description                                  |\r\n| :--------- | :------------------------ | :------ | :------------------------------------------- |\r\n| type       | string                    |         | The type of the tool                         |\r\n| state      | string                    |         | The state of the tool                        |\r\n| input      | `Record\u003cstring, unknown\u003e` |         | The input data to the tool                   |\r\n| output     | `Record\u003cstring, unknown\u003e` |         | The output data from the tool                |\r\n| toolCallId | string                    |         | The tool call identifier                     |\r\n| errorText  | string                    |         | The error text if the tool failed to execute |"
+                       },
+                       {
+                           "id":  "source",
+                           "name":  "Source",
+                           "kind":  "Citation card with domain/title/description and optional favicon.",
+                           "appearance":  "Citation card with domain/title/description and optional favicon.",
+                           "behavior":  "Numeric/short/full-domain labels; external fixture URLs.",
+                           "triggers":  "See implementation props/callbacks; caller drives actions except documented animation, disclosure, stream or drag.",
+                           "propsDefaults":  "Pinned TypeScript interface; defaults and caveats summarized in behavior and official-example-audit.md.",
+                           "dependencies":  [
+                                                "@/lib/utils",
+                                                "react"
+                                            ],
+                           "assets":  [
+                                          "No media bundle; remote avatars/favicons noted in audit."
+                                      ],
+                           "limitations":  "Numeric/short/full-domain labels; external fixture URLs.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Trusted citations with external indication and favicon fallback.",
+                           "tags":  [
+                                        "citation",
+                                        "source",
+                                        "link"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "source-basic",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "source-custom",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           }
+                                       ],
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "sources":  [
+                                           {
+                                               "path":  "components/prompt-kit/source.tsx",
+                                               "sha256":  "4b5a3bf0f11af99517a6a3d70ba41d6d7ea3112084d3ddb9f01b68f281b1abb0",
+                                               "bytes":  3368
+                                           },
+                                           {
+                                               "path":  "app/docs/source/page.mdx",
+                                               "sha256":  "ab97080805c156037cf2e97f9702a76e6112765d355dd68f36d614bb8bc72364",
+                                               "bytes":  2504
+                                           },
+                                           {
+                                               "path":  "app/docs/source/source-basic.tsx",
+                                               "sha256":  "d3dbf05e96a25af8c7af1d10da44d9c125cc273eae53446bd2e18b1d17356d4c",
+                                               "bytes":  2046
+                                           },
+                                           {
+                                               "path":  "app/docs/source/source-custom.tsx",
+                                               "sha256":  "261c5ab5b80867f0ed970d812fdd7df40336d12d36ea73802f917e31682029db",
+                                               "bytes":  1634
+                                           }
+                                       ],
+                           "apiReference":  "## Component API\r\n\r\n### Source\r\n\r\n| Prop     | Type            | Default | Description            |\r\n| :------- | :-------------- | :------ | :--------------------- |\r\n| href     | string          |         | The URL of the source  |\r\n| children | React.ReactNode |         | The content to display |\r\n\r\n### SourceTrigger\r\n\r\n| Prop        | Type    | Default | Description                 |\r\n| :---------- | :------ | :------ | :-------------------------- |\r\n| label       | string  |         | The label to display        |\r\n| showFavicon | boolean | false   | Whether to show the favicon |\r\n| className   | string  |         | Additional CSS classes      |\r\n\r\n### SourceContent\r\n\r\n| Prop        | Type   | Default | Description                |\r\n| :---------- | :----- | :------ | :------------------------- |\r\n| title       | string |         | The title to display       |\r\n| description | string |         | The description to display |\r\n| className   | string |         | Additional CSS classes     |"
+                       },
+                       {
+                           "id":  "image",
+                           "name":  "Image",
+                           "kind":  "Generated image from SDK-like URL or bytes with alt text.",
+                           "appearance":  "Generated image from SDK-like URL or bytes with alt text.",
+                           "behavior":  "URL/base64/Uint8Array; role=img; fixture includes inline SVG and empty bytes.",
+                           "triggers":  "See implementation props/callbacks; caller drives actions except documented animation, disclosure, stream or drag.",
+                           "propsDefaults":  "Pinned TypeScript interface; defaults and caveats summarized in behavior and official-example-audit.md.",
+                           "dependencies":  [
+                                                "@/lib/utils",
+                                                "react"
+                                            ],
+                           "assets":  [
+                                          "No media bundle; remote avatars/favicons noted in audit."
+                                      ],
+                           "limitations":  "URL/base64/Uint8Array; role=img; fixture includes inline SVG and empty bytes.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Actual media with alt/dimensions/loading/error.",
+                           "tags":  [
+                                        "image",
+                                        "media",
+                                        "alt"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "image-basic",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           }
+                                       ],
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "sources":  [
+                                           {
+                                               "path":  "components/prompt-kit/image.tsx",
+                                               "sha256":  "3fb83d7b66d74d5e33d31261e89afb5bbe414db5557e97b2027e636304de26f9",
+                                               "bytes":  1711
+                                           },
+                                           {
+                                               "path":  "app/docs/image/page.mdx",
+                                               "sha256":  "741defdc32c26349701ead48e6e557664c1db921519116703d8800710cb66f02",
+                                               "bytes":  2491
+                                           },
+                                           {
+                                               "path":  "app/docs/image/image-basic.tsx",
+                                               "sha256":  "217a333ccfe56572aef66acd0971f0ecc7103a8f4ee586a175273e958a12275a",
+                                               "bytes":  962
+                                           }
+                                       ],
+                           "apiReference":  "## Component API\r\n\r\n### Image\r\n\r\n| Prop        | Type         | Default      | Description                                      |\r\n| :---------- | :----------- | :----------- | :----------------------------------------------- |\r\n| base64      | string       |              | Base64-encoded image data                        |\r\n| uint8Array  | Uint8Array   |              | Raw image data as Uint8Array                     |\r\n| mediaType   | string       | \u0027image/png\u0027  | MIME type of the image (e.g., \u0027image/jpeg\u0027)      |\r\n| alt         | string       | (required)   | Alternative text for accessibility               |\r\n| className   | string       |              | Additional CSS classes                           |\r\n| ...props    | img props    |              | All standard HTML `\u003cimg\u003e` attributes             |"
+                       },
+                       {
+                           "id":  "steps",
+                           "name":  "Steps",
+                           "kind":  "Collapsible vertical operation log with connectors.",
+                           "appearance":  "Collapsible vertical operation log with connectors.",
+                           "behavior":  "Compound parts; defaultOpen true, icon/bar custom; examples static and not tied to work.",
+                           "triggers":  "See implementation props/callbacks; caller drives actions except documented animation, disclosure, stream or drag.",
+                           "propsDefaults":  "Pinned TypeScript interface; defaults and caveats summarized in behavior and official-example-audit.md.",
+                           "dependencies":  [
+                                                "@/lib/utils",
+                                                "lucide-react"
+                                            ],
+                           "assets":  [
+                                          "No media bundle; remote avatars/favicons noted in audit."
+                                      ],
+                           "limitations":  "Compound parts; defaultOpen true, icon/bar custom; examples static and not tied to work.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Truthful user-facing task summary, not private reasoning.",
+                           "tags":  [
+                                        "steps",
+                                        "progress",
+                                        "workflow"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "steps-basic",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "steps-icon-swap",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "steps-with-loader",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "steps-with-source",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           }
+                                       ],
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "sources":  [
+                                           {
+                                               "path":  "components/prompt-kit/steps.tsx",
+                                               "sha256":  "6e891685c713290bc349a5bcaf3a1d7bd49c6baeab66546fc90cc03599eec0a4",
+                                               "bytes":  3096
+                                           },
+                                           {
+                                               "path":  "app/docs/steps/page.mdx",
+                                               "sha256":  "53c0310b3ca1ae7adedf82256bb5c3815d08097214f621a16ac1901486787f7b",
+                                               "bytes":  5957
+                                           },
+                                           {
+                                               "path":  "app/docs/steps/steps-basic.tsx",
+                                               "sha256":  "a4af1aff6d54ee76afd1f18d5eb6c20c203854c26e5e47b5674ed7fc854c9899",
+                                               "bytes":  858
+                                           },
+                                           {
+                                               "path":  "app/docs/steps/steps-icon-swap.tsx",
+                                               "sha256":  "2c57b2a2ece1a40c3320e79fe3d42453bb66849d20410e70fd18f5b1ca2e2da3",
+                                               "bytes":  847
+                                           },
+                                           {
+                                               "path":  "app/docs/steps/steps-with-loader.tsx",
+                                               "sha256":  "87a99e27fba51a49b4b124c5d71e1e493892725ea3e16e2946f1543e1d167e88",
+                                               "bytes":  766
+                                           },
+                                           {
+                                               "path":  "app/docs/steps/steps-with-source.tsx",
+                                               "sha256":  "54d4d9b033e58a6093779bc114e4ecb537ef86070f9c90513cf8c0269fec8182",
+                                               "bytes":  1587
+                                           }
+                                       ],
+                           "apiReference":  "## Component API\r\n\r\n### Steps\r\n\r\n| Prop        | Type                                | Default | Description                           |\r\n| :---------- | :---------------------------------- | :------ | :------------------------------------ |\r\n| defaultOpen | boolean                             | true    | Whether the Steps starts expanded |\r\n| className   | string                              |         | Additional CSS classes                |\r\n| ...props    | `React.ComponentProps\u003cCollapsible\u003e` |         | Root collapsible component props      |\r\n\r\n### StepsTrigger\r\n\r\n| Prop            | Type            | Default | Description                                               |\r\n| :-------------- | :-------------- | :------ | :-------------------------------------------------------- |\r\n| children        | React.ReactNode |         | Trigger content (label)                                   |\r\n| leftIcon        | React.ReactNode |         | Optional left icon area; keeps width to avoid layout jump |\r\n| swapIconOnHover | boolean         | true    | Swap leftIcon with chevron on hover                       |\r\n| className       | string          |         | Additional CSS classes                                    |\r\n| ...props        | `React.ComponentProps\u003cCollapsibleTrigger\u003e` |         | Trigger props forwarded to `CollapsibleTrigger`           |\r\n\r\n### StepsContent\r\n\r\n| Prop      | Type                                       | Default          | Description                                |\r\n| :-------- | :----------------------------------------- | :--------------- | :----------------------------------------- |\r\n| className | string                                     |                  | Additional CSS classes                     |\r\n| bar       | React.ReactNode                            | `\u003cStepsBar /\u003e` | Optional bar element rendered at the left |\r\n| ...props  | `React.ComponentProps\u003cCollapsibleContent\u003e` |                  | Collapsible content props                  |\r\n\r\n### StepsBar\r\n\r\n| Prop      | Type                                   | Default                     | Description                        |\r\n| :-------- | :------------------------------------- | :-------------------------- | :--------------------------------- |\r\n| className | string                                 | `bg-muted h-full w-[2px]`   | Classes for positioning and style  |\r\n| ...props  | `React.HTMLAttributes\u003cHTMLDivElement\u003e` |                            | Pass-through div attributes/styles |\r\n\r\n### StepsItem\r\n\r\n| Prop      | Type            | Default | Description            |\r\n| :-------- | :-------------- | :------ | :--------------------- |\r\n| children  | React.ReactNode |         | Row item content       |\r\n| className | string          |         | Additional CSS classes |\r\n| ...props  | `React.ComponentProps\u003c\u0027div\u0027\u003e` |   | Pass-through div attributes/styles |\r\n\r\n### StepsRoot\r\n\r\n| Prop        | Type                                | Default | Description                           |\r\n| :---------- | :---------------------------------- | :------ | :------------------------------------ |\r\n| defaultOpen | boolean                             | true    | Whether the Steps starts expanded |\r\n| className   | string                              |         | Additional CSS classes                |\r\n| ...props    | `React.ComponentProps\u003cCollapsible\u003e` |         | Root collapsible component props      |"
+                       },
+                       {
+                           "id":  "system-message",
+                           "name":  "System Message",
+                           "kind":  "Outlined/filled notice with icon, warning/error palette, optional CTA.",
+                           "appearance":  "Outlined/filled notice with icon, warning/error palette, optional CTA.",
+                           "behavior":  "CVA variants; CTA variant ignored due hardcoded Button; demo no callback/live region.",
+                           "triggers":  "See implementation props/callbacks; caller drives actions except documented animation, disclosure, stream or drag.",
+                           "propsDefaults":  "Pinned TypeScript interface; defaults and caveats summarized in behavior and official-example-audit.md.",
+                           "dependencies":  [
+                                                "@/components/ui/button",
+                                                "@/lib/utils",
+                                                "class-variance-authority",
+                                                "lucide-react",
+                                                "react"
+                                            ],
+                           "assets":  [
+                                          "No media bundle; remote avatars/favicons noted in audit."
+                                      ],
+                           "limitations":  "CVA variants; CTA variant ignored due hardcoded Button; demo no callback/live region.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Inline status with working CTA and semantics.",
+                           "tags":  [
+                                        "notice",
+                                        "warning",
+                                        "error"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "system-message-basic",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "system-message-variants",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "system-message-with-cta",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           }
+                                       ],
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "sources":  [
+                                           {
+                                               "path":  "components/prompt-kit/system-message.tsx",
+                                               "sha256":  "523ef969447326b1027c7364ca758c185f3f8d48b6990f56e691cd52fe381260",
+                                               "bytes":  3336
+                                           },
+                                           {
+                                               "path":  "app/docs/system-message/page.mdx",
+                                               "sha256":  "e7897700f2bf8064155db557cc2250071d87abf3e21bad9d81448ec6f04a00ca",
+                                               "bytes":  4140
+                                           },
+                                           {
+                                               "path":  "app/docs/system-message/system-message-basic.tsx",
+                                               "sha256":  "08a05f0ca85f98cfd74d3d4efcbfe8fd2a79dc2b6224d9ab05c655a83edc08d2",
+                                               "bytes":  466
+                                           },
+                                           {
+                                               "path":  "app/docs/system-message/system-message-variants.tsx",
+                                               "sha256":  "d1573e666e4344de902aa6abf840f7ecaa5037b4b7d59cc6903213ff6d0d4fb6",
+                                               "bytes":  712
+                                           },
+                                           {
+                                               "path":  "app/docs/system-message/system-message-with-cta.tsx",
+                                               "sha256":  "5958587d2254c2a9079684689700a625afe82f17ce6bf157a4a131963cc230e4",
+                                               "bytes":  550
+                                           }
+                                       ],
+                           "apiReference":  "## Component API\r\n\r\n### SystemMessage\r\n\r\n| Prop         | Type                                 | Default  | Description                                                         |\r\n| :----------- | :----------------------------------- | :------- | :------------------------------------------------------------------ |\r\n| children     | React.ReactNode                      |          | Content displayed inside the system message                         |\r\n| variant      | \"action\" \\| \"warning\" \\| \"error\"     | \"action\" | Severity of the message, controlling text and icon styles           |\r\n| fill         | boolean                              | false    | When true, applies a semantic background color and hides the border |\r\n| icon         | React.ReactNode                      |          | Custom icon to display instead of the default severity icon         |\r\n| isIconHidden | boolean                              | false    | Hides the icon entirely when set to true                            |\r\n| cta          | CTAConfig                            |          | Configuration for the optional call-to-action button                |\r\n| className    | string                               |          | Additional CSS classes                                              |\r\n| ...props     | React.HTMLAttributes\\\u003cHTMLDivElement\\\u003e |          | Additional div props                                                |\r\n\r\n### CTA configuration\r\n\r\n| Property | Type                                                  | Default | Description                                                          |\r\n| :------- | :---------------------------------------------------- | :------ | :------------------------------------------------------------------- |\r\n| label    | string                                                |         | Text displayed inside the button                                     |\r\n| onClick  | () =\u003e void                                            |         | Optional click handler                                               |\r\n| variant  | \"solid\" \\| \"outline\" \\| \"ghost\" \\| `React.ComponentProps\u003ctypeof Button\u003e[\"variant\"]` | \"solid\" | Maps to your button variants; `\"solid\"` uses the default button style |\r\n\r\nWhen `cta` is provided, `SystemMessage` renders a small `Button` next to the message content."
+                       },
+                       {
+                           "id":  "chain-of-thought",
+                           "name":  "Chain of Thought",
+                           "kind":  "Collapsible numbered/status steps.",
+                           "appearance":  "Collapsible numbered/status steps.",
+                           "behavior":  "Compound disclosure and hover icon swap; fabricated private reasoning examples, not model state.",
+                           "triggers":  "See implementation props/callbacks; caller drives actions except documented animation, disclosure, stream or drag.",
+                           "propsDefaults":  "Pinned TypeScript interface; defaults and caveats summarized in behavior and official-example-audit.md.",
+                           "dependencies":  [
+                                                "@/lib/utils",
+                                                "lucide-react",
+                                                "react"
+                                            ],
+                           "assets":  [
+                                          "No media bundle; remote avatars/favicons noted in audit."
+                                      ],
+                           "limitations":  "Compound disclosure and hover icon swap; fabricated private reasoning examples, not model state.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Never expose private CoT; adapt only safe auditable task progress.",
+                           "tags":  [
+                                        "disclosure",
+                                        "reasoning"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "chain-of-thought-advanced",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "chain-of-thought-basic",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           }
+                                       ],
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "sources":  [
+                                           {
+                                               "path":  "components/prompt-kit/chain-of-thought.tsx",
+                                               "sha256":  "1bbc9fdaff964c28543f95b919aa258c0a3c010ead61c7132eb66debd4d62c89",
+                                               "bytes":  4182
+                                           },
+                                           {
+                                               "path":  "app/docs/chain-of-thought/page.mdx",
+                                               "sha256":  "5b577102fb245b120f7171195401d6065899056e4f6383adb4e1b6d43fcee408",
+                                               "bytes":  4711
+                                           },
+                                           {
+                                               "path":  "app/docs/chain-of-thought/chain-of-thought-advanced.tsx",
+                                               "sha256":  "481dfc0f188b3256ee03a000f168a4c4912b53b039a81016c1c19ae7dda7f080",
+                                               "bytes":  3736
+                                           },
+                                           {
+                                               "path":  "app/docs/chain-of-thought/chain-of-thought-basic.tsx",
+                                               "sha256":  "999d1b10f63e1e07babd6a7cf010543af2c32dedb9f9470e03fc77d801ddea4b",
+                                               "bytes":  2129
+                                           }
+                                       ],
+                           "apiReference":  "## Component API\r\n\r\n### ChainOfThought\r\n\r\n| Prop      | Type            | Default | Description                                  |\r\n| :-------- | :-------------- | :------ | :------------------------------------------- |\r\n| children  | React.ReactNode |         | ChainOfThoughtStep components                |\r\n| className | string          |         | Additional CSS classes                       |\r\n\r\n### ChainOfThoughtStep\r\n\r\n| Prop      | Type                                    | Default | Description                                         |\r\n| :-------- | :-------------------------------------- | :------ | :--------------------------------------------------- |\r\n| children  | React.ReactNode                         |         | ChainOfThoughtTrigger and ChainOfThoughtContent     |\r\n| className | string                                  |         | Additional CSS classes                               |\r\n| isLast    | boolean                                 | false  | Whether this is the last step in the chain          |\r\n| ...props  | React.ComponentProps\\\u003ctypeof Collapsible\\\u003e |         | Additional collapsible props                         |\r\n\r\n### ChainOfThoughtTrigger\r\n\r\n| Prop            | Type                    | Default | Description                                    |\r\n| :-------------- | :---------------------- | :------ | :---------------------------------------------- |\r\n| children        | React.ReactNode         |         | Trigger content                                 |\r\n| leftIcon        | React.ReactNode         |         | Icon displayed before the trigger text         |\r\n| swapIconOnHover | boolean                 | true   | Whether to swap icon on hover                   |\r\n| className       | string                  |         | Additional CSS classes                          |\r\n| ...props        | React.ComponentProps\\\u003ctypeof CollapsibleTrigger\\\u003e |         | Additional collapsible trigger props            |\r\n\r\n### ChainOfThoughtContent\r\n\r\n| Prop      | Type                                      | Default | Description                              |\r\n| :-------- | :---------------------------------------- | :------ | :--------------------------------------- |\r\n| children  | React.ReactNode                           |         | Content displayed when expanded          |\r\n| className | string                                    |         | Additional CSS classes                   |\r\n| ...props  | React.ComponentProps\\\u003ctypeof CollapsibleContent\\\u003e |         | Additional collapsible content props     |\r\n\r\n### ChainOfThoughtItem\r\n\r\n| Prop      | Type                              | Default | Description                              |\r\n| :-------- | :-------------------------------- | :------ | :--------------------------------------- |\r\n| children  | React.ReactNode                   |         | Item content                             |\r\n| className | string                            |         | Additional CSS classes                   |\r\n| ...props  | React.ComponentProps\\\u003c\"div\"\\\u003e     |         | Additional div props                     |"
+                       },
+                       {
+                           "id":  "text-shimmer",
+                           "name":  "Text Shimmer",
+                           "kind":  "Gradient shimmer across text.",
+                           "appearance":  "Gradient shimmer across text.",
+                           "behavior":  "Duration/spread, clamp 5-45; infinite examples not operation-bound.",
+                           "triggers":  "See implementation props/callbacks; caller drives actions except documented animation, disclosure, stream or drag.",
+                           "propsDefaults":  "Pinned TypeScript interface; defaults and caveats summarized in behavior and official-example-audit.md.",
+                           "dependencies":  [
+                                                "@/lib/utils"
+                                            ],
+                           "assets":  [
+                                          "No media bundle; remote avatars/favicons noted in audit."
+                                      ],
+                           "limitations":  "Duration/spread, clamp 5-45; infinite examples not operation-bound.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Limited real loading copy with reduced motion.",
+                           "tags":  [
+                                        "shimmer",
+                                        "text-animation"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "text-shimmer-basic",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "text-shimmer-custom-duration",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "text-shimmer-custom-spread",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           }
+                                       ],
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "sources":  [
+                                           {
+                                               "path":  "components/prompt-kit/text-shimmer.tsx",
+                                               "sha256":  "45a75ffb15f38977921bf89650f02a967cc5130dd48f91997bfb5992d89af2e2",
+                                               "bytes":  975
+                                           },
+                                           {
+                                               "path":  "app/docs/text-shimmer/page.mdx",
+                                               "sha256":  "76716a7e693003d44bdfdbff00c2b0dc17fa96d379ee5aa3f3b1f26a871d2bca",
+                                               "bytes":  2583
+                                           },
+                                           {
+                                               "path":  "app/docs/text-shimmer/text-shimmer-basic.tsx",
+                                               "sha256":  "4b66d9d73a01d4910635ea343ce144c3bc76086897375984957a9ca5163e12e8",
+                                               "bytes":  187
+                                           },
+                                           {
+                                               "path":  "app/docs/text-shimmer/text-shimmer-custom-duration.tsx",
+                                               "sha256":  "cca296bd57e5d9f069ca5cf8e781b16072af2e527ed3fd0c570fcd9752799b83",
+                                               "bytes":  397
+                                           },
+                                           {
+                                               "path":  "app/docs/text-shimmer/text-shimmer-custom-spread.tsx",
+                                               "sha256":  "b55bfec2cd967fabc9a35aa2c770ab02c8a23c267b6d5cd10ee41368bf892df5",
+                                               "bytes":  400
+                                           }
+                                       ],
+                           "apiReference":  "## Component API\r\n\r\n### TextShimmer\r\n\r\n| Prop      | Type            | Default | Description                                  |\r\n| :-------- | :-------------- | :------ | :------------------------------------------- |\r\n| children  | React.ReactNode |         | The text content to shimmer                  |\r\n| as        | string          | \"span\"  | The HTML element to render                   |\r\n| duration  | number          | 4       | The duration of the animation in seconds     |\r\n| spread    | number          | 20      | The width of the shimmer effect (5-45)       |\r\n| className | string          |         | Additional CSS classes                       |"
+                       },
+                       {
+                           "id":  "thinking-bar",
+                           "name":  "Thinking Bar",
+                           "kind":  "Inline thinking/status and optional stop control.",
+                           "appearance":  "Inline thinking/status and optional stop control.",
+                           "behavior":  "Caller callbacks; demo logs only; Skip thinking does not cancel.",
+                           "triggers":  "See implementation props/callbacks; caller drives actions except documented animation, disclosure, stream or drag.",
+                           "propsDefaults":  "Pinned TypeScript interface; defaults and caveats summarized in behavior and official-example-audit.md.",
+                           "dependencies":  [
+                                                "@/components/prompt-kit/text-shimmer",
+                                                "@/lib/utils",
+                                                "lucide-react"
+                                            ],
+                           "assets":  [
+                                          "No media bundle; remote avatars/favicons noted in audit."
+                                      ],
+                           "limitations":  "Caller callbacks; demo logs only; Skip thinking does not cancel.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "True user-safe progress and working cancellation; no hidden reasoning implication.",
+                           "tags":  [
+                                        "thinking",
+                                        "status",
+                                        "stop"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "thinking-bar-interactive",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           }
+                                       ],
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "sources":  [
+                                           {
+                                               "path":  "components/prompt-kit/thinking-bar.tsx",
+                                               "sha256":  "31c1a392ae9064d118fc614865d4343247a05ff0bf09cd9518e0c5606cbb2ac1",
+                                               "bytes":  1342
+                                           },
+                                           {
+                                               "path":  "app/docs/thinking-bar/page.mdx",
+                                               "sha256":  "4e53df8c8669311b3c81a539a7edef6209ac562c1fe7163a56563c2b72fce39d",
+                                               "bytes":  2326
+                                           },
+                                           {
+                                               "path":  "app/docs/thinking-bar/thinking-bar-interactive.tsx",
+                                               "sha256":  "e3bdd9a0814a6553a4dc1245578d37f5defe66503819e699474fee3049e8c12d",
+                                               "bytes":  364
+                                           }
+                                       ],
+                           "apiReference":  "## Component API\r\n\r\n### ThinkingBar\r\n\r\n| Prop      | Type            | Default        | Description                                  |\r\n| :-------- | :-------------- | :------------- | :------------------------------------------- |\r\n| text      | string          | \"Thinking\"     | The text to display                          |\r\n| stopLabel | string          | \"Answer now\"   | The text for the stop button                 |\r\n| onStop    | () =\u003e void      |                | Callback when the stop button is clicked     |\r\n| onClick   | () =\u003e void      |                | Callback when the bar is clicked             |\r\n| className | string          |                | Additional CSS classes                       |"
+                       },
+                       {
+                           "id":  "feedback-bar",
+                           "name":  "Feedback Bar",
+                           "kind":  "Positive/negative feedback and close strip.",
+                           "appearance":  "Positive/negative feedback and close strip.",
+                           "behavior":  "Callbacks; demo logs only, no persistence; icon labels present.",
+                           "triggers":  "See implementation props/callbacks; caller drives actions except documented animation, disclosure, stream or drag.",
+                           "propsDefaults":  "Pinned TypeScript interface; defaults and caveats summarized in behavior and official-example-audit.md.",
+                           "dependencies":  [
+                                                "@/lib/utils",
+                                                "lucide-react"
+                                            ],
+                           "assets":  [
+                                          "No media bundle; remote avatars/favicons noted in audit."
+                                      ],
+                           "limitations":  "Callbacks; demo logs only, no persistence; icon labels present.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Persist feedback and show result/dismissal.",
+                           "tags":  [
+                                        "feedback",
+                                        "rating",
+                                        "dismiss"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "feedback-bar-basic",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           }
+                                       ],
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "sources":  [
+                                           {
+                                               "path":  "components/prompt-kit/feedback-bar.tsx",
+                                               "sha256":  "4ad51108694e3fff807d92fa6bfe5133944544fc25d2c0a74c02ec97527c5155",
+                                               "bytes":  2010
+                                           },
+                                           {
+                                               "path":  "app/docs/feedback-bar/page.mdx",
+                                               "sha256":  "8df6b1b7fe63125faca71552e9b43aab8650e54c8eb15695ee942fb048dd37d7",
+                                               "bytes":  2120
+                                           },
+                                           {
+                                               "path":  "app/docs/feedback-bar/feedback-bar-basic.tsx",
+                                               "sha256":  "53df0efbf709ec24fae20d32e5627ee98dfbc2520c94092a43db8d8b17268751",
+                                               "bytes":  536
+                                           }
+                                       ],
+                           "apiReference":  "## Component API\r\n\r\n### FeedbackBar\r\n\r\n| Prop         | Type            | Default | Description                                  |\r\n| :----------- | :-------------- | :------ | :------------------------------------------- |\r\n| title        | string          |         | The question or title to display             |\r\n| icon         | React.ReactNode |         | An icon to display next to the title         |\r\n| onHelpful    | () =\u003e void      |         | Callback when \"helpful\" is clicked           |\r\n| onNotHelpful | () =\u003e void      |         | Callback when \"not helpful\" is clicked       |\r\n| onClose      | () =\u003e void      |         | Callback when the close button is clicked    |\r\n| className    | string          |         | Additional CSS classes                       |"
+                       },
+                       {
+                           "id":  "prompt-suggestion",
+                           "name":  "Prompt Suggestion",
+                           "kind":  "Query/category chips or highlighted prompt rows.",
+                           "appearance":  "Query/category chips or highlighted prompt rows.",
+                           "behavior":  "Basic fills input, submit logs; highlight rows noninteractive; variant may double-submit Enter.",
+                           "triggers":  "See implementation props/callbacks; caller drives actions except documented animation, disclosure, stream or drag.",
+                           "propsDefaults":  "Pinned TypeScript interface; defaults and caveats summarized in behavior and official-example-audit.md.",
+                           "dependencies":  [
+                                                "@/components/ui/button",
+                                                "@/lib/utils",
+                                                "class-variance-authority"
+                                            ],
+                           "assets":  [
+                                          "No media bundle; remote avatars/favicons noted in audit."
+                                      ],
+                           "limitations":  "Basic fills input, submit logs; highlight rows noninteractive; variant may double-submit Enter.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Real starter prompts and exactly-once submit.",
+                           "tags":  [
+                                        "suggestion",
+                                        "prompt",
+                                        "chips"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "prompt-suggestion-basic",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "prompt-suggestion-highlight",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "prompt-suggestion-variants",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           }
+                                       ],
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "sources":  [
+                                           {
+                                               "path":  "components/prompt-kit/prompt-suggestion.tsx",
+                                               "sha256":  "331b5071d744f7321f64d993a96f014605370d3870710f7d1fa363b011afad1d",
+                                               "bytes":  3147
+                                           },
+                                           {
+                                               "path":  "app/docs/prompt-suggestion/page.mdx",
+                                               "sha256":  "70b23e82f31a26b4a3a758bc935f021a44fb13f01ef6d826ee1cbb4ee2d4bbe5",
+                                               "bytes":  3979
+                                           },
+                                           {
+                                               "path":  "app/docs/prompt-suggestion/prompt-suggestion-basic.tsx",
+                                               "sha256":  "5e36569d0e1be8936ad1d1efc6ea1d6913a39b4fd855911e51c53c55aa564106",
+                                               "bytes":  2222
+                                           },
+                                           {
+                                               "path":  "app/docs/prompt-suggestion/prompt-suggestion-highlight.tsx",
+                                               "sha256":  "0f3945a04b4e167fbfe00e0639b092cf0ef8b4327114cf7158880fc768625985",
+                                               "bytes":  840
+                                           },
+                                           {
+                                               "path":  "app/docs/prompt-suggestion/prompt-suggestion-variants.tsx",
+                                               "sha256":  "869408648f62bd7a4c5d7eb8b34341a31555c344dc95a8a3d97ffbd8a420491a",
+                                               "bytes":  4529
+                                           }
+                                       ],
+                           "apiReference":  "## Component API\r\n\r\n### PromptSuggestion\r\n\r\n| Prop      | Type                                               | Default   | Description                                                                    |\r\n| :-------- | :------------------------------------------------- | :-------- | :----------------------------------------------------------------------------- |\r\n| children  | React.ReactNode                                    |           | Content to display in the suggestion button                                    |\r\n| variant   | \"default\" \\| \"destructive\" \\| \"outline\" \\| \"ghost\" | \"outline\" | Visual variant of the button (normal mode) or \"ghost\" (highlight mode)         |\r\n| size      | \"default\" \\| \"sm\" \\| \"lg\" \\| \"icon\"                | \"lg\"      | Size of the button (normal mode) or \"sm\" (highlight mode)                      |\r\n| highlight | string                                             | undefined | When provided, enables highlight mode and highlights this text within children |\r\n| className | string                                             |           | Additional CSS classes                                                         |\r\n| ...props  | ButtonHTMLAttributes                               |           | All other button HTML attributes (including onClick)                           |"
+                       },
+                       {
+                           "id":  "reasoning",
+                           "name":  "Reasoning",
+                           "kind":  "Expandable reasoning/progress text or Markdown.",
+                           "appearance":  "Expandable reasoning/progress text or Markdown.",
+                           "behavior":  "Compound disclosure; canned streams lack cancel and are not model output.",
+                           "triggers":  "See implementation props/callbacks; caller drives actions except documented animation, disclosure, stream or drag.",
+                           "propsDefaults":  "Pinned TypeScript interface; defaults and caveats summarized in behavior and official-example-audit.md.",
+                           "dependencies":  [
+                                                "@/lib/utils",
+                                                "lucide-react",
+                                                "./markdown"
+                                            ],
+                           "assets":  [
+                                          "No media bundle; remote avatars/favicons noted in audit."
+                                      ],
+                           "limitations":  "Compound disclosure; canned streams lack cancel and are not model output.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Only user-safe progress summary; no private CoT.",
+                           "tags":  [
+                                        "reasoning",
+                                        "disclosure",
+                                        "progress"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "reasoning-basic",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           },
+                                           {
+                                               "name":  "reasoning-markdown",
+                                               "difference":  "Published example compared in official-example-audit.md."
+                                           }
+                                       ],
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "sources":  [
+                                           {
+                                               "path":  "components/prompt-kit/reasoning.tsx",
+                                               "sha256":  "c9cef2a5e3b3a461d9dd3eb1e8fdf7ebc76a00ecf920feb222484d7a2a5db7c4",
+                                               "bytes":  4292
+                                           },
+                                           {
+                                               "path":  "app/docs/reasoning/page.mdx",
+                                               "sha256":  "967bd1524459440e10f2a3c68c62986823181761fc4eace52ff28d5b21fd45e3",
+                                               "bytes":  3898
+                                           },
+                                           {
+                                               "path":  "app/docs/reasoning/reasoning-basic.tsx",
+                                               "sha256":  "98c146de231936124f0254f1cca6730f2b7bce4bada0bfaaf484100fd78b49a7",
+                                               "bytes":  2025
+                                           },
+                                           {
+                                               "path":  "app/docs/reasoning/reasoning-markdown.tsx",
+                                               "sha256":  "668ea564c2380039468c52508fb4c24306c628f0759f5349b090ea8032cd1ef9",
+                                               "bytes":  1998
+                                           }
+                                       ],
+                           "apiReference":  "## Component API\r\n\r\n### Reasoning\r\n\r\n| Prop         | Type                    | Default | Description                                                 |\r\n| :----------- | :---------------------- | :------ | :---------------------------------------------------------- |\r\n| children     | React.ReactNode         |         | The content of the component                                |\r\n| className    | string                  |         | Additional CSS classes                                      |\r\n| open         | boolean                 |         | Control the open state (makes component controlled)         |\r\n| onOpenChange | (open: boolean) =\u003e void |         | Callback when open state changes                            |\r\n| isStreaming  | boolean                 |         | When false, automatically closes the reasoning (auto-close) |\r\n\r\n### ReasoningTrigger\r\n\r\n| Prop      | Type            | Default | Description                  |\r\n| :-------- | :-------------- | :------ | :--------------------------- |\r\n| children  | React.ReactNode |         | The content of the trigger   |\r\n| className | string          |         | Additional CSS classes       |\r\n| ...props  | HTMLAttributes  |         | Additional HTML button props |\r\n\r\n### ReasoningContent\r\n\r\n| Prop             | Type            | Default | Description                               |\r\n| :--------------- | :-------------- | :------ | :---------------------------------------- |\r\n| children         | React.ReactNode |         | The content to be displayed               |\r\n| className        | string          |         | Additional CSS classes                    |\r\n| contentClassName | string          |         | Additional CSS classes for the content    |\r\n| markdown         | boolean         | false   | Enable markdown rendering for the content |\r\n| ...props         | HTMLAttributes  |         | Additional HTML div props                 |"
+                       }
+                   ],
+    "additionalPublishedScopes":  [
+                                      {
+                                          "id":  "chatbot",
+                                          "name":  "Chatbot app primitive",
+                                          "sourceReviewed":  true,
+                                          "liveVerified":  false,
+                                          "sources":  [
+                                                          {
+                                                              "path":  "components/primitives/chatbot.tsx",
+                                                              "sha256":  "26bc59508e2f51c881f2bd572317945ba6d4e31eb9e5affe9fc4f3a3276e93ee",
+                                                              "bytes":  7233
+                                                          },
+                                                          {
+                                                              "path":  "app/api/primitives/chatbot/route.ts",
+                                                              "sha256":  "5fe6263f011d5f4a4c26540b5586f25eed4ccfcb86142dc2b7af11ebcbb14628",
+                                                              "bytes":  2261
+                                                          },
+                                                          {
+                                                              "path":  "components/demo/chatbot.tsx",
+                                                              "sha256":  "99c066c6ad9ba215b4d902e4864246cf7fbc7184a593bfb192b404e24796a4d9",
+                                                              "bytes":  7641
+                                                          },
+                                                          {
+                                                              "path":  "app/api/demo/chatbot/route.ts",
+                                                              "sha256":  "16722074ed9940ee95c7558bffbe73f9c0d87f3561fef62d0adbcb599699cbfe",
+                                                              "bytes":  2486
+                                                          }
+                                                      ]
+                                      },
+                                      {
+                                          "id":  "tool-calling",
+                                          "name":  "Tool-calling app primitive",
+                                          "sourceReviewed":  true,
+                                          "liveVerified":  false,
+                                          "sources":  [
+                                                          {
+                                                              "path":  "components/primitives/tool-calling.tsx",
+                                                              "sha256":  "b4cec7892ed54f922d09e5cf2e8b508acaa75ee0a0eab792013eb017d819a8fe",
+                                                              "bytes":  8485
+                                                          },
+                                                          {
+                                                              "path":  "app/api/primitives/tool-calling/route.ts",
+                                                              "sha256":  "19270fbebedf5fce528eca8d44b38664c3f2d00784c02d209a35fd602b3ff9e8",
+                                                              "bytes":  2322
+                                                          },
+                                                          {
+                                                              "path":  "components/demo/tool-calling.tsx",
+                                                              "sha256":  "4f9ffd0db9dcc5e90c2bc4702b3ae0456b766219a079298a8c2fb3c5f6406610",
+                                                              "bytes":  8893
+                                                          },
+                                                          {
+                                                              "path":  "app/api/demo/tool-calling/route.ts",
+                                                              "sha256":  "4a694264e6347d7c4ee50a3409cd666589149d8b585b268be2b78c0b8c4e9179",
+                                                              "bytes":  2547
+                                                          }
+                                                      ]
+                                      }
+                                  ]
+}

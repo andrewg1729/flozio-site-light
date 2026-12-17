@@ -1,0 +1,3124 @@
+﻿{
+    "library":  "Fluid Functionalism",
+    "officialSite":  "https://www.fluidfunctionalism.com/",
+    "repository":  "https://github.com/mickadesign/fluid-functionalism",
+    "checkedAt":  "2026-10-28",
+    "sourceRevision":  "154c70f25426d1a448e4000245641c9467120222",
+    "sourceCheckout":  ".component-lab-cache/fluid-functionalism-source/",
+    "license":  "MIT in pinned repository LICENSE.",
+    "licenseEvidence":  {
+                            "path":  "LICENSE",
+                            "sha256":  "750d76faab4c8f1d427ae3144625ce1ec1faa32807764836a0cc554833dbc61b",
+                            "bytes":  1093,
+                            "url":  "https://github.com/mickadesign/fluid-functionalism/blob/154c70f25426d1a448e4000245641c9467120222/LICENSE"
+                        },
+    "registryManifest":  {
+                             "path":  "registry.json",
+                             "sha256":  "062e1355359562bd585cbff3018f3d3d6e46f25435c3eb88aae0c6f9ffd3a4f5",
+                             "bytes":  141452
+                         },
+    "scope":  {
+                  "registryRecords":  84,
+                  "uiRecords":  51,
+                  "blockRecords":  7,
+                  "supportRecords":  21,
+                  "themeAndDataRecords":  5,
+                  "baseFlavorPairs":  18,
+                  "inventoryStatus":  "Source-goal complete for all 84 records in the pinned public MIT registry: 51 UI, 7 blocks, 21 shared support, 5 theme/data; 18 Radix/Base pairs and 14 dependency flavors directly compared. Per-item free/paid entitlement is not labeled by repository/registry."
+              },
+    "counts":  {
+                   "records":  84,
+                   "sourceLocated":  79,
+                   "sourceReviewed":  84,
+                   "flavorPairsCompared":  18,
+                   "liveVerified":  0,
+                   "docsPageHashesRecorded":  33,
+                   "sourceFilesHashRecorded":  95,
+                   "dualImplementationPairs":  18,
+                   "dependencyFlavorVariants":  14,
+                   "publishedComponentFlavorSurfaces":  64,
+                   "dependencyFlavorVariantsCompared":  14,
+                   "officialExamplesCompared":  33,
+                   "blocksReviewed":  7,
+                   "supportReviewed":  21
+               },
+    "flavorPairs":  [
+                        {
+                            "base":  "accordion-base",
+                            "radix":  "accordion",
+                            "status":  "compared; shared interaction/design, Base UI always allows collapsing and defers hidden until exit completes"
+                        },
+                        {
+                            "base":  "button-base",
+                            "radix":  "button",
+                            "status":  "compared; visual/API parallel, primitive semantics differ (Slot vs direct clone/Base Button primitive)"
+                        },
+                        {
+                            "base":  "checkbox-group-base",
+                            "radix":  "checkbox-group",
+                            "status":  "compared; same row semantics and visuals, but Radix toggles onCheckedChange and stops square click bubbling while Base UI relies on the hidden-input click bubbling once to row onClick; keepMounted/render API differs"
+                        },
+                        {
+                            "base":  "combobox-base",
+                            "radix":  "combobox",
+                            "status":  "compared; Radix hand-builds filtering, listbox keyboard/aria-activedescendant, chips and form inputs; Base UI Combobox owns these semantics and uses Collection/Chip primitives; default filter and query trimming differ"
+                        },
+                        {
+                            "base":  "date-picker-base",
+                            "radix":  "date-picker",
+                            "status":  "compared; shared picker core; Radix controlled Popover Trigger/Anchor + force-mounted content and manual mount state, Base UI uses actionsRef/preventUnmountOnClose and initial/final focus controls; placement height var differs"
+                        },
+                        {
+                            "base":  "dialog-base",
+                            "radix":  "dialog",
+                            "status":  "compared; matching layout/motion; Radix forceMount plus manual mounted state/fallback, Base UI actionsRef + preventUnmountOnClose and transitionStatus render callbacks; composition render/asChild APIs vary"
+                        },
+                        {
+                            "base":  "dropdown-base",
+                            "radix":  "dropdown",
+                            "status":  "compared; shared visuals, but Radix Item/RadioItem/CheckboxItem use asChild, preventDefault select for multi-toggle and click activation; Base Menu primitives receive closeOnClick and primitive onClick; mount/exit and direction APIs differ"
+                        },
+                        {
+                            "base":  "mobile-drawer-base",
+                            "radix":  "mobile-drawer",
+                            "status":  "compared; same fixed-width drawer/motion; Radix local forceMount lifecycle and custom focus restore, Base UI actionsRef/preventUnmountOnClose and finalFocus; no reduced-motion in standalone source"
+                        },
+                        {
+                            "base":  "radio-group-base",
+                            "radix":  "radio-group",
+                            "status":  "compared; parallel visible/custom radio semantics; value mode wraps Radix root with asChild vs Base UI render={content}; hidden primitive item only in value mode; no source-level interaction difference identified"
+                        },
+                        {
+                            "base":  "scroll-area-base",
+                            "radix":  "scroll-area",
+                            "status":  "compared; same UI and touch-native fallback; Radix type=always + local hover/scroll visibility and swallows scrollHideDelay; Base UI persistent bars, hover/scroll data attributes, Content wrapper for intrinsic measurement"
+                        },
+                        {
+                            "base":  "select-base",
+                            "radix":  "select",
+                            "status":  "compared; matched visual/motion/API intent, but Base collects labels and maps empty to null, uses explicit item-press and deferred-unmount actions/nonmodal Popup; Radix uses detached content/native options, heuristic selection-close reason and custom focus restore; typeahead label and positioning semantics differ"
+                        },
+                        {
+                            "base":  "sidebar-base",
+                            "radix":  "sidebar",
+                            "status":  "compared; desktop shell/menu/provider/core are byte-identical shared source. Mobile sheets share geometry, spring, reduced-motion, dialog accessibility/close behavior; Radix uses forced portal + mounted state/title/custom panel focus, Base uses Dialog Popup initialFocus/aria-label and closing-held root/merged refs. Base omits conflicting backdrop style and uses Dialog rather than swipe Drawer due Motion transform conflict."
+                        },
+                        {
+                            "base":  "slider-base",
+                            "radix":  "slider",
+                            "status":  "compared; visible layout, pixel math, motion, pointer, range/step/value editing, and engine selection are shared. Radix uses Root/Track/Range/Thumb with role-bearing thumb and aria-valuetext; Base uses Root/Control/Track/Indicator/Thumb with indexed thumbs and getAriaValueText; root/value callback and focus/ARIA targets differ by primitive, no intended visual/timing difference found."
+                        },
+                        {
+                            "base":  "switch-base",
+                            "radix":  "switch",
+                            "status":  "compared; custom layout, controlled state, pointer drag/click, shape, focus and timing shared. Radix Thumb asChild places primitive semantics on Motion span; Base Thumb render props merge primitive ref/style after omit of Motion-conflicting callbacks; callback argument adapted. No intended visual/timing difference."
+                        },
+                        {
+                            "base":  "tabs-base",
+                            "radix":  "tabs",
+                            "status":  "compared; shared segmented visual/motion and optimistic selection. Radix Root owns activationMode=\"automatic\" and Trigger/Content; Base sets activateOnFocus on List and uses Tab/Panel. Base omits/redeclares defaultValue and narrows unknown callback value; primitive ARIA/focus/panel lifecycles differ, no distinct custom visual motion found."
+                        },
+                        {
+                            "base":  "tabs-subtle-base",
+                            "radix":  "tabs-subtle",
+                            "status":  "compared; Radix string value/Root asChild/Trigger/manual activation vs Base numeric value/render merge/Tab/activateOnFocus=false. Shared tab/item/accessibility/layout; Radix has separate selected and traveling hover pills, while Base moves/dims its one selected indicator on hover. Material motion-layer difference; shared timing, manual keyboard and label expand behavior."
+                        },
+                        {
+                            "base":  "thinking-steps-base",
+                            "radix":  "thinking-steps",
+                            "status":  "source-pair-compared"
+                        },
+                        {
+                            "base":  "tooltip-base",
+                            "radix":  "tooltip",
+                            "status":  "source-pair-compared"
+                        }
+                    ],
+    "items":  [
+                  {
+                      "id":  "surfaces",
+                      "title":  "Surfaces",
+                      "kind":  "registry:theme",
+                      "sourceFiles":  [
+
+                                      ],
+                      "sourceStatus":  "source-reviewed; generated registry item CSS/data in pinned registry.json (see registryManifest SHA-256)",
+                      "sourceReviewed":  true,
+                      "availability":  "MIT repository; registry record present; official free/paid tier not labeled",
+                      "registryDependencies":  [
+
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/surfaces/page.tsx",
+                                                "sha256":  "e7fdabb1c0ca6dbef04e37222023469e382437561f2f2a323bbd73c42e4e4c4e",
+                                                "bytes":  49136
+                                            },
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "tokens",
+                      "title":  "Interaction Tokens",
+                      "kind":  "registry:theme",
+                      "sourceFiles":  [
+
+                                      ],
+                      "sourceStatus":  "source-reviewed; generated registry item CSS/data in pinned registry.json (see registryManifest SHA-256)",
+                      "sourceReviewed":  true,
+                      "availability":  "MIT repository; registry record present; official free/paid tier not labeled",
+                      "registryDependencies":  [
+
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "type-scale",
+                      "title":  "Type Scale",
+                      "kind":  "registry:item",
+                      "sourceFiles":  [
+
+                                      ],
+                      "sourceStatus":  "source-reviewed; generated registry item CSS/data in pinned registry.json (see registryManifest SHA-256)",
+                      "sourceReviewed":  true,
+                      "availability":  "MIT repository; registry record present; official free/paid tier not labeled",
+                      "registryDependencies":  [
+
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "typography",
+                      "title":  "Typography",
+                      "kind":  "registry:item",
+                      "sourceFiles":  [
+
+                                      ],
+                      "sourceStatus":  "source-reviewed; generated registry item CSS/data in pinned registry.json (see registryManifest SHA-256)",
+                      "sourceReviewed":  true,
+                      "availability":  "MIT repository; registry record present; official free/paid tier not labeled",
+                      "registryDependencies":  [
+                                                   "size-context"
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/typography/page.tsx",
+                                                "sha256":  "5b4ff070ea134685322db2b8bb56e4fbd477a4e2f15b7931ebf20bc91bc933a2",
+                                                "bytes":  7916
+                                            },
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "utils",
+                      "title":  "Utilities",
+                      "kind":  "registry:lib",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/lib/utils.ts",
+                                              "fileType":  "registry:lib",
+                                              "sha256":  "8b3e338f8caef56ef74aa6b700793fd3b37b10b6d2f19e89238e21e188ac3e8e",
+                                              "bytes":  1001
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+
+                                               ],
+                      "npmDependencies":  [
+                                              "clsx",
+                                              "tailwind-merge"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "springs",
+                      "title":  "Spring Animations",
+                      "kind":  "registry:lib",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/lib/springs.ts",
+                                              "fileType":  "registry:lib",
+                                              "sha256":  "e5fc49d09dcd9b6908c53193f8b5f85f6d2e8383c7d4571e296ee3c7c0eae1d0",
+                                              "bytes":  1722
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "font-weight",
+                      "title":  "Font Weight Tokens",
+                      "kind":  "registry:lib",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/lib/font-weight.ts",
+                                              "fileType":  "registry:lib",
+                                              "sha256":  "1a1cb03889d3a6a9efb238cc57b73c51d8102fa3747b8d984b1dbfba3da9d3c7",
+                                              "bytes":  1294
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "surface-context",
+                      "title":  "Surface Context",
+                      "kind":  "registry:lib",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/lib/surface-context.tsx",
+                                              "fileType":  "registry:lib",
+                                              "sha256":  "6de7bb734e0115fa68930acdbf2e1c8a41dafc5a441f3624cf1b374d0a9bad7b",
+                                              "bytes":  1288
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "surface-classes",
+                      "title":  "Surface Class Lookup",
+                      "kind":  "registry:lib",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/lib/surface-classes.ts",
+                                              "fileType":  "registry:lib",
+                                              "sha256":  "fa0a479ce42f90adf3f19cf37a9c1b8e79ea1d62a0fdb46ed5ffa163b16b8e25",
+                                              "bytes":  2647
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "surfaces"
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "elevated",
+                      "title":  "Elevated",
+                      "kind":  "registry:lib",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/lib/elevated.tsx",
+                                              "fileType":  "registry:lib",
+                                              "sha256":  "570464628770dbcb31ae75c8bf6dd165b35ee349ad65dd686891d8cae036d59a",
+                                              "bytes":  1733
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "surfaces",
+                                                   "utils",
+                                                   "surface-context",
+                                                   "surface-classes"
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "popup",
+                      "title":  "Popup chrome",
+                      "kind":  "registry:lib",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/lib/popup.ts",
+                                              "fileType":  "registry:lib",
+                                              "sha256":  "42940346636f1c30abd7947ca3943afaa04e8481d2c320a583f42bfb435b5f27",
+                                              "bytes":  2810
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "omit",
+                      "title":  "Omit",
+                      "kind":  "registry:lib",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/lib/omit.ts",
+                                              "fileType":  "registry:lib",
+                                              "sha256":  "4d292b31b1e7e578fdd420574a6cadb0e14a79282959704ff13506ed48cfbd47",
+                                              "bytes":  557
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "shape-context",
+                      "title":  "Shape Context",
+                      "kind":  "registry:lib",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/lib/shape-context.tsx",
+                                              "fileType":  "registry:lib",
+                                              "sha256":  "062a0b1abafdd489f162719987513008a9597a6742b0cd37dffb61e531387838",
+                                              "bytes":  5052
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "size-context",
+                      "title":  "Size Context",
+                      "kind":  "registry:lib",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/lib/size-context.tsx",
+                                              "fileType":  "registry:lib",
+                                              "sha256":  "406e6b766e4f36a12e5ed8fd5d215a0540a686d52786e0b222c34e8099da7dd7",
+                                              "bytes":  6209
+                                          },
+                                          {
+                                              "path":  "registry/default/lib/type-scale.ts",
+                                              "fileType":  "registry:lib",
+                                              "sha256":  "4d626d91da2abee88630611625154230f9403c2ac92d570fcba2404e3a1b1d1b",
+                                              "bytes":  4746
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "icon-context",
+                      "title":  "Icon Context",
+                      "kind":  "registry:lib",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/lib/icon-context.tsx",
+                                              "fileType":  "registry:lib",
+                                              "sha256":  "930fd6a0abb6ac181cce2f670a080ffcd54c1c8ab4a450afa8b67b9f1b3b20ba",
+                                              "bytes":  6232
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+
+                                               ],
+                      "npmDependencies":  [
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "icons-tabler",
+                      "title":  "Tabler Icon Set",
+                      "kind":  "registry:lib",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/lib/icons-tabler.tsx",
+                                              "fileType":  "registry:lib",
+                                              "sha256":  "00c45882fa641f3313ec03ebd741300762508fcefc76eb10102e10f2e0b60708",
+                                              "bytes":  4219
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded; alternative icon package license separate/unresolved in this review",
+                      "registryDependencies":  [
+                                                   "icon-context"
+                                               ],
+                      "npmDependencies":  [
+                                              "@tabler/icons-react"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "icons-phosphor",
+                      "title":  "Phosphor Icon Set",
+                      "kind":  "registry:lib",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/lib/icons-phosphor.tsx",
+                                              "fileType":  "registry:lib",
+                                              "sha256":  "e0941a4904da9b80363c0621733b159e58504ceca83c35bb7fd4d1cfe4e15488",
+                                              "bytes":  5619
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded; alternative icon package license separate/unresolved in this review",
+                      "registryDependencies":  [
+                                                   "icon-context"
+                                               ],
+                      "npmDependencies":  [
+                                              "@phosphor-icons/react"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "icons-hugeicons",
+                      "title":  "HugeIcons Icon Set",
+                      "kind":  "registry:lib",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/lib/icons-hugeicons.tsx",
+                                              "fileType":  "registry:lib",
+                                              "sha256":  "865081c65d3123f252785e9c1bc50b0c253c4c95315432b97ea3586187128dee",
+                                              "bytes":  7202
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded; alternative icon package license separate/unresolved in this review",
+                      "registryDependencies":  [
+                                                   "icon-context"
+                                               ],
+                      "npmDependencies":  [
+                                              "@hugeicons/react",
+                                              "@hugeicons/core-free-icons",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "icons-untitledui",
+                      "title":  "Untitled UI Icon Set",
+                      "kind":  "registry:lib",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/lib/icons-untitledui.tsx",
+                                              "fileType":  "registry:lib",
+                                              "sha256":  "a3a841d45d5e378065ea594782c5842a0524f5faf6bb85b20d9cf82c8961ea91",
+                                              "bytes":  5455
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded; alternative icon package license separate/unresolved in this review",
+                      "registryDependencies":  [
+                                                   "icon-context"
+                                               ],
+                      "npmDependencies":  [
+                                              "@untitledui/icons",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "fluid-provider",
+                      "title":  "Fluid Provider",
+                      "kind":  "registry:lib",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/lib/fluid-provider.tsx",
+                                              "fileType":  "registry:lib",
+                                              "sha256":  "6e43436e5c130d6eb036370d0ae895cef000bc52aeb66d448e86a53250fd3a9a",
+                                              "bytes":  2317
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "shape-context",
+                                                   "size-context",
+                                                   "icon-context"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "use-fluid-hover",
+                      "title":  "useFluidHover + FluidHoverHighlight",
+                      "kind":  "registry:hook",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/hooks/use-fluid-hover.ts",
+                                              "fileType":  "registry:hook",
+                                              "sha256":  "501ddf1b8fd09be2fdeebc2c469036f97a96614a8b6c9c853e76f110094d4bd6",
+                                              "bytes":  26993
+                                          },
+                                          {
+                                              "path":  "registry/default/fluid-hover-highlight.tsx",
+                                              "fileType":  "registry:component",
+                                              "sha256":  "c4f6fbc298f62a6afdac896c70f7ec6aad76b133e0cdd2f1d034ed77110b27e2",
+                                              "bytes":  5802
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "tokens"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "use-touch-primary",
+                      "title":  "useTouchPrimary",
+                      "kind":  "registry:hook",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/hooks/use-touch-primary.tsx",
+                                              "fileType":  "registry:hook",
+                                              "sha256":  "33c9f77993e941bb97a1700fdc2579e3b405a90c5887ae4d962d5818f440eb93",
+                                              "bytes":  1201
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "use-keyboard-nav-gate",
+                      "title":  "useKeyboardNavGate",
+                      "kind":  "registry:hook",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/hooks/use-keyboard-nav-gate.ts",
+                                              "fileType":  "registry:hook",
+                                              "sha256":  "165f7b102e452d2843573fd2a13edc954ca016597710cd8ee95dd6e1743cfdeb",
+                                              "bytes":  1567
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "popup"
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "use-merge-split",
+                      "title":  "useMergeSplitBlocks",
+                      "kind":  "registry:hook",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/hooks/use-merge-split.tsx",
+                                              "fileType":  "registry:hook",
+                                              "sha256":  "8426c43f0633963eefc5be85a32ab6d5bdd0ee1351bfac0e8c46e57c29794a10",
+                                              "bytes":  18003
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "springs",
+                                                   "use-fluid-hover",
+                                                   "tokens"
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "accordion",
+                      "title":  "Accordion",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/radix/accordion.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "77dd7290bc8da641eb6f1d114856920a14abda60bf4de7a0b46cc70778e8dce6",
+                                              "bytes":  35339
+                                          }
+                                      ],
+                      "sourceStatus":  "source-located",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "omit",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "icon-context",
+                                                   "use-fluid-hover",
+                                                   "size-context",
+                                                   "tokens"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "@radix-ui/react-accordion",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/accordion/page.tsx",
+                                                "sha256":  "1dc0536c6d50a792a6750e6b6b83fe6776c2b2a17fcfc5a70e39e5a7b980988b",
+                                                "bytes":  11289
+                                            },
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "accordion-base",
+                      "title":  "Accordion (Base UI)",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/base/accordion.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "2e0413c5e08e027b8762f210d150be1873e50b638fc3f5ef4851bfbe539c6075",
+                                              "bytes":  37667
+                                          }
+                                      ],
+                      "sourceStatus":  "source-located",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "omit",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "icon-context",
+                                                   "use-fluid-hover",
+                                                   "size-context",
+                                                   "tokens"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "@base-ui/react@^1.9.0",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "ask-user-questions",
+                      "title":  "Ask User Questions",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/ask-user-questions.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "32a90dce0d81545ac0179f4897930103791d01bd00a99d965dd0a8fae406bbb5",
+                                              "bytes":  82678
+                                          }
+                                      ],
+                      "sourceStatus":  "source-located",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "icon-context",
+                                                   "use-fluid-hover",
+                                                   "use-merge-split",
+                                                   "button",
+                                                   "size-context",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "@base-ui/react@^1.9.0"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/ask-user-questions/page.tsx",
+                                                "sha256":  "d8c0a294488c8a7e17b9c258597b84eb85de318f0620be214375e36580581110",
+                                                "bytes":  42880
+                                            },
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "badge",
+                      "title":  "Badge",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/badge.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "5df88c54de04dea0c8881a785986a8c47ab3d07d4c7cfea1ed6bc12ae2d9f5c5",
+                                              "bytes":  5800
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "shape-context",
+                                                   "size-context",
+                                                   "type-scale",
+                                                   "tokens"
+                                               ],
+                      "npmDependencies":  [
+                                              "class-variance-authority"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/badge/page.tsx",
+                                                "sha256":  "94b1840a08d31a438579d3dcfb3938b0231e22e3f47d871f19ce7731bd63b820",
+                                                "bytes":  3398
+                                            },
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "banner",
+                      "title":  "Banner",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/banner.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "96c1617862aabae515dd5b2e844bc4cafd6925614a9c3711882e4c8fe87c09ef",
+                                              "bytes":  27967
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "size-context",
+                                                   "icon-context",
+                                                   "button",
+                                                   "tokens"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/banner/page.tsx",
+                                                "sha256":  "cbe27ac11c401601dd7a79be7ad562354aaa9ea042db3537599f3845c45c9beb",
+                                                "bytes":  8089
+                                            },
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "button",
+                      "title":  "Button",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/radix/button.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "4d895d53089dbd5f8a966de0586197b169111a94d05e696f1787dea99e2c382e",
+                                              "bytes":  13226
+                                          }
+                                      ],
+                      "sourceStatus":  "source-located",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "omit",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "icon-context",
+                                                   "size-context",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "@radix-ui/react-slot",
+                                              "class-variance-authority",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/button/page.tsx",
+                                                "sha256":  "567423de505f326e6dae8be7d635a88d8feeb4fc2262df6adf8c2d5a0c0ed19b",
+                                                "bytes":  5678
+                                            },
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "button-base",
+                      "title":  "Button (Base UI)",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/base/button.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "aa30b10450187f8926cd94a5c774c8cee7091a2471008f0701465d80cd736656",
+                                              "bytes":  13791
+                                          }
+                                      ],
+                      "sourceStatus":  "source-located",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "omit",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "icon-context",
+                                                   "size-context",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "@base-ui/react@^1.9.0",
+                                              "class-variance-authority",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "dropdown",
+                      "title":  "Dropdown",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/radix/dropdown.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "630a8462d96f35fc366e0debefa7b8e0a488c60cc14bb1e5a7751f0e9e4f7913",
+                                              "bytes":  35763
+                                          },
+                                          {
+                                              "path":  "registry/default/menu-item.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "eb2df8cb6e071aeb2068bd79bfa291ebacf6bf41a8616f5c6ab24ed4e9c3a8b0",
+                                              "bytes":  12649
+                                          },
+                                          {
+                                              "path":  "registry/default/dropdown-search.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "20f58e4c5db6e0c23053421248dc891d89f9339ce3d43963197899d907d683b3",
+                                              "bytes":  14931
+                                          },
+                                          {
+                                              "path":  "registry/default/dropdown-sub.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "e396caf164f221c0f5418e54917abbceb0d038c2fb20fba1e0619d6cd052dc41",
+                                              "bytes":  7548
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "surface-context",
+                                                   "surface-classes",
+                                                   "icon-context",
+                                                   "use-fluid-hover",
+                                                   "use-merge-split",
+                                                   "elevated",
+                                                   "scroll-area",
+                                                   "popup",
+                                                   "size-context",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "@radix-ui/react-dropdown-menu",
+                                              "motion"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/dropdown/page.tsx",
+                                                "sha256":  "37fb9471457d6f61512828628348738d1724be6c52ab03fc5a8a9254811c64bd",
+                                                "bytes":  25364
+                                            },
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "dropdown-base",
+                      "title":  "Dropdown",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/base/dropdown.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "195a15f986aae6710690e9de5f5edf18b98a168c73699aedf3f0f142c93fd101",
+                                              "bytes":  35756
+                                          },
+                                          {
+                                              "path":  "registry/default/menu-item.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "eb2df8cb6e071aeb2068bd79bfa291ebacf6bf41a8616f5c6ab24ed4e9c3a8b0",
+                                              "bytes":  12649
+                                          },
+                                          {
+                                              "path":  "registry/default/dropdown-search.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "20f58e4c5db6e0c23053421248dc891d89f9339ce3d43963197899d907d683b3",
+                                              "bytes":  14931
+                                          },
+                                          {
+                                              "path":  "registry/default/dropdown-sub.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "e396caf164f221c0f5418e54917abbceb0d038c2fb20fba1e0619d6cd052dc41",
+                                              "bytes":  7548
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "surface-context",
+                                                   "surface-classes",
+                                                   "icon-context",
+                                                   "use-fluid-hover",
+                                                   "use-merge-split",
+                                                   "elevated",
+                                                   "scroll-area",
+                                                   "popup",
+                                                   "size-context",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "@base-ui/react@^1.9.0",
+                                              "motion"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "checkbox-group",
+                      "title":  "Checkbox Group",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/radix/checkbox-group.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "23d7e0dd93f740f1fdcf3808b18633f8789a41f27c6af3ad0a546510ea22d1f9",
+                                              "bytes":  17484
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "use-fluid-hover",
+                                                   "use-merge-split",
+                                                   "size-context",
+                                                   "tokens"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "@radix-ui/react-checkbox"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/checkbox-group/page.tsx",
+                                                "sha256":  "e66a7eedb96cc16cfa75355b05bcf58a681e0b46614ee833b18a742af55cf885",
+                                                "bytes":  2432
+                                            },
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "checkbox-group-base",
+                      "title":  "Checkbox Group (Base UI)",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/base/checkbox-group.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "6f98361f32828577bd0eeea7fda7e1455ed7c9e753fd054954fa87e87d452ae9",
+                                              "bytes":  18050
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "omit",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "use-fluid-hover",
+                                                   "use-merge-split",
+                                                   "size-context",
+                                                   "tokens"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "@base-ui/react@^1.9.0"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "radio-group",
+                      "title":  "Radio Group",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/radix/radio-group.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "e7451f4baa8f87173619bec1248c4593a8d6fafcda2eb9ef20854d23164e1ab8",
+                                              "bytes":  19272
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "use-fluid-hover",
+                                                   "size-context",
+                                                   "tokens"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "@radix-ui/react-radio-group"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/radio-group/page.tsx",
+                                                "sha256":  "5a89af3c5ceaa9a6b3f3c4b5bd79dd0ffbe36163549671003052e18d92900d86",
+                                                "bytes":  1905
+                                            },
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "radio-group-base",
+                      "title":  "Radio Group (Base UI)",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/base/radio-group.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "4bac073ad718438beb10b3d28a4070ff211e6f82d172e47340446544c5941567",
+                                              "bytes":  19753
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "use-fluid-hover",
+                                                   "size-context",
+                                                   "tokens"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "@base-ui/react@^1.9.0"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "dialog",
+                      "title":  "Dialog",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/radix/dialog.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "37bc2e12db5e4104e662b3b012be921c7626dd696776aad802ea4ab3eaf398de",
+                                              "bytes":  10134
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "shape-context",
+                                                   "surface-context",
+                                                   "surface-classes",
+                                                   "icon-context",
+                                                   "button",
+                                                   "size-context",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "@radix-ui/react-dialog",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/dialog/page.tsx",
+                                                "sha256":  "e1dccb3a4589147261b11321b11920f74dd241933a242353b28df00a5740156a",
+                                                "bytes":  6828
+                                            },
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "dialog-base",
+                      "title":  "Dialog (Base UI)",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/base/dialog.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "b88e08b6109178e6ad0c8c289b5e289f0a9a1ca46160cc396203128b7b2b37d5",
+                                              "bytes":  14111
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "omit",
+                                                   "shape-context",
+                                                   "surface-context",
+                                                   "surface-classes",
+                                                   "icon-context",
+                                                   "button",
+                                                   "size-context",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "@base-ui/react@^1.9.0",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "mobile-drawer",
+                      "title":  "Mobile Drawer",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/radix/mobile-drawer.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "1ec2eccdc034ee388ed86f6ec678ec9f9952d7b2375f119ed1b13ac42b819c9f",
+                                              "bytes":  5210
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "springs",
+                                                   "surface-context",
+                                                   "surface-classes"
+                                               ],
+                      "npmDependencies":  [
+                                              "@radix-ui/react-dialog",
+                                              "motion"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "mobile-drawer-base",
+                      "title":  "Mobile Drawer",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/base/mobile-drawer.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "bfda4e4af8d10d1e0598e51889be660ba5a371d4a1f557ff6421422b6a10e121",
+                                              "bytes":  6553
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "springs",
+                                                   "omit",
+                                                   "surface-context",
+                                                   "surface-classes"
+                                               ],
+                      "npmDependencies":  [
+                                              "@base-ui/react@^1.9.0",
+                                              "motion"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "input-copy",
+                      "title":  "Input Copy",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/input-copy.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "b5a51e3ad351a83be3573bbe4b46086ab0c03d6d42840bc0de332f4c604e14ab",
+                                              "bytes":  17192
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "icon-context",
+                                                   "size-context",
+                                                   "tooltip",
+                                                   "tokens"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/input-copy/page.tsx",
+                                                "sha256":  "7d0589d2484c1d9fec97d77a5db4dacad9cd2f826ffc4f4180aad00b631c06ee",
+                                                "bytes":  4651
+                                            },
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "input-group",
+                      "title":  "Input Group",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/input-group.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "48b387ef217f3bfbf2cb25aa8b6aa2a292303b127477a32a3a8aed1eca4531b9",
+                                              "bytes":  10631
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "icon-context",
+                                                   "use-fluid-hover",
+                                                   "size-context",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "lucide-react",
+                                              "@base-ui/react@^1.9.0"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/input-group/page.tsx",
+                                                "sha256":  "82d9bd872ead87acb569328d418dcd82404e6fb3164a21250512eab00d9361c0",
+                                                "bytes":  3751
+                                            },
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "input-message",
+                      "title":  "Input Message",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/input-message.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "c3930d9e487830eb76a5e868ea41cda44ea233900f765fda0b0b63b396df576a",
+                                              "bytes":  58696
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "omit",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "size-context",
+                                                   "icon-context",
+                                                   "surface-context",
+                                                   "surface-classes",
+                                                   "file-thumbnail",
+                                                   "use-fluid-hover",
+                                                   "button",
+                                                   "tooltip",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/input-message/page.tsx",
+                                                "sha256":  "cdbaab8ec5c5d1d945763adb48928479ffa01473d1ce927fcd6ffa1f294aff2b",
+                                                "bytes":  31189
+                                            },
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "file-thumbnail",
+                      "title":  "File Thumbnail",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/file-thumbnail.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "a4f05eb0d2ed8f012aa15e0c5c1fac53f73c5c2dd93dd533f60b11bcd30b8e5e",
+                                              "bytes":  8331
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "shape-context"
+                                               ],
+                      "npmDependencies":  [
+                                              "pdfjs-dist"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "queued-stack",
+                      "title":  "Queued message stack",
+                      "kind":  "registry:block",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/blocks/queued-stack.tsx",
+                                              "fileType":  "registry:component",
+                                              "sha256":  "64628fb214da2380634fe3d28c96a04c9c335cd182d87665af0677e62e320734",
+                                              "bytes":  19870
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "springs",
+                                                   "shape-context",
+                                                   "size-context",
+                                                   "icon-context",
+                                                   "tooltip",
+                                                   "file-thumbnail",
+                                                   "input-message",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "chat-message",
+                      "title":  "Chat Message",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/chat-message.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "b7d864a9c6a7a2467f8e3bcd4b99809f7f73a153b61c03332e07daa66d1ac73a",
+                                              "bytes":  6293
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "shape-context",
+                                                   "use-touch-primary",
+                                                   "file-thumbnail",
+                                                   "size-context",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/chat-message/page.tsx",
+                                                "sha256":  "5d70df5ed17bd7395d96200bfde772db802bf48cb1747cabcab22d9b83712501",
+                                                "bytes":  7519
+                                            },
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "tabs-subtle",
+                      "title":  "Tabs Subtle",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/radix/tabs-subtle.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "a225991ad0b578fdaa3df2124dfc2f0ebaaad7a5eba830d798ece3dd12e1510c",
+                                              "bytes":  17842
+                                          }
+                                      ],
+                      "sourceStatus":  "source-located",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "icon-context",
+                                                   "use-fluid-hover",
+                                                   "size-context",
+                                                   "tokens"
+                                               ],
+                      "npmDependencies":  [
+                                              "@radix-ui/react-tabs",
+                                              "motion",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/tabs-subtle/page.tsx",
+                                                "sha256":  "03879efe9510654280a0070dc6794736a1f153c1a203b96913e63e3ca4ae0ad4",
+                                                "bytes":  7104
+                                            },
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "tabs-subtle-base",
+                      "title":  "Tabs Subtle",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/base/tabs-subtle.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "f3e94305d0d8b0959ca30042afaff4083fa8e95a0ae19ab241141d34860db4e5",
+                                              "bytes":  18008
+                                          }
+                                      ],
+                      "sourceStatus":  "source-located",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "icon-context",
+                                                   "use-fluid-hover",
+                                                   "size-context",
+                                                   "tokens"
+                                               ],
+                      "npmDependencies":  [
+                                              "@base-ui/react@^1.9.0",
+                                              "motion",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "switch",
+                      "title":  "Switch",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/radix/switch.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "14b4dc63c57b6b675930b5cdca25a481402595b06cba6c95a87eaf8877a07f3e",
+                                              "bytes":  14048
+                                          }
+                                      ],
+                      "sourceStatus":  "source-located",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "size-context",
+                                                   "tokens"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "@radix-ui/react-switch"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/switch/page.tsx",
+                                                "sha256":  "bcdc1cdaee1f12c354f55cff1818ff8981fcbc5a3b1752b256a9ba54af49452a",
+                                                "bytes":  1657
+                                            },
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "switch-base",
+                      "title":  "Switch (Base UI)",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/base/switch.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "9978df771af6188f29b5286a63bd6288a1f4e02030b3678926480e086f63d4d0",
+                                              "bytes":  14989
+                                          }
+                                      ],
+                      "sourceStatus":  "source-located",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "omit",
+                                                   "font-weight",
+                                                   "size-context",
+                                                   "tokens"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "@base-ui/react@^1.9.0"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "carousel-dots",
+                      "title":  "Carousel Dots",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/carousel-dots.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "5aca2b5d83f8bcffec1775f00f1f23bcf40f367f6c0d4946413c5937c96d7830",
+                                              "bytes":  9001
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "use-fluid-hover",
+                                                   "tokens"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/carousel-dots/page.tsx",
+                                                "sha256":  "e1a3f39d14cc96c1a61580739c066618ffc60002b42dae29fe1df52d2f546411",
+                                                "bytes":  4573
+                                            },
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "table",
+                      "title":  "Table",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/table.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "db3e6fc90b6cfe36eb588b37e525c368710f827fef45aa396d798c742f7e8a06",
+                                              "bytes":  8165
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "use-fluid-hover",
+                                                   "size-context",
+                                                   "tokens"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/table/page.tsx",
+                                                "sha256":  "695da91b8bce972929103048a2d5db0100c47b5d5a99d08db2f84698216bfa56",
+                                                "bytes":  2828
+                                            },
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "card",
+                      "title":  "Card",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/card.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "45e9e1014febff3a5da82f45ed0a2e12190e28610a34bc4ebbe6529072b64cff",
+                                              "bytes":  39116
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "icon-context",
+                                                   "use-fluid-hover",
+                                                   "size-context",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/card/page.tsx",
+                                                "sha256":  "2d8a56006c07dd4bdda6d40c6409ed6e4c6931ff99fdd17071f6158d0f902e04",
+                                                "bytes":  14988
+                                            },
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "sidebar",
+                      "title":  "Sidebar",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/radix/sidebar.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "041253ec93400b4a9f3010bbb16cde87715a1756ff3ab80c34f98e969b392e7c",
+                                              "bytes":  12403
+                                          },
+                                          {
+                                              "path":  "registry/default/sidebar-core.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "d36f9483cb90aacd3f74a2eb747591baf0447201507036e924a64cea65cd8159",
+                                              "bytes":  69174
+                                          },
+                                          {
+                                              "path":  "registry/default/sidebar-menu.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "ba5abeee79052ae486cdfcafa1f1f0149c08f37ac3b05a9f318831ec1f0e75a3",
+                                              "bytes":  61255
+                                          }
+                                      ],
+                      "sourceStatus":  "source-located",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "size-context",
+                                                   "surface-context",
+                                                   "surface-classes",
+                                                   "icon-context",
+                                                   "use-fluid-hover",
+                                                   "tooltip",
+                                                   "scroll-area",
+                                                   "button",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "@radix-ui/react-dialog",
+                                              "motion",
+                                              "lucide-react",
+                                              "class-variance-authority"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/sidebar/page.tsx",
+                                                "sha256":  "5f4c8d6075bb1114108cae00441e1fb7f632b39fa1e1cb6fc13e3adc5d88eba6",
+                                                "bytes":  80434
+                                            },
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "sidebar-base",
+                      "title":  "Sidebar",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/base/sidebar.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "32cb6b77ba13aa38b1cf151bbca01d09722c1989563af55ed95282f41fc13ac1",
+                                              "bytes":  13863
+                                          },
+                                          {
+                                              "path":  "registry/default/sidebar-core.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "d36f9483cb90aacd3f74a2eb747591baf0447201507036e924a64cea65cd8159",
+                                              "bytes":  69174
+                                          },
+                                          {
+                                              "path":  "registry/default/sidebar-menu.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "ba5abeee79052ae486cdfcafa1f1f0149c08f37ac3b05a9f318831ec1f0e75a3",
+                                              "bytes":  61255
+                                          }
+                                      ],
+                      "sourceStatus":  "source-located",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "omit",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "size-context",
+                                                   "surface-context",
+                                                   "surface-classes",
+                                                   "icon-context",
+                                                   "use-fluid-hover",
+                                                   "tooltip",
+                                                   "scroll-area",
+                                                   "button",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "@base-ui/react@^1.9.0",
+                                              "motion",
+                                              "lucide-react",
+                                              "class-variance-authority"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "sidebar-menu-grid",
+                      "title":  "Sidebar Menu Grid",
+                      "kind":  "registry:lib",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/lib/sidebar-menu-grid.ts",
+                                              "fileType":  "registry:lib",
+                                              "sha256":  "13a780ef6b6f947358ec7962731aec956e9b74eae22125ed48d0224b014645cc",
+                                              "bytes":  974
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "sidebar-workspace-header",
+                      "title":  "Sidebar Workspace Header",
+                      "kind":  "registry:block",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/blocks/sidebar-workspace-header.tsx",
+                                              "fileType":  "registry:component",
+                                              "sha256":  "fd45791ae7b5fb1f1c7637989beda46679a2dd2cb9c796a45b8a891422bf83c2",
+                                              "bytes":  6375
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "shape-context",
+                                                   "size-context",
+                                                   "icon-context",
+                                                   "font-weight",
+                                                   "sidebar-menu-grid",
+                                                   "sidebar",
+                                                   "dropdown",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "sidebar-user-footer",
+                      "title":  "Sidebar User Footer",
+                      "kind":  "registry:block",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/blocks/sidebar-user-footer.tsx",
+                                              "fileType":  "registry:component",
+                                              "sha256":  "38f8cbfb3ec735b25169422d9530718873a7a3735663712d50e1687ad0929693",
+                                              "bytes":  3090
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "size-context",
+                                                   "icon-context",
+                                                   "sidebar-menu-grid",
+                                                   "sidebar",
+                                                   "dropdown",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "sidebar-search-field",
+                      "title":  "Sidebar Search Field",
+                      "kind":  "registry:block",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/blocks/sidebar-app/search-field.tsx",
+                                              "fileType":  "registry:component",
+                                              "sha256":  "8b12813ac6d4bf38feadb0447dc3c9572dffe0215bbb360745b87b7587331526",
+                                              "bytes":  1905
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "size-context",
+                                                   "icon-context",
+                                                   "sidebar",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "sidebar-inset-topbar",
+                      "title":  "Sidebar Inset Topbar",
+                      "kind":  "registry:block",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/blocks/sidebar-app/inset-topbar.tsx",
+                                              "fileType":  "registry:component",
+                                              "sha256":  "09508164deca097a84e1ea21938a7494486d43f9019650f5cbf4ae3bdfb2bafc",
+                                              "bytes":  1054
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "sidebar"
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "sidebar-app",
+                      "title":  "App Sidebar",
+                      "kind":  "registry:block",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/blocks/sidebar-app/app-sidebar.tsx",
+                                              "fileType":  "registry:component",
+                                              "sha256":  "7b73201c0c47e172c8c723a5ea65d507038127cb692475c7ab3bd8b089fa6898",
+                                              "bytes":  5015
+                                          },
+                                          {
+                                              "path":  "registry/blocks/sidebar-app/nav-data.ts",
+                                              "fileType":  "registry:component",
+                                              "sha256":  "395cf8c1143d1761a3e00cd6e1f73988d5a7e3a1644a13b7877b49d826accdba",
+                                              "bytes":  978
+                                          },
+                                          {
+                                              "path":  "registry/blocks/sidebar-app/page.tsx",
+                                              "fileType":  "registry:page",
+                                              "sha256":  "1821866380f9f171adca77cf36229eec17c642a9a52233f6c50dddee8cfd9bc4",
+                                              "bytes":  1153
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "icon-context",
+                                                   "size-context",
+                                                   "sidebar",
+                                                   "tooltip",
+                                                   "dropdown",
+                                                   "sidebar-workspace-header",
+                                                   "sidebar-user-footer",
+                                                   "sidebar-search-field",
+                                                   "sidebar-inset-topbar",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "dialog-sidebar",
+                      "title":  "Settings Dialog (Sidebar in a Dialog)",
+                      "kind":  "registry:block",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/blocks/dialog-sidebar/settings-dialog.tsx",
+                                              "fileType":  "registry:component",
+                                              "sha256":  "ad8af059159794d277a077ebc4e94cdabd3fc1a01358c0fc3ca15aabc5214611",
+                                              "bytes":  14829
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "font-weight",
+                                                   "icon-context",
+                                                   "dialog",
+                                                   "sidebar",
+                                                   "scroll-area",
+                                                   "button",
+                                                   "switch",
+                                                   "select",
+                                                   "input-group",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "slider",
+                      "title":  "Slider",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/radix/slider.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "b0e08a86b89b32cbaf0754d09dcb416247c56371d0a71bfef562cba52dcd295d",
+                                              "bytes":  77971
+                                          }
+                                      ],
+                      "sourceStatus":  "source-located",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "omit",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "size-context",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "@radix-ui/react-slider"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/slider/page.tsx",
+                                                "sha256":  "f6478fed2aa6aabf3fb04067aad6ec3cf5bb0453e3542d04d8731a2b244c41b2",
+                                                "bytes":  10724
+                                            },
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "slider-base",
+                      "title":  "Slider (Base UI)",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/base/slider.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "04ad743691fbe1a362482d33c8d2208bb2cb125b59105636bfced9741f25b6a8",
+                                              "bytes":  78528
+                                          }
+                                      ],
+                      "sourceStatus":  "source-located",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "omit",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "size-context",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "@base-ui/react@^1.9.0"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "tabs",
+                      "title":  "Tabs",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/radix/tabs.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "79fe735efb1582d2f3b9b1bfed51c43b8d6b2ad3ecb5414246f2fe8cdf401c13",
+                                              "bytes":  24070
+                                          }
+                                      ],
+                      "sourceStatus":  "source-located",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "surface-context",
+                                                   "surface-classes",
+                                                   "icon-context",
+                                                   "use-fluid-hover",
+                                                   "size-context",
+                                                   "tokens"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "@radix-ui/react-tabs",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/tabs/page.tsx",
+                                                "sha256":  "96b912f8d080d2857b4e92e01cc68165c1e95aa359705d3501f5bbbda3237287",
+                                                "bytes":  7640
+                                            },
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "tabs-base",
+                      "title":  "Tabs (Base UI)",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/base/tabs.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "001c757958e8117187a53dd6b88c2e7f67205348149b8c1bf321383fdc7be74b",
+                                              "bytes":  24186
+                                          }
+                                      ],
+                      "sourceStatus":  "source-located",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "surface-context",
+                                                   "surface-classes",
+                                                   "icon-context",
+                                                   "use-fluid-hover",
+                                                   "size-context",
+                                                   "tokens"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "@base-ui/react@^1.9.0",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "thinking-indicator",
+                      "title":  "Thinking Indicator",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/thinking-indicator.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "60bd44c48bb8475aa4b3b4d96e5c428aa0957ad5f2b1ee3c7f7caa41cd882733",
+                                              "bytes":  5892
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "font-weight",
+                                                   "size-context",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/thinking-indicator/page.tsx",
+                                                "sha256":  "b1fa1cb9b4c4901b994865947d828f3fe79ddb57483394f17a8474eba1d3b443",
+                                                "bytes":  971
+                                            },
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "reveal",
+                      "title":  "Reveal",
+                      "kind":  "registry:item",
+                      "sourceFiles":  [
+
+                                      ],
+                      "sourceStatus":  "source-reviewed; generated registry item CSS/data in pinned registry.json (see registryManifest SHA-256)",
+                      "sourceReviewed":  true,
+                      "availability":  "MIT repository; registry record present; official free/paid tier not labeled",
+                      "registryDependencies":  [
+                                                   "skeleton"
+                                               ],
+                      "npmDependencies":  [
+
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/reveal/page.tsx",
+                                                "sha256":  "7c4aeb7e7e948ae7aa3e2352f0c8d8a87f827c9ebd0e87ec15765654d566a236",
+                                                "bytes":  5477
+                                            },
+                      "flavorCompared":  false,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "scroll-area",
+                      "title":  "Scroll Area",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/radix/scroll-area.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "d11c503166402bef2f547c8e58d815d7ab30e7011e5f8d7b544ad43afabcfa3d",
+                                              "bytes":  8856
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "omit",
+                                                   "shape-context",
+                                                   "use-touch-primary",
+                                                   "tokens"
+                                               ],
+                      "npmDependencies":  [
+                                              "@radix-ui/react-scroll-area"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "scroll-area-base",
+                      "title":  "Scroll Area (Base UI)",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/base/scroll-area.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "8c193ba5646a988dfb1e9437194ee6a0b374cfc3ab82d636d2e83c37ffdcda53",
+                                              "bytes":  6437
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "shape-context",
+                                                   "use-touch-primary",
+                                                   "tokens"
+                                               ],
+                      "npmDependencies":  [
+                                              "@base-ui/react@^1.9.0"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "select",
+                      "title":  "Select",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/radix/select.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "d1c4431c36a25799b6e26954aa8fc550316bd6e0990dee398870a28b8feadf85",
+                                              "bytes":  34197
+                                          }
+                                      ],
+                      "sourceStatus":  "source-located",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "shape-context",
+                                                   "surface-context",
+                                                   "surface-classes",
+                                                   "icon-context",
+                                                   "use-fluid-hover",
+                                                   "elevated",
+                                                   "scroll-area",
+                                                   "use-keyboard-nav-gate",
+                                                   "popup",
+                                                   "size-context",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "@radix-ui/react-select",
+                                              "motion",
+                                              "class-variance-authority",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/select/page.tsx",
+                                                "sha256":  "ea91a6a549732ddc2644c3ebd94594499004a20ca19b95cca6889746325ad65b",
+                                                "bytes":  14214
+                                            },
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "select-base",
+                      "title":  "Select",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/base/select.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "d190aef230f696ab1df1ffe81a9d2a97edbbf9db39c379f087ec5140a842a544",
+                                              "bytes":  30946
+                                          }
+                                      ],
+                      "sourceStatus":  "source-located",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "shape-context",
+                                                   "surface-context",
+                                                   "surface-classes",
+                                                   "icon-context",
+                                                   "use-fluid-hover",
+                                                   "elevated",
+                                                   "scroll-area",
+                                                   "use-keyboard-nav-gate",
+                                                   "popup",
+                                                   "size-context",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "@base-ui/react@^1.9.0",
+                                              "motion",
+                                              "class-variance-authority",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "combobox",
+                      "title":  "Combobox",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/radix/combobox.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "4df3fa6f84f3ef64efd5e1538cb1341854fca9bd3658cf0be0b87d30a80f006c",
+                                              "bytes":  56746
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "omit",
+                                                   "shape-context",
+                                                   "surface-context",
+                                                   "surface-classes",
+                                                   "icon-context",
+                                                   "use-fluid-hover",
+                                                   "use-merge-split",
+                                                   "elevated",
+                                                   "scroll-area",
+                                                   "use-keyboard-nav-gate",
+                                                   "popup",
+                                                   "size-context",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "@radix-ui/react-popover",
+                                              "motion",
+                                              "class-variance-authority",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/combobox/page.tsx",
+                                                "sha256":  "df40a6444dba66ecdc837c9c9c28fb623bf2738ec5424c885ab03297af226922",
+                                                "bytes":  18959
+                                            },
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "combobox-base",
+                      "title":  "Combobox",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/base/combobox.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "fad4b72663b39d9a54fca5718dfbf26c4a052f21d03c03ef6e101d0f9d6dc1df",
+                                              "bytes":  51651
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "shape-context",
+                                                   "surface-context",
+                                                   "surface-classes",
+                                                   "icon-context",
+                                                   "use-fluid-hover",
+                                                   "use-merge-split",
+                                                   "elevated",
+                                                   "scroll-area",
+                                                   "use-keyboard-nav-gate",
+                                                   "popup",
+                                                   "size-context",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "@base-ui/react@^1.9.0",
+                                              "motion",
+                                              "class-variance-authority",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "command-menu",
+                      "title":  "Command Menu",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/command-menu.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "2e53dd2acf112f486b6b4e6fa0cf00358ec1ba10a0547578df2fc8ffd772bbde",
+                                              "bytes":  60375
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "size-context",
+                                                   "surface-context",
+                                                   "surface-classes",
+                                                   "icon-context",
+                                                   "use-fluid-hover",
+                                                   "popup",
+                                                   "scroll-area",
+                                                   "dialog",
+                                                   "tabs-subtle",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/command-menu/page.tsx",
+                                                "sha256":  "8888a8a99c0cfd9f9fb61738dfce87054b3e9a05b9b2c8a0590b07c03fd5d26b",
+                                                "bytes":  21992
+                                            },
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "calendar",
+                      "title":  "Calendar",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/calendar.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "83372787687bf58be82193164641bded02677f726a5b5a544edcca1badc6ae1d",
+                                              "bytes":  77293
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "omit",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "size-context",
+                                                   "icon-context",
+                                                   "popup",
+                                                   "use-keyboard-nav-gate",
+                                                   "use-fluid-hover",
+                                                   "button",
+                                                   "tooltip",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "@daypicker/react@~10.0.2",
+                                              "motion",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/calendar/page.tsx",
+                                                "sha256":  "2e825c7bb5724ace802203cdc5f80326e01c3c6803b14fe93f24299eaa40d48b",
+                                                "bytes":  8393
+                                            },
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "date-picker",
+                      "title":  "Date Picker",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/radix/date-picker.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "a9dd51648d786cc5b26acecaae733e2f73569c92c1420b773d58ad91922c5c20",
+                                              "bytes":  3919
+                                          },
+                                          {
+                                              "path":  "registry/default/date-picker-core.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "b7d5e521cbfdd5b2aa45282bce144e884973208a733fe794bb71c5548fcf093e",
+                                              "bytes":  55685
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "calendar",
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "size-context",
+                                                   "surface-context",
+                                                   "surface-classes",
+                                                   "icon-context",
+                                                   "elevated",
+                                                   "popup",
+                                                   "use-fluid-hover",
+                                                   "scroll-area",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "@radix-ui/react-popover",
+                                              "motion",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/date-picker/page.tsx",
+                                                "sha256":  "c225228d6182cb02ec080347d7b7c76c56b05f1dcf4948d02a0ffdc4721f19c0",
+                                                "bytes":  7048
+                                            },
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "date-picker-base",
+                      "title":  "Date Picker",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/base/date-picker.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "395a2bd74cd2f6c375258d52d76d145518c6402275248b722197ec7c51f54754",
+                                              "bytes":  3762
+                                          },
+                                          {
+                                              "path":  "registry/default/date-picker-core.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "b7d5e521cbfdd5b2aa45282bce144e884973208a733fe794bb71c5548fcf093e",
+                                              "bytes":  55685
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "calendar",
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "size-context",
+                                                   "surface-context",
+                                                   "surface-classes",
+                                                   "icon-context",
+                                                   "elevated",
+                                                   "popup",
+                                                   "use-fluid-hover",
+                                                   "scroll-area",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "@base-ui/react@^1.9.0",
+                                              "motion",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "tooltip",
+                      "title":  "Tooltip",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/radix/tooltip.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "4e88b5d29155c51baae358ede1ecb27a435aa27ff75c3ebbf44fbb958915ecdf",
+                                              "bytes":  9829
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "@radix-ui/react-tooltip"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/tooltip/page.tsx",
+                                                "sha256":  "5dd235cf6e40e6529d3099c25990b595bee5e0e8f5b844415520905146d5a514",
+                                                "bytes":  5563
+                                            },
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "tooltip-base",
+                      "title":  "Tooltip (Base UI)",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/base/tooltip.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "dc4349d8819c2b67bc492e6546590bceea2cda21b7fd8012d4be3d226412b574",
+                                              "bytes":  12328
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "omit",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "motion",
+                                              "@base-ui/react@^1.9.0"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  false,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "thinking-steps",
+                      "title":  "Thinking Steps",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/radix/thinking-steps.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "20f648556d3b6dfc724fb47bce33d71b945bb790f0d7ea52440cc60c892591fd",
+                                              "bytes":  22391
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "size-context",
+                                                   "icon-context",
+                                                   "badge",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "@radix-ui/react-collapsible",
+                                              "motion",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/thinking-steps/page.tsx",
+                                                "sha256":  "a11b8de88b567b04661a0def21c1004d725f08f224fe8f7a4616b0a2d7870576",
+                                                "bytes":  31042
+                                            },
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "thinking-steps-base",
+                      "title":  "Thinking Steps",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/base/thinking-steps.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "f33c3c85b176db98671ba262add0cb5757f122517e93cfef9b6dc861e8e1126f",
+                                              "bytes":  22529
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "omit",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "size-context",
+                                                   "icon-context",
+                                                   "badge",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "@base-ui/react@^1.9.0",
+                                              "motion",
+                                              "lucide-react"
+                                          ],
+                      "documentationPage":  null,
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  },
+                  {
+                      "id":  "color-picker",
+                      "title":  "Color Picker",
+                      "kind":  "registry:ui",
+                      "sourceFiles":  [
+                                          {
+                                              "path":  "registry/default/color-picker.tsx",
+                                              "fileType":  "registry:ui",
+                                              "sha256":  "86ed0677dc98df6bacb86a3d7c27c903d5b67bd446e0537d1bfad5fc07dace0a",
+                                              "bytes":  103655
+                                          }
+                                      ],
+                      "sourceStatus":  "source-reviewed",
+                      "sourceReviewed":  true,
+                      "availability":  "mit-repository; published-tier-not-recorded",
+                      "registryDependencies":  [
+                                                   "utils",
+                                                   "springs",
+                                                   "font-weight",
+                                                   "shape-context",
+                                                   "surface-context",
+                                                   "surface-classes",
+                                                   "icon-context",
+                                                   "use-fluid-hover",
+                                                   "elevated",
+                                                   "slider",
+                                                   "size-context",
+                                                   "tooltip",
+                                                   "tokens",
+                                                   "type-scale"
+                                               ],
+                      "npmDependencies":  [
+                                              "@base-ui/react@^1.9.0",
+                                              "motion"
+                                          ],
+                      "documentationPage":  {
+                                                "path":  "app/docs/color-picker/page.tsx",
+                                                "sha256":  "f7ac6c7c00e547566b6523eeb2b8fb640bd4790891365fa8ca870846e0131d00",
+                                                "bytes":  5154
+                                            },
+                      "flavorCompared":  true,
+                      "officialExamplesCompared":  true,
+                      "liveVerified":  false
+                  }
+              ],
+    "reviewCursor":  {
+                         "phase":  "complete",
+                         "nextIndex":  85,
+                         "nextItem":  null,
+                         "status":  "Source-goal complete for pinned public registry; no live verification. Item-level free/paid entitlement is not labeled by repository/registry."
+                     },
+    "dualImplementationPairs":  [
+                                    "accordion",
+                                    "button",
+                                    "checkbox-group",
+                                    "combobox",
+                                    "date-picker",
+                                    "dialog",
+                                    "dropdown",
+                                    "mobile-drawer",
+                                    "radio-group",
+                                    "scroll-area",
+                                    "select",
+                                    "sidebar",
+                                    "slider",
+                                    "switch",
+                                    "tabs",
+                                    "tabs-subtle",
+                                    "thinking-steps",
+                                    "tooltip"
+                                ],
+    "dependencyFlavorVariants":  [
+                                     "ask-user-questions",
+                                     "banner",
+                                     "calendar",
+                                     "color-picker",
+                                     "command-menu",
+                                     "dialog-sidebar",
+                                     "input-copy",
+                                     "input-message",
+                                     "queued-stack",
+                                     "sidebar-app",
+                                     "sidebar-inset-topbar",
+                                     "sidebar-search-field",
+                                     "sidebar-user-footer",
+                                     "sidebar-workspace-header"
+                                 ],
+    "flavorGenerationEvidence":  {
+                                     "path":  "lib/dual-flavor-slugs.mjs",
+                                     "sha256":  "882f440a658de7c8d2af6063e41cba995375b810b56d18aeecd148c276a0da5d",
+                                     "bytes":  1641,
+                                     "sourceUrl":  "https://github.com/mickadesign/fluid-functionalism/blob/154c70f25426d1a448e4000245641c9467120222/lib/dual-flavor-slugs.mjs",
+                                     "generatedRegistryBuildScript":  "scripts/postbuild-registry.mjs",
+                                     "generatedFlavorBehavior":  "18 slugs emit distinct Radix/Base source implementation payloads. Another 14 slugs emit the same component source twice while rewriting dependencies to matching Base/Radix variants. Additional primitive-agnostic records are single flavor."
+                                 }
+}

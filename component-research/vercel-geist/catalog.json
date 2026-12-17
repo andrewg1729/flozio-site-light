@@ -1,0 +1,634 @@
+﻿{
+    "library":  "Vercel Geist",
+    "officialEntry":  "https://vercel.com/geist/introduction",
+    "inventoryRetrievedAt":  "2026-10-28",
+    "inventorySource":  "Official Geist documentation sidebar",
+    "sourceRepository":  null,
+    "sourceRevision":  null,
+    "license":  "No license for component implementations established; Vercel staff says these are not open-source packages",
+    "scope":  {
+                  "officiallyListedComponents":  76,
+                  "directSourceReviewed":  0,
+                  "documentationPagesIndividuallyReviewed":  4,
+                  "manifestOnly":  72,
+                  "liveVerified":  0
+              },
+    "evidenceSources":  [
+                            "https://vercel.com/geist/introduction",
+                            "https://vercel.com/geist/button",
+                            "https://vercel.com/geist/address-input",
+                            "https://vercel.com/geist/context-card",
+                            "https://vercel.com/geist/progress",
+                            "https://community.vercel.com/t/geist-icons-lack-clear-installation-import-and-usage-documentation/34481"
+                        ],
+    "records":  [
+                    {
+                        "name":  "Address Input",
+                        "slug":  "address-input",
+                        "officialPage":  "https://vercel.com/geist/address-input",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Avatar",
+                        "slug":  "avatar",
+                        "officialPage":  "https://vercel.com/geist/avatar",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Badge",
+                        "slug":  "badge",
+                        "officialPage":  "https://vercel.com/geist/badge",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Banner",
+                        "slug":  "banner",
+                        "officialPage":  "https://vercel.com/geist/banner",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Book",
+                        "slug":  "book",
+                        "officialPage":  "https://vercel.com/geist/book",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Breadcrumbs",
+                        "slug":  "breadcrumbs",
+                        "officialPage":  "https://vercel.com/geist/breadcrumbs",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Browser",
+                        "slug":  "browser",
+                        "officialPage":  "https://vercel.com/geist/browser",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Button",
+                        "slug":  "button",
+                        "officialPage":  "https://vercel.com/geist/button",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Calendar",
+                        "slug":  "calendar",
+                        "officialPage":  "https://vercel.com/geist/calendar",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Checkbox",
+                        "slug":  "checkbox",
+                        "officialPage":  "https://vercel.com/geist/checkbox",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Choicebox",
+                        "slug":  "choicebox",
+                        "officialPage":  "https://vercel.com/geist/choicebox",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Clearable Input",
+                        "slug":  "clearable-input",
+                        "officialPage":  "https://vercel.com/geist/clearable-input",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Code",
+                        "slug":  "code",
+                        "officialPage":  "https://vercel.com/geist/code",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Code Block",
+                        "slug":  "code-block",
+                        "officialPage":  "https://vercel.com/geist/code-block",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Collapse",
+                        "slug":  "collapse",
+                        "officialPage":  "https://vercel.com/geist/collapse",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Combobox",
+                        "slug":  "combobox",
+                        "officialPage":  "https://vercel.com/geist/combobox",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Command Menu",
+                        "slug":  "command-menu",
+                        "officialPage":  "https://vercel.com/geist/command-menu",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Context Card",
+                        "slug":  "context-card",
+                        "officialPage":  "https://vercel.com/geist/context-card",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Context Menu",
+                        "slug":  "context-menu",
+                        "officialPage":  "https://vercel.com/geist/context-menu",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Copy Button",
+                        "slug":  "copy-button",
+                        "officialPage":  "https://vercel.com/geist/copy-button",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Description",
+                        "slug":  "description",
+                        "officialPage":  "https://vercel.com/geist/description",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Destructive Action Modal",
+                        "slug":  "destructive-action-modal",
+                        "officialPage":  "https://vercel.com/geist/destructive-action-modal",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Destructive Confirmation Input",
+                        "slug":  "destructive-confirmation-input",
+                        "officialPage":  "https://vercel.com/geist/destructive-confirmation-input",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Dots Menu",
+                        "slug":  "dots-menu",
+                        "officialPage":  "https://vercel.com/geist/dots-menu",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Drawer",
+                        "slug":  "drawer",
+                        "officialPage":  "https://vercel.com/geist/drawer",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Empty State",
+                        "slug":  "empty-state",
+                        "officialPage":  "https://vercel.com/geist/empty-state",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Entity",
+                        "slug":  "entity",
+                        "officialPage":  "https://vercel.com/geist/entity",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Error",
+                        "slug":  "error",
+                        "officialPage":  "https://vercel.com/geist/error",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Error Card",
+                        "slug":  "error-card",
+                        "officialPage":  "https://vercel.com/geist/error-card",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Feedback",
+                        "slug":  "feedback",
+                        "officialPage":  "https://vercel.com/geist/feedback",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Fieldset",
+                        "slug":  "fieldset",
+                        "officialPage":  "https://vercel.com/geist/fieldset",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "File Tree",
+                        "slug":  "file-tree",
+                        "officialPage":  "https://vercel.com/geist/file-tree",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Filter Params",
+                        "slug":  "filter-params",
+                        "officialPage":  "https://vercel.com/geist/filter-params",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Gauge",
+                        "slug":  "gauge",
+                        "officialPage":  "https://vercel.com/geist/gauge",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Grid",
+                        "slug":  "grid",
+                        "officialPage":  "https://vercel.com/geist/grid",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Input",
+                        "slug":  "input",
+                        "officialPage":  "https://vercel.com/geist/input",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "JSON View",
+                        "slug":  "json-view",
+                        "officialPage":  "https://vercel.com/geist/json-view",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Keyboard Input",
+                        "slug":  "keyboard-input",
+                        "officialPage":  "https://vercel.com/geist/keyboard-input",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Label",
+                        "slug":  "label",
+                        "officialPage":  "https://vercel.com/geist/label",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Load More Button",
+                        "slug":  "load-more-button",
+                        "officialPage":  "https://vercel.com/geist/load-more-button",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Loading Dots",
+                        "slug":  "loading-dots",
+                        "officialPage":  "https://vercel.com/geist/loading-dots",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Menu",
+                        "slug":  "menu",
+                        "officialPage":  "https://vercel.com/geist/menu",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "MiddleTruncate",
+                        "slug":  "middletruncate",
+                        "officialPage":  "https://vercel.com/geist/middletruncate",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Modal",
+                        "slug":  "modal",
+                        "officialPage":  "https://vercel.com/geist/modal",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Multi Select",
+                        "slug":  "multi-select",
+                        "officialPage":  "https://vercel.com/geist/multi-select",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Note",
+                        "slug":  "note",
+                        "officialPage":  "https://vercel.com/geist/note",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Pagination",
+                        "slug":  "pagination",
+                        "officialPage":  "https://vercel.com/geist/pagination",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Phone",
+                        "slug":  "phone",
+                        "officialPage":  "https://vercel.com/geist/phone",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Pie Gauge",
+                        "slug":  "pie-gauge",
+                        "officialPage":  "https://vercel.com/geist/pie-gauge",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Pill",
+                        "slug":  "pill",
+                        "officialPage":  "https://vercel.com/geist/pill",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Progress",
+                        "slug":  "progress",
+                        "officialPage":  "https://vercel.com/geist/progress",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Project Banner",
+                        "slug":  "project-banner",
+                        "officialPage":  "https://vercel.com/geist/project-banner",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Radio",
+                        "slug":  "radio",
+                        "officialPage":  "https://vercel.com/geist/radio",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Relative Time Card",
+                        "slug":  "relative-time-card",
+                        "officialPage":  "https://vercel.com/geist/relative-time-card",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Scroller",
+                        "slug":  "scroller",
+                        "officialPage":  "https://vercel.com/geist/scroller",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Search Input",
+                        "slug":  "search-input",
+                        "officialPage":  "https://vercel.com/geist/search-input",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Select",
+                        "slug":  "select",
+                        "officialPage":  "https://vercel.com/geist/select",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Separator",
+                        "slug":  "separator",
+                        "officialPage":  "https://vercel.com/geist/separator",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Sheet",
+                        "slug":  "sheet",
+                        "officialPage":  "https://vercel.com/geist/sheet",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Show more",
+                        "slug":  "show-more",
+                        "officialPage":  "https://vercel.com/geist/show-more",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Skeleton",
+                        "slug":  "skeleton",
+                        "officialPage":  "https://vercel.com/geist/skeleton",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Slider",
+                        "slug":  "slider",
+                        "officialPage":  "https://vercel.com/geist/slider",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Snippet",
+                        "slug":  "snippet",
+                        "officialPage":  "https://vercel.com/geist/snippet",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Spinner",
+                        "slug":  "spinner",
+                        "officialPage":  "https://vercel.com/geist/spinner",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Split Button",
+                        "slug":  "split-button",
+                        "officialPage":  "https://vercel.com/geist/split-button",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Status Dot",
+                        "slug":  "status-dot",
+                        "officialPage":  "https://vercel.com/geist/status-dot",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Switch",
+                        "slug":  "switch",
+                        "officialPage":  "https://vercel.com/geist/switch",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Table",
+                        "slug":  "table",
+                        "officialPage":  "https://vercel.com/geist/table",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Tabs",
+                        "slug":  "tabs",
+                        "officialPage":  "https://vercel.com/geist/tabs",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Text With Copy Button",
+                        "slug":  "text-with-copy-button",
+                        "officialPage":  "https://vercel.com/geist/text-with-copy-button",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Textarea",
+                        "slug":  "textarea",
+                        "officialPage":  "https://vercel.com/geist/textarea",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Theme Switcher",
+                        "slug":  "theme-switcher",
+                        "officialPage":  "https://vercel.com/geist/theme-switcher",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Toast",
+                        "slug":  "toast",
+                        "officialPage":  "https://vercel.com/geist/toast",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Toggle",
+                        "slug":  "toggle",
+                        "officialPage":  "https://vercel.com/geist/toggle",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Tooltip",
+                        "slug":  "tooltip",
+                        "officialPage":  "https://vercel.com/geist/tooltip",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    },
+                    {
+                        "name":  "Video",
+                        "slug":  "video",
+                        "officialPage":  "https://vercel.com/geist/video",
+                        "status":  "manifest-only",
+                        "sourceReviewed":  false,
+                        "notes":  "Official documentation page is indexed. Component implementation source is not publicly available in the official reference."
+                    }
+                ]
+}

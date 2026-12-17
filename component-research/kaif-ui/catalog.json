@@ -1,0 +1,573 @@
+﻿{
+    "schemaVersion":  1,
+    "library":  "Kaif UI",
+    "officialSite":  "https://kaif-ui.vercel.app/",
+    "repository":  "https://github.com/MuhammadKaifNazeer/kaif-ui",
+    "sourceRevision":  "a00dd136da5bf433986f1f87f5bf1d0de74b5b4a",
+    "sourceCommitDate":  "2024-11-24",
+    "license":  "MIT",
+    "licenseCopyright":  "2024 Muhammad Kaif Nazeer",
+    "inventoryBasis":  "Pinned repo content/docs/components plus official current component index",
+    "inventoryCount":  12,
+    "componentFlavorFileCount":  20,
+    "blockCategoryCount":  4,
+    "blockFlavorCount":  7,
+    "sourceReviewedCount":  12,
+    "blockFlavorReviewedCount":  7,
+    "liveVerifiedCount":  0,
+    "status":  "source-goal-complete",
+    "sourceCursor":  "Complete: 12/12 current official docs component pages, 20 component/example source artifacts, 4/4 block categories and 7/7 block flavors. Live verification remains 0. Pinned repo date 2024-11-24; current site may contain newer additions.",
+    "windowsCheckout":  "Two repository paths contain trailing spaces and cannot be checked out on Windows; their Git blobs remain readable from the cached object database.",
+    "dependencies":  [
+                         "React 18",
+                         "Next.js 14",
+                         "Tailwind CSS 3",
+                         "Framer Motion",
+                         "Radix UI packages",
+                         "lucide-react",
+                         "@tabler/icons-react",
+                         "react-use-measure",
+                         "tsparticles",
+                         "clsx",
+                         "tailwind-merge"
+                     ],
+    "components":  [
+                       {
+                           "id":  "carousel",
+                           "flavors":  [
+                                           "components/kaif-ui/components/Carousels/basicCarousel.tsx",
+                                           "components/kaif-ui/components/Carousels/carousel.tsx",
+                                           "components/kaif-ui/components/Carousels/carouselWithCustomIndicators.tsx",
+                                           "components/kaif-ui/components/Carousels/carouselWithCustomSizes.tsx"
+                                       ],
+                           "title":  "Carousel",
+                           "sharedImplementations":  [
+                                                         "components/kaif-ui/ui/carousel.tsx"
+                                                     ],
+                           "files":  [
+                                         "components/kaif-ui/ui/carousel.tsx",
+                                         "components/kaif-ui/components/Carousels/basicCarousel.tsx",
+                                         "components/kaif-ui/components/Carousels/carousel.tsx",
+                                         "components/kaif-ui/components/Carousels/carouselWithCustomIndicators.tsx",
+                                         "components/kaif-ui/components/Carousels/carouselWithCustomSizes.tsx"
+                                     ],
+                           "sourceReviewed":  true,
+                           "status":  "source-reviewed",
+                           "docs":  "content/docs/components/carousel.mdx"
+                       },
+                       {
+                           "id":  "circular-navigation",
+                           "flavors":  [
+                                           "components/kaif-ui/components/CircularNav/CircularNav.tsx"
+                                       ],
+                           "title":  "Circular Navigation",
+                           "sharedImplementations":  [
+                                                         "components/kaif-ui/ui/CircularNavigation.tsx"
+                                                     ],
+                           "files":  [
+                                         "components/kaif-ui/ui/CircularNavigation.tsx",
+                                         "components/kaif-ui/components/CircularNav/CircularNav.tsx"
+                                     ],
+                           "sourceReviewed":  true,
+                           "status":  "source-reviewed",
+                           "docs":  "content/docs/components/circularnavigation.mdx"
+                       },
+                       {
+                           "id":  "custom-cursor",
+                           "flavors":  [
+
+                                       ],
+                           "title":  "Custom Cursor",
+                           "sharedImplementations":  [
+                                                         "components/kaif-ui/ui/CustomCursor.tsx"
+                                                     ],
+                           "files":  [
+                                         "components/kaif-ui/ui/CustomCursor.tsx"
+                                     ],
+                           "sourceReviewed":  true,
+                           "status":  "source-reviewed",
+                           "docs":  "content/docs/components/customcursor.mdx"
+                       },
+                       {
+                           "id":  "emogi-nav",
+                           "flavors":  [
+                                           "components/kaif-ui/components/emogiNav/emogiNav.tsx"
+                                       ],
+                           "title":  "Emogi Nav",
+                           "sharedImplementations":  [
+                                                         "components/kaif-ui/ui/emogiNav.tsx"
+                                                     ],
+                           "files":  [
+                                         "components/kaif-ui/ui/emogiNav.tsx",
+                                         "components/kaif-ui/components/emogiNav/emogiNav.tsx"
+                                     ],
+                           "sourceReviewed":  true,
+                           "status":  "source-reviewed",
+                           "docs":  "content/docs/components/emoginav.mdx"
+                       },
+                       {
+                           "id":  "floating-dock",
+                           "flavors":  [
+                                           "components/kaif-ui/components/FloatingDock/FloatingDock.tsx"
+                                       ],
+                           "title":  "Floating Dock",
+                           "sharedImplementations":  [
+                                                         "components/kaif-ui/ui/floating-dock.tsx"
+                                                     ],
+                           "files":  [
+                                         "components/kaif-ui/ui/floating-dock.tsx",
+                                         "components/kaif-ui/components/FloatingDock/FloatingDock.tsx"
+                                     ],
+                           "sourceReviewed":  true,
+                           "status":  "source-reviewed",
+                           "docs":  "content/docs/components/floatingdock.mdx"
+                       },
+                       {
+                           "id":  "infinite-slider",
+                           "flavors":  [
+                                           "components/kaif-ui/components/InfiniteSlider/HorizontalSlider.tsx",
+                                           "components/kaif-ui/components/InfiniteSlider/VerticalSlider.tsx"
+                                       ],
+                           "title":  "Infinite Slider",
+                           "sharedImplementations":  [
+                                                         "components/kaif-ui/ui/infiniteSlider.tsx"
+                                                     ],
+                           "files":  [
+                                         "components/kaif-ui/ui/infiniteSlider.tsx",
+                                         "components/kaif-ui/components/InfiniteSlider/HorizontalSlider.tsx",
+                                         "components/kaif-ui/components/InfiniteSlider/VerticalSlider.tsx"
+                                     ],
+                           "sourceReviewed":  true,
+                           "status":  "source-reviewed",
+                           "docs":  "content/docs/components/infiniteslider.mdx"
+                       },
+                       {
+                           "id":  "loader-button",
+                           "flavors":  [
+                                           "components/kaif-ui/components/LoaderButton/LoaderButton.tsx",
+                                           "components/kaif-ui/components/LoaderButton/LoaderButtonVariants.tsx"
+                                       ],
+                           "title":  "Loader Button",
+                           "sharedImplementations":  [
+                                                         "components/kaif-ui/ui/loaderButton.tsx"
+                                                     ],
+                           "files":  [
+                                         "components/kaif-ui/ui/loaderButton.tsx",
+                                         "components/kaif-ui/components/LoaderButton/LoaderButton.tsx",
+                                         "components/kaif-ui/components/LoaderButton/LoaderButtonVariants.tsx"
+                                     ],
+                           "sourceReviewed":  true,
+                           "status":  "source-reviewed",
+                           "docs":  "content/docs/components/loaderbutton.mdx"
+                       },
+                       {
+                           "id":  "macbook-keyboard",
+                           "flavors":  [
+                                           "components/kaif-ui/components/MacBookKeyboard/MacBookKeyboard.tsx"
+                                       ],
+                           "title":  "MacBook Keyboard",
+                           "sharedImplementations":  [
+
+                                                     ],
+                           "files":  [
+                                         "components/kaif-ui/components/MacBookKeyboard/MacBookKeyboard.tsx"
+                                     ],
+                           "sourceReviewed":  true,
+                           "status":  "source-reviewed",
+                           "docs":  "content/docs/components/macbookkeyboard.mdx"
+                       },
+                       {
+                           "id":  "pendulum",
+                           "flavors":  [
+                                           "components/kaif-ui/components/Pendulum/Pendulum .tsx"
+                                       ],
+                           "title":  "Pendulum",
+                           "sharedImplementations":  [
+                                                         "components/kaif-ui/ui/pendulum.tsx"
+                                                     ],
+                           "files":  [
+                                         "components/kaif-ui/ui/pendulum.tsx",
+                                         "components/kaif-ui/components/Pendulum/Pendulum .tsx"
+                                     ],
+                           "sourceReviewed":  true,
+                           "status":  "source-reviewed",
+                           "docs":  "content/docs/components/pendulum.mdx"
+                       },
+                       {
+                           "id":  "scroll-velocity",
+                           "flavors":  [
+                                           "components/kaif-ui/components/VelocityScroll/scroll-velocity-images.tsx",
+                                           "components/kaif-ui/components/VelocityScroll/scroll-velocity-text.tsx"
+                                       ],
+                           "title":  "Scroll Velocity",
+                           "sharedImplementations":  [
+                                                         "components/kaif-ui/ui/scroll-velocity.tsx"
+                                                     ],
+                           "files":  [
+                                         "components/kaif-ui/ui/scroll-velocity.tsx",
+                                         "components/kaif-ui/components/VelocityScroll/scroll-velocity-images.tsx",
+                                         "components/kaif-ui/components/VelocityScroll/scroll-velocity-text.tsx"
+                                     ],
+                           "sourceReviewed":  true,
+                           "status":  "source-reviewed",
+                           "docs":  "content/docs/components/scrollvelocity.mdx"
+                       },
+                       {
+                           "id":  "tailwind-backgrounds",
+                           "flavors":  [
+                                           "components/kaif-ui/components/TailwidnBackgrounds/DotsBackground/DotsBackground.tsx",
+                                           "components/kaif-ui/components/TailwidnBackgrounds/DotsBackground/DotsBackgroundModified.tsx",
+                                           "components/kaif-ui/components/TailwidnBackgrounds/GirdBackground/GridBackground.tsx",
+                                           "components/kaif-ui/components/TailwidnBackgrounds/GirdBackground/GridBackgroundModified.tsx"
+                                       ],
+                           "title":  "Tailwind Backgrounds",
+                           "sharedImplementations":  [
+
+                                                     ],
+                           "files":  [
+                                         "components/kaif-ui/components/TailwidnBackgrounds/DotsBackground/DotsBackground.tsx",
+                                         "components/kaif-ui/components/TailwidnBackgrounds/DotsBackground/DotsBackgroundModified.tsx",
+                                         "components/kaif-ui/components/TailwidnBackgrounds/GirdBackground/GridBackground.tsx",
+                                         "components/kaif-ui/components/TailwidnBackgrounds/GirdBackground/GridBackgroundModified.tsx"
+                                     ],
+                           "sourceReviewed":  true,
+                           "status":  "source-reviewed",
+                           "docs":  "content/docs/components/tailwindbackgrounds.mdx"
+                       },
+                       {
+                           "id":  "zoom-parallax",
+                           "flavors":  [
+                                           "components/kaif-ui/components/ZoomParallax/ZoomParallax.tsx"
+                                       ],
+                           "title":  "Zoom Parallax",
+                           "sharedImplementations":  [
+                                                         "components/kaif-ui/ui/zoom-parallax.tsx"
+                                                     ],
+                           "files":  [
+                                         "components/kaif-ui/ui/zoom-parallax.tsx",
+                                         "components/kaif-ui/components/ZoomParallax/ZoomParallax.tsx"
+                                     ],
+                           "sourceReviewed":  true,
+                           "status":  "source-reviewed",
+                           "docs":  "content/docs/components/zoomparallax.mdx"
+                       }
+                   ],
+    "blocks":  [
+                   {
+                       "status":  "source-reviewed",
+                       "docs":  "content/docs/blocks/footer.mdx",
+                       "files":  [
+                                     "components/kaif-ui/blocks/Footer/FooterOne.tsx",
+                                     "components/kaif-ui/blocks/Footer/FooterTwo.tsx"
+                                 ],
+                       "id":  "footer",
+                       "sourceReviewed":  true
+                   },
+                   {
+                       "status":  "source-reviewed",
+                       "docs":  "content/docs/blocks/herosections.mdx",
+                       "files":  [
+                                     "components/kaif-ui/blocks/HeroSections/HeroSectionOne.tsx"
+                                 ],
+                       "id":  "hero-sections",
+                       "sourceReviewed":  true
+                   },
+                   {
+                       "status":  "source-reviewed",
+                       "docs":  "content/docs/blocks/pricing.mdx",
+                       "files":  [
+                                     "components/kaif-ui/blocks/Pricing /PricingOne.tsx"
+                                 ],
+                       "id":  "pricing",
+                       "sourceReviewed":  true
+                   },
+                   {
+                       "status":  "source-reviewed",
+                       "docs":  "content/docs/blocks/authentication.mdx",
+                       "files":  [
+                                     "components/kaif-ui/blocks/authentication/authOne.tsx",
+                                     "components/kaif-ui/blocks/authentication/authTwo.tsx",
+                                     "components/kaif-ui/blocks/authentication/authThree.tsx"
+                                 ],
+                       "id":  "authentication",
+                       "sourceReviewed":  true
+                   }
+               ],
+    "sourceFiles":  [
+                        {
+                            "path":  "LICENSE",
+                            "gitBlobSha1":  "33d119055d83ecac6538c1561531a1beca3c3d9b",
+                            "sourceReviewed":  false
+                        },
+                        {
+                            "path":  "components/kaif-ui/blocks/Footer/FooterOne.tsx",
+                            "gitBlobSha1":  "ea60c7a4bebce2d9ec55d813134d7faaf3c6c052",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/blocks/Footer/FooterTwo.tsx",
+                            "gitBlobSha1":  "7ad15d93dcd718c691e22eabac7e05f02d4263e0",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/blocks/HeroSections/HeroSectionOne.tsx",
+                            "gitBlobSha1":  "a2957f52da85df5b471143c8180997e211904c5d",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/blocks/Pricing /PricingOne.tsx",
+                            "gitBlobSha1":  "14d7d1ffb5b36a93d5afb3c6666cc6f8bbcc4f26",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/blocks/authentication/authOne.tsx",
+                            "gitBlobSha1":  "c3bcf0a98200835f3071063ffe27c29f84034259",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/blocks/authentication/authThree.tsx",
+                            "gitBlobSha1":  "a51c942b839efaac207f5b714092db6702822082",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/blocks/authentication/authTwo.tsx",
+                            "gitBlobSha1":  "13389b059726e0c0c35c7900d9560d10a6095e6a",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/components/Carousels/basicCarousel.tsx",
+                            "gitBlobSha1":  "3792f1a79b7860e4cd9b4e130dbd62da6ece50bd",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/components/Carousels/carousel.tsx",
+                            "gitBlobSha1":  "ce67c89f75709b043ba4419596bf074b4e7c198e",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/components/Carousels/carouselWithCustomIndicators.tsx",
+                            "gitBlobSha1":  "38b9f4027f8a926c5fe520bc008e15860fcb0e0f",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/components/Carousels/carouselWithCustomSizes.tsx",
+                            "gitBlobSha1":  "dcc6b658a4a9fbb7621e3b06d33967b0e6b91188",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/components/CircularNav/CircularNav.tsx",
+                            "gitBlobSha1":  "98899e19fc78f71a68637b10db144c6bb56f7dc6",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/components/FloatingDock/FloatingDock.tsx",
+                            "gitBlobSha1":  "61f4af5925d18d92a2f31991fcbc029e3429d665",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/components/InfiniteSlider/HorizontalSlider.tsx",
+                            "gitBlobSha1":  "d3b666d3bf97177978f0fc1244ccce57b5d1769d",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/components/InfiniteSlider/VerticalSlider.tsx",
+                            "gitBlobSha1":  "4701d38e645f185b76de882efd2f3c71eac0b841",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/components/LoaderButton/LoaderButton.tsx",
+                            "gitBlobSha1":  "2489a7a8d5f8103c0c4201faa1526a9caf545fcd",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/components/LoaderButton/LoaderButtonVariants.tsx",
+                            "gitBlobSha1":  "59fd42dfe91081c281bcf587f619572f273b785e",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/components/MacBookKeyboard/MacBookKeyboard.tsx",
+                            "gitBlobSha1":  "b772275c8a81c4d4d212aa80bd5339f2d6602a00",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/components/Pendulum/Pendulum .tsx",
+                            "gitBlobSha1":  "40664f068662978eb0b1ad099793ce9538a7cc3e",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/components/TailwidnBackgrounds/DotsBackground/DotsBackground.tsx",
+                            "gitBlobSha1":  "faefd400a68a5614b9a01846f291b0f820a60fd2",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/components/TailwidnBackgrounds/DotsBackground/DotsBackgroundModified.tsx",
+                            "gitBlobSha1":  "2f1efe36d8871804dfc1cfc6bb9afd62fa5c6bff",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/components/TailwidnBackgrounds/GirdBackground/GridBackground.tsx",
+                            "gitBlobSha1":  "4e99f5f711533919cf18a01ac25870a68232cec6",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/components/TailwidnBackgrounds/GirdBackground/GridBackgroundModified.tsx",
+                            "gitBlobSha1":  "3b149c421e7d345da893e0a4fa0f9fff256a1963",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/components/VelocityScroll/scroll-velocity-images.tsx",
+                            "gitBlobSha1":  "fff796664fe76809e2d382c053cdc7db8e22c615",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/components/VelocityScroll/scroll-velocity-text.tsx",
+                            "gitBlobSha1":  "5296fbf135224faf683e28dcc5495642ca17cdef",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/components/ZoomParallax/ZoomParallax.tsx",
+                            "gitBlobSha1":  "da2cc6c74eabbfe38a6974fe3bbf5f7e8972f94e",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/components/emogiNav/emogiNav.tsx",
+                            "gitBlobSha1":  "a2613fee58775ee59b93a434fea6dd38863804ee",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/ui/CircularNavigation.tsx",
+                            "gitBlobSha1":  "f965142d182ec264e03471649cd509848c4b2f84",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/ui/CustomCursor.tsx",
+                            "gitBlobSha1":  "e9af704dbef2f3709b3d41bcf0fe5e812d3739a2",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/ui/carousel.tsx",
+                            "gitBlobSha1":  "1b6a9a0f8d68c0b1246c4da265c88610bb584f46",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/ui/emogiNav.tsx",
+                            "gitBlobSha1":  "d5880dc3ee61ac7dc3ebbae6700b12e7e04be7b1",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/ui/floating-dock.tsx",
+                            "gitBlobSha1":  "153753e430164ce2d0ba48021590c46bdaeb7b3a",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/ui/infiniteSlider.tsx",
+                            "gitBlobSha1":  "57f9178e49d2f1f57ada197f0825560f6ea5d56b",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/ui/loaderButton.tsx",
+                            "gitBlobSha1":  "e343c20be1276126623370daf0d56f689f1dd284",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/ui/pendulum.tsx",
+                            "gitBlobSha1":  "1eae62d83d29a17ab781ebc84fb8e9c0afc9b6d6",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/ui/scroll-velocity.tsx",
+                            "gitBlobSha1":  "c615fdf9ee96d9689371df8df401bfa2abdd7385",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "components/kaif-ui/ui/zoom-parallax.tsx",
+                            "gitBlobSha1":  "c6868c856c810a7ded7a6db526497c0f798edf2d",
+                            "sourceReviewed":  true
+                        },
+                        {
+                            "path":  "content/docs/blocks/authentication.mdx",
+                            "gitBlobSha1":  "b79186d9c35aaa69f7f925f10cbc87d7adcad058",
+                            "sourceReviewed":  false
+                        },
+                        {
+                            "path":  "content/docs/blocks/footer.mdx",
+                            "gitBlobSha1":  "0f9dfb8085e4a5e4d24d2da6a7a5dae7bd94b6b2",
+                            "sourceReviewed":  false
+                        },
+                        {
+                            "path":  "content/docs/blocks/herosections.mdx",
+                            "gitBlobSha1":  "75b7b94c455817e45481f29a311bfa92e9c0ff1d",
+                            "sourceReviewed":  false
+                        },
+                        {
+                            "path":  "content/docs/blocks/pricing.mdx",
+                            "gitBlobSha1":  "bd5eba375b031a5394936dd96424483304c309c2",
+                            "sourceReviewed":  false
+                        },
+                        {
+                            "path":  "content/docs/components/carousel.mdx",
+                            "gitBlobSha1":  "106b40db7d5495de5bca6930b1f4feaf78495615",
+                            "sourceReviewed":  false
+                        },
+                        {
+                            "path":  "content/docs/components/circularnavigation.mdx",
+                            "gitBlobSha1":  "d8ed504e5f9c4bf6ffe3738a6c55f1e343d0017f",
+                            "sourceReviewed":  false
+                        },
+                        {
+                            "path":  "content/docs/components/customcursor.mdx",
+                            "gitBlobSha1":  "362e976ab593bd4c3cde6e622c7774be25533c19",
+                            "sourceReviewed":  false
+                        },
+                        {
+                            "path":  "content/docs/components/emoginav.mdx",
+                            "gitBlobSha1":  "72a1334b49e4712b2bab86556ebb7c66739dda0c",
+                            "sourceReviewed":  false
+                        },
+                        {
+                            "path":  "content/docs/components/floatingdock.mdx",
+                            "gitBlobSha1":  "8d5c09d5e365fbff25fe4581fa32e1f09dca50c9",
+                            "sourceReviewed":  false
+                        },
+                        {
+                            "path":  "content/docs/components/infiniteslider.mdx",
+                            "gitBlobSha1":  "685e448da6174cc784c4978beba5fbb5278e41ae",
+                            "sourceReviewed":  false
+                        },
+                        {
+                            "path":  "content/docs/components/loaderbutton.mdx",
+                            "gitBlobSha1":  "ff23c7678a26b86086f39ef2f1d28524584b5985",
+                            "sourceReviewed":  false
+                        },
+                        {
+                            "path":  "content/docs/components/macbookkeyboard.mdx",
+                            "gitBlobSha1":  "dc95454b04754c5b889ee703ddd51720135da247",
+                            "sourceReviewed":  false
+                        },
+                        {
+                            "path":  "content/docs/components/pendulum.mdx",
+                            "gitBlobSha1":  "61fa2fadd47cac666abb7f17c4cdbf368aac6e71",
+                            "sourceReviewed":  false
+                        },
+                        {
+                            "path":  "content/docs/components/scrollvelocity.mdx",
+                            "gitBlobSha1":  "e4074b024ef0fb550c5132047e8409824fadb6b9",
+                            "sourceReviewed":  false
+                        },
+                        {
+                            "path":  "content/docs/components/tailwindbackgrounds.mdx",
+                            "gitBlobSha1":  "a50e44e105c38e9f771149075278c5055ec91455",
+                            "sourceReviewed":  false
+                        },
+                        {
+                            "path":  "content/docs/components/zoomparallax.mdx",
+                            "gitBlobSha1":  "4e73d9963b33f13e83efa05f33bf04ea09ae4728",
+                            "sourceReviewed":  false
+                        },
+                        {
+                            "path":  "package.json",
+                            "gitBlobSha1":  "df8646bd1e7807dc182936faae461617ad5bed47",
+                            "sourceReviewed":  false
+                        }
+                    ]
+}

@@ -1,0 +1,3043 @@
+{
+  "library": "Motion Primitives",
+  "officialHomepage": "https://motion-primitives.com/",
+  "officialComponents": "https://motion-primitives.com/docs",
+  "officialRepository": "https://github.com/ibelick/motion-primitives",
+  "officialRegistryUrl": "https://motion-primitives.com/c/registry.json",
+  "inventorySource": "Pinned official public/c/registry.json and scripts/registry-examples.ts",
+  "inventoryRetrievedAt": "2026-10-27",
+  "sourceCheckout": ".component-lab-cache/motion-primitives-source (gitignored)",
+  "sourceRevision": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/LICENCE.md",
+  "scope": "All free registry:ui components and their registry examples mapped by source file. Paid or unavailable offerings are not part of the MIT source registry.",
+  "counts": {
+    "registryUi": 33,
+    "components": 33,
+    "publishedExamples": 94,
+    "examplesMappedToComponents": 94,
+    "componentExampleMappings": 96,
+    "reviewedComponents": 33,
+    "reviewedExamples": 94,
+    "liveVerifiedComponents": 0
+  },
+  "reconciliation": [
+    "Scope is based on the pinned registry, not marketing-page counts.",
+    "Examples are mapped by exact registry source file; shared dependency files do not inflate coverage.",
+    "Website support components and CLI implementation are not catalog components."
+  ],
+  "reviewCursor": {
+    "nextComponent": null,
+    "nextExample": null
+  },
+  "components": [
+    {
+      "id": "accordion",
+      "title": "Accordion",
+      "officialDescription": "A collapsible content component with smooth animations for showing and hiding content.",
+      "documentationUrl": "https://motion-primitives.com/docs/accordion",
+      "registryUrl": "https://motion-primitives.com/c/accordion.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/accordion.tsx",
+          "sha256": "12c5bb95afbb65c3c91334aade4d2aa0ae3b3c1e23db7b1e2ee75d3539354a80",
+          "bytes": 5003,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/accordion.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "accordion-basic",
+          "title": "accordion-basic",
+          "description": "Basic implementation of the accordion component with default styles.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/accordion/accordion-basic.tsx",
+              "sha256": "654175330420a5b771dc689df8559aa2ee1445e418702597cb7cb85121d20078",
+              "bytes": 3172,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/accordion/accordion-basic.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/accordion/accordion-basic.tsx"
+        },
+        {
+          "name": "accordion-icons",
+          "title": "accordion-icons",
+          "description": "Accordion implementation with custom icons that animate on state change.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/accordion/accordion-icons.tsx",
+              "sha256": "ae63d8120c317f125eae55a2e9d574e518d941e54b06ac9e598ba455c38d86dc",
+              "bytes": 4281,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/accordion/accordion-icons.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/accordion/accordion-icons.tsx"
+        },
+        {
+          "name": "accordion-variant",
+          "title": "accordion-variant",
+          "description": "Styled variant of the accordion component with custom appearance.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/accordion/accordion-variant.tsx",
+              "sha256": "e40ac8a9d1a80b5f2a1d2b29591558011783b6e9e0ebd01f885d88c8ec7d48f0",
+              "bytes": 4512,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/accordion/accordion-variant.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/accordion/accordion-variant.tsx"
+        }
+      ],
+      "publishedExampleCount": 3,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "A vertically stacked, caller-styled set of headers. Only one item can be open; content mounts inside an animated height/opacity panel. Trigger appearance and separators are supplied by the caller, with optional rotating chevron.",
+      "motionAndInteraction": "Native buttons toggle one React.Key; opening one closes the previous. Presence mounts/unmounts panel content and Motion animates height 0↔auto plus opacity. Parent MotionConfig transition applies to descendants; expanded/collapsed Variants can override panel targets. No arrow-key roving, trigger-to-panel IDs, focus management, or keyboard model beyond native button.",
+      "variantComparison": "All 3 examples compared: basic text headings with divider rows; icon rows with a 0.2s easeInOut transition and CSS chevron rotation; and outline styling. Content copy is demo installation guidance.",
+      "propsAndDefaults": "Accordion children/className/transition/variants/expandedValue/onValueChange. expandedValue omitted means internal null; items require unique value. Trigger and Content receive cloned value/expanded props. Item key is React.Key.",
+      "dependenciesAndAssets": "motion/react and cn; icon example uses lucide-react ChevronUp; no media.",
+      "limitations": "Single-open only. Supplying onValueChange without also controlling expandedValue prevents the internal state update, so a callback-only uncontrolled use will not change the panel. No aria-controls/id association, heading semantics, reduced-motion branch, or built-in keyboard arrow navigation. Content unmounts when closed.",
+      "flozioFit": "Useful for compact FAQ or progressive help only when the content is secondary and one-open-at-a-time is acceptable.",
+      "fitRationale": "For settings or task sections where multiple panels should remain open, use a different disclosure model. Add semantic heading/ARIA linkage at integration.",
+      "tags": [
+        "accordion",
+        "single-open",
+        "disclosure",
+        "height-animation",
+        "faq",
+        "progressive-help"
+      ],
+      "evidence": "Direct review of pinned components/core/accordion.tsx and every mapped example source (accordion-basic, accordion-icons, accordion-variant) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "animated-background",
+      "title": "Animated Background",
+      "officialDescription": "A component that provides animated background effects for UI elements.",
+      "documentationUrl": "https://motion-primitives.com/docs/animated-background",
+      "registryUrl": "https://motion-primitives.com/c/animated-background.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/animated-background.tsx",
+          "sha256": "60fe0b560827e4e6a00b2f1c2a8892203ae66a7871a8f9115d881efc60fb6bab",
+          "bytes": 2280,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/animated-background.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "animated-card-background-hover",
+          "title": "animated-card-background-hover",
+          "description": "Card component with animated background effects on hover.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/animated-background/animated-card-background-hover.tsx",
+              "sha256": "011b3f6e562528aa369ebe8d4b1bfb1b986b8ea99169b9437039ca1fb167da50",
+              "bytes": 1681,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/animated-background/animated-card-background-hover.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/animated-background/animated-card-background-hover.tsx"
+        },
+        {
+          "name": "animated-tabs-hover",
+          "title": "animated-tabs-hover",
+          "description": "Animated background tabs that respond to hover interactions.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/animated-background/animated-tabs-hover.tsx",
+              "sha256": "8de903189937ea4b10cd35fde1c0777d0b339e92d75c2eecfcdfadf9b0f5fe3b",
+              "bytes": 885,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/animated-background/animated-tabs-hover.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/animated-background/animated-tabs-hover.tsx"
+        },
+        {
+          "name": "animated-tabs",
+          "title": "animated-tabs",
+          "description": "Tab interface with animated background highlighting the active tab.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/animated-background/animated-tabs.tsx",
+              "sha256": "f5e8941e4dbbe2ba321882fc5ee43b4ae143f9eca1a5ab3766a86f91eab0efad",
+              "bytes": 1410,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/animated-background/animated-tabs.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/animated-background/animated-tabs.tsx"
+        },
+        {
+          "name": "segmented-control",
+          "title": "segmented-control",
+          "description": "Segmented control UI element with animated background transitions.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/animated-background/segmented-control.tsx",
+              "sha256": "6265554f397128559e99fb995af217c916ab8b2fe2e2379c273289179798ea21",
+              "bytes": 950,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/animated-background/segmented-control.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/animated-background/segmented-control.tsx"
+        }
+      ],
+      "publishedExampleCount": 4,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "A shared absolute highlight layer slides behind one of several caller-provided child items; children are cloned with relative positioning and data-checked true/false. Style and shape are entirely caller-owned.",
+      "motionAndInteraction": "Selects by click by default or pointer enter/leave when enableHover=true. Motion shared layoutId moves one background between items; opacity fades on entry/exit, with caller transition. defaultValue is applied by effect; onValueChange is notified but does not itself control state. Mouse leave in hover mode clears selection.",
+      "variantComparison": "All 4 examples compared: hover spotlight on a card; hover tab switch; click tabs; click segmented control with different background and active-state styling. These share one moving layout layer but vary host styling and selection trigger.",
+      "propsAndDefaults": "children must provide data-id strings; defaultValue optional; enableHover=false; optional onValueChange, className and Motion transition. Children are cloned and their click/mouse handlers are replaced rather than composed.",
+      "dependenciesAndAssets": "motion/react shared layout animation and cn; no assets.",
+      "limitations": "No keyboard navigation/state semantics; click mode overwrites child onClick and hover mode overwrites enter/leave handlers. No controlled value prop and callback alone does not control. Requires unique data-id values. Hover mode is pointer-only and has no explicit touch/keyboard equivalent; no reduced-motion branch.",
+      "flozioFit": "Good visual primitive for a real segmented view switcher or tab-like control when caller supplies accessible selection semantics.",
+      "fitRationale": "Keep the moving layer decorative and use actual buttons with aria-pressed/role tabs, labels, and keyboard handling around it.",
+      "tags": [
+        "animated-highlight",
+        "shared-layout",
+        "segmented-control",
+        "tabs",
+        "hover",
+        "selection-background"
+      ],
+      "evidence": "Direct review of pinned components/core/animated-background.tsx and every mapped example source (animated-card-background-hover, animated-tabs-hover, animated-tabs, segmented-control) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "animated-group",
+      "title": "Animated Group",
+      "officialDescription": "A container component that applies coordinated animations to a group of child elements.",
+      "documentationUrl": "https://motion-primitives.com/docs/animated-group",
+      "registryUrl": "https://motion-primitives.com/c/animated-group.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/animated-group.tsx",
+          "sha256": "d2580c93743511784cda57fa945d3197121158a60970677fd837c2fab2113bfe",
+          "bytes": 3253,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/animated-group.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "animated-group-custom-variants-2",
+          "title": "animated-group-custom-variants-2",
+          "description": "Advanced custom variants for animated groups with additional animations.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/animated-group/animated-group-custom-variants-2.tsx",
+              "sha256": "2e01b96fd104bba2532844580f025b585db48a0b6c6d878d3159b7ab48995286",
+              "bytes": 1530,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/animated-group/animated-group-custom-variants-2.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/animated-group/animated-group-custom-variants-2.tsx"
+        },
+        {
+          "name": "animated-group-custom-variants",
+          "title": "animated-group-custom-variants",
+          "description": "Custom animation variants for the animated group component.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/animated-group/animated-group-custom-variants.tsx",
+              "sha256": "abd52bda78c4f8e78c2a5eab00f993cf12d4289f81b25d9155c09c481b4b8f3d",
+              "bytes": 1734,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/animated-group/animated-group-custom-variants.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/animated-group/animated-group-custom-variants.tsx"
+        },
+        {
+          "name": "animated-group-preset",
+          "title": "animated-group-preset",
+          "description": "Preset animations for the animated group component.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/animated-group/animated-group-preset.tsx",
+              "sha256": "32d715d58a653ca9762ac05d976ad86dd4235ba28779f3f8b839b7f3ace58565",
+              "bytes": 1170,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/animated-group/animated-group-preset.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/animated-group/animated-group-preset.tsx"
+        }
+      ],
+      "publishedExampleCount": 3,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "A container motion element wrapping each child in an additional motion element; items appear as a staggered group. Ten presets include fade, slide, scale, blur, blur-slide, zoom, flip, bounce, rotate and swing.",
+      "motionAndInteraction": "Container starts hidden and animates visible, staggering children by 0.1s. Presets define item start/end transforms; several use springs (zoom/flip/bounce/rotate/swing). Custom container/item variants replace their respective presets. No in-view trigger; mount is the trigger. as chooses parent element and asChild actually chooses the wrapper tag for every child.",
+      "variantComparison": "All 3 examples compared: preset gallery of entry styles, custom variant demonstration, and a second custom animation set with customized timing/direction. Presets are motion flavors over the same structure, not distinct components.",
+      "propsAndDefaults": "children; as=div; asChild=div; optional className, preset and variants.container/item. Defaults fade. The `asChild` name suggests Slot semantics but accepts an element type and wraps each child with it.",
+      "dependenciesAndAssets": "motion/react, React Children mapping and memoized motion component creation; no assets.",
+      "limitations": "No reduced-motion or scroll/in-view trigger. Every child gains an extra wrapper, which can affect layout, grid/flex selectors and semantics. asChild is a wrapper element, not child cloning. Does not filter text/non-element children.",
+      "flozioFit": "Use for a small set of related elements entering together after a real page/state transition; use InView when scroll-triggered reveal is intended.",
+      "fitRationale": "Stagger only a few content items and avoid animating every page element; ensure content remains visible if motion is disabled.",
+      "tags": [
+        "group-animation",
+        "stagger",
+        "entrance",
+        "presets",
+        "fade",
+        "slide",
+        "scale",
+        "blur",
+        "spring"
+      ],
+      "evidence": "Direct review of pinned components/core/animated-group.tsx and every mapped example source (animated-group-custom-variants-2, animated-group-custom-variants, animated-group-preset) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "animated-number",
+      "title": "Animated Number",
+      "officialDescription": "A component that animates number changes with smooth transitions.",
+      "documentationUrl": "https://motion-primitives.com/docs/animated-number",
+      "registryUrl": "https://motion-primitives.com/c/animated-number.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/animated-number.tsx",
+          "sha256": "42f685ad122fdb2fe8b1daf2aea686b6a42c591a31adb8acf2394bc2e7db7f94",
+          "bytes": 863,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/animated-number.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "animated-number-basic",
+          "title": "animated-number-basic",
+          "description": "Basic implementation of the animated number component.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/animated-number/animated-number-basic.tsx",
+              "sha256": "ce919639f57d3db2f3f7dd14a03eb95a6423300c29bd8f119641e2dd5ee7c158",
+              "bytes": 1144,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/animated-number/animated-number-basic.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/animated-number/animated-number-basic.tsx"
+        },
+        {
+          "name": "animated-number-counter",
+          "title": "animated-number-counter",
+          "description": "Animated counter implementation that smoothly transitions between numbers.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/animated-number/animated-number-counter.tsx",
+              "sha256": "f9e32fd8a104d2f9ed02605786b0c344f6e2d227f18f3823ded89b21593593ca",
+              "bytes": 948,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/animated-number/animated-number-counter.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/animated-number/animated-number-counter.tsx"
+        },
+        {
+          "name": "animated-number-in-view",
+          "title": "animated-number-in-view",
+          "description": "Animated number that activates when scrolled into view.",
+          "dependencies": [
+            "motion"
+          ],
+          "sourceFiles": [
+            {
+              "path": "app/docs/animated-number/animated-number-in-view.tsx",
+              "sha256": "53620fc22226c98c10d2a2584dd7b010f3fe87c6a22af22688e157410c5acd03",
+              "bytes": 744,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/animated-number/animated-number-in-view.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/animated-number/animated-number-in-view.tsx"
+        }
+      ],
+      "publishedExampleCount": 3,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "A chosen semantic element showing a locale-grouped integer with tabular numerals. Motion useTransform rounds the spring value on every update, so the glyph string changes discretely while the spring tracks a continuous value.",
+      "motionAndInteraction": "useSpring starts at value and is updated by effect when value changes; useTransform rounds and calls toLocaleString. Default spring options come from Motion. No internal timer, scroll trigger, or user input.",
+      "variantComparison": "All 3 examples compared: mount change 0→2082 with a 2s bounce-free duration; button-controlled ±100 around 1000 using a 1s spring; and a 0→10000 change when a wrapper enters view. The in-view example calls setState during render when visible, which is a source-level implementation concern rather than a different component flavor.",
+      "propsAndDefaults": "value required; as=span; optional className and springOptions. Output rounds to integer and uses runtime locale grouping, so it does not preserve decimals.",
+      "dependenciesAndAssets": "motion/react useSpring/useTransform, React effect and cn utility; example uses Lucide Plus/Minus icons and useInView.",
+      "limitations": "No reduced-motion branch, decimal precision, currency formatting, or digit-by-digit rolling. Locale depends on runtime environment. In-view example updates state during render; use an effect or Motion value callback in production.",
+      "flozioFit": "Useful for real values that change in response to user actions or refreshed product data, such as a task count or timer.",
+      "fitRationale": "Never present illustrative numbers as shipped results; maintain truthful data and preserve unit/context around the animated integer.",
+      "tags": [
+        "number",
+        "spring",
+        "counter",
+        "locale-grouping",
+        "live-value",
+        "metric",
+        "timer",
+        "count-up"
+      ],
+      "evidence": "Direct review of pinned components/core/animated-number.tsx and every mapped example source (animated-number-basic, animated-number-counter, animated-number-in-view) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "border-trail",
+      "title": "Border Trail",
+      "officialDescription": "An effect that creates animated border trails around elements on interaction.",
+      "documentationUrl": "https://motion-primitives.com/docs/border-trail",
+      "registryUrl": "https://motion-primitives.com/c/border-trail.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/border-trail.tsx",
+          "sha256": "76ff37e0a1eba249e6ba325902602f3fc271679e0b6f386cd2739d779dcfd157",
+          "bytes": 1226,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/border-trail.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "border-trail-card-1",
+          "title": "border-trail-card-1",
+          "description": "Card component with animated border trail effect.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/border-trail/border-trail-card-1.tsx",
+              "sha256": "50d0cd1c249d660432656965da97402157199597e58ed52348adb2fde7b9bd05",
+              "bytes": 1028,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/border-trail/border-trail-card-1.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/border-trail/border-trail-card-1.tsx"
+        },
+        {
+          "name": "border-trail-card-2",
+          "title": "border-trail-card-2",
+          "description": "Enhanced card component with custom border trail animations.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/border-trail/border-trail-card-2.tsx",
+              "sha256": "a471dcbb46864bf4b7bf49f39f3e8a2481e384f57b2ae09e90e69130160c8a75",
+              "bytes": 1713,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/border-trail/border-trail-card-2.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/border-trail/border-trail-card-2.tsx"
+        },
+        {
+          "name": "border-trail-textarea",
+          "title": "border-trail-textarea",
+          "description": "Text area input with animated border trail effect on focus.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/border-trail/border-trail-textarea.tsx",
+              "sha256": "e692f6dea061760c64851211df63c66b4453582ab78147758fe3f097f6eabb5c",
+              "bytes": 637,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/border-trail/border-trail-textarea.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/border-trail/border-trail-textarea.tsx"
+        }
+      ],
+      "publishedExampleCount": 3,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "A noninteractive, pointer-events-none border overlay clips a small square moving indicator to the rounded perimeter of its host. Caller supplies host positioning/border and may color/style the trail.",
+      "motionAndInteraction": "The indicator traverses CSS offsetPath rect around the inherited rounded border; offsetDistance animates 0→100% and repeats linearly every 5s by default. Caller may tune size/transition and completion callback. It runs continuously from mount, not only on hover/focus.",
+      "variantComparison": "All 3 examples compared: trail around a simple card; larger/card composition variant with alternate placement/color; and textarea with focus-oriented border treatment. All use the same overlay; host shape and trail size/color change.",
+      "propsAndDefaults": "size=60px; transition defaults repeat Infinity, duration=5s, ease=linear; optional className/style/onAnimationComplete. Host must establish positioning, dimensions, rounded corners, and clipping assumptions.",
+      "dependenciesAndAssets": "motion/react, Tailwind arbitrary CSS mask and CSS offset-path support; no assets.",
+      "limitations": "No reduced-motion or visibility pause. CSS motion path/mask-composite support is needed. Overlay is decorative only and should not replace focus-visible indication; perpetual movement can be distracting. Positioning host is caller responsibility.",
+      "flozioFit": "Conditional accent for an active/processing boundary or a single emphasized demo card; not suitable on ordinary fields or every card.",
+      "fitRationale": "Use only when the border communicates meaningful ongoing activity; add a separate high-contrast keyboard focus ring.",
+      "tags": [
+        "border-animation",
+        "perimeter-trail",
+        "continuous-motion",
+        "card",
+        "focus-accent",
+        "processing"
+      ],
+      "evidence": "Direct review of pinned components/core/border-trail.tsx and every mapped example source (border-trail-card-1, border-trail-card-2, border-trail-textarea) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "carousel",
+      "title": "Carousel",
+      "officialDescription": "A component for cycling through elements with smooth transitions.",
+      "documentationUrl": "https://motion-primitives.com/docs/carousel",
+      "registryUrl": "https://motion-primitives.com/c/carousel.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/carousel.tsx",
+          "sha256": "8d4648c85575d0f777050c41c0ec691d6b407be3e33a35f5b1bb246cf2cc6e75",
+          "bytes": 8620,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/carousel.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "carousel-basic",
+          "title": "carousel-basic",
+          "description": "Basic implementation of the carousel component.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/carousel/carousel-basic.tsx",
+              "sha256": "902cefc0520aa71fe90a0504ab7fb67be16b144863ff2cae6d129ada34089e19",
+              "bytes": 1339,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/carousel/carousel-basic.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/carousel/carousel-basic.tsx"
+        },
+        {
+          "name": "carousel-custom-indicator",
+          "title": "carousel-custom-indicator",
+          "description": "Carousel with custom indicators for navigation.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/carousel/carousel-custom-indicator.tsx",
+              "sha256": "a5ff439849ea7645f9b63228e3fa7efb228f9c9b971fa41f15102c06b599a1fe",
+              "bytes": 1376,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/carousel/carousel-custom-indicator.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/carousel/carousel-custom-indicator.tsx"
+        },
+        {
+          "name": "carousel-custom-sizes",
+          "title": "carousel-custom-sizes",
+          "description": "Carousel with custom sized slides and responsive behavior.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/carousel/carousel-custom-sizes.tsx",
+              "sha256": "385265243b53db8a24e078e6e1315db65579d003d3b777b6334f088a0525620f",
+              "bytes": 2127,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/carousel/carousel-custom-sizes.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/carousel/carousel-custom-sizes.tsx"
+        },
+        {
+          "name": "carousel-spacing",
+          "title": "carousel-spacing",
+          "description": "Carousel with custom spacing between slides.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/carousel/carousel-spacing.tsx",
+              "sha256": "916e7682fc549e3b5064264c12e00981c2ad093d907bc4d55d71404125f186f1",
+              "bytes": 2268,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/carousel/carousel-spacing.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/carousel/carousel-spacing.tsx"
+        }
+      ],
+      "publishedExampleCount": 4,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "Compound horizontal track inside an overflow-hidden viewport, with full-width items by default. Optional previous/next circular arrow buttons appear on hover or remain visible, plus clickable dot indicators; caller controls item widths and spacing through classes.",
+      "motionAndInteraction": "Current index translates track by index*(100/visibleItemsCount)%; IntersectionObserver measures visible children at threshold .5 so partial-width slides advance by visible count. Pointer/touch drag is horizontal with zero momentum and ±10px threshold to step one index; spring default damping18/stiffness90. Arrow and dot buttons update index. There is no loop or autoplay.",
+      "variantComparison": "All 4 examples compared: four full-width slides with always-visible nav and dots; controlled index with numbered custom indicator buttons; seven one-third-width cards; and seven one-third cards with gutter spacing/custom bottom nav. Width basis changes visible-item measurement and translation.",
+      "propsAndDefaults": "Carousel initialIndex=0, optional controlled index/onIndexChange, disableDrag=false. Content accepts className/transition. Item is full width/min-width zero/flex-shrink zero by default. Navigation has alwaysShow=false and style classes; indicator buttons can be styled.",
+      "dependenciesAndAssets": "motion/react drag and animation, React IntersectionObserver, cn, lucide-react ChevronLeft/Right; no media.",
+      "limitations": "No keyboard arrow handling, autoplay, wraparound, RTL direction handling, or reduced-motion branch. IntersectionObserver is required and visible count can be zero before observation. Index is not clamped if item count shrinks. Controlled state is managed by nested provider and should be exercised carefully; drag and custom controls need accessible focus/selection cues.",
+      "flozioFit": "Useful for a finite, deliberately browsable set of real screenshots, customer-approved media, or onboarding steps; not for hiding essential content behind a carousel.",
+      "fitRationale": "Expose enough of adjacent items when content discovery matters and retain explicit labels/current state for keyboard and touch users.",
+      "tags": [
+        "carousel",
+        "horizontal-track",
+        "drag",
+        "swipe",
+        "pagination",
+        "slides",
+        "intersection-observer",
+        "gallery"
+      ],
+      "evidence": "Direct review of pinned components/core/carousel.tsx and every mapped example source (carousel-basic, carousel-custom-indicator, carousel-custom-sizes, carousel-spacing) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "cursor",
+      "title": "Cursor",
+      "officialDescription": "A custom cursor component with animated effects and interactions.",
+      "documentationUrl": "https://motion-primitives.com/docs/cursor",
+      "registryUrl": "https://motion-primitives.com/c/cursor.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/cursor.tsx",
+          "sha256": "a9bad288fc856b36c52aaee87bfbb1ed94704415767ee92b1fd25c0e652578d5",
+          "bytes": 3515,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/cursor.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "cursor-1",
+          "title": "cursor-1",
+          "description": "Basic cursor effect following pointer movement.",
+          "dependencies": [
+            "motion"
+          ],
+          "sourceFiles": [
+            {
+              "path": "app/docs/cursor/cursor-1.tsx",
+              "sha256": "57bd2ddcdd4c925899f77507e0830bdb5ba072540e29058083c9cb4792f039de",
+              "bytes": 2391,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/cursor/cursor-1.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/cursor/cursor-1.tsx"
+        },
+        {
+          "name": "cursor-2",
+          "title": "cursor-2",
+          "description": "Advanced cursor effect with interactive elements.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/cursor/cursor-2.tsx",
+              "sha256": "13f52a780e326e13025f3aedae0dc19a9b5ae44310a651b3ff60df5b29da4aa0",
+              "bytes": 1794,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/cursor/cursor-2.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/cursor/cursor-2.tsx"
+        },
+        {
+          "name": "cursor-3",
+          "title": "cursor-3",
+          "description": "Complex cursor effect with state changes and animations.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/cursor/cursor-3.tsx",
+              "sha256": "63e141862fc03a204871418951867c3436ac3d06fde23bb5905d755307a68b7b",
+              "bytes": 942,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/cursor/cursor-3.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/cursor/cursor-3.tsx"
+        }
+      ],
+      "publishedExampleCount": 3,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "A fixed viewport-positioned custom cursor centered on the pointer, with caller-rendered content and pointer-events disabled. It can hide the browser cursor globally or only while inside its immediate parent.",
+      "motionAndInteraction": "Document mousemove writes x/y MotionValues, optionally notifying onPositionChange; springConfig smooths tracking (default immediate duration 0). attachToParent toggles visibility on parent enter/leave and cursor style. Child uses AnimatePresence initial/animate/exit variants. No touch/pointer event path.",
+      "variantComparison": "All 3 examples compared: cursor expands from a dot to a translucent “More +” pill over a target image using callback hit-testing; green cursor/label over an image within a clipped panel; and cursor containing a photo label with spring height/scale entrance. All attach to parent and vary child content/enter animation.",
+      "propsAndDefaults": "children required; attachToParent=false; optional springConfig, transition, initial/animate/exit variants, className, onPositionChange(x,y). Cursor begins visible unless parent-attached.",
+      "dependenciesAndAssets": "motion/react MotionValues/springs/AnimatePresence, cn; example images use remote Pinterest URLs and one inline SVG cursor.",
+      "limitations": "No reduced-motion or touch support. Global mode sets document.body.style.cursor=none but does not restore prior style on cleanup; parent listener cleanup uses new anonymous functions and therefore fails to remove the originals. Parent enter/leave similarly writes cursor style. The outer cursor can outlive owner CSS state. Remote example images are not bundled.",
+      "flozioFit": "Reject for primary product controls; conditional only inside an explicitly interactive image canvas or gallery where a custom pointer conveys a real mode.",
+      "fitRationale": "Hiding the system cursor harms usability and the implementation has cleanup/accessibility caveats; do not use as a general marketing effect.",
+      "tags": [
+        "custom-cursor",
+        "pointer-tracking",
+        "spring",
+        "hover-target",
+        "image-gallery",
+        "desktop-only"
+      ],
+      "evidence": "Direct review of pinned components/core/cursor.tsx and every mapped example source (cursor-1, cursor-2, cursor-3) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and appearance are source-inferred; not live-verified."
+    },
+    {
+      "id": "dialog",
+      "title": "Dialog",
+      "officialDescription": "A modal dialog component with smooth entrance and exit animations.",
+      "documentationUrl": "https://motion-primitives.com/docs/dialog",
+      "registryUrl": "https://motion-primitives.com/c/dialog.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/dialog.tsx",
+          "sha256": "655db3c05e82a0beb4324beb034bb67f34a397be8ff6b9cb5f17083bf870f0c8",
+          "bytes": 8614,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/dialog.tsx"
+        },
+        {
+          "path": "hooks/usePreventScroll.tsx",
+          "sha256": "bca43547f99a89af2589b99f6779b2922f95c77a79bfed54441a38b922796c6a",
+          "bytes": 12616,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/hooks/usePreventScroll.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "dialog-basic",
+          "title": "dialog-basic",
+          "description": "Basic implementation of the dialog component.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/dialog/dialog-basic.tsx",
+              "sha256": "7258ed188ab657a9ee4f2535f0bbbf883b901d3bb5651652c3a4034e3020b174",
+              "bytes": 1740,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/dialog/dialog-basic.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/dialog/dialog-basic.tsx"
+        },
+        {
+          "name": "dialog-controlled",
+          "title": "dialog-controlled",
+          "description": "Implementing controlled state with the dialog component.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/dialog/dialog-controlled.tsx",
+              "sha256": "d78bfc6e54facd16dacb886370c0c6e44f14ca2ea1c75e6e8c6179b26db708be",
+              "bytes": 1872,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/dialog/dialog-controlled.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/dialog/dialog-controlled.tsx"
+        },
+        {
+          "name": "dialog-custom-backdrop",
+          "title": "dialog-custom-backdrop",
+          "description": "Dialog implementation with a customized backdrop and transition.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/dialog/dialog-custom-backdrop.tsx",
+              "sha256": "ac2b324985645663f267f1124e013049d9b3e528a931f16778b5fe064dc4c96c",
+              "bytes": 1800,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/dialog/dialog-custom-backdrop.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/dialog/dialog-custom-backdrop.tsx"
+        },
+        {
+          "name": "dialog-custom-exit",
+          "title": "dialog-custom-exit",
+          "description": "Dialog implementation with a customized exit animation.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/dialog/dialog-custom-exit.tsx",
+              "sha256": "f6b455a8f142e9f2dcfce4b619b1862a1a4fab6e039e155756c2d3c679e80503",
+              "bytes": 2233,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/dialog/dialog-custom-exit.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/dialog/dialog-custom-exit.tsx"
+        },
+        {
+          "name": "dialog-custom-variants-transtion",
+          "title": "dialog-custom-variants-transtion",
+          "description": "Dialog implementation with custom variants and transitions.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/dialog/dialog-custom-variants-transtion.tsx",
+              "sha256": "4f7186223f834c6c60ed63b6955b2886511a14545e1f8a315e53c4e8a1ef45f3",
+              "bytes": 2194,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/dialog/dialog-custom-variants-transtion.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/dialog/dialog-custom-variants-transtion.tsx"
+        }
+      ],
+      "publishedExampleCount": 5,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "Compound portal-based modal backed by native HTMLDialogElement. Centered rounded white/dark panel, dimmed blurred backdrop, optional header/title/description, and top-right close button; panel defaults to a slight scale-up and fade.",
+      "motionAndInteraction": "Trigger opens; native showModal provides modal behavior; cancel/Escape is prevented and routed through state; backdrop click closes only when the dialog element itself is the click target. AnimatePresence gives 0.2s easeOut opacity/scale enter then exit, after which onAnimationComplete closes native dialog. Body overflow-hidden plus usePreventScroll manage page scroll. Controlled open/onOpenChange and defaultOpen supported.",
+      "variantComparison": "All 5 examples compared: basic; controlled open state; custom translucent backdrop; custom exit transform; and custom initial/animate/exit variants/transition. All share the same portal and compound title/description/close composition.",
+      "propsAndDefaults": "Dialog variants default opacity0/scale.9→opacity1/scale1; transition easeOut 0.2s; defaultOpen=false; optional open/onOpenChange. Content accepts className/container; portal defaults document.body. Header/title/description/close are compounds. Generated IDs connect aria-labelledby/describedby.",
+      "dependenciesAndAssets": "motion/react, native dialog, React portal, usePreventScroll local hook, cn, lucide-react X.",
+      "limitations": "No explicit reduced-motion branch. Body overflow class is global and can conflict across simultaneous dialogs. Controlled mode still updates internal state before parent props return. Native showModal can fail if opening while already modal or if mount ordering is unusual. Focus trap/return relies on native dialog. Scroll hook adds global touch/focus/scroll handling. DialogTrigger does not forward type/disabled props.",
+      "flozioFit": "Strong fit for consequential confirmation, task details, or focused forms that belong in an actual Flozio workflow.",
+      "fitRationale": "Use only for bounded content; retain semantic title/description and test nested/modal stacking only if Flozio needs it.",
+      "tags": [
+        "dialog",
+        "modal",
+        "portal",
+        "native-dialog",
+        "confirmation",
+        "form",
+        "backdrop",
+        "scroll-lock"
+      ],
+      "evidence": "Direct review of pinned components/core/dialog.tsx, hooks/usePreventScroll.tsx and every mapped example source (dialog-basic, dialog-controlled, dialog-custom-backdrop, dialog-custom-exit, dialog-custom-variants-transtion) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and appearance are source-inferred; not live-verified."
+    },
+    {
+      "id": "disclosure",
+      "title": "Disclosure",
+      "officialDescription": "A component that shows and hides content with animated transitions.",
+      "documentationUrl": "https://motion-primitives.com/docs/disclosure",
+      "registryUrl": "https://motion-primitives.com/c/disclosure.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/disclosure.tsx",
+          "sha256": "05fe9162f95724dc70125337526d6b5cb1076764904f82f62ccf4940a66cb126",
+          "bytes": 4461,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/disclosure.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "disclosure-basic",
+          "title": "disclosure-basic",
+          "description": "Basic implementation of the disclosure component.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/disclosure/disclosure-basic.tsx",
+              "sha256": "6d9f47df70247b5ac5c15214e47775573b33d1e563bfa1a5f7974cf59b939b8a",
+              "bytes": 1236,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/disclosure/disclosure-basic.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/disclosure/disclosure-basic.tsx"
+        },
+        {
+          "name": "disclosure-card",
+          "title": "disclosure-card",
+          "description": "Card-based disclosure component with expanded content.",
+          "dependencies": [
+            "motion"
+          ],
+          "sourceFiles": [
+            {
+              "path": "app/docs/disclosure/disclosure-card.tsx",
+              "sha256": "7742ae52e8caeb737885417a4d9098062b9c754b39e9e450ecd5476d2177cff2",
+              "bytes": 2837,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/disclosure/disclosure-card.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/disclosure/disclosure-card.tsx"
+        }
+      ],
+      "publishedExampleCount": 2,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "A compact trigger/content pair with caller styling. Expanded content is mounted in an overflow-hidden panel and animates height from 0 to auto plus opacity.",
+      "motionAndInteraction": "Default open=false. Toggle updates internal boolean, calls onOpenChange, and a prop-sync effect copies open into internal state. Trigger clones its child to add role=button, tabIndex=0, aria-expanded, click, Enter and Space handlers. MotionConfig supplies transition; caller variants can override expanded/collapsed targets.",
+      "variantComparison": "Both examples compared: simple text disclosure and card-style content with distinct trigger surface/layout. Same transition and state model.",
+      "propsAndDefaults": "open=false; optional onOpenChange, variants, transition, className; children positional: first is trigger, second content. DisclosureTrigger and DisclosureContent are exported separately and require provider context.",
+      "dependenciesAndAssets": "motion/react AnimatePresence/MotionConfig and cn; React context/useId; no assets.",
+      "limitations": "Controlled state is not strictly controlled: toggle mutates local state immediately, then effect synchronizes from prop. Trigger clone spreads original child props after injected handlers, so an existing child onClick/role/tabIndex/aria-expanded can overwrite the disclosure behavior. Generated content ID is not linked via aria-controls. No disabled or reduced-motion support.",
+      "flozioFit": "Good for secondary help, collapsible details, or a compact additional section in a real workflow.",
+      "fitRationale": "Use semantic button children and avoid custom onClick on that child unless it deliberately composes the toggle. Add aria-controls linkage in integration if needed.",
+      "tags": [
+        "disclosure",
+        "expand-collapse",
+        "height-animation",
+        "keyboard-enter-space",
+        "help",
+        "details"
+      ],
+      "evidence": "Direct review of pinned components/core/disclosure.tsx and every mapped example source (disclosure-basic, disclosure-card) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and appearance are source-inferred; not live-verified."
+    },
+    {
+      "id": "in-view",
+      "title": "In View",
+      "officialDescription": "A component that triggers animations when elements enter the viewport.",
+      "documentationUrl": "https://motion-primitives.com/docs/in-view",
+      "registryUrl": "https://motion-primitives.com/c/in-view.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/in-view.tsx",
+          "sha256": "bc6044180ee9cfe4674c8626c4d91a3198b4f033a5131d793c3751a33ac407e3",
+          "bytes": 1192,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/in-view.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "in-view-basic-multiple",
+          "title": "in-view-basic-multiple",
+          "description": "Multiple elements with animations triggered when scrolled into view.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/in-view/in-view-basic-multiple.tsx",
+              "sha256": "ffc45885b15720dcea01a504c1888fe4591f0292c18d062b49ec6baea0495e43",
+              "bytes": 2831,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/in-view/in-view-basic-multiple.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/in-view/in-view-basic-multiple.tsx"
+        },
+        {
+          "name": "in-view-basic",
+          "title": "in-view-basic",
+          "description": "Basic implementation of the in-view component for scroll animations.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/in-view/in-view-basic.tsx",
+              "sha256": "f83a3545ea86536ae42a5f5eace32e1a8c60038a90af028e4a8fa2fd825a85f5",
+              "bytes": 1195,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/in-view/in-view-basic.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/in-view/in-view-basic.tsx"
+        },
+        {
+          "name": "in-view-images-grid",
+          "title": "in-view-images-grid",
+          "description": "Grid of images with staggered animations when scrolled into view.",
+          "dependencies": [
+            "motion"
+          ],
+          "sourceFiles": [
+            {
+              "path": "app/docs/in-view/in-view-images-grid.tsx",
+              "sha256": "04f5d31ff6d592b80b9e0595c25666de952c9e0e5048dc0a61132ba912d4eb88",
+              "bytes": 2606,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/in-view/in-view-images-grid.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/in-view/in-view-images-grid.tsx"
+        }
+      ],
+      "publishedExampleCount": 3,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "Caller content is wrapped in a motion element of configurable tag. It starts in a hidden variant and changes to visible when its ref intersects the viewport; default is opacity 0→1.",
+      "motionAndInteraction": "Motion useInView supplies viewport observation and optional viewOptions configure root/margin/amount/once. Component separately tracks isViewed when the visible animation completes and once=true, keeping the visible state afterward. Caller may define hidden/visible variants and transition. View entry is the trigger.",
+      "variantComparison": "All 3 examples compared: two basic elements; a simple single reveal; and an image grid with per-item delay/variants. Variations are composition, not separate animation mechanics.",
+      "propsAndDefaults": "children; default variants hidden opacity0/visible opacity1; as=div; optional variants, transition, viewOptions and once (undefined/false means reset with view state).",
+      "dependenciesAndAssets": "motion/react useInView; example grid uses externally sourced image URLs.",
+      "limitations": "No reduced-motion branch; implementation does not force visibility when JS/observer is unavailable. The once state is set after animation completion, so an interrupted animation may not latch. Repeated cards should include their own stagger/delay.",
+      "flozioFit": "Use for small, below-the-fold product details or a real workflow illustration entering on scroll.",
+      "fitRationale": "Keep essential copy visible without animation and avoid delaying core product understanding behind an observer.",
+      "tags": [
+        "scroll-reveal",
+        "viewport",
+        "intersection-observer",
+        "entrance",
+        "image-grid",
+        "stagger"
+      ],
+      "evidence": "Direct review of pinned components/core/in-view.tsx and every mapped example source (in-view-basic-multiple, in-view-basic, in-view-images-grid) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and appearance are source-inferred; not live-verified."
+    },
+    {
+      "id": "infinite-slider",
+      "title": "Infinite Slider",
+      "officialDescription": "A slider component that loops infinitely through its content.",
+      "documentationUrl": "https://motion-primitives.com/docs/infinite-slider",
+      "registryUrl": "https://motion-primitives.com/c/infinite-slider.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/infinite-slider.tsx",
+          "sha256": "d2c44690dccc07991df041a7cf6efb3ade87a1cf37f220006d95d377be9d8243",
+          "bytes": 2980,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/infinite-slider.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion",
+        "react-use-measure"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "infinite-slider-basic",
+          "title": "infinite-slider-basic",
+          "description": "Basic implementation of the infinite slider component.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/infinite-slider/infinite-slider-basic.tsx",
+              "sha256": "ddf77cd7ca020bdfc44a001d1c72086bc897f445c3e5dfa8db3b9cf131112965",
+              "bytes": 921,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/infinite-slider/infinite-slider-basic.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/infinite-slider/infinite-slider-basic.tsx"
+        },
+        {
+          "name": "infinite-slider-hover-speed",
+          "title": "infinite-slider-hover-speed",
+          "description": "Infinite slider with speed changes on hover interaction.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/infinite-slider/infinite-slider-hover-speed.tsx",
+              "sha256": "6e01e1d80df17e043415bf1d74eec516bcea647f7b49a4c43a9c2b866aeb2f2e",
+              "bytes": 1456,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/infinite-slider/infinite-slider-hover-speed.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/infinite-slider/infinite-slider-hover-speed.tsx"
+        },
+        {
+          "name": "infinite-slider-vertical",
+          "title": "infinite-slider-vertical",
+          "description": "Vertical orientation of the infinite slider component.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/infinite-slider/infinite-slider-vertical.tsx",
+              "sha256": "c5d9797c8b37f856932cb851509b8492076293bfb0f0e0ca8ef8d482059d86c5",
+              "bytes": 2943,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/infinite-slider/infinite-slider-vertical.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/infinite-slider/infinite-slider-vertical.tsx"
+        }
+      ],
+      "publishedExampleCount": 3,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "A clipped viewport containing a flex row or column duplicated twice, moving continuously in one direction at a constant pixels-per-second speed. Gap separates items; horizontal is default.",
+      "motionAndInteraction": "useMeasure reads one rendered doubled track size; animation travels half that size at linear duration=distance/speed and loops infinitely without delay. reverse changes start/end half-track positions. Optional hover events set isTransitioning and finish the current run to the new destination at speedOnHover/speed, then restart a loop. Direction horizontal/vertical selects x/y. Hover target is the whole track.",
+      "variantComparison": "All 3 examples compared: horizontal logo/content loop; horizontal loop that slows or speeds on hover; vertical loop. Caller supplies duplicate-safe content and layout.",
+      "propsAndDefaults": "gap=16px; speed=100px/s; optional speedOnHover; direction=horizontal|vertical; reverse=false; className. Children are rendered twice for seamless repetition.",
+      "dependenciesAndAssets": "motion/react animate/MotionValue, react-use-measure; content/assets supplied by caller.",
+      "limitations": "No reduced-motion, pause button, keyboard control, or visibility pause. Width/height must be measurable and nonzero; speed must be positive. Duplication may duplicate focusable controls/IDs; use decorative/noninteractive repeated items or hide the duplicate from accessibility. Long text can expose seam mismatch.",
+      "flozioFit": "Conditional fit for a restrained, genuinely useful ticker of partner-approved logos or repeated status content; reject generic logo walls.",
+      "fitRationale": "Continuous motion is distracting and content is duplicated; provide pause/reduced-motion handling at composition level and verify license/accuracy of marks.",
+      "tags": [
+        "infinite-slider",
+        "ticker",
+        "marquee",
+        "horizontal",
+        "vertical",
+        "hover-speed",
+        "continuous-motion"
+      ],
+      "evidence": "Direct review of pinned components/core/infinite-slider.tsx and every mapped example source (infinite-slider-basic, infinite-slider-hover-speed, infinite-slider-vertical) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and appearance are source-inferred; not live-verified."
+    },
+    {
+      "id": "transition-panel",
+      "title": "Transition Panel",
+      "officialDescription": "A panel component with smooth transitions between different states.",
+      "documentationUrl": "https://motion-primitives.com/docs/transition-panel",
+      "registryUrl": "https://motion-primitives.com/c/transition-panel.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/transition-panel.tsx",
+          "sha256": "786a7ed5dd39c86912796e1928b621c57d94bc35bf49a18b1ecbcb168ef65cb0",
+          "bytes": 1063,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/transition-panel.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "transition-panel-card",
+          "title": "transition-panel-card",
+          "description": "Card component with transition panel animations.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/transition-panel/transition-panel-card.tsx",
+              "sha256": "debdd8492035685c3e44900b0d110a49a8973cbe21fe6ac40872951f85b3f528",
+              "bytes": 4491,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/transition-panel/transition-panel-card.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/transition-panel/transition-panel-card.tsx"
+        },
+        {
+          "name": "transition-panel-tabs",
+          "title": "transition-panel-tabs",
+          "description": "Tab interface using transition panel for smooth content switching.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/transition-panel/transition-panel-tabs.tsx",
+              "sha256": "979d01b28ee6f0bc0eccca33c1e74acd86216794133508aa8a7d332ce420fdd8",
+              "bytes": 2525,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/transition-panel/transition-panel-tabs.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/transition-panel/transition-panel-tabs.tsx"
+        }
+      ],
+      "publishedExampleCount": 2,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "A relative container that displays one ReactNode child at activeIndex inside a motion panel. Default styling is none; it is a layout/motion primitive rather than a finished tab component.",
+      "motionAndInteraction": "Changing activeIndex changes React key; AnimatePresence popLayout exits prior panel and enters the new one, with initial=false. Caller variants define enter/center/exit; transition controls timing. `custom` is forwarded to presence and motion for direction-aware variants. No built-in trigger or index state.",
+      "variantComparison": "Both examples compared: card-style step panels and tab panels with caller-managed active index; variants customize transitions. Caller supplies navigation and active styling.",
+      "propsAndDefaults": "children ReactNode[]; activeIndex required; optional transition, className, enter/center/exit variants, plus MotionProps forwarded to motion.div.",
+      "dependenciesAndAssets": "motion/react AnimatePresence and cn; content/nav are caller-owned.",
+      "limitations": "No default variants, keyboard/ARIA tab semantics, index clamping, reduced-motion support, or empty/out-of-range fallback. Ensure activeIndex maps to an existing child and provide explicit accessible navigation.",
+      "flozioFit": "Fits a short step-by-step workflow or tab content switch where surrounding navigation is real and keyboard accessible.",
+      "fitRationale": "Avoid hiding large unrelated sections or making users wait for animation to access important task content.",
+      "tags": [
+        "transition-panel",
+        "content-switch",
+        "tab-panel",
+        "wizard-step",
+        "enter-exit",
+        "caller-controlled"
+      ],
+      "evidence": "Direct review of pinned components/core/transition-panel.tsx and every mapped example source (transition-panel-card, transition-panel-tabs) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and appearance are source-inferred; not live-verified."
+    },
+    {
+      "id": "text-effect",
+      "title": "Text Effect",
+      "officialDescription": "A component that applies animated effects to text content.",
+      "documentationUrl": "https://motion-primitives.com/docs/text-effect",
+      "registryUrl": "https://motion-primitives.com/c/text-effect.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/text-effect.tsx",
+          "sha256": "3ff9d64037d8a56eb46ddf378358ddbe7e2d4612d9d3d66a56d54708e6305778",
+          "bytes": 7565,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/text-effect.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "text-effect-custom-delay",
+          "title": "text-effect-custom-delay",
+          "description": "Text effect with custom animation delay settings.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-effect/text-effect-custom-delay.tsx",
+              "sha256": "2ffd7600b51a7f924875c34c51356a5d812644f1aba9b44f32ed9ef91c116332",
+              "bytes": 1208,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-effect/text-effect-custom-delay.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-effect/text-effect-custom-delay.tsx"
+        },
+        {
+          "name": "text-effect-exit",
+          "title": "text-effect-exit",
+          "description": "Text effect with custom exit animations.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-effect/text-effect-exit.tsx",
+              "sha256": "7799bcc40a67d8b0a139454655477198bfeb0fd62740f45be638aa202de9752b",
+              "bytes": 1367,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-effect/text-effect-exit.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-effect/text-effect-exit.tsx"
+        },
+        {
+          "name": "text-effect-line",
+          "title": "text-effect-line",
+          "description": "Line-by-line text animation effect.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-effect/text-effect-line.tsx",
+              "sha256": "8818ec0809c248d7ffb557ada13c751a8205046e36b5eadc4f01648e79a0f21a",
+              "bytes": 831,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-effect/text-effect-line.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-effect/text-effect-line.tsx"
+        },
+        {
+          "name": "text-effect-per-char",
+          "title": "text-effect-per-char",
+          "description": "Character-by-character text animation effect.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-effect/text-effect-per-char.tsx",
+              "sha256": "a693ffba2ba9d64965511480e0975ce9da028e618145fbfc29eb42801f63d8ed",
+              "bytes": 234,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-effect/text-effect-per-char.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-effect/text-effect-per-char.tsx"
+        },
+        {
+          "name": "text-effect-per-word",
+          "title": "text-effect-per-word",
+          "description": "Word-by-word text animation effect.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-effect/text-effect-per-word.tsx",
+              "sha256": "f867de86225b4bcbd920bba7b8c780cb25a9b24f94a4c53b6399020018c142c6",
+              "bytes": 249,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-effect/text-effect-per-word.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-effect/text-effect-per-word.tsx"
+        },
+        {
+          "name": "text-effect-preset",
+          "title": "text-effect-preset",
+          "description": "Text effect with preset animation configurations.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-effect/text-effect-preset.tsx",
+              "sha256": "ace86b2c098ed93cdd84fa56c92702759f1e9fe4ae8b90ba3cf5650dc0466a3f",
+              "bytes": 246,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-effect/text-effect-preset.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-effect/text-effect-preset.tsx"
+        },
+        {
+          "name": "text-effect-speed",
+          "title": "text-effect-speed",
+          "description": "Text effect with customizable animation speed.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-effect/text-effect-speed.tsx",
+              "sha256": "02f82e03fee810f121a26374a661c289f58bc36a914b9cd4c4451632940c158a",
+              "bytes": 267,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-effect/text-effect-speed.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-effect/text-effect-speed.tsx"
+        },
+        {
+          "name": "text-effect-variants",
+          "title": "text-effect-variants",
+          "description": "Various animation variants for the text effect component.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-effect/text-effect-variants.tsx",
+              "sha256": "6f974eb712732a30d9587ffd3de0ceefd3a06fd1caa79ab15ea4f1f9f9412598",
+              "bytes": 1166,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-effect/text-effect-variants.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-effect/text-effect-variants.tsx"
+        }
+      ],
+      "publishedExampleCount": 8,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "Renders a semantic configurable text element whose words, characters, or newline-delimited lines enter as independent motion spans. Five built-in looks: blur, fade-in-blur, scale-from-zero, fade, and upward slide. Non-line modes add an sr-only copy while animated segments are hidden from assistive technology; line mode does not add that copy.",
+      "motionAndInteraction": "Motion variants start hidden, stagger into visible, and reverse stagger on exit. Default reveal staggers by 0.03s/character, 0.05s/word, or 0.1s/line; base segment duration is 0.3s. delay, speedReveal, speedSegment, containerTransition, segmentTransition, and caller variants control sequencing. trigger=false removes the animated element through AnimatePresence; exit styling is customizable. No hover/click input is built in.",
+      "variantComparison": "All 8 examples compared: per-character fade; per-word blur; per-word slide heading; per-line clipped vertical reveal; custom per-character rotation/blur with staged delays; custom repeating enter/exit every 2s; per-word random color/position/rotation spring; and a slower fade-in-blur speed tuning. The line wrapper and sr-only behavior differ from word/character modes.",
+      "propsAndDefaults": "children is a string; per=word, as=p, preset=fade, delay=0, speedReveal=1, speedSegment=1, trigger=true. Presets are blur|fade-in-blur|scale|fade|slide. Custom container/item variants and separate transition props override defaults. Supports start/complete callbacks, style, className, and segmentWrapperClassName.",
+      "dependenciesAndAssets": "motion/react and project cn utility; examples use no required media. Dynamic element type is chosen from the as prop.",
+      "limitations": "No reduced-motion branch. Character splitting uses UTF-16 string splitting and may split complex graphemes/emoji. Line segmentation only follows explicit newline characters, not measured wrapping. Trigger toggling remounts/exits content; source provides no replay-on-scroll helper. Random example color is generated during render and is illustrative.",
+      "flozioFit": "Conditional fit for a short hero phrase, onboarding step heading, or progressive empty-state message where staged disclosure supports the hierarchy.",
+      "fitRationale": "Avoid animating long paragraphs or every headline; the character mode creates many nodes and blur/scale effects compete with product clarity.",
+      "tags": [
+        "text",
+        "stagger",
+        "word-reveal",
+        "character-reveal",
+        "line-reveal",
+        "blur",
+        "fade",
+        "slide",
+        "heading",
+        "onboarding"
+      ],
+      "evidence": "Direct review of pinned components/core/text-effect.tsx and every mapped example source (text-effect-custom-delay, text-effect-exit, text-effect-line, text-effect-per-char, text-effect-per-word, text-effect-preset, text-effect-speed, text-effect-variants) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "text-loop",
+      "title": "Text Loop",
+      "officialDescription": "A component that cycles through different text phrases with animations.",
+      "documentationUrl": "https://motion-primitives.com/docs/text-loop",
+      "registryUrl": "https://motion-primitives.com/c/text-loop.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/text-loop.tsx",
+          "sha256": "073105bf91802dc83d63cfae538544d78b1bc227f76c5eba91c0ce3385fdd7c6",
+          "bytes": 1836,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/text-loop.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "text-loop-basic",
+          "title": "text-loop-basic",
+          "description": "Basic implementation of the text loop animation.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-loop/text-loop-basic.tsx",
+              "sha256": "c853ec5fd72c530375fffab3298f339a1e606ebc35d5a62d6051a6a7ac8c8fbc",
+              "bytes": 336,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-loop/text-loop-basic.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-loop/text-loop-basic.tsx"
+        },
+        {
+          "name": "text-loop-custom-variants-transition",
+          "title": "text-loop-custom-variants-transition",
+          "description": "Text loop with custom transition variants and animations.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-loop/text-loop-custom-variants-transition.tsx",
+              "sha256": "2cd5d672f198f480c2c949dacbd0c12b86ff44db6566ef704ac531296417e297",
+              "bytes": 1045,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-loop/text-loop-custom-variants-transition.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-loop/text-loop-custom-variants-transition.tsx"
+        },
+        {
+          "name": "text-loop-on-index",
+          "title": "text-loop-on-index",
+          "description": "Text loop with index-based animations and transitions.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-loop/text-loop-on-index.tsx",
+              "sha256": "d83341288074b7e880d5b34f65a1328e60e90bdd2c847d2a8f00cc40ccc8c58c",
+              "bytes": 1200,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-loop/text-loop-on-index.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-loop/text-loop-on-index.tsx"
+        }
+      ],
+      "publishedExampleCount": 3,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "An inline, nowrap phrase slot that displays one child at a time in a fixed relative wrapper. Default replacement moves the outgoing phrase up 20px and the incoming phrase up from 20px while fading.",
+      "motionAndInteraction": "A setInterval advances cyclically every 2 seconds by default; AnimatePresence keys each item by index, animating exit and enter. Interval cleanup occurs when dependencies change/unmount. Custom variants and Motion transitions support vertical/3D rotation/blur and spring movement. trigger=false stops the timer but leaves the current item rendered. onIndexChange fires inside the state updater.",
+      "variantComparison": "All 3 examples compared: four assistant prompt suggestions with default y/fade; four audience words within a sentence using a strong spring and blur/rotateX; and two music-track lines switching every 2.5s with direction changing from the index callback plus an inline icon.",
+      "propsAndDefaults": "children is a ReactNode array; interval=2 seconds; transition={duration:0.3}; trigger=true; mode=popLayout; optional variants, className, onIndexChange. Child collection is normalized with Children.toArray.",
+      "dependenciesAndAssets": "motion/react and cn; one example uses lucide-react Music icon. Content is supplied by caller.",
+      "limitations": "No pause-on-hover/focus, manual navigation, or reduced-motion path. An empty children array produces an invalid modulo/index case. Children identity/length changes reset the timer through effect dependencies; interval keeps cycling even when text is not visible.",
+      "flozioFit": "Conditional fit for one short, truthful rotating example or changing prompt in a real workflow; not suitable for rotating product claims or user-critical instructions.",
+      "fitRationale": "Automatic copy rotation can reduce readability and control; use a slow interval, allow reduced-motion handling at integration level, and keep the surrounding sentence stable.",
+      "tags": [
+        "text",
+        "rotating-copy",
+        "timer",
+        "loop",
+        "phrase-slot",
+        "hero",
+        "prompt",
+        "automatic-transition"
+      ],
+      "evidence": "Direct review of pinned components/core/text-loop.tsx and every mapped example source (text-loop-basic, text-loop-custom-variants-transition, text-loop-on-index) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "text-morph",
+      "title": "Text Morph",
+      "officialDescription": "A component that morphs between different text strings with smooth transitions.",
+      "documentationUrl": "https://motion-primitives.com/docs/text-morph",
+      "registryUrl": "https://motion-primitives.com/c/text-morph.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/text-morph.tsx",
+          "sha256": "ba9f413805a59ccbdbf3d84964182b13b24e6921f44c405f6453700f2d018142",
+          "bytes": 1914,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/text-morph.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "glow-effect-card-mode",
+          "title": "glow-effect-card-mode",
+          "description": "Card with various glow effect modes and customization.",
+          "dependencies": [
+            "motion"
+          ],
+          "sourceFiles": [
+            {
+              "path": "app/docs/glow-effect/glow-effect-card-mode.tsx",
+              "sha256": "572e60c7d473317dbba7b640b205cc7a470e0fde240e54f88f37b544b7afe4fc",
+              "bytes": 1637,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/glow-effect/glow-effect-card-mode.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/glow-effect/glow-effect-card-mode.tsx"
+        },
+        {
+          "name": "text-morph-button",
+          "title": "text-morph-button",
+          "description": "Button with morphing text animations on interaction.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-morph/text-morph-button.tsx",
+              "sha256": "5b1c50b3831c3c5ed56158290b36fb857c0a6efa7dbc445251af65a338afad1d",
+              "bytes": 608,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-morph/text-morph-button.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-morph/text-morph-button.tsx"
+        },
+        {
+          "name": "text-morph-input",
+          "title": "text-morph-input",
+          "description": "Input field with morphing text placeholder animations.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-morph/text-morph-input.tsx",
+              "sha256": "a325b9131d9de6539c721656f153a285a4af89608ed9a38944cf5b048d924d91",
+              "bytes": 793,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-morph/text-morph-input.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-morph/text-morph-input.tsx"
+        }
+      ],
+      "publishedExampleCount": 3,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "A semantic caller-selected element containing one inline span per character. Characters share stable layout IDs based on case-folded character occurrence, so matching letters can retain identity and move through layout while unmatched characters fade in/out. A full aria-label preserves the current phrase.",
+      "motionAndInteraction": "AnimatePresence in popLayout mode animates character additions/removals. Default opacity-only variants use a spring (stiffness 280, damping 18, mass 0.3); layoutId allows Motion shared-layout interpolation for repeated characters. The component itself does not choose when text changes; button/input examples drive it.",
+      "variantComparison": "All 3 examples compared: a pill button toggling Continue/Confirm; a live text input changing Craft to arbitrary typed text; and a combined glow-effect card example that exercises text morph alongside a second component. The latter is cross-library in the example map and is counted once in library-wide example totals.",
+      "propsAndDefaults": "children is a string; as=p; optional className/style/variants/transition. `useId` scopes character identity. Repeated letters are disambiguated by per-character case-insensitive counts; spaces render as nonbreaking spaces.",
+      "dependenciesAndAssets": "motion/react, React useMemo/useId, cn utility; no external assets.",
+      "limitations": "No reduced-motion branch. Character reconciliation is case-insensitive and based on per-letter occurrence rather than semantic edit distance, so complex rewrites can remap positions unexpectedly. UTF-16 splitting can separate grapheme clusters. Caller must supply an appropriately sized container for phrase length changes.",
+      "flozioFit": "Useful for a concise status label or button state changing between a small number of real states; conditional for live search/result text.",
+      "fitRationale": "Do not use to obscure controls or make rapidly changing text difficult to track; keep a stable accessible label and account for changing width.",
+      "tags": [
+        "text",
+        "character-morph",
+        "layout-animation",
+        "button-state",
+        "live-text",
+        "status",
+        "label"
+      ],
+      "evidence": "Direct review of pinned components/core/text-morph.tsx and every mapped example source (glow-effect-card-mode, text-morph-button, text-morph-input) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "text-roll",
+      "title": "Text Roll",
+      "officialDescription": "A component that animates text with a rolling effect.",
+      "documentationUrl": "https://motion-primitives.com/docs/text-roll",
+      "registryUrl": "https://motion-primitives.com/c/text-roll.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/text-roll.tsx",
+          "sha256": "61d335da143a92a10cbcd2cdc222647181bb06f706241a912bb1f0d0be9bdd5e",
+          "bytes": 2963,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/text-roll.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "text-roll-basic",
+          "title": "text-roll-basic",
+          "description": "Basic implementation of the text roll animation effect.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-roll/text-roll-basic.tsx",
+              "sha256": "a1bbe7de657571e5d32e999def708897e923772e99f1b30a796d48357d9d2d95",
+              "bytes": 221,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-roll/text-roll-basic.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-roll/text-roll-basic.tsx"
+        },
+        {
+          "name": "text-roll-custom-transition-delay",
+          "title": "text-roll-custom-transition-delay",
+          "description": "Text roll animation with custom transition delays.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-roll/text-roll-custom-transition-delay.tsx",
+              "sha256": "1ce337821942168ba7c659ceadc4106a1b2fe210c36140c0f1c5de2cebbcc2af",
+              "bytes": 669,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-roll/text-roll-custom-transition-delay.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-roll/text-roll-custom-transition-delay.tsx"
+        },
+        {
+          "name": "text-roll-custom-variants",
+          "title": "text-roll-custom-variants",
+          "description": "Text roll with custom animation variants.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-roll/text-roll-custom-variants.tsx",
+              "sha256": "93ab0829f7d68a7dc8b9709899ebbeaca925cc5d5c136f58e66736b167d83e05",
+              "bytes": 561,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-roll/text-roll-custom-variants.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-roll/text-roll-custom-variants.tsx"
+        }
+      ],
+      "publishedExampleCount": 3,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "Each character occupies an inline perspective wrapper with two absolutely overlaid faces and an invisible sizing glyph; the text rolls as one face rotates away and another rotates into place. An sr-only phrase supplies readable text.",
+      "motionAndInteraction": "Default enter rotates 0→90deg around the upper quarter; exit starts at 90deg and rotates back to 0 around its lower edge, creating a per-letter flip. Enter delay is index*0.1s; exit is index*0.1+0.2s; each lasts 0.5s with easeIn. Caller controls per-character delays, duration, transition, variants and completion callback (attached to the final character’s exit face).",
+      "variantComparison": "All 3 examples compared: default character roll; custom vertical movement with 0.3s duration and 0.05s stagger; and a custom rotateX plus blur treatment. All use the same dual-face sizing and staggered character structure.",
+      "propsAndDefaults": "children string; duration=0.5; default getEnterDelay(i)=i*0.1 and getExitDelay(i)=i*0.1+0.2; transition easeIn; variants provide enter/exit initial and animate values; optional className and onAnimationComplete.",
+      "dependenciesAndAssets": "motion/react; no assets or helper dependencies.",
+      "limitations": "No reduced-motion or trigger/state handling: it animates on mount and does not itself respond to changed text. Empty strings never call completion. UTF-16 splitting can split graphemes. Inline width is content-driven; use clipping/height control when faces move vertically.",
+      "flozioFit": "Conditional for a brief one-time reveal of a short label or heading; not a default choice for ordinary text updates.",
+      "fitRationale": "The per-character 3D flip is attention-grabbing and can cause visual noise; prefer simpler state feedback for frequent updates.",
+      "tags": [
+        "text",
+        "3d-flip",
+        "character-stagger",
+        "reveal",
+        "heading",
+        "label",
+        "entrance-animation"
+      ],
+      "evidence": "Direct review of pinned components/core/text-roll.tsx and every mapped example source (text-roll-basic, text-roll-custom-transition-delay, text-roll-custom-variants) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "text-scramble",
+      "title": "Text Scramble",
+      "officialDescription": "A component that creates a scrambling text effect during transitions.",
+      "documentationUrl": "https://motion-primitives.com/docs/text-scramble",
+      "registryUrl": "https://motion-primitives.com/c/text-scramble.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/text-scramble.tsx",
+          "sha256": "82c871355f351232f4fa3c3be96a96ceeb2b0aa321977d681dbb9707e485ace3",
+          "bytes": 2085,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/text-scramble.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "text-scramble-basic",
+          "title": "text-scramble-basic",
+          "description": "Basic implementation of the text scramble effect.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-scramble/text-scramble-basic.tsx",
+              "sha256": "4295a4a66536f42fffe1a72ad64d16fa43a6e8b21c7a3762f1253b8ceb06d74a",
+              "bytes": 229,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-scramble/text-scramble-basic.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-scramble/text-scramble-basic.tsx"
+        },
+        {
+          "name": "text-scramble-custom-char-duration",
+          "title": "text-scramble-custom-char-duration",
+          "description": "Text scramble with custom character animation durations.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-scramble/text-scramble-custom-char-duration.tsx",
+              "sha256": "2e0a14eb5b21827322a297b212c8db0c73cc4339102775aaf64a62f25fa3a8a1",
+              "bytes": 311,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-scramble/text-scramble-custom-char-duration.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-scramble/text-scramble-custom-char-duration.tsx"
+        },
+        {
+          "name": "text-scramble-custom-trigger",
+          "title": "text-scramble-custom-trigger",
+          "description": "Text scramble with custom trigger mechanisms.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-scramble/text-scramble-custom-trigger.tsx",
+              "sha256": "91f2feec3d408031aa58ac170709bc7e270c64ff6811419ca5c785b5330e6abd",
+              "bytes": 689,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-scramble/text-scramble-custom-trigger.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-scramble/text-scramble-custom-trigger.tsx"
+        }
+      ],
+      "publishedExampleCount": 3,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "Renders text in a configurable motion-capable element, replacing unsettled non-space characters with random glyphs until the original characters resolve from left to right. Spaces remain fixed.",
+      "motionAndInteraction": "On trigger=true, an interval runs at speed=0.04s steps for duration=0.8s. Progress resolves characters from the start; random characters come from uppercase/lowercase letters and digits by default. Completion clears the interval, restores canonical children, clears animating state, and calls callback. A custom character set, speed, duration and trigger are supported.",
+      "variantComparison": "All 3 examples compared: default monospace text; “Generating the interface…” using only period/space characters for 1.2s; and a link that toggles trigger on hover, scrambles at 0.01s steps, then resets trigger on completion.",
+      "propsAndDefaults": "children string; duration=0.8s, speed=0.04s, characterSet A-Z/a-z/0-9, as=p, trigger=true. Accepts MotionProps plus className and onScrambleComplete.",
+      "dependenciesAndAssets": "motion/react and React interval state; no assets.",
+      "limitations": "No reduced-motion branch or stable aria-hidden/sr-only text while scrambling. Effect only watches trigger, so changing children with trigger held true does not automatically restart. Interval has no effect cleanup on unmount, though it stops at duration. A nonpositive speed is unsafe; short duration/speed may yield few steps.",
+      "flozioFit": "Conditional for a short, noncritical progress label when a real generation task is running; never imply that an operation is actually generating unless it is.",
+      "fitRationale": "The cryptographic look suggests computation/security and can make text temporarily unreadable; avoid marketing-only use and respect reduced motion in integration.",
+      "tags": [
+        "text",
+        "scramble",
+        "random-glyphs",
+        "progress-state",
+        "generation",
+        "hover-trigger",
+        "status"
+      ],
+      "evidence": "Direct review of pinned components/core/text-scramble.tsx and every mapped example source (text-scramble-basic, text-scramble-custom-char-duration, text-scramble-custom-trigger) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "text-shimmer",
+      "title": "Text Shimmer",
+      "officialDescription": "A component that applies a shimmering effect to text.",
+      "documentationUrl": "https://motion-primitives.com/docs/text-shimmer",
+      "registryUrl": "https://motion-primitives.com/c/text-shimmer.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/text-shimmer.tsx",
+          "sha256": "017a64a7b751c91b23e3faa095a535cb38c98658fd4bf8847e6d5234226f148a",
+          "bytes": 1792,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/text-shimmer.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "text-shimmer-basic",
+          "title": "text-shimmer-basic",
+          "description": "Basic implementation of the text shimmer effect.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-shimmer/text-shimmer-basic.tsx",
+              "sha256": "78cf0dc99105289a4efc94ad5d0c0ad7de812d053ef116ed5c69d86f887f4eea",
+              "bytes": 232,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-shimmer/text-shimmer-basic.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-shimmer/text-shimmer-basic.tsx"
+        },
+        {
+          "name": "text-shimmer-color",
+          "title": "text-shimmer-color",
+          "description": "Text shimmer with custom color configurations.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-shimmer/text-shimmer-color.tsx",
+              "sha256": "0bfb9584a717466dfa7dd69c24daf6144e615e5c7e915f380ba309ea058069a3",
+              "bytes": 430,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-shimmer/text-shimmer-color.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-shimmer/text-shimmer-color.tsx"
+        }
+      ],
+      "publishedExampleCount": 2,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "Inline text uses transparent glyph fill clipped to layered backgrounds: a muted base color under a contrasting narrow gradient beam. Theme defaults use zinc gray/black in light mode and gray/white in dark mode; CSS variables allow caller colors.",
+      "motionAndInteraction": "Motion continuously shifts background-position from right to left in a linear, infinite repeat over duration=2s. Beam width scales from text length times spread=2. No interaction or pause/trigger API.",
+      "variantComparison": "Both examples compared: monospace “Generating code…” at 1s and a blue custom light/dark base/highlight palette at 1.2s. They change speed/color only.",
+      "propsAndDefaults": "children string; as=p; duration=2s; spread=2 multiplied by character count; className customizes element. Text length and spread set CSS --spread.",
+      "dependenciesAndAssets": "motion/react, cn utility, Tailwind background clipping utilities; no assets.",
+      "limitations": "Infinite animation has no reduced-motion, visibility pause, or trigger control. Requires background-clip:text and CSS custom-property support. Length-based beam assumes simple character count; very long copy produces a broad beam.",
+      "flozioFit": "Suitable as a restrained loading-state accent on a short label when work is genuinely pending.",
+      "fitRationale": "Do not use as permanent headline decoration; continuous contrast movement distracts and can imply loading.",
+      "tags": [
+        "text",
+        "shimmer",
+        "infinite-loop",
+        "loading-state",
+        "gradient",
+        "color-customization"
+      ],
+      "evidence": "Direct review of pinned components/core/text-shimmer.tsx and every mapped example source (text-shimmer-basic, text-shimmer-color) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "text-shimmer-wave",
+      "title": "Text Shimmer Wave",
+      "officialDescription": "A component that creates a wave-like shimmer effect on text.",
+      "documentationUrl": "https://motion-primitives.com/docs/text-shimmer-wave",
+      "registryUrl": "https://motion-primitives.com/c/text-shimmer-wave.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/text-shimmer-wave.tsx",
+          "sha256": "b30984d144d6c719df08492f8d142bfef52f0a7f29b31cac225fb6bd54bf0b27",
+          "bytes": 2423,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/text-shimmer-wave.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "text-shimmer-wave-basic",
+          "title": "text-shimmer-wave-basic",
+          "description": "Basic implementation of the wave-based text shimmer effect.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-shimmer-wave/text-shimmer-wave-basic.tsx",
+              "sha256": "e34a48a8b3fde8b4213deff10f5a9c372466c756487cacdeda596130659b0ee7",
+              "bytes": 253,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-shimmer-wave/text-shimmer-wave-basic.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-shimmer-wave/text-shimmer-wave-basic.tsx"
+        },
+        {
+          "name": "text-shimmer-wave-color",
+          "title": "text-shimmer-wave-color",
+          "description": "Wave-based text shimmer with custom color configurations.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/text-shimmer-wave/text-shimmer-wave-color.tsx",
+              "sha256": "e782d9da367992ac04a25604a155ff8a1394f776635324f975f7a3107f5dd2e3",
+              "bytes": 414,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/text-shimmer-wave/text-shimmer-wave-color.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/text-shimmer-wave/text-shimmer-wave-color.tsx"
+        }
+      ],
+      "publishedExampleCount": 2,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "A line of individual inline characters appears in perspective and travels through a 3D wave: each glyph moves in z/x/y, scales, rotates around Y, and changes from base to highlight color, then returns.",
+      "motionAndInteraction": "Each character loops independently with easeInOut. Delay is index*duration/spread/characterCount; loop duration defaults 1s, then repeatDelay=(characterCount*0.05)/spread. Defaults: z+10, x+2, y-2, scale to1.1, rotateY+10deg. Caller transition overrides defaults. No trigger or pause.",
+      "variantComparison": "Both examples compared: basic monospace “Generating code…” and blue “Creating the perfect dish…” with spread=1, zDistance=1, scaleDistance=1.1 and rotateYDistance=20; colors are CSS-variable overrides.",
+      "propsAndDefaults": "children string; as=p; duration=1, zDistance=10, xDistance=2, yDistance=-2, spread=1, scaleDistance=1.1, rotateYDistance=10; optional transition, className. Character delay and repeat delay are derived from length/spread.",
+      "dependenciesAndAssets": "motion/react and cn; Tailwind perspective/transform-style; no assets.",
+      "limitations": "Infinite per-character motion with no reduced-motion/trigger control. spread=0 makes delay/repeat-delay calculations invalid; large strings create many simultaneously animated spans. UTF-16 splitting can break emoji/graphemes.",
+      "flozioFit": "Conditional for a short, genuine progress or creation-state label; useful for an editorial demo only when motion is intentionally prominent.",
+      "fitRationale": "The 3D wave is more decorative than the simpler shimmer and should not sit on long copy or persistent navigation.",
+      "tags": [
+        "text",
+        "wave",
+        "3d-character-motion",
+        "infinite-loop",
+        "loading-state",
+        "gradient",
+        "color-customization"
+      ],
+      "evidence": "Direct review of pinned components/core/text-shimmer-wave.tsx and every mapped example source (text-shimmer-wave-basic, text-shimmer-wave-color) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "magnetic",
+      "title": "Magnetic",
+      "officialDescription": "A component that creates a magnetic attraction effect on hover.",
+      "documentationUrl": "https://motion-primitives.com/docs/magnetic",
+      "registryUrl": "https://motion-primitives.com/c/magnetic.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/magnetic.tsx",
+          "sha256": "0831f2afde1c5bd0cfa6fdc00c5fd7c7eb62ed3e680d122a52cecf9d689f3ecf",
+          "bytes": 3049,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/magnetic.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "magnetic-basic",
+          "title": "magnetic-basic",
+          "description": "Basic implementation of the magnetic attraction effect.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/magnetic/magnetic-basic.tsx",
+              "sha256": "73d9e49fa8d5452a7edc100834a4484d96fe0c08bcf483895f3c9c7a21314168",
+              "bytes": 495,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/magnetic/magnetic-basic.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/magnetic/magnetic-basic.tsx"
+        },
+        {
+          "name": "magnetic-nested",
+          "title": "magnetic-nested",
+          "description": "Nested magnetic elements with compound attraction effects.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/magnetic/magnetic-nested.tsx",
+              "sha256": "fe203433d27d82dd2bd09b56f48df95fc44535d9919fef77fbe8ac6572d79c92",
+              "bytes": 821,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/magnetic/magnetic-nested.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/magnetic/magnetic-nested.tsx"
+        }
+      ],
+      "publishedExampleCount": 2,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "Wraps children in a motion div that translates toward the pointer, with the greatest pull near the wrapped element center and linearly falling to zero at range.",
+      "motionAndInteraction": "A document-level mousemove listener measures pointer distance from element center; while active and distance≤range it sets x/y = pointer delta × intensity × (1-distance/range), then Motion springs follow. actionArea=self toggles on wrapper hover; parent listens on immediate parent enter/leave; global stays active. Default spring stiffness26.7/damping4.1/mass0.2.",
+      "variantComparison": "Both examples compared: self-hover attraction to an icon/button and parent activation so nested objects move while hovering a larger card. They use the same force curve with different wrapper range/intensity composition.",
+      "propsAndDefaults": "children; intensity=0.6; range=100px; actionArea=self|parent|global; optional springOptions. Translation is applied to entire wrapper.",
+      "dependenciesAndAssets": "motion/react MotionValues/springs; no assets.",
+      "limitations": "Mouse-only (not pointer/touch), no reduced-motion or focus activation, and global mode tracks document mouse across the page. Parent mode only observes immediate parent. All instances attach document mousemove listeners. Animated movement can move the hit target itself.",
+      "flozioFit": "Conditional for a single prominent desktop CTA or playful canvas interaction where pointer attraction is meaningful.",
+      "fitRationale": "Avoid on controls requiring stable pointer targets, on mobile layouts, or in bulk; retain standard keyboard focus affordance.",
+      "tags": [
+        "magnetic",
+        "pointer-attraction",
+        "spring",
+        "hover",
+        "desktop",
+        "cta",
+        "interactive-canvas"
+      ],
+      "evidence": "Direct review of pinned components/core/magnetic.tsx and every mapped example source (magnetic-basic, magnetic-nested) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "morphing-dialog",
+      "title": "Morphing Dialog",
+      "officialDescription": "A dialog that morphs from its trigger element with smooth transitions.",
+      "documentationUrl": "https://motion-primitives.com/docs/morphing-dialog",
+      "registryUrl": "https://motion-primitives.com/c/morphing-dialog.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/morphing-dialog.tsx",
+          "sha256": "b6536d4643d20edd1d667120775ce507f23f97d36b9b91d63bf92546517a2ea6",
+          "bytes": 10280,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/morphing-dialog.tsx"
+        },
+        {
+          "path": "hooks/useClickOutside.tsx",
+          "sha256": "ea7754c459d4ca6c36fa28baf1624c3df73b28bf857d455c033990d829cd6ec5",
+          "bytes": 781,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/hooks/useClickOutside.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "morphing-dialog-basic-1",
+          "title": "morphing-dialog-basic-1",
+          "description": "Basic implementation of the morphing dialog effect.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/morphing-dialog/morphing-dialog-basic-1.tsx",
+              "sha256": "31e398580adf636fd57a464453a715394b65a23d4797e1c3f6c10d06655e1636",
+              "bytes": 4504,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/morphing-dialog/morphing-dialog-basic-1.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/morphing-dialog/morphing-dialog-basic-1.tsx"
+        },
+        {
+          "name": "morphing-dialog-basic-2",
+          "title": "morphing-dialog-basic-2",
+          "description": "Alternative implementation of the morphing dialog with different animations.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/morphing-dialog/morphing-dialog-basic-2.tsx",
+              "sha256": "148138438bb8a15956ea3fca1b7f42a3c06ac37fc83fde47d8a77a5f200cf05d",
+              "bytes": 4825,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/morphing-dialog/morphing-dialog-basic-2.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/morphing-dialog/morphing-dialog-basic-2.tsx"
+        },
+        {
+          "name": "morphing-dialog-image",
+          "title": "morphing-dialog-image",
+          "description": "Morphing dialog that transitions from an image to a full dialog.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/morphing-dialog/morphing-dialog-image.tsx",
+              "sha256": "05b8078982b26b5328392daa768aa2930925b2f142ecd5ae837ce1088b2daa12",
+              "bytes": 1844,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/morphing-dialog/morphing-dialog-image.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/morphing-dialog/morphing-dialog-image.tsx"
+        }
+      ],
+      "publishedExampleCount": 3,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "A compound dialog whose trigger and panel share a Motion layoutId, allowing a trigger card/image/title to expand into a centered modal. Fixed dim blurred backdrop fades in, while shared image/title/subtitle IDs preserve geometry across states.",
+      "motionAndInteraction": "Click and Enter/Space toggle state. Portal renders backdrop/content under body; Escape closes, click outside container closes, and a document keydown handler cycles Tab between first/last focusable items. Opening focuses first found focusable. The attempted return-focus ref is not wired: Trigger accepts its own triggerRef but does not populate the provider ref read by Content. Body overflow-hidden is toggled. Motion layout drives morph; global MotionConfig applies caller transition; exit presence animates away.",
+      "variantComparison": "All 3 examples compared: basic morphing card; alternate card/content composition; and image-led card using a shared image layoutId so photo expands into dialog. Content and image are caller data.",
+      "propsAndDefaults": "MorphingDialog wraps provider with optional transition; Trigger accepts children/className/style/triggerRef; Content accepts className/style; Container portals; Title/Subtitle/Description support layoutId animation; Description can disable layout animation or pass variants; Image needs src/alt; Close accepts variants. Initially closed.",
+      "dependenciesAndAssets": "motion/react shared layout, React portal, useClickOutside local hook, lucide-react XIcon; image example uses remote photo.",
+      "limitations": "No reduced-motion path. Focus trap only works if both first/last focusables exist and does not account for dynamically changing focusables; global key handler exists while component is mounted. Body scroll class can conflict with other overlays. Trigger has generated aria-label rather than caller label. DialogContent aria-labelledby expects a `motion-ui-morphing-dialog-title-*` id, but MorphingDialogTitle does not set it, so the title association is missing; return-focus ref is likewise unwired. Examples include remote/fictional content.",
+      "flozioFit": "Strong conditional fit for opening a real task/project card into richer details where shared imagery or geometry helps preserve context.",
+      "fitRationale": "Add a visible, meaningful title and close control; this custom modal needs integration review for labeling, focus return, nested overlays, and concurrent body scroll state.",
+      "tags": [
+        "morphing-dialog",
+        "shared-layout",
+        "modal",
+        "portal",
+        "image-expansion",
+        "focus-loop",
+        "task-details"
+      ],
+      "evidence": "Direct review of pinned components/core/morphing-dialog.tsx, hooks/useClickOutside.tsx and every mapped example source (morphing-dialog-basic-1, morphing-dialog-basic-2, morphing-dialog-image) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "morphing-popover",
+      "title": "Morphing Popover",
+      "officialDescription": "A popover component that morphs from its trigger with fluid animations.",
+      "documentationUrl": "https://motion-primitives.com/docs/morphing-popover",
+      "registryUrl": "https://motion-primitives.com/c/morphing-popover.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/morphing-popover.tsx",
+          "sha256": "f0802888849403bad7a55b5ebb33dd6e791a7c9727774db93f3db3cef01f0e45",
+          "bytes": 5658,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/morphing-popover.tsx"
+        },
+        {
+          "path": "hooks/useClickOutside.tsx",
+          "sha256": "ea7754c459d4ca6c36fa28baf1624c3df73b28bf857d455c033990d829cd6ec5",
+          "bytes": 781,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/hooks/useClickOutside.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "morphing-popover-basic",
+          "title": "morphing-popover-basic",
+          "description": "Basic implementation of the morphing popover component.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/morphing-popover/morphing-popover-basic.tsx",
+              "sha256": "0e9df48cc42d5d821e7aec4cd7d14c2ba5fe1e954e49c606a7c98902f499461a",
+              "bytes": 2567,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/morphing-popover/morphing-popover-basic.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/morphing-popover/morphing-popover-basic.tsx"
+        },
+        {
+          "name": "morphing-popover-custom-transition-variants",
+          "title": "morphing-popover-custom-transition-variants",
+          "description": "Morphing popover with custom transition variants and animations.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/morphing-popover/morphing-popover-custom-transition-variants.tsx",
+              "sha256": "9a435f9702edb3c8d7d0ba20177810da88e0022fde12e02f75213cfd3d6204b8",
+              "bytes": 2947,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/morphing-popover/morphing-popover-custom-transition-variants.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/morphing-popover/morphing-popover-custom-transition-variants.tsx"
+        },
+        {
+          "name": "morphing-popover-textarea",
+          "title": "morphing-popover-textarea",
+          "description": "Morphing popover integrated with a textarea input.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/morphing-popover/morphing-popover-textarea.tsx",
+              "sha256": "a75b66c5708202d0857ca34e4db63526545855e2ec52199d0aba9181bec823c2",
+              "bytes": 3363,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/morphing-popover/morphing-popover-textarea.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/morphing-popover/morphing-popover-textarea.tsx"
+        }
+      ],
+      "publishedExampleCount": 3,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "A relative trigger/content pair that shares layoutId and springs from compact trigger geometry into a bordered, shadowed popover surface. Default spring bounce0.1/duration0.4; caller controls content styles and variants.",
+      "motionAndInteraction": "Trigger opens; content mounts with AnimatePresence and shared layout. Outside mousedown/touchstart closes; Escape closes. Controlled `open`/defaultOpen/onOpenChange supported. Trigger exposes aria-expanded/controls; content role=dialog aria-modal=true. MotionConfig provides shared spring.",
+      "variantComparison": "All 3 examples compared: basic expanded card; custom transition/variants; and textarea content, showing form field use. The textarea example supplies its own content and does not change underlying state model.",
+      "propsAndDefaults": "defaultOpen=false, optional controlled open/onOpenChange, transition spring, variants/className and div props. Trigger supports asChild and motion button props; Content accepts motion div props/className. `asChild` clones via motion.create.",
+      "dependenciesAndAssets": "motion/react, useClickOutside local hook, cn; no external asset dependency.",
+      "limitations": "Despite dialog semantics, no portal, backdrop, focus trap, auto-focus or focus return. No explicit close control except outside/Escape. asChild trigger installs onClick= open and does not compose existing child onClick; content stays absolutely positioned within relative wrapper and may clip/overflow. No reduced-motion branch.",
+      "flozioFit": "Fits a compact preview or small inline editor anchored to a real object/action, especially textarea-based notes.",
+      "fitRationale": "Use a full dialog for lengthy/important workflows; check clipping and focus behavior before using forms.",
+      "tags": [
+        "morphing-popover",
+        "shared-layout",
+        "popover",
+        "inline-editor",
+        "textarea",
+        "outside-click",
+        "escape"
+      ],
+      "evidence": "Direct review of pinned components/core/morphing-popover.tsx, hooks/useClickOutside.tsx and every mapped example source (morphing-popover-basic, morphing-popover-custom-transition-variants, morphing-popover-textarea) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "dock",
+      "title": "Dock",
+      "officialDescription": "A macOS-style dock component with scaling and movement effects.",
+      "documentationUrl": "https://motion-primitives.com/docs/dock",
+      "registryUrl": "https://motion-primitives.com/c/dock.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/dock.tsx",
+          "sha256": "c200860fe8909b6c6b44de5a195b77477b50d46283bd81f6b75855fd695e0e4e",
+          "bytes": 5851,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/dock.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "apple-style-dock",
+          "title": "apple-style-dock",
+          "description": "macOS-style dock with scaling and movement effects.",
+          "dependencies": [
+            "motion"
+          ],
+          "sourceFiles": [
+            {
+              "path": "app/docs/dock/apple-style-dock.tsx",
+              "sha256": "114d6ea9f60dcc91aaf3f815c19d39402b68acb066b651d8cfe915c30572a02b",
+              "bytes": 1828,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/dock/apple-style-dock.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/dock/apple-style-dock.tsx"
+        }
+      ],
+      "publishedExampleCount": 1,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "A horizontal bottom-aligned row of icon items in a rounded quiet surface. Pointer proximity magnifies each item width and scales its icon to half the current width; item label rises/fades above hover/focus target. Outer container grows vertically to fit magnification.",
+      "motionAndInteraction": "Dock tracks mouseX and an isHovered MotionValue; per item distance maps from ±150px to width40..80px, spring mass0.1/stiffness150/damping12. Hover/focus toggles item label; label opacity/y transition lasts0.2s. Dock item is tabIndex0 role=button and can accept onClick.",
+      "variantComparison": "One published Apple-style dock example with seven navigation icons/labels; custom Dock, DockItem, DockIcon and DockLabel composition. No alternate public flavor.",
+      "propsAndDefaults": "Dock distance=150, magnification=80, panelHeight=64, spring as above; DockItem children/className/onClick; DockIcon and DockLabel children/className. Item width bottoms at40; dock maxHeight is max(128,magnification*1.5+4).",
+      "dependenciesAndAssets": "motion/react MotionValues/transforms/springs, React context/cloneElement, cn; example icons from lucide-react.",
+      "limitations": "Hover magnification has no touch path. Keyboard focus toggles label but no visible selected state; role=button does not implement Enter/Space handling and href data in example is unused. Example navigation labels point to # and are only illustrative. No reduced-motion or responsive alternative.",
+      "flozioFit": "Could fit a compact in-app launcher/navigation rail only if Flozio product actually has that navigation pattern.",
+      "fitRationale": "Do not place a floating macOS-like dock on the marketing homepage; use semantic links and explicit touch targets if adapted.",
+      "tags": [
+        "dock",
+        "magnification",
+        "hover-navigation",
+        "icon-launcher",
+        "floating-toolbar",
+        "focus-label"
+      ],
+      "evidence": "Direct review of pinned components/core/dock.tsx and every mapped example source (apple-style-dock) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "glow-effect",
+      "title": "Glow Effect",
+      "officialDescription": "A component that creates a glowing effect on elements based on cursor movement.",
+      "documentationUrl": "https://motion-primitives.com/docs/glow-effect",
+      "registryUrl": "https://motion-primitives.com/c/glow-effect.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/glow-effect.tsx",
+          "sha256": "3e480f15fe6b701bc0a96cd6101d3be6386664a69637677613964b0d92ccd0db",
+          "bytes": 3686,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/glow-effect.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "glow-effect-button",
+          "title": "glow-effect-button",
+          "description": "Button with interactive glow effect on hover.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/glow-effect/glow-effect-button.tsx",
+              "sha256": "4fb51ed105d2b32c7ec17de4c1be01a28adb2e964c78bb42be11132d6a855a79",
+              "bytes": 625,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/glow-effect/glow-effect-button.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/glow-effect/glow-effect-button.tsx"
+        },
+        {
+          "name": "glow-effect-card-background",
+          "title": "glow-effect-card-background",
+          "description": "Card with glow effect background that follows cursor movement.",
+          "dependencies": [
+            "motion"
+          ],
+          "sourceFiles": [
+            {
+              "path": "app/docs/glow-effect/glow-effect-card-background.tsx",
+              "sha256": "0c75d3fc1d98e206a83c8719ee99b0ee821394635c06c77ab57aa648c8ce0ff0",
+              "bytes": 1063,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/glow-effect/glow-effect-card-background.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/glow-effect/glow-effect-card-background.tsx"
+        },
+        {
+          "name": "glow-effect-card-mode",
+          "title": "glow-effect-card-mode",
+          "description": "Card with various glow effect modes and customization.",
+          "dependencies": [
+            "motion"
+          ],
+          "sourceFiles": [
+            {
+              "path": "app/docs/glow-effect/glow-effect-card-mode.tsx",
+              "sha256": "572e60c7d473317dbba7b640b205cc7a470e0fde240e54f88f37b544b7afe4fc",
+              "bytes": 1637,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/glow-effect/glow-effect-card-mode.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/glow-effect/glow-effect-card-mode.tsx"
+        }
+      ],
+      "publishedExampleCount": 3,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "An absolute pointer-events-none gradient layer that can sit behind a card. Six modes: rotating conic gradient, pulsing radial color/scale/opacity, breathing radial colors, conic color shift, horizontal color flow, and static multicolor gradient. Blur presets soften the edge.",
+      "motionAndInteraction": "Most modes animate continuously with infinite linear or mirrored color/scale sequences over duration5s; static mode is fixed. Caller’s Motion transition replaces the mode default. No built-in interaction; example toggles parent opacity over0.2s to reveal glow.",
+      "variantComparison": "Three component-linked examples compared: card background glow; static/caller palette setting; and cross-mapped card-mode example revealing colorShift glow behind a Submit/Submitting text-morph button. That composite example is cross-listed under TextMorph and counted once globally.",
+      "propsAndDefaults": "colors defaults to orange/green/blue/yellow; mode=rotate; blur=medium; scale=1; duration=5s; optional transition/style/className. Blur accepts number or softest/soft/medium/strong/stronger/strongest/none.",
+      "dependenciesAndAssets": "motion/react, cn, Tailwind blur/transform GPU classes; no assets.",
+      "limitations": "No reduced-motion or pause/visibility control for animated modes. `stronger` and `strongest` both map blur-xl. Empty colors produce malformed/incomplete gradients; duplicate colors affect flow indexing. Layer is absolute and assumes positioned parent/intentional clipping; always pointer-events none.",
+      "flozioFit": "Conditional accent for a meaningful active, focus, or loading state on one product preview; prefer static mode for calmer surface decoration.",
+      "fitRationale": "Continuous gradient movement can overwhelm product content; do not add it to every card or invent an action state.",
+      "tags": [
+        "glow",
+        "gradient",
+        "card-background",
+        "color-shift",
+        "pulse",
+        "blur",
+        "infinite-motion",
+        "loading-accent"
+      ],
+      "evidence": "Direct review of pinned components/core/glow-effect.tsx and every mapped example source (glow-effect-button, glow-effect-card-background, glow-effect-card-mode) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "image-comparison",
+      "title": "Image Comparison",
+      "officialDescription": "A component for comparing two images with an interactive slider.",
+      "documentationUrl": "https://motion-primitives.com/docs/image-comparison",
+      "registryUrl": "https://motion-primitives.com/c/image-comparison.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/image-comparison.tsx",
+          "sha256": "724cdc59efd05755f70357449a219de392fc6a6ed00ca73a258f74553449a1d9",
+          "bytes": 3753,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/image-comparison.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "image-comparison-basic",
+          "title": "image-comparison-basic",
+          "description": "Basic implementation of the image comparison component.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/image-comparison/image-comparison-basic.tsx",
+              "sha256": "360401fd90c0f096bb6fccbc7ac29c11a71ea1bea761883b76a37fec2c632e12",
+              "bytes": 643,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/image-comparison/image-comparison-basic.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/image-comparison/image-comparison-basic.tsx"
+        },
+        {
+          "name": "image-comparison-custom-slider",
+          "title": "image-comparison-custom-slider",
+          "description": "Image comparison with custom slider design and behavior.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/image-comparison/image-comparison-custom-slider.tsx",
+              "sha256": "be5a64474fceb227c8140201540dcf5cbfa45dd615c23136dd2b4d1fc5a49519",
+              "bytes": 860,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/image-comparison/image-comparison-custom-slider.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/image-comparison/image-comparison-custom-slider.tsx"
+        },
+        {
+          "name": "image-comparison-hover",
+          "title": "image-comparison-hover",
+          "description": "Image comparison that responds to hover interactions.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/image-comparison/image-comparison-hover.tsx",
+              "sha256": "c3ee854ac295cba56e97f40ff7fd888cf762090a6ea321bbc1fe6346d954a2ee",
+              "bytes": 675,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/image-comparison/image-comparison-hover.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/image-comparison/image-comparison-hover.tsx"
+        },
+        {
+          "name": "image-comparison-spring",
+          "title": "image-comparison-spring",
+          "description": "Image comparison with spring physics for smoother interactions.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/image-comparison/image-comparison-spring.tsx",
+              "sha256": "0d59bef91bda239450d368bacf44ae9ced1667ac6743763678b9295b95d5d570",
+              "bytes": 758,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/image-comparison/image-comparison-spring.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/image-comparison/image-comparison-spring.tsx"
+        }
+      ],
+      "publishedExampleCount": 4,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "A clipped pair of absolutely stacked object-cover images and a vertical draggable divider, initially centered at 50%. Left/right positions select opposite clip paths; caller supplies aspect ratio, images, labels, and divider handle.",
+      "motionAndInteraction": "Mouse drag (mousedown then move, mouseup/leave stop) and touch drag update position; enableHover=true instead tracks mouse movement without pressed state. Position is clamped 0..100 and feeds a spring MotionValue (default immediate, bounce0/duration0). Divider follows same value. Four examples include basic drag, custom handle, hover-follow, and spring-hover.",
+      "variantComparison": "All 4 examples compared: default drag composition, custom slider/handle, hover-reveal, and hover with bounce spring plus translucent divider. All use two supplied assets and alt text; published images compare light/dark documentation themes.",
+      "propsAndDefaults": "enableHover=false; slider starts 50%; springOptions default {bounce:0,duration:0}. Image requires src/alt/position=left|right. Slider accepts className and children; wrapper className sets geometry.",
+      "dependenciesAndAssets": "motion/react useSpring/useTransform, cn; official examples use local mp_dark.png/mp_light.png assets.",
+      "limitations": "No keyboard slider semantics, ARIA value/current position, pointer capture, preventDefault touch behavior, or reduced-motion branch. ImageComparisonSlider declared className required though runtime may receive undefined. Both images need same dimensions/crop; source does not compare intrinsic alignment. Mouseup outside wrapper may leave dragging until leave fires.",
+      "flozioFit": "Strong fit for a genuine before/after product preview, such as an approved redesigned screen or actual project transformation.",
+      "fitRationale": "Use truthful matching screenshots and alt text that describes the images; do not imply fabricated customer outcomes.",
+      "tags": [
+        "image-comparison",
+        "before-after",
+        "drag",
+        "touch",
+        "hover-reveal",
+        "product-preview",
+        "image-slider"
+      ],
+      "evidence": "Direct review of pinned components/core/image-comparison.tsx and every mapped example source (image-comparison-basic, image-comparison-custom-slider, image-comparison-hover, image-comparison-spring) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "toolbar-dynamic",
+      "title": "Toolbar Dynamic",
+      "officialDescription": "A toolbar component with dynamic appearance based on user interaction.",
+      "documentationUrl": "https://motion-primitives.com/docs/toolbar-dynamic",
+      "registryUrl": "https://motion-primitives.com/c/toolbar-dynamic.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/toolbar-dynamic.tsx",
+          "sha256": "c1d464222bde2a891f00a01cbd8d512ff6e43bbf17041fd1750a8c3c02a3e3c8",
+          "bytes": 2984,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/toolbar-dynamic.tsx"
+        },
+        {
+          "path": "hooks/useClickOutside.tsx",
+          "sha256": "ea7754c459d4ca6c36fa28baf1624c3df73b28bf857d455c033990d829cd6ec5",
+          "bytes": 781,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/hooks/useClickOutside.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [],
+      "publishedExampleCount": 0,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "A small fixed-width rounded toolbar expands from two icon buttons into a wider search field and back button; the panel has a thin neutral border and white surface.",
+      "motionAndInteraction": "Motion animates width 98↔300px under shared spring transition (bounce0.1,duration0.2). Search button opens, back button closes; outside mousedown/touchstart closes via useClickOutside. Input autofocuses on open. No Escape handling, submit action, or actual search logic.",
+      "variantComparison": "Single published example: profile icon disabled, Search notes expands to input, Back collapses; search content is illustrative and has no backend.",
+      "propsAndDefaults": "Example is a standalone component with fixed 98/300px widths, 9x9 icon buttons, and local isOpen state; component registry exposes it as a complete demo rather than configurable primitive.",
+      "dependenciesAndAssets": "motion/react MotionConfig, local useClickOutside hook, lucide-react ArrowLeft/Search/User.",
+      "limitations": "No keyboard Escape/close-on-submit, input label, or result state. Search notes is sample copy; no real search capability. Outside handler receives current ref, but there is no explicit focus restoration. Fixed expanded width should be adapted for narrow hosts.",
+      "flozioFit": "Only as a pattern for a real compact search or quick-action toolbar in Flozio app, after wiring product behavior.",
+      "fitRationale": "Do not present sample search as shipped functionality; provide label, keyboard behavior, and responsive width.",
+      "tags": [
+        "toolbar",
+        "expand-collapse",
+        "search-field",
+        "quick-action",
+        "width-animation",
+        "outside-click"
+      ],
+      "evidence": "Direct review of pinned components/core/toolbar-dynamic.tsx, hooks/useClickOutside.tsx and every mapped example source () at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "toolbar-expandable",
+      "title": "Toolbar Expandable",
+      "officialDescription": "An expandable toolbar that reveals additional options with animations.",
+      "documentationUrl": "https://motion-primitives.com/docs/toolbar-expandable",
+      "registryUrl": "https://motion-primitives.com/c/toolbar-expandable.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/toolbar-expandable.tsx",
+          "sha256": "4a4595fc2e1a52c1e763309346569af283d951e4edd5f72cb8f4b279dcdfc19b",
+          "bytes": 6683,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/toolbar-expandable.tsx"
+        },
+        {
+          "path": "hooks/useClickOutside.tsx",
+          "sha256": "ea7754c459d4ca6c36fa28baf1624c3df73b28bf857d455c033990d829cd6ec5",
+          "bytes": 781,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/hooks/useClickOutside.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion",
+        "react-use-measure"
+      ],
+      "registryDependencies": [],
+      "examples": [],
+      "publishedExampleCount": 0,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "A compact row of four icon tabs expands vertically to a selected card-like content pane while preserving the icon row. Pane width is measured from trigger strip and height from active content.",
+      "motionAndInteraction": "Click opens and selects item; clicking current tab closes and clears; clicking another tab changes content. Outside mousedown/touchstart closes/resets. AnimatePresence sync mounts panel from height0 to measured content height and fades item content. Shared MotionConfig spring bounce0.1/duration0.25; maxWidth measured once.",
+      "variantComparison": "Single published example with User, Messages, Documents, Wallet tabs; each opens distinct static sample panel with button/copy. Not real profile/messages/documents/balance data.",
+      "propsAndDefaults": "Standalone example with fixed four ITEMS, internal active/isOpen, and measured width/height. useClickOutside ref wraps both content and tabs. Width is captured once; no public configuration props beyond catalog registry metadata.",
+      "dependenciesAndAssets": "motion/react, react-use-measure, local useClickOutside, cn, lucide-react icons.",
+      "limitations": "Sample content and $1,250.32 are fictional and must not be treated as Flozio features/data. No keyboard tab semantics/arrow navigation, Escape behavior, focus management, or reduced-motion path. maxWidth is only initialized once and may not update on responsive changes.",
+      "flozioFit": "Conditional design pattern for a real compact workspace switcher with a small number of actual destinations.",
+      "fitRationale": "Replace every sample pane with real content and add accessible tabs, live measurements, and narrow-screen behavior before production use.",
+      "tags": [
+        "toolbar",
+        "expandable-panel",
+        "tabs",
+        "height-animation",
+        "workspace-switcher",
+        "quick-navigation"
+      ],
+      "evidence": "Direct review of pinned components/core/toolbar-expandable.tsx, hooks/useClickOutside.tsx and every mapped example source () at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "progressive-blur",
+      "title": "Progressive Blur",
+      "officialDescription": "A component that applies progressive blur effects to elements.",
+      "documentationUrl": "https://motion-primitives.com/docs/progressive-blur",
+      "registryUrl": "https://motion-primitives.com/c/progressive-blur.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/progressive-blur.tsx",
+          "sha256": "c2a9cea444556165a28ae5fa0ff680c96264fe38779c9713ffafae73c61d9083",
+          "bytes": 1739,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/progressive-blur.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "progressive-blur-basic",
+          "title": "progressive-blur-basic",
+          "description": "Basic implementation of the progressive blur effect.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/progressive-blur/progressive-blur-basic.tsx",
+              "sha256": "38c8961f1e12abb4fe15e34c460ca8ed45bae03e6d183bd013ce8eb85cb62449",
+              "bytes": 961,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/progressive-blur/progressive-blur-basic.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/progressive-blur/progressive-blur-basic.tsx"
+        },
+        {
+          "name": "progressive-blur-hover",
+          "title": "progressive-blur-hover",
+          "description": "Progressive blur effect that responds to hover interactions.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/progressive-blur/progressive-blur-hover.tsx",
+              "sha256": "e928dbea8b1cbc5db91af75d7e0026749836617b5cd6ff886749cbbeea5db9fc",
+              "bytes": 1567,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/progressive-blur/progressive-blur-hover.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/progressive-blur/progressive-blur-hover.tsx"
+        },
+        {
+          "name": "progressive-blur-slider",
+          "title": "progressive-blur-slider",
+          "description": "Progressive blur effect with interactive slider control.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/progressive-blur/progressive-blur-slider.tsx",
+              "sha256": "7727b44298c1366f20f04908553a147c0b63b7bfbc73aa8311f5f04811fd11be",
+              "bytes": 1792,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/progressive-blur/progressive-blur-slider.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/progressive-blur/progressive-blur-slider.tsx"
+        }
+      ],
+      "publishedExampleCount": 3,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "Creates a layered edge fade by stacking multiple absolute backdrop-filter blur layers, each masked by a shifted linear gradient. Direction selects top/right/bottom/left and layers progressively increase blur intensity.",
+      "motionAndInteraction": "No built-in animation or interaction. Each layer applies blur(index*blurIntensity) while mask bands distribute opacity along the selected edge; backdrop blurs content behind layer. Props are spread to every generated motion div.",
+      "variantComparison": "All 3 examples compared: base bottom blur; hover-driven appearance; and slider-controlled layer/blur settings. Direction is also configurable at source level; variants alter depth/intensity and host behavior.",
+      "propsAndDefaults": "direction=bottom; blurLayers=8 (render count at least2); blurIntensity=0.25; className; all HTMLMotionProps are forwarded to each layer. Segment spacing uses 1/(blurLayers+1).",
+      "dependenciesAndAssets": "motion/react, cn, CSS mask-image/WebKitMaskImage and backdrop-filter; no assets.",
+      "limitations": "No reduced-motion needed for static default, but caller animations have none built in. CSS backdrop-filter/masks browser support and compositing cost matter. Spreading event handlers/id onto every layer duplicates them. blurLayers≤-1 can divide by zero or create nonsensical stops; layer count is clamped but denominator is not. Parent needs defined geometry/content behind it.",
+      "flozioFit": "Useful to soften the lower/side edge of an actual image/video or scrollable visual panel where text overlays it.",
+      "fitRationale": "Avoid over-blurring content needed to understand the product; verify contrast and supported browsers during site integration.",
+      "tags": [
+        "progressive-blur",
+        "backdrop-filter",
+        "edge-fade",
+        "image-overlay",
+        "direction",
+        "layered-mask"
+      ],
+      "evidence": "Direct review of pinned components/core/progressive-blur.tsx and every mapped example source (progressive-blur-basic, progressive-blur-hover, progressive-blur-slider) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "scroll-progress",
+      "title": "Scroll Progress",
+      "officialDescription": "A component that visualizes scroll progress with animated indicators.",
+      "documentationUrl": "https://motion-primitives.com/docs/scroll-progress",
+      "registryUrl": "https://motion-primitives.com/c/scroll-progress.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/scroll-progress.tsx",
+          "sha256": "a08844e10e42a5fe06863ff3648db80e9e7028634e7e71db174bf244c6a6726a",
+          "bytes": 942,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/scroll-progress.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "scroll-progress-basic-1",
+          "title": "scroll-progress-basic-1",
+          "description": "Basic implementation of the scroll progress indicator.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/scroll-progress/scroll-progress-basic-1.tsx",
+              "sha256": "30c059f43384bec88c13c4829c9832f3917a0e4a9ca3f465e7066174191dead4",
+              "bytes": 1504,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/scroll-progress/scroll-progress-basic-1.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/scroll-progress/scroll-progress-basic-1.tsx"
+        },
+        {
+          "name": "scroll-progress-basic-2",
+          "title": "scroll-progress-basic-2",
+          "description": "Alternative scroll progress indicator with different styling.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/scroll-progress/scroll-progress-basic-2.tsx",
+              "sha256": "72e3d4b68315412210eb1cf93256b6be07809c00a3aea256ed5b75dee59aa681",
+              "bytes": 1902,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/scroll-progress/scroll-progress-basic-2.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/scroll-progress/scroll-progress-basic-2.tsx"
+        },
+        {
+          "name": "scroll-progress-basic-3",
+          "title": "scroll-progress-basic-3",
+          "description": "Enhanced scroll progress indicator with additional features.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/scroll-progress/scroll-progress-basic-3.tsx",
+              "sha256": "46e1e384f29a0a4375f4c9edd4ae83d3a84d3e5c16ec8b1dcdb2517543a12ed9",
+              "bytes": 1758,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/scroll-progress/scroll-progress-basic-3.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/scroll-progress/scroll-progress-basic-3.tsx"
+        }
+      ],
+      "publishedExampleCount": 3,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "A thin horizontal fill bar whose x scale maps to vertical scroll progress. The component returns a div-like motion element without positioning or color styling beyond caller class.",
+      "motionAndInteraction": "Motion useScroll observes page scroll or optional containerRef scroll; useSpring smooths progress with stiffness200/damping50/restDelta.001 defaults. layoutEffect is enabled when containerRef.current exists. ScaleX animates from origin-left.",
+      "variantComparison": "All 3 examples compared: document-level progress bar, alternate placements/styles, and container-scoped progress tracking; they differ in host/target configuration rather than motion mechanism.",
+      "propsAndDefaults": "Optional className, springOptions, containerRef<HTMLDivElement>. Default spring as above. Caller must provide fixed/absolute positioning, width, height/color as needed.",
+      "dependenciesAndAssets": "motion/react useScroll/useSpring; cn; no assets.",
+      "limitations": "No accessible progress role/value, reduced-motion path, or scroll target except document/container. Container ref must be established at hook setup for layoutEffect behavior; source does not define fixed positioning or stacking order. Spring creates lag behind actual scroll by design.",
+      "flozioFit": "Useful as a subtle reading-progress indicator on long docs/help content or a real scroll-driven storytelling section.",
+      "fitRationale": "Do not add to ordinary short pages; use `role=progressbar` and an accessible label if progress communicates task completion.",
+      "tags": [
+        "scroll-progress",
+        "reading-progress",
+        "scroll-container",
+        "spring",
+        "progress-bar",
+        "storytelling"
+      ],
+      "evidence": "Direct review of pinned components/core/scroll-progress.tsx and every mapped example source (scroll-progress-basic-1, scroll-progress-basic-2, scroll-progress-basic-3) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "sliding-number",
+      "title": "Sliding Number",
+      "officialDescription": "A component that transitions between numbers with a sliding animation.",
+      "documentationUrl": "https://motion-primitives.com/docs/sliding-number",
+      "registryUrl": "https://motion-primitives.com/c/sliding-number.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/sliding-number.tsx",
+          "sha256": "eb12663d39672a8c66e912069acdb33ed1fb5506c77044d3ec22d9fffb67fdc3",
+          "bytes": 3208,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/sliding-number.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion",
+        "react-use-measure"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "clock",
+          "title": "clock",
+          "description": "Digital clock implementation using the sliding number component.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/sliding-number/clock.tsx",
+              "sha256": "4b2c0ed000eb6a058aa75ae71983dd829c436022e40ac870ddd90b908d6d20b3",
+              "bytes": 757,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/sliding-number/clock.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/sliding-number/clock.tsx"
+        },
+        {
+          "name": "sliding-basic",
+          "title": "sliding-basic",
+          "description": "Basic implementation of the sliding number component.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/sliding-number/sliding-basic.tsx",
+              "sha256": "08b849a4e6d0ba77eeb4a1a7d3f69dc86bc2f36772426c9495370ce49e595c1f",
+              "bytes": 914,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/sliding-number/sliding-basic.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/sliding-number/sliding-basic.tsx"
+        },
+        {
+          "name": "sliding-slider",
+          "title": "sliding-slider",
+          "description": "Sliding number component with interactive slider control.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/sliding-number/sliding-slider.tsx",
+              "sha256": "0363638bac3e11dc53cbc764de1eae9d7b62fb54de7ddb6807d25c07804a4145",
+              "bytes": 778,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/sliding-number/sliding-slider.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/sliding-number/sliding-slider.tsx"
+        }
+      ],
+      "publishedExampleCount": 3,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "A tabular digit odometer: each place is a 1ch clipped column with ten absolute digit rows, and the chosen digit slides vertically into place. Optional leading zero and decimal separator; sign is rendered as a static minus.",
+      "motionAndInteraction": "Each digit place maps the numeric value to a 0–9 index and springs (stiffness280/damping18/mass0.3) toward it. It selects the shortest modular direction by subtracting a full decade when offset>5. useMeasure waits for digit height before rendering motion. Component itself only reacts to value; clock, rapid 10ms counter, and range slider examples provide updates.",
+      "variantComparison": "All 3 examples compared: live clock (HH:MM:SS, padStart); percentage count-up from 0 to100 every10ms; and dollar ARR tied to a range input (500–100000, step50). Padding only pads single-digit integer values; slider example starts below min but browser input clamps interaction.",
+      "propsAndDefaults": "value required; padStart=false; decimalSeparator=\".\". Decimal portion is detected from value.toString(); negative sign is displayed separately. Each integer place is keyed by its power of ten; each fractional place by index.",
+      "dependenciesAndAssets": "motion/react spring/motion values, react-use-measure; no media.",
+      "limitations": "No locale grouping, currency formatting, fixed precision, or reduced-motion choice. Fraction formatting follows JS number string conversion and can expose floating-point representations; decimals are animated as a parsed integer sequence. Values above five-step changes choose a backwards roll. Container width changes when digit count grows.",
+      "flozioFit": "Useful for animated values that actually update in Flozio, such as a live timer or changing total, with surrounding labels/units supplied by the caller.",
+      "fitRationale": "Only animate real values; do not use this to dress up fictional metrics. Add locale/precision formatting outside or extend the component for actual product requirements.",
+      "tags": [
+        "number",
+        "odometer",
+        "live-counter",
+        "timer",
+        "currency-value",
+        "percentage",
+        "spring",
+        "value-change"
+      ],
+      "evidence": "Direct review of pinned components/core/sliding-number.tsx and every mapped example source (clock, sliding-basic, sliding-slider) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "spotlight",
+      "title": "Spotlight",
+      "officialDescription": "A component that creates a spotlight effect following cursor movement.",
+      "documentationUrl": "https://motion-primitives.com/docs/spotlight",
+      "registryUrl": "https://motion-primitives.com/c/spotlight.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/spotlight.tsx",
+          "sha256": "37e53afea62615a781bc6a583670dcd896df18b53289304b4e738dfab72e5107",
+          "bytes": 2627,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/spotlight.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "spotlight-basic",
+          "title": "spotlight-basic",
+          "description": "Basic implementation of the spotlight effect.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/spotlight/spotlight-basic.tsx",
+              "sha256": "d88be0577170ff3fab941884da66b7ae24ca0c389bbc1cc554d4ebb665e51924",
+              "bytes": 1202,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/spotlight/spotlight-basic.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/spotlight/spotlight-basic.tsx"
+        },
+        {
+          "name": "spotlight-border",
+          "title": "spotlight-border",
+          "description": "Spotlight effect applied to element borders.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/spotlight/spotlight-border.tsx",
+              "sha256": "f0734eae211a63596b8b720b869af3d9e3c99d82d6ec3c7143e7b090d4ff7cf8",
+              "bytes": 514,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/spotlight/spotlight-border.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/spotlight/spotlight-border.tsx"
+        },
+        {
+          "name": "spotlight-custom-color",
+          "title": "spotlight-custom-color",
+          "description": "Spotlight effect with custom colors and gradients.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/spotlight/spotlight-custom-color.tsx",
+              "sha256": "f2ecba0cddf3a211f574ac8cd02ca7819b14d90603aad317637aa0c82b7d6a6c",
+              "bytes": 1392,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/spotlight/spotlight-custom-color.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/spotlight/spotlight-custom-color.tsx"
+        },
+        {
+          "name": "tilt-spotlight",
+          "title": "tilt-spotlight",
+          "description": "Tilt effect combined with spotlight for enhanced hover interactions.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/tilt/tilt-spotlight.tsx",
+              "sha256": "37dada8af574712df76a348e4ee98978243984e0bddbfdfebc30d3e7f2a7ac58",
+              "bytes": 1465,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/tilt/tilt-spotlight.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/tilt/tilt-spotlight.tsx"
+        }
+      ],
+      "publishedExampleCount": 4,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "A large soft radial gradient spotlight, centered around the pointer, fades in while pointer is within the immediate parent and fades out on leave. Default size 200px with blurred zinc gradient, adapted for dark mode.",
+      "motionAndInteraction": "On mount it mutates parent inline styles to position:relative and overflow:hidden. Parent mousemove updates spring x/y relative to parent rect; CSS opacity transition lasts200ms on enter/leave. Event listeners are tied to AbortController cleanup. Pointer movement drives location.",
+      "variantComparison": "All 4 examples compared: default glow; border-edge emphasis; custom color; and composite tilt+spotlight example. They vary color/size/host combination. The cross-listed tilt-spotlight example is also in Tilt and counted once globally.",
+      "propsAndDefaults": "size=200; springOptions={bounce:0}; optional className. Position/overflow comes from immediate parent mutation; radial gradient is pointer-events-none.",
+      "dependenciesAndAssets": "motion/react useSpring/useTransform and cn; no external image required.",
+      "limitations": "Mouse-only; no touch/focus/reduced-motion path. Mutates parent inline position and overflow but does not restore either. Multiple spotlights on same parent compete. Spring values are not explicitly clamped to parent bounds, so center tracks pointer near edges. Requires an immediate parent to be the intended clipped surface.",
+      "flozioFit": "Conditional for a product preview card where pointer-local highlighting helps reveal interactive detail.",
+      "fitRationale": "Use on one deliberately interactive visual; account for mobile and avoid changing host overflow when it would clip other content.",
+      "tags": [
+        "spotlight",
+        "pointer-follow",
+        "radial-gradient",
+        "hover",
+        "card-highlight",
+        "spring",
+        "color-customization"
+      ],
+      "evidence": "Direct review of pinned components/core/spotlight.tsx and every mapped example source (spotlight-basic, spotlight-border, spotlight-custom-color, tilt-spotlight) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "spinning-text",
+      "title": "Spinning Text",
+      "officialDescription": "A component that animates text with a spinning rotation effect.",
+      "documentationUrl": "https://motion-primitives.com/docs/spinning-text",
+      "registryUrl": "https://motion-primitives.com/c/spinning-text.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/spinning-text.tsx",
+          "sha256": "61217d08709eaf1c82d89fae4c7030ba39e6cc6f2e45bc8f4fe3cde954186a59",
+          "bytes": 2448,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/spinning-text.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "spinning-text-basic",
+          "title": "spinning-text-basic",
+          "description": "Basic implementation of the spinning text effect.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/spinning-text/spinning-text-basic.tsx",
+              "sha256": "8d61b5df5f0e0f1e35043754ee8cadca6c3f2a62fcc3acf71f64c257de0ec13d",
+              "bytes": 312,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/spinning-text/spinning-text-basic.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/spinning-text/spinning-text-basic.tsx"
+        },
+        {
+          "name": "spinning-text-custom-transition",
+          "title": "spinning-text-custom-transition",
+          "description": "Spinning text with custom transition timing and effects.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/spinning-text/spinning-text-custom-transition.tsx",
+              "sha256": "861c8f6b82ffea2920427105d449af5177e7da7b3dbb7535a879b75a5303de6b",
+              "bytes": 414,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/spinning-text/spinning-text-custom-transition.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/spinning-text/spinning-text-custom-transition.tsx"
+        },
+        {
+          "name": "spinning-text-custom-variants",
+          "title": "spinning-text-custom-variants",
+          "description": "Spinning text with custom animation variants.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/spinning-text/spinning-text-custom-variants.tsx",
+              "sha256": "ea299ce120a415edf2c6adc2bb8ffc60075f1ee168e32863c8ef15873c825372",
+              "bytes": 962,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/spinning-text/spinning-text-custom-variants.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/spinning-text/spinning-text-custom-variants.tsx"
+        }
+      ],
+      "publishedExampleCount": 3,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "Positions each character absolutely around a circular text path using CSS rotation and radial translation, then rotates the whole container continuously. Screen-reader text is included once.",
+      "motionAndInteraction": "Container rotates 360deg forever linearly over 10s by default, or counterclockwise with reverse=true. Character positions use index/total angle and translateY(-radius ch); radius defaults 5, fontSize 1rem. Variants can override container/item states and transition.",
+      "variantComparison": "All 3 examples compared: repeated preorder label at radius5/font1.2; repeated motion-primitives at radius7 and 6s easeInOut loop; and radius5.5 with a spring-repeat container and children fading from blur. Text content controls circumference density.",
+      "propsAndDefaults": "children string; duration=10; reverse=false; fontSize=1rem; radius=5ch; style/className; transition defaults repeat Infinity/ease linear; optional container/item variants.",
+      "dependenciesAndAssets": "motion/react, cn, CSS transforms; no media.",
+      "limitations": "No reduced-motion or pause control. Requires a caller-sized box to contain its circular radius; radius/font size and phrase length jointly determine clipping/overlap. Each character is a separate absolutely positioned span.",
+      "flozioFit": "Reject for ordinary Flozio product UI; conditional only for a one-off campaign badge or circular promo mark if brand direction calls for it.",
+      "fitRationale": "Continuous circular text is decorative and competes with the calm, product-led homepage language.",
+      "tags": [
+        "text",
+        "circular-type",
+        "rotation",
+        "infinite-loop",
+        "badge",
+        "campaign",
+        "decorative"
+      ],
+      "evidence": "Direct review of pinned components/core/spinning-text.tsx and every mapped example source (spinning-text-basic, spinning-text-custom-transition, spinning-text-custom-variants) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    },
+    {
+      "id": "tilt",
+      "title": "Tilt",
+      "officialDescription": "A component that applies 3D tilt effects to elements based on cursor position.",
+      "documentationUrl": "https://motion-primitives.com/docs/tilt",
+      "registryUrl": "https://motion-primitives.com/c/tilt.json",
+      "availability": "free-public-registry",
+      "license": "MIT",
+      "implementation": "React + Motion + Tailwind CSS; source-defined variants and examples",
+      "sourceFiles": [
+        {
+          "path": "components/core/tilt.tsx",
+          "sha256": "aeeee396523e7f063fb4c4aab132f02cc8daeb91d40ea8693eb97917d7023331",
+          "bytes": 2029,
+          "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/components/core/tilt.tsx"
+        }
+      ],
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "examples": [
+        {
+          "name": "tilt-card-1",
+          "title": "tilt-card-1",
+          "description": "Card component with 3D tilt effect on hover.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/tilt/tilt-card-1.tsx",
+              "sha256": "d744338caeb730c575c1f3e5a13aa289c7c942b5298399b558740886ab90c20e",
+              "bytes": 877,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/tilt/tilt-card-1.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/tilt/tilt-card-1.tsx"
+        },
+        {
+          "name": "tilt-spotlight",
+          "title": "tilt-spotlight",
+          "description": "Tilt effect combined with spotlight for enhanced hover interactions.",
+          "dependencies": [],
+          "sourceFiles": [
+            {
+              "path": "app/docs/tilt/tilt-spotlight.tsx",
+              "sha256": "37dada8af574712df76a348e4ee98978243984e0bddbfdfebc30d3e7f2a7ac58",
+              "bytes": 1465,
+              "sourceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/app/docs/tilt/tilt-spotlight.tsx"
+            }
+          ],
+          "sourcePath": "app/docs/tilt/tilt-spotlight.tsx"
+        }
+      ],
+      "publishedExampleCount": 2,
+      "sourceStatus": "source-located",
+      "reviewStatus": "source-reviewed",
+      "liveVerified": false,
+      "appearance": "A wrapper that applies a 1000px perspective and preserves 3D children while tilting the entire content card around X/Y axes according to pointer location relative to its center.",
+      "motionAndInteraction": "Mouse coordinates normalize to -0.5..0.5; x/y spring values map to ±rotationFactor degrees (default15), with isRevese reversing both directions. Pointer leave resets values to zero; optional springOptions tune settle. No active hover state or scale effect.",
+      "variantComparison": "Two examples compared: single tilted card and combined Tilt+Spotlight composition; a separate shared tilt-spotlight example also cross-maps with Spotlight. Differences are host content/composition and reverse/configuration rather than core mechanic.",
+      "propsAndDefaults": "children; rotationFactor=15; isRevese=false (source spelling); optional className/style/springOptions. `style` MotionStyle forwarded before transform, so computed transform takes precedence.",
+      "dependenciesAndAssets": "motion/react MotionValues/springs/useMotionTemplate; no assets.",
+      "limitations": "Mouse-only and no reduced-motion/focus/touch handling. Zero-sized element can divide by zero in normalization. No perspective-depth layer separation is added to children automatically; pointer interaction remains active across the full wrapper. The public prop is misspelled isRevese.",
+      "flozioFit": "Conditional for one static product preview card that benefits from subtle depth on desktop.",
+      "fitRationale": "Keep rotation low, provide static mobile behavior, and do not tilt forms, text-heavy panels, or controls that need stable geometry.",
+      "tags": [
+        "tilt",
+        "3d-perspective",
+        "pointer-follow",
+        "card",
+        "spring-reset",
+        "desktop-interaction"
+      ],
+      "evidence": "Direct review of pinned components/core/tilt.tsx and every mapped example source (tilt-card-1, tilt-spotlight) at commit 120f64f6ca60348e251f929e9c81f11ccbe45eda. Behavior and visual form are source-inferred; not live-verified."
+    }
+  ],
+  "excluded": [
+    {
+      "id": "website-and-cli-support",
+      "reason": "Website chrome and installation CLI are not published UI components for end-user composition."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+/* Integration and accessibility only. Authored section styling is in the pinned reference CSS. */
+.flozio-v3 { --spacing-desktop-padding-gutter:20px; --spacing-mobile-padding-gutter:20px; }
+.flozio-v3 [hidden] { display:none!important; }
+.flozio-v3 .v3-brand { display:inline-flex; flex-direction:row; flex-shrink:0; align-items:center; gap:5px; inline-size:88px; white-space:nowrap; font:750 19px/1 'Plus Jakarta Sans',sans-serif; color:#202020; text-decoration:none; }
+.v3-brand img { object-fit:contain; width:25px; height:28px; }
+.v3-skip { position:absolute; top:-100px; left:20px; z-index:10000; background:#202020; color:white; padding:12px 20px; }
+.v3-skip:focus { top:12px; }
+.flozio-v3 :focus-visible { outline:2px solid #0091ff; outline-offset:4px; }
+.flozio-v3 a { text-decoration:none; }
+.flozio-v3 [id] { scroll-margin-top:90px; }
+.flozio-v3 .v3-product-media { margin:0; width:100%; min-width:0; }
+.v3-product-media>img { display:block; width:100%; height:auto; object-fit:contain; }
+.v3-caption { margin:14px auto 0; padding:0 16px; text-align:center; color:#646464; font:12px/1.6 Inter,Arial,sans-serif; max-width:900px; }
+.flozio-v3 [class*="HomeHeroTabs0226_previewMedia"] { height:100%; }
+.flozio-v3 [class*="HomeHeroTabs0226_preview"] .v3-product-media>img { width:100%; height:470px; object-fit:contain; object-position:top; }
+.flozio-v3 [class*="HomeHeroTabs0226_preview"] .v3-caption { margin:0; padding:10px 16px; }
+.flozio-v3 [class*="CuHomeVideoSection4on_container"]>.v3-product-media { max-width:1080px; margin-inline:auto; }
+.flozio-v3 [class*="HomeBrain2Section_cardVisual"] img { width:100%; height:100%; object-fit:cover; object-position:left top; }
+.flozio-v3 [class*="HomeBrain2Section_cardVisual"] a { display:block; width:100%; height:100%; }
+.flozio-v3 [class*="HomeBrain2Section_cardsBand"]>.v3-caption { color:#a3a3a3; margin-block:24px; }
+.flozio-v3 [data-v3-reference] [class*="_mediaWrapper_o5dei_"] { flex-direction:column; }
+.v3-example { display:block; border:0; width:100%; min-width:0; background:transparent; }
+.flozio-v3 [class*="Lp4AiCta_container"] { min-height:0; }
+.v3-mobile-menu { background:#fff; position:fixed; top:64px; left:0; right:0; z-index:110; padding:20px; border-bottom:1px solid #e8e8e8; }
+.v3-mobile-menu a { display:block!important; padding:14px 0; color:#202020; }
+@media(min-width:901px) { .v3-mobile-menu { display:none; } }
+@media(max-width:900px) {
+  .v3-desktop-hero { display:none; }
+  /* The authored mobile capability grid above is the native counterpart to this desktop picker. */
+  .flozio-v3 [class*="HomeHeroTabs0226_wrapper"] { display:none; }
+  .flozio-v3 [class*="_column_jp7j6_"]>button[aria-expanded="false"]+ul { display:none; }
+}
+@media(prefers-reduced-motion:reduce) { .flozio-v3 { scroll-behavior:auto; } }

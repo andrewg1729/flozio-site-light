@@ -1,0 +1,2390 @@
+﻿{
+    "library":  "Pace UI",
+    "officialSite":  "https://paceui.com/",
+    "repository":  "https://github.com/paceui/gsap",
+    "sourceRevision":  "f450324eed0906ccb7f1dfef45dfe69e576600e8",
+    "license":  "MIT",
+    "retrievedAt":  "2026-10-30",
+    "scopeStatus":  "source-complete-with-no-unreviewed-accessible-docs",
+    "scope":  {
+                  "registryItems":  29,
+                  "publishedComponents":  28,
+                  "sharedRegistryStyle":  null,
+                  "docsOnlyOrUnregistered":  3,
+                  "sourceOnlyUnpublished":  1,
+                  "liveVerified":  0
+              },
+    "counts":  {
+                   "components":  28,
+                   "sourceReviewed":  28,
+                   "pending":  0,
+                   "liveVerified":  0,
+                   "variantsCompared":  64,
+                   "supplementalReviewed":  3,
+                   "sourceOnlyHelpersReviewed":  1
+               },
+    "cursor":  {
+                   "nextIndex":  28,
+                   "nextItem":  "complete",
+                   "lastCompleted":  "published registry and docs/source exceptions"
+               },
+    "sourceEvidence":  [
+                           {
+                               "path":  "LICENSE.md",
+                               "sha256":  "ea135a2f024ceac981b06a8c5b6d064d7367942edb2c5579a530699d97020401",
+                               "bytes":  1093
+                           },
+                           {
+                               "path":  "README.md",
+                               "sha256":  "976c485f65d88525ddb113639d7a63abf1b04d10c5b5a5448cfa312bfa97bf9d",
+                               "bytes":  905
+                           },
+                           {
+                               "path":  "package.json",
+                               "sha256":  "df77674d37665afa3d34069cca8dfcdabd3a87b71e9954973ddc558ff68cf2c7",
+                               "bytes":  2761
+                           },
+                           {
+                               "path":  "public/r/registry.json",
+                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                               "bytes":  16393
+                           },
+                           {
+                               "path":  "src/lib/registry/data.ts",
+                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                               "bytes":  15896
+                           }
+                       ],
+    "components":  [
+                       {
+                           "id":  "ai-suggestions",
+                           "name":  "AI Suggestions",
+                           "kind":  "Get smart, real-time AI recommendations to refine and improve your work",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Get smart, real-time AI recommendations to refine and improve your work",
+                           "behavior":  "Horizontal nowrap strip of suggestion buttons in a hidden-scrollbar ScrollArea with trailing gradient fade; when show becomes false, its container animates to height 0, opacity 0, blur 8px, disables pointer events, duration .5s. AISuggestion defaults to outline/sm and displays children or suggestion text. Demo clicks focus and fill textarea then hides suggestions; empty trimmed text reopens. No backend suggestion generation.",
+                           "triggers":  "Pending source review.",
+                           "propsDefaults":  "## Props\r\n\r\n### AiSuggestions\r\n\r\n| Prop | Type    | Default |\r\n| ---- | ------- | ------- |\r\n| show | boolean | true    |\r\n",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "Details recorded in source review; assumes polished/mobile render per process.",
+                           "flozioFit":  "undetermined",
+                           "fitRationale":  "See implementation-specific source notes.",
+                           "tags":  [
+                                        "ai-suggestions",
+                                        "AI Suggestions"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "default",
+                                               "path":  "src/demo/gsap/ai-suggestions/default.tsx"
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/ai-suggestions.tsx",
+                                               "sha256":  "dee53e8670365e97759bd2dda017c7b1d57482c93b869c257cc15985115f9898",
+                                               "bytes":  2224
+                                           },
+                                           {
+                                               "path":  "public/r/ai-suggestions.json",
+                                               "sha256":  "97a44ad2200c97128ef8fc461413a520821c50f62b1dfc1c3fcae51ad72d72e4",
+                                               "bytes":  2736
+                                           },
+                                           {
+                                               "path":  "content/docs/components/ai-suggestions.mdx",
+                                               "sha256":  "64fcc50939801039b64c6de497b875eb54202737e67a231d565fc2464703cb34",
+                                               "bytes":  285
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/ai-suggestions/default.tsx",
+                                               "sha256":  "ad4279a6afe1dd074ef881409261e3d13a504d4b8e7619523560113918e9040b",
+                                               "bytes":  3232
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "ai-modal-selector",
+                           "name":  "Modal Selector",
+                           "kind":  "AI-focused model selector with preview, tooltips, and capability indicators built-in",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "AI-focused model selector with preview, tooltips, and capability indicators built-in",
+                           "behavior":  "Button-triggered model dropdown with internally selected, hardcoded first option GPT-4o from ten sample models; selected model label transitions through Swap blur/slideDown/opacity. Rows show external vendor logos, name, optional description, capability badges/tooltips. showDescription=true, showCapabilities=true, Button variant outline. No model id change callback/provider integration; options and capability metadata are fixture arrays. External unpkg logos.",
+                           "triggers":  "Pending source review.",
+                           "propsDefaults":  "## Props\r\n\r\n### ModalSelectorProps\r\n\r\n| Prop             | Type    | Default |\r\n| ---------------- | ------- | ------- |\r\n| showCapabilities | boolean | `true`  |\r\n| showDescription  | boolean | `true`  |\r\n",
+                           "registryDependencies":  [
+                                                        "@paceui-gsap/swap",
+                                                        "button"
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "Details recorded in source review; assumes polished/mobile render per process.",
+                           "flozioFit":  "undetermined",
+                           "fitRationale":  "See implementation-specific source notes.",
+                           "tags":  [
+                                        "ai-modal-selector",
+                                        "Modal Selector"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "default",
+                                               "path":  "src/demo/gsap/ai-modal-selector/default.tsx"
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/ai-modal-selector.tsx",
+                                               "sha256":  "1c9636dadadb502ab32076ebab0c389d353ff343a29a5c87f7c4e2ea01de0e53",
+                                               "bytes":  12327
+                                           },
+                                           {
+                                               "path":  "public/r/ai-modal-selector.json",
+                                               "sha256":  "880f4362f498b1f810f159127f438593451d210c9d010715eaaba79bb412863a",
+                                               "bytes":  13183
+                                           },
+                                           {
+                                               "path":  "content/docs/components/ai-modal-selector.mdx",
+                                               "sha256":  "0533645b54c12dcd352c3bc8ad64da4b8ddd5b4653d5477df7c9eeffab3c44e2",
+                                               "bytes":  385
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/ai-modal-selector/default.tsx",
+                                               "sha256":  "15da884cbd4e0276ee9c99cce864826f6e4eb63fc5a61d818929c6de8fcae831",
+                                               "bytes":  1325
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "ai-modal-ability-selector",
+                           "name":  "Modal Ability Selector",
+                           "kind":  "Compact selector for toggling abilities with icons and custom styles",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Compact selector for toggling abilities with icons and custom styles",
+                           "behavior":  "Dropdown multi-select over static ability list; starts with code and search selected. Trigger summarizes up to maxVisible icons, then final icon or +N count with tooltips; Swap blur/opacity. maxVisible=3 and buttonVariant=ghost. Dropdown checkbox changes internal set. No controlled value or callback. Static capability taxonomy.",
+                           "triggers":  "Pending source review.",
+                           "propsDefaults":  "## Props\r\n\r\n### ModalAbilitySelector\r\n\r\n| Prop          | Type                          | Default |\r\n| ------------- | ----------------------------- | ------- |\r\n| maxVisible    | number                        | 3       |\r\n| buttonVariant | `ghost`, `outline`, `default` | `ghost` |\r\n",
+                           "registryDependencies":  [
+                                                        "@paceui-gsap/swap",
+                                                        "button",
+                                                        "dropdown-menu",
+                                                        "tooltip"
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "Details recorded in source review; assumes polished/mobile render per process.",
+                           "flozioFit":  "undetermined",
+                           "fitRationale":  "See implementation-specific source notes.",
+                           "tags":  [
+                                        "ai-modal-ability-selector",
+                                        "Modal Ability Selector"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "default",
+                                               "path":  "src/demo/gsap/ai-modal-ability-selector/default.tsx"
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/ai-modal-ability-selector.tsx",
+                                               "sha256":  "5edcd667e0c1483a30cf67f98f72a5b5815f1f128e92ccb9870eccc1de566bdf",
+                                               "bytes":  6951
+                                           },
+                                           {
+                                               "path":  "public/r/ai-modal-ability-selector.json",
+                                               "sha256":  "e6bfddd8ad5842ebadf5b2ffeba3dfbe271eb44566f9fb5badea4df06fddd170",
+                                               "bytes":  7645
+                                           },
+                                           {
+                                               "path":  "content/docs/components/ai-modal-ability-selector.mdx",
+                                               "sha256":  "12051588b84e716c0cfa3aebe16c054cdc7571f3fc98d1749b12e126c67f1e79",
+                                               "bytes":  463
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/ai-modal-ability-selector/default.tsx",
+                                               "sha256":  "1909627b8a366726c0331e507e680f2fb237892f94a367db9f89e9bd45b8ca32",
+                                               "bytes":  1353
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "ai-response-writer",
+                           "name":  "Response Writer",
+                           "kind":  "An auto-scrolling text display that smoothly keeps the latest response always visible",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "An auto-scrolling text display that smoothly keeps the latest response always visible",
+                           "behavior":  "Scrollable plain-text response with whitespace newlines preserved; on each text change scrolls nested first child to bottom using smooth scroll. Only text prop plus ScrollArea props; text generation is separate useWriter hook in demo (word mode, speed 6), chains five canned stages and title Swap. Writer does not stream or cancel itself.",
+                           "triggers":  "Pending source review.",
+                           "propsDefaults":  "## Props\r\n\r\n### ResponseWriter\r\n\r\n| Prop | Type   | Default |\r\n| ---- | ------ | ------- |\r\n| text | string | -       |\r\n",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "Details recorded in source review; assumes polished/mobile render per process.",
+                           "flozioFit":  "undetermined",
+                           "fitRationale":  "See implementation-specific source notes.",
+                           "tags":  [
+                                        "ai-response-writer",
+                                        "Response Writer"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "default",
+                                               "path":  "src/demo/gsap/ai-response-writer/default.tsx"
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/ai-response-writer.tsx",
+                                               "sha256":  "b9c9cf572dbd676f9b79e0954adfeeb5e9fe1750d26074ebe2100483f3831e25",
+                                               "bytes":  936
+                                           },
+                                           {
+                                               "path":  "src/hooks/gsap/use-writer.ts",
+                                               "sha256":  "505c0f1ad7429c9c9e8232b53746e90cb182209f76f40769a905012e71312120",
+                                               "bytes":  2599
+                                           },
+                                           {
+                                               "path":  "public/r/ai-response-writer.json",
+                                               "sha256":  "c1974049ea8c9d1674728fe2639fac1326be0f634b91386607d7bf0a20ccbdcf",
+                                               "bytes":  4264
+                                           },
+                                           {
+                                               "path":  "content/docs/components/ai-response-writer.mdx",
+                                               "sha256":  "7b9537b169564396020e434503b1e462325943db247d95667714669e8b45c225",
+                                               "bytes":  302
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/ai-response-writer/default.tsx",
+                                               "sha256":  "4bf4a837fe8826b8ddf229f8a457fcbae86a389d162791c2b6a100229bd3fafb",
+                                               "bytes":  2489
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "ai-token-counter",
+                           "name":  "Modal Ability Selector",
+                           "kind":  "Compact selector for toggling abilities with icons and custom styles",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Compact selector for toggling abilities with icons and custom styles",
+                           "behavior":  "Token count animates from previous to next value while a signed delta flies from sourceRef bounding box along a GSAP MotionPath curve to the displayed count. Flying delta fades/scales; count updates via .4s tween. Requires sourceRef and token; no default, no controlled lifecycle beyond token prop. Demo uses random +10..109 after fake one-second wait and disables button while busy. GSAP MotionPathPlugin registered globally.",
+                           "triggers":  "Pending source review.",
+                           "propsDefaults":  "## Props\r\n\r\n### TokenCounter\r\n\r\n| Prop      | Type   | Default |\r\n| --------- | ------ | ------- |\r\n| sourceRef | Ref    | -       |\r\n| token     | number | -       |\r\n",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "Details recorded in source review; assumes polished/mobile render per process.",
+                           "flozioFit":  "undetermined",
+                           "fitRationale":  "See implementation-specific source notes.",
+                           "tags":  [
+                                        "ai-token-counter",
+                                        "Modal Ability Selector"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "default",
+                                               "path":  "src/demo/gsap/ai-token-counter/default.tsx"
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/ai-token-counter.tsx",
+                                               "sha256":  "26c6d62a48ec1de1c3679bae14587a4aba006a75dd93cd48cad11e14bf21e9aa",
+                                               "bytes":  3103
+                                           },
+                                           {
+                                               "path":  "public/r/ai-token-counter.json",
+                                               "sha256":  "23157b2000f84c93fdb3d7a0b210a9b1cc44a77331f7c8a0fc2f1bc276f154de",
+                                               "bytes":  3612
+                                           },
+                                           {
+                                               "path":  "content/docs/components/ai-token-counter.mdx",
+                                               "sha256":  "a3438de63bd2c11519e5490d3169cc65a69cc5caa358aa3ef45c1eb62d097be8",
+                                               "bytes":  334
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/ai-token-counter/default.tsx",
+                                               "sha256":  "fa3dac2510e8abf8c72bd4d7b75765cfbe49ed89094efcdf861147f9bfe2c80f",
+                                               "bytes":  2317
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "reveal-text",
+                           "name":  "Reveal Text",
+                           "kind":  "A smooth text reveals animation where each heading reveals related content on interaction.",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Splits a div into characters, words or lines; default character sequence slides from x=150 and fades in, 0.7s with 0.05 stagger. Word mode also starts above with random rotation; line mode rises from yPercent 100 with 0.4 stagger. SplitText plus custom gsapVars/splitTextVars. Examples compare words, lines, masked lines, and assembled pieces.",
+                           "behavior":  "Splits a div into characters, words or lines; default character sequence slides from x=150 and fades in, 0.7s with 0.05 stagger. Word mode also starts above with random rotation; line mode rises from yPercent 100 with 0.4 stagger. SplitText plus custom gsapVars/splitTextVars. Examples compare words, lines, masked lines, and assembled pieces.",
+                           "triggers":  "No pointer trigger; animation starts on mount. Props type=chars, gsapVars={}, splitTextVars={}. GSAP SplitText plugin required; cleanup/revert behavior should be honored if caller remounts. Pure text animation, may create visual clutter on long body copy.",
+                           "propsDefaults":  "No pointer trigger; animation starts on mount. Props type=chars, gsapVars={}, splitTextVars={}. GSAP SplitText plugin required; cleanup/revert behavior should be honored if caller remounts. Pure text animation, may create visual clutter on long body copy.",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "No pointer trigger; animation starts on mount. Props type=chars, gsapVars={}, splitTextVars={}. GSAP SplitText plugin required; cleanup/revert behavior should be honored if caller remounts. Pure text animation, may create visual clutter on long body copy.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Use for a short hero or section title reveal, not essential instructions. Provide reduced-motion alternative and ensure text remains readable.",
+                           "tags":  [
+                                        "reveal-text",
+                                        "Reveal Text"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "assemble",
+                                               "path":  "src/demo/gsap/reveal-text/assemble.tsx",
+                                               "difference":  "Documented mode/flavor; detailed comparison is in source-reviews.md."
+                                           },
+                                           {
+                                               "name":  "default",
+                                               "path":  "src/demo/gsap/reveal-text/default.tsx",
+                                               "difference":  "Main registry demonstration."
+                                           },
+                                           {
+                                               "name":  "lines",
+                                               "path":  "src/demo/gsap/reveal-text/lines.tsx",
+                                               "difference":  "Documented mode/flavor; detailed comparison is in source-reviews.md."
+                                           },
+                                           {
+                                               "name":  "masked-lines",
+                                               "path":  "src/demo/gsap/reveal-text/masked-lines.tsx",
+                                               "difference":  "Documented mode/flavor; detailed comparison is in source-reviews.md."
+                                           },
+                                           {
+                                               "name":  "words",
+                                               "path":  "src/demo/gsap/reveal-text/words.tsx",
+                                               "difference":  "Documented mode/flavor; detailed comparison is in source-reviews.md."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/reveal-text.tsx",
+                                               "sha256":  "0d1e07c7899fa1ec427d9d66752e27548c0e6626f7eb031e2ea4df047c288717",
+                                               "bytes":  1783
+                                           },
+                                           {
+                                               "path":  "public/r/reveal-text.json",
+                                               "sha256":  "ff30c33250c9e28c25c12bc29dae062c392bfc174f58a53a78c644590d70c087",
+                                               "bytes":  2292
+                                           },
+                                           {
+                                               "path":  "content/docs/components/reveal-text.mdx",
+                                               "sha256":  "f2a683373bde1b533fd7afc298a864929d3669189f1cbb6c694b7e582faa2586",
+                                               "bytes":  1140
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/reveal-text/assemble.tsx",
+                                               "sha256":  "a68ae0ecb79970dc3db6aa1e51de31bff6211c471e053309036734d7cca63733",
+                                               "bytes":  719
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/reveal-text/default.tsx",
+                                               "sha256":  "32123bd24af88a6e6d04cbd90713d277e2098102518db494e506cfd7fc44d869",
+                                               "bytes":  392
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/reveal-text/lines.tsx",
+                                               "sha256":  "e8dcdd7520f6da0ce167c362cf4d2da36bff246577a89f792bda08a5bf797f00",
+                                               "bytes":  530
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/reveal-text/masked-lines.tsx",
+                                               "sha256":  "0721effa937a1b352187c39fd5c2f755b1deb53750f9f7a3e927ee6b27f88a2c",
+                                               "bytes":  592
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/reveal-text/words.tsx",
+                                               "sha256":  "c6c7317c183c17a2c0343dab77f74c6c90e205d9a26730801267858724b7c08f",
+                                               "bytes":  405
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "scramble-text",
+                           "name":  "Scramble Text",
+                           "kind":  "A hover-triggered text effect that scrambles and restores characters with smooth motion",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Scrambles target div text for one second using GSAP ScrambleText speed 2; random characters by default or the same non-space characters. Auto-starts by default and also runs on pointerenter; skips if currently tweening.",
+                           "behavior":  "Scrambles target div text for one second using GSAP ScrambleText speed 2; random characters by default or the same non-space characters. Auto-starts by default and also runs on pointerenter; skips if currently tweening.",
+                           "triggers":  "random=true, scrambleOnLoad=true; div native props. GSAP ScrambleTextPlugin registered globally. Pointer-only repeat trigger; animation can obscure words and has no reduced-motion handling.",
+                           "propsDefaults":  "random=true, scrambleOnLoad=true; div native props. GSAP ScrambleTextPlugin registered globally. Pointer-only repeat trigger; animation can obscure words and has no reduced-motion handling.",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "random=true, scrambleOnLoad=true; div native props. GSAP ScrambleTextPlugin registered globally. Pointer-only repeat trigger; animation can obscure words and has no reduced-motion handling.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Decorative short headline accent only. Avoid labels, safety information and continuous status; turn off load autoplay or provide static readable fallback.",
+                           "tags":  [
+                                        "scramble-text",
+                                        "Scramble Text"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "default",
+                                               "path":  "src/demo/gsap/scramble-text/default.tsx",
+                                               "difference":  "Main registry demonstration."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/scramble-text.tsx",
+                                               "sha256":  "63ec597828f0b350460f679a25b2abca96d3d5c4036efbff3c247da0c6d0a52e",
+                                               "bytes":  1465
+                                           },
+                                           {
+                                               "path":  "public/r/scramble-text.json",
+                                               "sha256":  "e6ed8873d2e07dcf9d83e04b01b6292c1053768d26b618502f5b69fe1bb8900e",
+                                               "bytes":  1968
+                                           },
+                                           {
+                                               "path":  "content/docs/components/scramble-text.mdx",
+                                               "sha256":  "2e464cec5c5881af3e2eae007394596def11b91cc379480b328422862a6b4b03",
+                                               "bytes":  369
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/scramble-text/default.tsx",
+                                               "sha256":  "44656a626d1db855f65e4ce69b1cc8dfd7a5fd0d0a5de6a95da8401db960020b",
+                                               "bytes":  287
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "squash-text",
+                           "name":  "Squash Text",
+                           "kind":  "Characters bounce and squash into place with playful, dynamic energy.",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Splits text into characters, fades and drops from y=-100, then each glyph stretches horizontally/squashes vertically with randomized rotation on custom bounce easing. Timeline default 1.5s, stagger .1; repeat=true loops indefinitely.",
+                           "behavior":  "Splits text into characters, fades and drops from y=-100, then each glyph stretches horizontally/squashes vertically with randomized rotation on custom bounce easing. Timeline default 1.5s, stagger .1; repeat=true loops indefinitely.",
+                           "triggers":  "repeat=true; false yields once, number sets repeat count. Registers CustomEase/CustomBounce/SplitText in browser; split is reverted on cleanup. No interaction trigger or reduced-motion path.",
+                           "propsDefaults":  "repeat=true; false yields once, number sets repeat count. Registers CustomEase/CustomBounce/SplitText in browser; split is reverted on cleanup. No interaction trigger or reduced-motion path.",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "repeat=true; false yields once, number sets repeat count. Registers CustomEase/CustomBounce/SplitText in browser; split is reverted on cleanup. No interaction trigger or reduced-motion path.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Playful display title accent, not body/UI labels. Infinite repeated motion needs user-controlled reduction or repeat=false.",
+                           "tags":  [
+                                        "squash-text",
+                                        "Squash Text"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "default",
+                                               "path":  "src/demo/gsap/squash-text/default.tsx",
+                                               "difference":  "Main registry demonstration."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/squash-text.tsx",
+                                               "sha256":  "d58f68c3ba8c9ab3ba16e2ddd986fb764297f2bc2448bfd1f09c21751246e6fa",
+                                               "bytes":  2761
+                                           },
+                                           {
+                                               "path":  "public/r/squash-text.json",
+                                               "sha256":  "588229f0e3dff1b9cdae6f17e92c8565f74db54ea669fb9adae22685f28e7d91",
+                                               "bytes":  3245
+                                           },
+                                           {
+                                               "path":  "content/docs/components/squash-text.mdx",
+                                               "sha256":  "1d4e3de33e141c095102f2c1df7a5185dd64621d86518f87edfc32a5e559f4e3",
+                                               "bytes":  390
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/squash-text/default.tsx",
+                                               "sha256":  "607f221482d89e9435bd2c5beac30659be87b81968a52a02dfa3da1a33006401",
+                                               "bytes":  196
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "bouncing-text",
+                           "name":  "Bouncing Text",
+                           "kind":  "A playful animation where characters bounce in sequence across the text.",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Paragraph split to characters; each glyph starts 200px above, bounces down for 2s, settles rotation, then elastically exits upward after delay. Per-character timelines stagger by bounceCount/8.",
+                           "behavior":  "Paragraph split to characters; each glyph starts 200px above, bounces down for 2s, settles rotation, then elastically exits upward after delay. Per-character timelines stagger by bounceCount/8.",
+                           "triggers":  "repeat=true indefinitely; false once or number sets repeat. GSAP SplitText and per-character timeline for all glyphs; no explicit split revert, no interaction trigger or reduced-motion option.",
+                           "propsDefaults":  "repeat=true indefinitely; false once or number sets repeat. GSAP SplitText and per-character timeline for all glyphs; no explicit split revert, no interaction trigger or reduced-motion option.",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "repeat=true indefinitely; false once or number sets repeat. GSAP SplitText and per-character timeline for all glyphs; no explicit split revert, no interaction trigger or reduced-motion option.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Short playful headline on marketing page only. Avoid long text and persistent interface status; disable loop by default in production.",
+                           "tags":  [
+                                        "bouncing-text",
+                                        "Bouncing Text"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "default",
+                                               "path":  "src/demo/gsap/bouncing-text/default.tsx",
+                                               "difference":  "Main registry demonstration."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/bouncing-text.tsx",
+                                               "sha256":  "470534c2c2e179c87b30aa4430fb320c4b1504f4cc81beb0993b5064dc1bcb22",
+                                               "bytes":  1657
+                                           },
+                                           {
+                                               "path":  "public/r/bouncing-text.json",
+                                               "sha256":  "00800b0c7d2318fca0ec59b55dc120d564f7532cc8b8aaf9ece3a9807594bcd4",
+                                               "bytes":  2142
+                                           },
+                                           {
+                                               "path":  "content/docs/components/bouncing-text.mdx",
+                                               "sha256":  "81d27135395f4bbead57681b9471db39ff1d90e0dc89068027a3fa1a1e7ed53e",
+                                               "bytes":  464
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/bouncing-text/default.tsx",
+                                               "sha256":  "41a30c64507140c5e61ac8f81b88029492b17206ef9765b1ded7cea73cb1af5f",
+                                               "bytes":  189
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "draw-line-text",
+                           "name":  "Draw Line Text",
+                           "kind":  "A smooth text effect that draws characters as strokes and fills them inâ€”perfect for headers and highlights.",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Renders each character into SVG text, draws stroke dash offset to zero over 2.5s; oneByOne staggers .8s, then afterFill fades fill opacity over .6s, center-out. at-once demo disables stagger; your-text demo supplies dynamic copy.",
+                           "behavior":  "Renders each character into SVG text, draws stroke dash offset to zero over 2.5s; oneByOne staggers .8s, then afterFill fades fill opacity over .6s, center-out. at-once demo disables stagger; your-text demo supplies dynamic copy.",
+                           "triggers":  "Required text; afterFill=true, oneByOne=true, fontSize=40, wordSpacing=10, strokeWidth=1, letterSpacing=0, color black. Width/height are measured; one horizontal SVG line. Changes rerun when text changes. Supplied style is replaced by computed dimensions.",
+                           "propsDefaults":  "Required text; afterFill=true, oneByOne=true, fontSize=40, wordSpacing=10, strokeWidth=1, letterSpacing=0, color black. Width/height are measured; one horizontal SVG line. Changes rerun when text changes. Supplied style is replaced by computed dimensions.",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "Required text; afterFill=true, oneByOne=true, fontSize=40, wordSpacing=10, strokeWidth=1, letterSpacing=0, color black. Width/height are measured; one horizontal SVG line. Changes rerun when text changes. Supplied style is replaced by computed dimensions.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Use for short brand/title treatment or decorative section heading, not paragraphs or responsive long copy. Account for SVG typography and reduced motion.",
+                           "tags":  [
+                                        "draw-line-text",
+                                        "Draw Line Text"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "at-once",
+                                               "path":  "src/demo/gsap/draw-line-text/at-once.tsx",
+                                               "difference":  "Documented mode/flavor; detailed comparison is in source-reviews.md."
+                                           },
+                                           {
+                                               "name":  "default",
+                                               "path":  "src/demo/gsap/draw-line-text/default.tsx",
+                                               "difference":  "Main registry demonstration."
+                                           },
+                                           {
+                                               "name":  "your-text",
+                                               "path":  "src/demo/gsap/draw-line-text/your-text.tsx",
+                                               "difference":  "Documented mode/flavor; detailed comparison is in source-reviews.md."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/draw-line-text.tsx",
+                                               "sha256":  "b5418be74366bafb50f481148beb39589a7a72a81adc3241da8d912c1000c17a",
+                                               "bytes":  3472
+                                           },
+                                           {
+                                               "path":  "public/r/draw-line-text.json",
+                                               "sha256":  "aca0505a7d0d12263e37aa04e2171bbf8cd697cab4439c53add72add865d7c65",
+                                               "bytes":  4012
+                                           },
+                                           {
+                                               "path":  "content/docs/components/draw-line-text.mdx",
+                                               "sha256":  "bc99e4d292ba1b7a725820ea4b7994a56f224f5ecaa1f9c9508341f868124197",
+                                               "bytes":  920
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/draw-line-text/at-once.tsx",
+                                               "sha256":  "f4810f5cb98b04a88bfff5c5135f8e8a10443074eea368032f52682d50815e72",
+                                               "bytes":  355
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/draw-line-text/default.tsx",
+                                               "sha256":  "38378f316b3ffb00d74263c0367a7863369d5b34decbfd47f8dea80a0bb24863",
+                                               "bytes":  325
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/draw-line-text/your-text.tsx",
+                                               "sha256":  "04cbd199869d3b63a3a13eac3714f91566d0de3dcee0013c01dbc19e33e577b6",
+                                               "bytes":  1362
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "mouse-wave-text",
+                           "name":  "Mouse Wave Text",
+                           "kind":  "Creates a wave-like bounce effect on text as the mouse moves across",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Renders static shadow text and a second text layer built from 4px-wide slices every 2px across ~55% of measured text width. A paused GSAP timeline is scrubbed by global pointer x; wrapper tracks �15px; mouse down presses and blurs shadow, mouse up springs back. skew variant changes wrapperTweenVars.",
+                           "behavior":  "Renders static shadow text and a second text layer built from 4px-wide slices every 2px across ~55% of measured text width. A paused GSAP timeline is scrubbed by global pointer x; wrapper tracks �15px; mouse down presses and blurs shadow, mouse up springs back. skew variant changes wrapperTweenVars.",
+                           "triggers":  "Requires children; wrapperTweenVars optional GSAP vars; className/textClassName/shadowClassName. Window pointermove/mousedown/mouseup listeners; no element scope, touch-specific trigger, or reduced-motion path. Many DOM nodes; pointer anywhere drives effect.",
+                           "propsDefaults":  "Requires children; wrapperTweenVars optional GSAP vars; className/textClassName/shadowClassName. Window pointermove/mousedown/mouseup listeners; no element scope, touch-specific trigger, or reduced-motion path. Many DOM nodes; pointer anywhere drives effect.",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "Requires children; wrapperTweenVars optional GSAP vars; className/textClassName/shadowClassName. Window pointermove/mousedown/mouseup listeners; no element scope, touch-specific trigger, or reduced-motion path. Many DOM nodes; pointer anywhere drives effect.",
+                           "flozioFit":  "poor-fit",
+                           "fitRationale":  "Could inspire a contained desktop editorial canvas title only. Avoid production UI: global cursor coupling, DOM expansion, pointer-only behavior and no touch/reduced-motion support.",
+                           "tags":  [
+                                        "mouse-wave-text",
+                                        "Mouse Wave Text"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "default",
+                                               "path":  "src/demo/gsap/mouse-wave-text/default.tsx",
+                                               "difference":  "Main registry demonstration."
+                                           },
+                                           {
+                                               "name":  "skew",
+                                               "path":  "src/demo/gsap/mouse-wave-text/skew.tsx",
+                                               "difference":  "Documented mode/flavor; detailed comparison is in source-reviews.md."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/mouse-wave-text.tsx",
+                                               "sha256":  "7a9749322594a952ac5bb358211a366b1d7e3324b9f9f6f23ce8fc8a1965fc2c",
+                                               "bytes":  4665
+                                           },
+                                           {
+                                               "path":  "public/r/mouse-wave-text.json",
+                                               "sha256":  "be15bc8f6a0bd19bc123243a0d13c3506d9fc3f0b06226fe76cc3edd4392d809",
+                                               "bytes":  5189
+                                           },
+                                           {
+                                               "path":  "content/docs/components/mouse-wave-text.mdx",
+                                               "sha256":  "816a367a855135ac4364b7993aa589ad00600c47faaab558997d56fec7a1d5ba",
+                                               "bytes":  674
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/mouse-wave-text/default.tsx",
+                                               "sha256":  "c1ec3cd8de3b29b21ed117d42dbdfa6d4b4a40ac57331a62592a1eee5e9c7648",
+                                               "bytes":  344
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/mouse-wave-text/skew.tsx",
+                                               "sha256":  "3a586da30d793b3f5bbad0e9565a1aa9ca94832c0f0638175d07b5aea001c62d",
+                                               "bytes":  486
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "text-fall-button",
+                           "name":  "Text Fall Button",
+                           "kind":  "A button with dynamic text that falls into place with a smooth, elastic motion on hover or click.",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Button text is split into characters held above the label; button depresses to 0.95 scale/y=4 then returns while glyphs fall elastically over 1s with .05 stagger.",
+                           "behavior":  "Button text is split into characters held above the label; button depresses to 0.95 scale/y=4 then returns while glyphs fall elastically over 1s with .05 stagger.",
+                           "triggers":  "effectOnLoad=true and effectOnHover=true. Click always replays and preserves onClick; mouseenter handler replaces any supplied handler. Button props supported. SplitText reverted on unmount. Hidden opacity duplicate is not aria-hidden; no focus-trigger or reduced motion.",
+                           "propsDefaults":  "effectOnLoad=true and effectOnHover=true. Click always replays and preserves onClick; mouseenter handler replaces any supplied handler. Button props supported. SplitText reverted on unmount. Hidden opacity duplicate is not aria-hidden; no focus-trigger or reduced motion.",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "effectOnLoad=true and effectOnHover=true. Click always replays and preserves onClick; mouseenter handler replaces any supplied handler. Button props supported. SplitText reverted on unmount. Hidden opacity duplicate is not aria-hidden; no focus-trigger or reduced motion.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Could add tactile motion to a true CTA, but disable load/hover auto effects as appropriate, preserve caller mouseenter, hide duplicate label from AT, add focus and reduced-motion behavior.",
+                           "tags":  [
+                                        "text-fall-button",
+                                        "Text Fall Button"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "Default",
+                                               "difference":  "Documented example/flavor; comparisons and behavior are recorded in source-reviews.md."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/text-fall-button.tsx",
+                                               "sha256":  "1375003e3887e3f215799e4ae6f3ef2bad762d7dc2643992508a54f3cbc08790",
+                                               "bytes":  2819
+                                           },
+                                           {
+                                               "path":  "public/r/text-fall-button.json",
+                                               "sha256":  "24b0f940612588519ea0574c823b1e79aa4ef51385dc354af4a7546095d4fed3",
+                                               "bytes":  3349
+                                           },
+                                           {
+                                               "path":  "content/docs/components/text-fall-button.mdx",
+                                               "sha256":  "c288609ba007de37adda77e5e196c92cbc4826b4e870818bc15e96b1aad41b0a",
+                                               "bytes":  463
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/text-fall-button/default.tsx",
+                                               "sha256":  "f28439401eb3bc98b917c35c8b3f6dc4cf4d0c6ec460b234159ec5fa9eb01f25",
+                                               "bytes":  312
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "spring-button",
+                           "name":  "Spring Button",
+                           "kind":  "A button that shrinks on press and springs back with bounce.",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Native button compresses to scale .85 over 1s on mouse/touch down, optionally runs tiny repeating 0.08s shakes; release springs to 1 over .5s with elastic ease.",
+                           "behavior":  "Native button compresses to scale .85 over 1s on mouse/touch down, optionally runs tiny repeating 0.08s shakes; release springs to 1 over .5s with elastic ease.",
+                           "triggers":  "scale=.85, shaking=true. MouseDown/mouseLeave/MouseUp and touchStart/touchEnd; no touchcancel/pointercancel. Native click still works but keyboard has no press visual. Deeper press demo changes scale to .6.",
+                           "propsDefaults":  "scale=.85, shaking=true. MouseDown/mouseLeave/MouseUp and touchStart/touchEnd; no touchcancel/pointercancel. Native click still works but keyboard has no press visual. Deeper press demo changes scale to .6.",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "scale=.85, shaking=true. MouseDown/mouseLeave/MouseUp and touchStart/touchEnd; no touchcancel/pointercancel. Native click still works but keyboard has no press visual. Deeper press demo changes scale to .6.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Useful physical response for one action button; prefer pointer events and cancel cleanup, and honor reduced motion.",
+                           "tags":  [
+                                        "spring-button",
+                                        "Spring Button"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "Default",
+                                               "difference":  "Documented example/flavor; comparisons and behavior are recorded in source-reviews.md."
+                                           },
+                                           {
+                                               "name":  "Deeper press",
+                                               "difference":  "Documented example/flavor; comparisons and behavior are recorded in source-reviews.md."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/spring-button.tsx",
+                                               "sha256":  "cacc3805850d2c2d120f95c02703d07b4075c24694c310b130c33a12a81e25ac",
+                                               "bytes":  3126
+                                           },
+                                           {
+                                               "path":  "public/r/spring-button.json",
+                                               "sha256":  "76b61c18f31a04db70da2766c2323a47ccce512a1e37e9249c1cc2e0e98449e0",
+                                               "bytes":  3613
+                                           },
+                                           {
+                                               "path":  "content/docs/components/spring-button.mdx",
+                                               "sha256":  "0d5902afd4fd19d2f900bbf108bc135dbe5b3c6363509368267e1a3a15d87bf8",
+                                               "bytes":  518
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/spring-button/deeper-press.tsx",
+                                               "sha256":  "8146971a5f5f95f943c842d8b0cb064d85588b4d62fdaa1b2712478425428a18",
+                                               "bytes":  372
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/spring-button/default.tsx",
+                                               "sha256":  "0adfd80bc52f8071155ab1f906a690e065a78e1479692af40a7d50e46c410ac4",
+                                               "bytes":  345
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "fillable-button",
+                           "name":  "Fillable Button",
+                           "kind":  "A button that fills with color on hover.",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Pill/button variants reveal a cursor-origin circular color fill that follows mouse with easing, grows on enter and shrinks toward edge on leave; link variant instead draws an underline from pointer origin.",
+                           "behavior":  "Pill/button variants reveal a cursor-origin circular color fill that follows mouse with easing, grows on enter and shrinks toward edge on leave; link variant instead draws an underline from pointer origin.",
+                           "triggers":  "variant default, size default. Variants default/outline/destructive/secondary/ghost/link; sizes default/xs/sm/lg/icon/icon-xs/icon-sm/icon-lg. overlayClassname customizes fill. Mouse events only; link underline separate. Disabled focus ring is styled. Loading demo composes disabled+Spinner; no built-in loading state.",
+                           "propsDefaults":  "variant default, size default. Variants default/outline/destructive/secondary/ghost/link; sizes default/xs/sm/lg/icon/icon-xs/icon-sm/icon-lg. overlayClassname customizes fill. Mouse events only; link underline separate. Disabled focus ring is styled. Loading demo composes disabled+Spinner; no built-in loading state.",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "variant default, size default. Variants default/outline/destructive/secondary/ghost/link; sizes default/xs/sm/lg/icon/icon-xs/icon-sm/icon-lg. overlayClassname customizes fill. Mouse events only; link underline separate. Disabled focus ring is styled. Loading demo composes disabled+Spinner; no built-in loading state.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Strong CTA treatment for selected Flozio actions; use carefully since mouse-only fill has no touch equivalent, and add reduced-motion behavior.",
+                           "tags":  [
+                                        "fillable-button",
+                                        "Fillable Button"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "Sizes",
+                                               "difference":  "Documented example/flavor; comparisons and behavior are recorded in source-reviews.md."
+                                           },
+                                           {
+                                               "name":  "Default",
+                                               "difference":  "Documented example/flavor; comparisons and behavior are recorded in source-reviews.md."
+                                           },
+                                           {
+                                               "name":  "Outline",
+                                               "difference":  "Documented example/flavor; comparisons and behavior are recorded in source-reviews.md."
+                                           },
+                                           {
+                                               "name":  "Destructive",
+                                               "difference":  "Documented example/flavor; comparisons and behavior are recorded in source-reviews.md."
+                                           },
+                                           {
+                                               "name":  "Secondary",
+                                               "difference":  "Documented example/flavor; comparisons and behavior are recorded in source-reviews.md."
+                                           },
+                                           {
+                                               "name":  "Ghost",
+                                               "difference":  "Documented example/flavor; comparisons and behavior are recorded in source-reviews.md."
+                                           },
+                                           {
+                                               "name":  "Link",
+                                               "difference":  "Documented example/flavor; comparisons and behavior are recorded in source-reviews.md."
+                                           },
+                                           {
+                                               "name":  "Custom overlay",
+                                               "difference":  "Documented example/flavor; comparisons and behavior are recorded in source-reviews.md."
+                                           },
+                                           {
+                                               "name":  "Icon",
+                                               "difference":  "Documented example/flavor; comparisons and behavior are recorded in source-reviews.md."
+                                           },
+                                           {
+                                               "name":  "With icon",
+                                               "difference":  "Documented example/flavor; comparisons and behavior are recorded in source-reviews.md."
+                                           },
+                                           {
+                                               "name":  "Border radius",
+                                               "difference":  "Documented example/flavor; comparisons and behavior are recorded in source-reviews.md."
+                                           },
+                                           {
+                                               "name":  "Loading",
+                                               "difference":  "Documented example/flavor; comparisons and behavior are recorded in source-reviews.md."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/fillable-button.tsx",
+                                               "sha256":  "420cc1476c809037417501a21f4aa7bcc6e303d17a50d06739c0c2d4dcbdacc0",
+                                               "bytes":  8748
+                                           },
+                                           {
+                                               "path":  "public/r/fillable-button.json",
+                                               "sha256":  "37c5e39bcfa6fca3ce872de40b4e66f69039d5547e663a8530ba990cafc36103",
+                                               "bytes":  9309
+                                           },
+                                           {
+                                               "path":  "content/docs/components/fillable-button.mdx",
+                                               "sha256":  "dff3e80b3faa584a36a34e60b1a79c5c025ab6f978f34da7446f272aae9d69eb",
+                                               "bytes":  2792
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/fillable-button/border-radius.tsx",
+                                               "sha256":  "92c775b3fae83b1b9623c8ee233837e89000c3a2636cd4ea8070e3c0e41481c1",
+                                               "bytes":  182
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/fillable-button/custom-overlay.tsx",
+                                               "sha256":  "4eb0f795ef72f48d5cf24c0d2824aa2674f149a22806554c260f345719a1054a",
+                                               "bytes":  272
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/fillable-button/default.tsx",
+                                               "sha256":  "fb07413cdee3f8e349eb9986597cd106934d7691c6e062f2cc3f18f9dab60005",
+                                               "bytes":  177
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/fillable-button/icon.tsx",
+                                               "sha256":  "257ee0a6dfe4690fccd943886fc182a94ba078a3d65f2bb372288db4ae510ce4",
+                                               "bytes":  261
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/fillable-button/loading.tsx",
+                                               "sha256":  "f19f024354098c085617f30fbbe6886aca751139a63dea82a5d1b3916800c2b9",
+                                               "bytes":  311
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/fillable-button/sizes.tsx",
+                                               "sha256":  "e4e9073a32a31c256a80510c34d512bde3ac41284af256a7dc8efcf0b968e070",
+                                               "bytes":  1348
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/fillable-button/variant-default.tsx",
+                                               "sha256":  "0fb211ec5729011dc049b445c431e8a1bf24001e9806c421d346b897d661f643",
+                                               "bytes":  158
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/fillable-button/variant-destructive.tsx",
+                                               "sha256":  "7457bfa69c607ae8651e41770ff22ea6f6c247e0f2efbf50914d3b7cc49fea97",
+                                               "bytes":  184
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/fillable-button/variant-ghost.tsx",
+                                               "sha256":  "e841906e2fed171b772a9a76e5c8f780a19bbfc0cae11bf1fd3f6aa059bbe32a",
+                                               "bytes":  172
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/fillable-button/variant-link.tsx",
+                                               "sha256":  "cf1a6a1cf4f94b8bf93ce572da56f723b851ff43155bffe27b58a87a8142471c",
+                                               "bytes":  170
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/fillable-button/variant-outline.tsx",
+                                               "sha256":  "bdba4ac07b09265a0faafa5cc22eca021bcfd02e12efc02ce852e0c64c14c9f5",
+                                               "bytes":  176
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/fillable-button/variant-secondary.tsx",
+                                               "sha256":  "7ee1c3d1c202b825cf0cea4679d60095c5360b966345f6e3d523e71e617a2cd3",
+                                               "bytes":  180
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/fillable-button/variants.tsx",
+                                               "sha256":  "9502981a0e8553917a3a180d58511942e117525213026fa58a1a3ff724e5d84d",
+                                               "bytes":  634
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/fillable-button/with-icon.tsx",
+                                               "sha256":  "30dd0aee08a81f87aa97c93fbdac4b385fd716a45a8c8c71e5a640a0d56c979b",
+                                               "bytes":  326
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "swap",
+                           "name":  "Swap",
+                           "kind":  "A flexible swap component that animates content changes with smooth customizable transition effects.",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Render-prop content changes by state; optional slideUp/down, opacity, blur or grayscale transition. Container animates to measured new width/height after swap.",
+                           "behavior":  "Render-prop content changes by state; optional slideUp/down, opacity, blur or grayscale transition. Container animates to measured new width/height after swap.",
+                           "triggers":  "state required; children renderer; duration=.4s, effects=[]; each effect uses paired enter/exit/final values. No callback/reduced motion; content replaced only after exit tween. Headline demo cycles state; component does not auto-cycle.",
+                           "propsDefaults":  "state required; children renderer; duration=.4s, effects=[]; each effect uses paired enter/exit/final values. No callback/reduced motion; content replaced only after exit tween. Headline demo cycles state; component does not auto-cycle.",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "state required; children renderer; duration=.4s, effects=[]; each effect uses paired enter/exit/final values. No callback/reduced motion; content replaced only after exit tween. Headline demo cycles state; component does not auto-cycle.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Use for short status, model or metric labels where transitions clarify a real state change; avoid essential text hidden during effect.",
+                           "tags":  [
+                                        "swap",
+                                        "Swap"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "Default",
+                                               "difference":  "Documented example/flavor; comparisons and behavior are recorded in source-reviews.md."
+                                           },
+                                           {
+                                               "name":  "Headline",
+                                               "difference":  "Documented example/flavor; comparisons and behavior are recorded in source-reviews.md."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/swap.tsx",
+                                               "sha256":  "bef39f882c31f223a714f7146e80f8c78a0a99f360d3a02fef56bd3e165c50f4",
+                                               "bytes":  3593
+                                           },
+                                           {
+                                               "path":  "public/r/swap.json",
+                                               "sha256":  "1533f3009b5e38e38360bd8e2c9c84ea6c2bc6378bc340f89b4acdb9d60b1e27",
+                                               "bytes":  4090
+                                           },
+                                           {
+                                               "path":  "content/docs/components/swap.mdx",
+                                               "sha256":  "76bd98734bdb546f2e269561a82492b84636c7f32638afafbf5d5238ce75c9b7",
+                                               "bytes":  459
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/swap/default.tsx",
+                                               "sha256":  "bf739eefe5a6e3d5652d1c04e3070738ee332955be28a2717bab6c5328401c04",
+                                               "bytes":  3885
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/swap/headline.tsx",
+                                               "sha256":  "75d508b582a7bbc007f7fbc0d4f9677d90bd9923f00071da5f3164eac25b5a55",
+                                               "bytes":  2050
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "animated-stack",
+                           "name":  "Animated Stack",
+                           "kind":  "A smooth stacked card component that expands on hover and collapses with animation.",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Overlapping full-width child cards show up to visibleCount (3) with 8px gap/offset; expands to vertical pile on hover, new last item animates in from below.",
+                           "behavior":  "Overlapping full-width child cards show up to visibleCount (3) with 8px gap/offset; expands to vertical pile on hover, new last item animates in from below.",
+                           "triggers":  "children required; direction=up, visibleCount=3,gap=8,offset=8. Hover expands immediately; leaving waits 1500ms. Extra items opacity 0 while collapsed. No touch/keyboard expansion trigger. Container height uses last item height only; item measurement captured by effect.",
+                           "propsDefaults":  "children required; direction=up, visibleCount=3,gap=8,offset=8. Hover expands immediately; leaving waits 1500ms. Extra items opacity 0 while collapsed. No touch/keyboard expansion trigger. Container height uses last item height only; item measurement captured by effect.",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "children required; direction=up, visibleCount=3,gap=8,offset=8. Hover expands immediately; leaving waits 1500ms. Extra items opacity 0 while collapsed. No touch/keyboard expansion trigger. Container height uses last item height only; item measurement captured by effect.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Could summarize recent activity cards; must expose expansion to keyboard/touch and avoid hiding unseen content without disclosure.",
+                           "tags":  [
+                                        "animated-stack",
+                                        "Animated Stack"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "Default",
+                                               "difference":  "Documented example/flavor; comparisons and behavior are recorded in source-reviews.md."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/animated-stack.tsx",
+                                               "sha256":  "a10094aa256470c522f6d96f73871eb6c62e6ebe920f0d1974e7728ccca02907",
+                                               "bytes":  3406
+                                           },
+                                           {
+                                               "path":  "public/r/animated-stack.json",
+                                               "sha256":  "e4d8a45dcc48d6fb43f57b69a32133aab13d351d7ed92dcbe230515a70274411",
+                                               "bytes":  3912
+                                           },
+                                           {
+                                               "path":  "content/docs/components/animated-stack.mdx",
+                                               "sha256":  "d36ce25c6b43046a28a74da42fde9a946c81399eda3f05e60881f7594ab0a0e5",
+                                               "bytes":  465
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/animated-stack/default.tsx",
+                                               "sha256":  "af13f924fba5a30942d890963f1e7b6b4226872688ddb4f5a66e747fd9e0e7bd",
+                                               "bytes":  2170
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "layered-stack",
+                           "name":  "Layered Stack",
+                           "kind":  "An interactive component that dynamically layers elements, creating a visually engaging stacked animation effect.",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Children initially animate into center with independent random rotations (-15..15), z-index ordering; hover returns them to original separated positions, leaving restacks.",
+                           "behavior":  "Children initially animate into center with independent random rotations (-15..15), z-index ordering; hover returns them to original separated positions, leaving restacks.",
+                           "triggers":  "Only div children/props/className, no callbacks. Stacks on mount, mouseenter resets, mouseleave stacks. One-time useEffect no remeasure or responsive layout handling; hover-only, randomized result.",
+                           "propsDefaults":  "Only div children/props/className, no callbacks. Stacks on mount, mouseenter resets, mouseleave stacks. One-time useEffect no remeasure or responsive layout handling; hover-only, randomized result.",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "Only div children/props/className, no callbacks. Stacks on mount, mouseenter resets, mouseleave stacks. One-time useEffect no remeasure or responsive layout handling; hover-only, randomized result.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Decorative collage for an editorial/media cluster, not a discoverable content list. Use explicit interactions and reflow on small viewports.",
+                           "tags":  [
+                                        "layered-stack",
+                                        "Layered Stack"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "Default",
+                                               "difference":  "Documented example/flavor; comparisons and behavior are recorded in source-reviews.md."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/layered-stack.tsx",
+                                               "sha256":  "f624b1093378c0d74c9b2318fd629ca2455b97a594998075e60ffa1394355bab",
+                                               "bytes":  2042
+                                           },
+                                           {
+                                               "path":  "public/r/layered-stack.json",
+                                               "sha256":  "4feb5b6179627e7e1c03fd0cb9ecd0f54e5d73b55af2648eb91b30877af8ea1c",
+                                               "bytes":  2568
+                                           },
+                                           {
+                                               "path":  "content/docs/components/layered-stack.mdx",
+                                               "sha256":  "4c49f5e9651acc46f4bd3147fb8bd6f581e33d053a167b3d7c8e10d5dfa9b4f7",
+                                               "bytes":  200
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/layered-stack/default.tsx",
+                                               "sha256":  "6e37d9808bfb57714d199d8129e186c5566cbbfbc4bae791ded18d8073e9288e",
+                                               "bytes":  586
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "gradient-shadow",
+                           "name":  "Gradient Shadow",
+                           "kind":  "Smooth horizontal gradient flow, creating a subtle glowing hover shadow effect.",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Wraps children with an absolute blurred gradient halo, initially scaled/transparent and revealed on parent hover. Four default stops blue/violet/pink/orange; background position shifts 0�w^~)�v200% over 6s forever.",
+                           "behavior":  "Wraps children with an absolute blurred gradient halo, initially scaled/transparent and revealed on parent hover. Four default stops blue/violet/pink/orange; background position shifts 0�w^~)�v200% over 6s forever.",
+                           "triggers":  "colors defaults to four hex stops; children required. Continuous GSAP background tween runs while halo invisible; decorative hover-only, no focus equivalent or reduced motion.",
+                           "propsDefaults":  "colors defaults to four hex stops; children required. Continuous GSAP background tween runs while halo invisible; decorative hover-only, no focus equivalent or reduced motion.",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "colors defaults to four hex stops; children required. Continuous GSAP background tween runs while halo invisible; decorative hover-only, no focus equivalent or reduced motion.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Use as subtle hover decoration around contained media or card, not persistent focus/status indication.",
+                           "tags":  [
+                                        "gradient-shadow",
+                                        "Gradient Shadow"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "Default",
+                                               "difference":  "Published default or documented sample; see source-reviews.md for comparison."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/gradient-shadow.tsx",
+                                               "sha256":  "d97eee253c642381a6a813c8083b6c5de864a8ddc88eaafbca0bf7fe3b9ddf64",
+                                               "bytes":  1385
+                                           },
+                                           {
+                                               "path":  "public/r/gradient-shadow.json",
+                                               "sha256":  "51c56c4d284e42e2ca283991f56279542413d70ff4702838ac4b36409798677f",
+                                               "bytes":  1897
+                                           },
+                                           {
+                                               "path":  "content/docs/components/gradient-shadow.mdx",
+                                               "sha256":  "a763411973ac98cd7cd38a3e45cf56a6fc17717ea34156613e6f0aa7edf24632",
+                                               "bytes":  306
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/gradient-shadow/default.tsx",
+                                               "sha256":  "1eca67ffe507f0979f6d302a5ee6f3fab5d5c4e9d4de2991ba4a12e5db4815be",
+                                               "bytes":  311
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "github-star-counter",
+                           "name":  "GitHub Star Counter",
+                           "kind":  "Display live GitHub star count for any public repository",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "External GitHub icon link with rolling digits, gradient masks top/bottom; initial fallback 000 then fetches stargazers_count from GitHub API.",
+                           "behavior":  "External GitHub icon link with rolling digits, gradient masks top/bottom; initial fallback 000 then fetches stargazers_count from GitHub API.",
+                           "triggers":  "repo defaults paceui/gsap but TypeScript declaration still requires repo; defaultStar=000 is undocumented. Fetch has no catch/loading/error/rate-limit handling. target=_blank without rel. Uses RollingNumber source-only helper, which rolls each digit and calls onComplete after duration.",
+                           "propsDefaults":  "repo defaults paceui/gsap but TypeScript declaration still requires repo; defaultStar=000 is undocumented. Fetch has no catch/loading/error/rate-limit handling. target=_blank without rel. Uses RollingNumber source-only helper, which rolls each digit and calls onComplete after duration.",
+                           "registryDependencies":  [
+                                                        "@paceui-gsap/rolling-number"
+                                                    ],
+                           "dependencies":  [
+                                                null
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "repo defaults paceui/gsap but TypeScript declaration still requires repo; defaultStar=000 is undocumented. Fetch has no catch/loading/error/rate-limit handling. target=_blank without rel. Uses RollingNumber source-only helper, which rolls each digit and calls onComplete after duration.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Could show real public repo popularity only with accurate attribution, cache/error state, link safety and API rate strategy; not Flozio product proof.",
+                           "tags":  [
+                                        "github-star-counter",
+                                        "GitHub Star Counter"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "Default",
+                                               "difference":  "Published default or documented sample; see source-reviews.md for comparison."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/github-star-counter.tsx",
+                                               "sha256":  "5deae5e1d9c0e9716164d1f925125f480f505e2f6729bad1d6a06e2f6e129c78",
+                                               "bytes":  3913
+                                           },
+                                           {
+                                               "path":  "public/r/github-star-counter.json",
+                                               "sha256":  "148fae630fd758bc93dee82cd49146e14d36f120c680b9181c17bd543d6476d6",
+                                               "bytes":  4434
+                                           },
+                                           {
+                                               "path":  "content/docs/components/github-star-counter.mdx",
+                                               "sha256":  "fac672a7983880fd34baffe192a0a48efe9b774f2af415303f59dff1c4bb427d",
+                                               "bytes":  291
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/github-star-counter/default.tsx",
+                                               "sha256":  "dd9e11fecf92aa95ee96ce390535bc1ad62084856b3bd46174c817e58567f3b0",
+                                               "bytes":  312
+                                           },
+                                           {
+                                               "path":  "src/components/gsap/rolling-number.tsx",
+                                               "sha256":  "0916d41901223f217679746d71a313e201cc477e8eb28d5ca9ef7723071f72c7",
+                                               "bytes":  2049
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "profile-peek",
+                           "name":  "Profile Peek",
+                           "kind":  "Hover to peek profile with smooth reveal, right from the image.",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Trigger reveals floating profile content card with 3D tilt reset, back-eased pop from opacity0/scale.9/y-40/rotX-25/rotY25; trigger scales 1.1, content fades/slides.",
+                           "behavior":  "Trigger reveals floating profile content card with 3D tilt reset, back-eased pop from opacity0/scale.9/y-40/rotX-25/rotY25; trigger scales 1.1, content fades/slides.",
+                           "triggers":  "trigger/content ReactNodes. Hover enter on inner trigger plays .4s timeline; mouseleave on entire wrapper reverses. No keyboard/focus/touch affordance, role or controlled open API; div trigger and popup.",
+                           "propsDefaults":  "trigger/content ReactNodes. Hover enter on inner trigger plays .4s timeline; mouseleave on entire wrapper reverses. No keyboard/focus/touch affordance, role or controlled open API; div trigger and popup.",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "trigger/content ReactNodes. Hover enter on inner trigger plays .4s timeline; mouseleave on entire wrapper reverses. No keyboard/focus/touch affordance, role or controlled open API; div trigger and popup.",
+                           "flozioFit":  "poor-fit",
+                           "fitRationale":  "May inspire a true accessible user profile preview after semantic trigger, click/focus/touch state and dismiss behavior are added; current version is hover-only.",
+                           "tags":  [
+                                        "profile-peek",
+                                        "Profile Peek"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "Default",
+                                               "difference":  "Published default or documented sample; see source-reviews.md for comparison."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/profile-peek.tsx",
+                                               "sha256":  "a7d891ea1e2d34ea78263b3e2da2efae2ee64a88f063fd8d607ad4ecbc20171e",
+                                               "bytes":  3597
+                                           },
+                                           {
+                                               "path":  "public/r/profile-peek.json",
+                                               "sha256":  "dbcd140329a75c13dd8111aa49c9e54adc9d599d9f12f72eaedb0d5457d890ad",
+                                               "bytes":  4093
+                                           },
+                                           {
+                                               "path":  "content/docs/components/profile-peek.mdx",
+                                               "sha256":  "ab13efc834cca8b8ad6d5de231feb8464190d27001f01411cb112c1c661cddfe",
+                                               "bytes":  321
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/profile-peek/default.tsx",
+                                               "sha256":  "a2587e816e54c9cba89364e2e5f1cbe0282ed429dbdf60d701d8522f2a702596",
+                                               "bytes":  1666
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "flip-reveal",
+                           "name":  "Flip Reveal",
+                           "kind":  "Animated container that reveals or hides items using GSAP Flip transitions and keys.",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Grid child items appear/disappear and reflow with GSAP Flip .6s, scale and .05 stagger; entering items fade/scale from 0, leaving animate out.",
+                           "behavior":  "Grid child items appear/disappear and reflow with GSAP Flip .6s, scale and .05 stagger; entering items fade/scale from 0, leaving animate out.",
+                           "triggers":  "FlipRevealItem requires flipKey. FlipReveal requires keys; key \u0027all\u0027 shows all. showClass/hideClass configurable. Demo toggles all/odd/even using accessible ToggleGroup. Source queries [data-flip] through utils.toArray without an explicit wrapper scope, so multiple instances may select other matching items; verify before reuse.",
+                           "propsDefaults":  "FlipRevealItem requires flipKey. FlipReveal requires keys; key \u0027all\u0027 shows all. showClass/hideClass configurable. Demo toggles all/odd/even using accessible ToggleGroup. Source queries [data-flip] through utils.toArray without an explicit wrapper scope, so multiple instances may select other matching items; verify before reuse.",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "FlipRevealItem requires flipKey. FlipReveal requires keys; key \u0027all\u0027 shows all. showClass/hideClass configurable. Demo toggles all/odd/even using accessible ToggleGroup. Source queries [data-flip] through utils.toArray without an explicit wrapper scope, so multiple instances may select other matching items; verify before reuse.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Useful for filtering a dense card grid while retaining spatial continuity; keep controls available, consider reduced motion, and scope selectors per instance.",
+                           "tags":  [
+                                        "flip-reveal",
+                                        "Flip Reveal"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "Default",
+                                               "difference":  "Published default or documented sample; see source-reviews.md for comparison."
+                                           },
+                                           {
+                                               "name":  "Sample",
+                                               "difference":  "Published default or documented sample; see source-reviews.md for comparison."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/flip-reveal.tsx",
+                                               "sha256":  "20d0a8db9dc40cf41fde1db247c632cf0f36a4bf1bb3611e0154aa9e02b0a4a4",
+                                               "bytes":  2244
+                                           },
+                                           {
+                                               "path":  "public/r/flip-reveal.json",
+                                               "sha256":  "bf5aa9e3b0bfd8d93a599ecb6f533e1e02fbcacf26720cd983dda643fb984ada",
+                                               "bytes":  2739
+                                           },
+                                           {
+                                               "path":  "content/docs/components/flip-reveal.mdx",
+                                               "sha256":  "2701d8ab891d13e3a42b23b6e49cfcbc9280fc500db8a67aa3631db04f620562",
+                                               "bytes":  636
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/flip-reveal/default.tsx",
+                                               "sha256":  "a16a9c630af901d645de9ad1930bdbc51ebc709152cb355844e5f0d9b5a25cee",
+                                               "bytes":  4431
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/flip-reveal/sample.tsx",
+                                               "sha256":  "2e9f9c4270d1e11e02e172d4efa3102b9709787619830f7b4cdf5d9ed4778f33",
+                                               "bytes":  1480
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "reveal-on-scroll",
+                           "name":  "Reveal On Scroll",
+                           "kind":  "Animate content into view on scroll with effects like fade, slide, zoom, and blur.",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Element enters on scroll from fade/y50, slide x100, zoom .8, or blur/y30 presets; one-second tween.",
+                           "behavior":  "Element enters on scroll from fade/y50, slide x100, zoom .8, or blur/y30 presets; one-second tween.",
+                           "triggers":  "Implementation prop is effect (default fadeIn), scrollTriggerVars/fromVars/toVars. Default ScrollTrigger starts top 80% with toggleActions play/pause/play/reverse. Docs Props table incorrectly labels selector as type (source/API mismatch). Tweens kill on dependency change/unmount; no reduced-motion strategy.",
+                           "propsDefaults":  "Implementation prop is effect (default fadeIn), scrollTriggerVars/fromVars/toVars. Default ScrollTrigger starts top 80% with toggleActions play/pause/play/reverse. Docs Props table incorrectly labels selector as type (source/API mismatch). Tweens kill on dependency change/unmount; no reduced-motion strategy.",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "Implementation prop is effect (default fadeIn), scrollTriggerVars/fromVars/toVars. Default ScrollTrigger starts top 80% with toggleActions play/pause/play/reverse. Docs Props table incorrectly labels selector as type (source/API mismatch). Tweens kill on dependency change/unmount; no reduced-motion strategy.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Marketing section entrance for noncritical visuals; avoid hiding important content until triggered, and batch observers for many elements.",
+                           "tags":  [
+                                        "reveal-on-scroll",
+                                        "Reveal On Scroll"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "Default",
+                                               "difference":  "Published default or documented sample; see source-reviews.md for comparison."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/reveal-on-scroll.tsx",
+                                               "sha256":  "8c36838773a57c1e98b900f6909bc3f7c6a020f6405c1b9b0351167f4e296508",
+                                               "bytes":  2727
+                                           },
+                                           {
+                                               "path":  "public/r/reveal-on-scroll.json",
+                                               "sha256":  "96e2056907b1986e92f754feca1ca653be2ad0a210fb8be8e344c7263af58020",
+                                               "bytes":  3246
+                                           },
+                                           {
+                                               "path":  "content/docs/components/reveal-on-scroll.mdx",
+                                               "sha256":  "9bdf2db4c1d50c56d6062fb68ff06d03457f602f47e7410380ddd20c5e04a673",
+                                               "bytes":  433
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/reveal-on-scroll/default.tsx",
+                                               "sha256":  "0a4a3646b91a3accaa68fab6b95d4e0eaeb3448a716e85fa435920f36b544bb4",
+                                               "bytes":  2119
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "stagger-on-scroll",
+                           "name":  "Stagger on Scroll",
+                           "kind":  "Stagger elements into view with scroll-triggered fade, slide, zoom, or blur effects.",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Wrapper children animate in with stagger from scale/opacity, right slide, blur, or random x/y offsets; trigger starts when wrapper top reaches 85%.",
+                           "behavior":  "Wrapper children animate in with stagger from scale/opacity, right slide, blur, or random x/y offsets; trigger starts when wrapper top reaches 85%.",
+                           "triggers":  "effect=scale by default; four modes. Uses ScrollTrigger and child nodes, no configurable stagger/trigger vars. No interaction/reduced motion; content stays in DOM. Default one-shot ScrollTrigger behavior.",
+                           "propsDefaults":  "effect=scale by default; four modes. Uses ScrollTrigger and child nodes, no configurable stagger/trigger vars. No interaction/reduced motion; content stays in DOM. Default one-shot ScrollTrigger behavior.",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "effect=scale by default; four modes. Uses ScrollTrigger and child nodes, no configurable stagger/trigger vars. No interaction/reduced motion; content stays in DOM. Default one-shot ScrollTrigger behavior.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Use sparingly for section card arrivals; avoid random movement or long lists and provide no-motion rendering.",
+                           "tags":  [
+                                        "stagger-on-scroll",
+                                        "Stagger on Scroll"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "Default",
+                                               "difference":  "Published default or documented sample; see source-reviews.md for comparison."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/stagger-on-scroll.tsx",
+                                               "sha256":  "f445d3e61fc8c1602f59b6f2b0f4090bf367d4f3d4b11b7e456197841ea64757",
+                                               "bytes":  2140
+                                           },
+                                           {
+                                               "path":  "public/r/stagger-on-scroll.json",
+                                               "sha256":  "d64f1971142cbc50fe55c525251698b8c3b8e2b41937bb30d17cb8e83773049d",
+                                               "bytes":  2667
+                                           },
+                                           {
+                                               "path":  "content/docs/components/stagger-on-scroll.mdx",
+                                               "sha256":  "63824fe70e4afc3c2d2efa3584b6549c6bdac8e264309de4603a9613a34ac091",
+                                               "bytes":  432
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/stagger-on-scroll/default.tsx",
+                                               "sha256":  "0171d1208f24d46be54273b72252691f90e289a521544ba025f4c403093a26d2",
+                                               "bytes":  951
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "liquid-cursor",
+                           "name":  "Liquid Cursor",
+                           "kind":  "A smooth, fluid cursor that follows your mouse with gentle stretch and bounce effects.",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Fixed pointer-following glass circle that stretches/rotates based on mouse velocity; clicks pulse to 1.3 then bounce back. Light/strong radial-gradient appearances.",
+                           "behavior":  "Fixed pointer-following glass circle that stretches/rotates based on mouse velocity; clicks pulse to 1.3 then bounce back. Light/strong radial-gradient appearances.",
+                           "triggers":  "size=40, strong=false. Global window mousemove/click listeners; code cleanup removes mousemove but fails to remove click, causing leaked click listener after unmount. Mouse-only; no touch/reduced-motion; style prop overwritten by generated style; pointer-events none overlay.",
+                           "propsDefaults":  "size=40, strong=false. Global window mousemove/click listeners; code cleanup removes mousemove but fails to remove click, causing leaked click listener after unmount. Mouse-only; no touch/reduced-motion; style prop overwritten by generated style; pointer-events none overlay.",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "size=40, strong=false. Global window mousemove/click listeners; code cleanup removes mousemove but fails to remove click, causing leaked click listener after unmount. Mouse-only; no touch/reduced-motion; style prop overwritten by generated style; pointer-events none overlay.",
+                           "flozioFit":  "poor-fit",
+                           "fitRationale":  "Avoid as app cursor: overrides platform pointer, has global click leak, no touch/keyboard and may obscure content. At most isolated desktop art experiment.",
+                           "tags":  [
+                                        "liquid-cursor",
+                                        "Liquid Cursor"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "Default",
+                                               "difference":  "Published default or documented sample; see source-reviews.md for comparison."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/liquid-cursor.tsx",
+                                               "sha256":  "0f221ee5ed4abcbfec2c52609158c695634bf59c728d46d91dcd38fd22f88700",
+                                               "bytes":  4019
+                                           },
+                                           {
+                                               "path":  "public/r/liquid-cursor.json",
+                                               "sha256":  "564f9bc078b2ce12a765d923d586c56557466cf7413a2303ef6f3dd638a2a793",
+                                               "bytes":  4532
+                                           },
+                                           {
+                                               "path":  "content/docs/components/liquid-cursor.mdx",
+                                               "sha256":  "979a5669f7d4c93da23c2004c09a6adbe09475ee4147c37578b5a74e9f542037",
+                                               "bytes":  335
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/liquid-cursor/default.tsx",
+                                               "sha256":  "2bc524c2528ffa8068fc4d70ba205362f9b9d66a539674de0f8e9e91bb66d304",
+                                               "bytes":  418
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "liquid-glass",
+                           "name":  "Liquid Glass",
+                           "kind":  "A smooth glass effect with subtle blur, ideal for UI highlights and overlays.",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Absolute 120x120 glass overlay with SVG turbulence/displacement filter, white tint and backdrop blur; follows pointer within parent-relative coordinates. Default radius12, tint .1, blur2; docs variant uses tint .15 and blur8, base demo radius60/blur1.",
+                           "behavior":  "Absolute 120x120 glass overlay with SVG turbulence/displacement filter, white tint and backdrop blur; follows pointer within parent-relative coordinates. Default radius12, tint .1, blur2; docs variant uses tint .15 and blur8, base demo radius60/blur1.",
+                           "triggers":  "width=120,height=120,borderRadius=12,tintOpacity=.1,blur=2. Global window mousemove moves element toward cursor center relative to parent; no boundary enter/leave or touch path. Requires parent positioning/clipping for intended placement; fixed SVG filter id can collide across instances. SVG turbulence scale80 and backdrop filter can be costly.",
+                           "propsDefaults":  "width=120,height=120,borderRadius=12,tintOpacity=.1,blur=2. Global window mousemove moves element toward cursor center relative to parent; no boundary enter/leave or touch path. Requires parent positioning/clipping for intended placement; fixed SVG filter id can collide across instances. SVG turbulence scale80 and backdrop filter can be costly.",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "width=120,height=120,borderRadius=12,tintOpacity=.1,blur=2. Global window mousemove moves element toward cursor center relative to parent; no boundary enter/leave or touch path. Requires parent positioning/clipping for intended placement; fixed SVG filter id can collide across instances. SVG turbulence scale80 and backdrop filter can be costly.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Potential visual treatment for a contained preview/image overlay, not essential control. Scope pointer to element, make filter IDs unique, and provide reduced-motion/touch alternative.",
+                           "tags":  [
+                                        "liquid-glass",
+                                        "Liquid Glass"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "blurred",
+                                               "path":  "src/demo/gsap/liquid-glass/blurred.tsx",
+                                               "difference":  "Raises blur to 8px and tint to .15."
+                                           },
+                                           {
+                                               "name":  "default",
+                                               "path":  "src/demo/gsap/liquid-glass/default.tsx",
+                                               "difference":  "Main published demo."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/liquid-glass.tsx",
+                                               "sha256":  "9d0fa58c066e314b5f0e13c07604276b68d81dfab65a2809163aef5a9085b982",
+                                               "bytes":  3621
+                                           },
+                                           {
+                                               "path":  "public/r/liquid-glass.json",
+                                               "sha256":  "f159566e42e70334e10fb667369f916e0f748351632bd1de1e499ebaef5fb603",
+                                               "bytes":  4159
+                                           },
+                                           {
+                                               "path":  "content/docs/components/liquid-glass.mdx",
+                                               "sha256":  "ddfb499fb2efe096c290ac1dc6cccf3b7ccb48df9357ec769bf42be5467ce071",
+                                               "bytes":  644
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/liquid-glass/blurred.tsx",
+                                               "sha256":  "fb59a589b1a3ac38fbbf1bd5f209c0d8983cc44246e3a398f2a178b9155b7ce9",
+                                               "bytes":  475
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/liquid-glass/default.tsx",
+                                               "sha256":  "6a6e2f32ea0810c2442c535179879cf713e8ba8a863695113ba7ce4c9852360b",
+                                               "bytes":  492
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "tilt-card",
+                           "name":  "Tilt Card",
+                           "kind":  "Interactive 3D tilt card that responds to cursor, adds depth and motion",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Card tilts in 3D to follow cursor, up to +/-10 degrees; blurred circular highlight tracks opposite cursor point. On leave rotation returns to zero over .6s.",
+                           "behavior":  "Card tilts in 3D to follow cursor, up to +/-10 degrees; blurred circular highlight tracks opposite cursor point. On leave rotation returns to zero over .6s.",
+                           "triggers":  "maxTilt=10; wrapperClassName, className for card and highlightClassName. Demos compare white spotlight, custom large dark stage, highTilt=25. Mouse-only; highlight overlay is a full-size absolute div without pointer-events:none and may intercept child clicks; no reduced motion or touch reset.",
+                           "propsDefaults":  "maxTilt=10; wrapperClassName, className for card and highlightClassName. Demos compare white spotlight, custom large dark stage, highTilt=25. Mouse-only; highlight overlay is a full-size absolute div without pointer-events:none and may intercept child clicks; no reduced motion or touch reset.",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "maxTilt=10; wrapperClassName, className for card and highlightClassName. Demos compare white spotlight, custom large dark stage, highTilt=25. Mouse-only; highlight overlay is a full-size absolute div without pointer-events:none and may intercept child clicks; no reduced motion or touch reset.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Decorative visual for a card preview only; confirm child controls still receive clicks, add pointer-events:none to highlight, touch/focus-safe behavior and reduced motion.",
+                           "tags":  [
+                                        "tilt-card",
+                                        "Tilt Card"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "custom-spotlight",
+                                               "path":  "src/demo/gsap/tilt-card/custom-spotlight.tsx",
+                                               "difference":  "Customizes card/spotlight and large dark canvas."
+                                           },
+                                           {
+                                               "name":  "default",
+                                               "path":  "src/demo/gsap/tilt-card/default.tsx",
+                                               "difference":  "Main published demo."
+                                           },
+                                           {
+                                               "name":  "high-tilt",
+                                               "path":  "src/demo/gsap/tilt-card/high-tilt.tsx",
+                                               "difference":  "Raises maxTilt from 10 to 25."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/tilt-card.tsx",
+                                               "sha256":  "8c2b967e4be0a7229d754fbb23d84fec91198ab0de0e96db4c9be67c21e137f8",
+                                               "bytes":  3088
+                                           },
+                                           {
+                                               "path":  "public/r/tilt-card.json",
+                                               "sha256":  "13812e479dd63d4a8786339a6c8b3f3b972ae6c8615750d03638ef927db53711",
+                                               "bytes":  3570
+                                           },
+                                           {
+                                               "path":  "content/docs/components/tilt-card.mdx",
+                                               "sha256":  "53b81af8a65caf5f8d85c65b18d1256243769e845f0fb3449fd2f571573f6449",
+                                               "bytes":  725
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/tilt-card/custom-spotlight.tsx",
+                                               "sha256":  "af5ce134038676369b570d8b3a6ae11293f3741bf1a98edd339cb8d1d2da30d3",
+                                               "bytes":  308
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/tilt-card/default.tsx",
+                                               "sha256":  "181d8ae05cce58ae3d49cedd849e852a46e74f5cb4b95343e90d175d7ab58af6",
+                                               "bytes":  1211
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/tilt-card/high-tilt.tsx",
+                                               "sha256":  "9e1e76b43b2bff1300f840d512d44843eaa4b0040733fee21ae6386a1e410225",
+                                               "bytes":  1263
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "dot-loader",
+                           "name":  "Dot Loader",
+                           "kind":  "A compact 7x7 dot grid loader with smooth animation to visualize frame sequences or loading states in your app.",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Seven-by-seven grid of 49 rounded dots; each frame activates selected numeric indices by toggling active class. Default demo draws a game-like moving glyph; colorful rotates grid and makes active dots gradient; playground selects Arrow/Game/Heart/Loading/Circle/Square/Water, changes interval and pauses.",
+                           "behavior":  "Seven-by-seven grid of 49 rounded dots; each frame activates selected numeric indices by toggling active class. Default demo draws a game-like moving glyph; colorful rotates grid and makes active dots gradient; playground selects Arrow/Game/Heart/Loading/Circle/Square/Water, changes interval and pauses.",
+                           "triggers":  "frames required; duration=100ms, isPlaying=true, repeatCount=-1 (infinite); dotClassName and onComplete exist. Docs table incorrectly says dotClass/play and omits onComplete. Interval controls frames; -1 repeats forever, finite count calls completion and stops on final frame. No empty frames guard, role/status semantics, accessible alternative or reduced motion.",
+                           "propsDefaults":  "frames required; duration=100ms, isPlaying=true, repeatCount=-1 (infinite); dotClassName and onComplete exist. Docs table incorrectly says dotClass/play and omits onComplete. Interval controls frames; -1 repeats forever, finite count calls completion and stops on final frame. No empty frames guard, role/status semantics, accessible alternative or reduced motion.",
+                           "registryDependencies":  [
+                                                        null
+                                                    ],
+                           "dependencies":  [
+                                                null
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "frames required; duration=100ms, isPlaying=true, repeatCount=-1 (infinite); dotClassName and onComplete exist. Docs table incorrectly says dotClass/play and omits onComplete. Interval controls frames; -1 repeats forever, finite count calls completion and stops on final frame. No empty frames guard, role/status semantics, accessible alternative or reduced motion.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Could serve as branded, compact loading glyph when tied to truthful bounded task state; add accessible status text and pause/reduced-motion path. Do not use as sole progress information.",
+                           "tags":  [
+                                        "dot-loader",
+                                        "Dot Loader"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "colorful",
+                                               "path":  "src/demo/gsap/dot-loader/colorful.tsx",
+                                               "difference":  "Rotates grid and styles active cells with gradient."
+                                           },
+                                           {
+                                               "name":  "default",
+                                               "path":  "src/demo/gsap/dot-loader/default.tsx",
+                                               "difference":  "Main published demo."
+                                           },
+                                           {
+                                               "name":  "playground",
+                                               "path":  "src/demo/gsap/dot-loader/playground.tsx",
+                                               "difference":  "Chooses among seven dot patterns, changes interval and pauses."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/dot-loader.tsx",
+                                               "sha256":  "fa5deadb55f10ded3fc191d66ff8d501a624ac17088a5831eb00c04c642b9190",
+                                               "bytes":  2670
+                                           },
+                                           {
+                                               "path":  "public/r/dot-loader.json",
+                                               "sha256":  "da1b7d27d351006bf070d3728050376f69d3111f78d30fe1da67e881423722a6",
+                                               "bytes":  3130
+                                           },
+                                           {
+                                               "path":  "content/docs/components/dot-loader.mdx",
+                                               "sha256":  "5792ad4797244f98d71a6ed69872b2eba2b72f955dcde6ead95fadc2db7c627c",
+                                               "bytes":  682
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/dot-loader/colorful.tsx",
+                                               "sha256":  "74f719b643c2e17833fdd450fa1f35e6f5f3b198a014cc7e891f5f0821cd917e",
+                                               "bytes":  1229
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/dot-loader/default.tsx",
+                                               "sha256":  "f8c5923e0ffa183a628163a41efe708d44677b55c8a09515ed137ca6ee70ef7d",
+                                               "bytes":  1089
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/dot-loader/playground.tsx",
+                                               "sha256":  "13d1c159bc2b99554c8189e6b36095b6a2676f6d1be86a6f753341844d83021a",
+                                               "bytes":  7820
+                                           }
+                                       ]
+                       },
+                       {
+                           "id":  "dot-flow",
+                           "name":  "Dot Flow",
+                           "kind":  "Visually expressive status updates with animated dots and smooth sliding text transitions.",
+                           "availability":  "public registry:ui",
+                           "sourceStatus":  "source-reviewed",
+                           "reviewStatus":  "source-reviewed",
+                           "liveVerified":  false,
+                           "appearance":  "Black status capsule pairs 7x7 animated white dot glyph with a title that slides/fades/blur-transitions out and next title in; container width measures and animates to new label.",
+                           "behavior":  "Black status capsule pairs 7x7 animated white dot glyph with a title that slides/fades/blur-transitions out and next title in; container width measures and animates to new label.",
+                           "triggers":  "items required, isPlaying=true. Each item title/frames plus duration=150ms and repeatCount=1; per-item defaults drive DotLoader onComplete to advance. Demo cycles Importing, Syncing, Searching, Using shadcn, Like it? with distinct frame sequences/durations. Empty items not guarded. Child DotLoader docs/API naming mismatch inherited; no aria-live/status semantics or reduced-motion path.",
+                           "propsDefaults":  "items required, isPlaying=true. Each item title/frames plus duration=150ms and repeatCount=1; per-item defaults drive DotLoader onComplete to advance. Demo cycles Importing, Syncing, Searching, Using shadcn, Like it? with distinct frame sequences/durations. Empty items not guarded. Child DotLoader docs/API naming mismatch inherited; no aria-live/status semantics or reduced-motion path.",
+                           "registryDependencies":  [
+                                                        "@paceui-gsap/dot-loader"
+                                                    ],
+                           "dependencies":  [
+                                                "gsap",
+                                                "@gsap/react"
+                                            ],
+                           "assets":  [
+
+                                      ],
+                           "limitations":  "items required, isPlaying=true. Each item title/frames plus duration=150ms and repeatCount=1; per-item defaults drive DotLoader onComplete to advance. Demo cycles Importing, Syncing, Searching, Using shadcn, Like it? with distinct frame sequences/durations. Empty items not guarded. Child DotLoader docs/API naming mismatch inherited; no aria-live/status semantics or reduced-motion path.",
+                           "flozioFit":  "candidate",
+                           "fitRationale":  "Can inspire staged import/onboarding progress summaries with real operation states; preserve text status accessibly and never imply work from decorative sequence.",
+                           "tags":  [
+                                        "dot-flow",
+                                        "Dot Flow"
+                                    ],
+                           "flavors":  [
+                                           {
+                                               "name":  "default",
+                                               "path":  "src/demo/gsap/dot-flow/default.tsx",
+                                               "difference":  "Main published demo."
+                                           }
+                                       ],
+                           "sources":  [
+                                           {
+                                               "path":  "src/components/gsap/dot-flow.tsx",
+                                               "sha256":  "3c7a189a6917362264a7d457953ec069ae68da9bf3febc1b6a8513e399e093f6",
+                                               "bytes":  2766
+                                           },
+                                           {
+                                               "path":  "public/r/dot-flow.json",
+                                               "sha256":  "45e07974524ba232689f120c48684d99d21ea91cd15795b13b3df3ffc0d49c59",
+                                               "bytes":  3319
+                                           },
+                                           {
+                                               "path":  "content/docs/components/dot-flow.mdx",
+                                               "sha256":  "0a894d3089786fd0e99620e07f3392fd08563211ca7ac616cd3c63b2553bd673",
+                                               "bytes":  633
+                                           },
+                                           {
+                                               "path":  "public/r/registry.json",
+                                               "sha256":  "3a051c955b95a31831b3b3f093eb2e6bd3dc7fa2dfe7cfda76e7457c5a925006",
+                                               "bytes":  16393
+                                           },
+                                           {
+                                               "path":  "src/lib/registry/data.ts",
+                                               "sha256":  "13df808cda461ac65a5fc4dd683ab60a7aa26ea957e81aeb202a7b71b4f68996",
+                                               "bytes":  15896
+                                           },
+                                           {
+                                               "path":  "src/demo/gsap/dot-flow/default.tsx",
+                                               "sha256":  "d62929615059b31348a58a22f6c3cbb0e7482bf488f2edea74675100556028a9",
+                                               "bytes":  3872
+                                           }
+                                       ]
+                       }
+                   ],
+    "scopeExceptions":  [
+                            {
+                                "id":  "distort-text",
+                                "status":  "source-reviewed-unregistered",
+                                "note":  "Docs, implementation and both demos source-reviewed and hashed. Published install doc but absent from pinned public registry; supplemental component cataloged separately."
+                            },
+                            {
+                                "id":  "flow-builder",
+                                "status":  "source-reviewed-docs-tool",
+                                "note":  "Docs page and full local authoring-tool implementation (7 source files) source-reviewed and hashed; not an installable registry component."
+                            },
+                            {
+                                "id":  "overlay-effect",
+                                "status":  "source-reviewed-unregistered",
+                                "note":  "Docs, implementation and four effect flavors source-reviewed and hashed. Published install doc but absent from pinned public registry; supplemental component cataloged separately; docs incorrectly state default type-1, source defaults type-2."
+                            },
+                            {
+                                "id":  "rolling-number",
+                                "status":  "source-reviewed-internal-helper",
+                                "note":  "Source-only helper reviewed and hashed as a GitHub Star Counter dependency; not independently published."
+                            }
+                        ],
+    "supplementalComponents":  [
+                                   {
+                                       "id":  "distort-text",
+                                       "kind":  "documented installable component absent from public registry",
+                                       "sourceStatus":  "source-reviewed",
+                                       "appearance":  "Wrapped paragraphs retain typography while per-character scramble symbols appear within a 100px radius of the pointer and resolve back to original text. Two docs flavors: default .: and custom * scramble glyph.",
+                                       "behavior":  "SplitText wraps characters; pointer movement measures each char center and, inside 100px, animates ScrambleText with duration 2-distance/100 seconds and bounce ease. Props: distortChar default .:, plus div props. It listens on pointermove; no pointer leave reset, reduced-motion handling, or explicit SplitText revert cleanup. Demo prose says hover but implementation responds to pointer movement.",
+                                       "fit":  "candidate",
+                                       "fitRationale":  "A restrained hover treatment for editorial headings or a launch feature. Limit to short copy; avoid body paragraphs, touch-only interfaces, and reduced-motion users.",
+                                       "sources":  [
+                                                       {
+                                                           "path":  "content/docs/components/distort-text.mdx",
+                                                           "sha256":  "deeae940621b934178fc6413d6a8b7654d0db68b55bc4d16c19f88b71a821156",
+                                                           "bytes":  1624
+                                                       },
+                                                       {
+                                                           "path":  "src/components/gsap/distort-text.tsx",
+                                                           "sha256":  "0095c2d86d9fd76971e79149da8b713a02b5304e53314d50b3a8ed103e7888e1",
+                                                           "bytes":  2032
+                                                       },
+                                                       {
+                                                           "path":  "src/demo/gsap/distort-text/default.tsx",
+                                                           "sha256":  "a12ccf185e5cc32630f36e8da9d02b56c5d136ee57683c9f58355839ffe83988",
+                                                           "bytes":  1092
+                                                       },
+                                                       {
+                                                           "path":  "src/demo/gsap/distort-text/asterisk.tsx",
+                                                           "sha256":  "b1885d34b0f565ec342cc567b0fcc39b0dbd69df83329594f1166e9c767387e5",
+                                                           "bytes":  1108
+                                                       }
+                                                   ]
+                                   },
+                                   {
+                                       "id":  "overlay-effect",
+                                       "kind":  "documented installable component absent from public registry",
+                                       "sourceStatus":  "source-reviewed",
+                                       "appearance":  "Absolute white overlay with contrast/blur and cursor-centered transparent aperture; four CSS mask-like pattern variants use dots, diagonals, grid, or slanted stripes.",
+                                       "behavior":  "Parent mousemove animates clientX/Y over .3s; enter removes remove class, leave adds it to fade overlay to black/transparent. effect options type-1 through type-4; source default type-2 while docs table says type-1. It mutates parent position to relative and restores no previous inline style. It does not respond to touch; overlay pointer-events none. Demo allows selecting four effects over an image.",
+                                       "fit":  "candidate",
+                                       "fitRationale":  "Decorative image reveal for a contained product/feature card; preserve image meaning and avoid using as navigation or status.",
+                                       "sources":  [
+                                                       {
+                                                           "path":  "content/docs/components/overlay-effect.mdx",
+                                                           "sha256":  "5231142e3671587db3d60d1a3c14b73c2bcb0069699e9f55b8526c6804a70b34",
+                                                           "bytes":  1310
+                                                       },
+                                                       {
+                                                           "path":  "src/components/gsap/overlay-effect.tsx",
+                                                           "sha256":  "9a060b9018be725184c598ab781d354abcff2319e34ea59a77fa0885fda9ba53",
+                                                           "bytes":  4075
+                                                       },
+                                                       {
+                                                           "path":  "src/demo/gsap/overlay-effect/default.tsx",
+                                                           "sha256":  "7cce79b23f50f012c488584503a043ac007f7f5372d1e31084b053dee5477837",
+                                                           "bytes":  1744
+                                                       }
+                                                   ]
+                                   },
+                                   {
+                                       "id":  "flow-builder",
+                                       "kind":  "documented interactive authoring tool, not a registry component",
+                                       "sourceStatus":  "source-reviewed",
+                                       "appearance":  "Three-column builder: live dot-flow preview, named-flow list, frame editor; 7x7 cell grid forms per-frame glyph sequences. Nine frame presets (Arrow, Game, Circle, Square, Heart, Water, Cross, Cube, Cube Simple) and two flow presets.",
+                                       "behavior":  "Source-backed tool persists flows in localStorage; add/rename/duplicate/delete/reorder flows; add/select/duplicate/delete/reorder frames; paint dots by pointer drag; shift patterns with arrow controls, invert/clear; load frame/flow presets; play preview and copy output. Dot indices are 0-48; initial blank flow/frame. No registry installation payload or standalone npm component. localStorage parse is guarded; copied user-authored content stays local. Page depends on app-local shadcn controls and @hello-pangea/dnd.",
+                                       "fit":  "reference",
+                                       "fitRationale":  "Useful product pattern for designing user-configurable workflow/status animations. It is a full docs playground, not a drop-in component.",
+                                       "sources":  [
+                                                       {
+                                                           "path":  "content/docs/components/flow-builder.mdx",
+                                                           "sha256":  "6e76f29e4eefe4c930eea1f9356b19cd7e64e6ff5573c1f0e6482f11646ea88e",
+                                                           "bytes":  236
+                                                       },
+                                                       {
+                                                           "path":  "src/components/gsap/pages/flow-builder/FlowBuilder.tsx",
+                                                           "sha256":  "adb5de466b9ae01433cbc2a5a2615139190132f01ee9cfee24a91e9999e120d0",
+                                                           "bytes":  998
+                                                       },
+                                                       {
+                                                           "path":  "src/components/gsap/pages/flow-builder/presets.ts",
+                                                           "sha256":  "063e41e133c920d0b570efee82119912d9fd58ee9643cc56e6c243aa6ef2c609",
+                                                           "bytes":  12471
+                                                       },
+                                                       {
+                                                           "path":  "src/components/gsap/pages/flow-builder/use-flow-builder.ts",
+                                                           "sha256":  "cb0760a6e8c3669063ef726b950d5b5f91e6fe7aae73ad9db3b973bb42564ad6",
+                                                           "bytes":  9390
+                                                       },
+                                                       {
+                                                           "path":  "src/components/gsap/pages/flow-builder/components/FlowList.tsx",
+                                                           "sha256":  "7c8f1f59966e1a3e20ee608ec64a37f7dea3d3736bddadaf4c07a7b656344d32",
+                                                           "bytes":  8020
+                                                       },
+                                                       {
+                                                           "path":  "src/components/gsap/pages/flow-builder/components/FrameList.tsx",
+                                                           "sha256":  "8b72bce444b5145ccd79d439df04b94fbee8c2f1d1e77a24347aacb9e4033fa1",
+                                                           "bytes":  6633
+                                                       },
+                                                       {
+                                                           "path":  "src/components/gsap/pages/flow-builder/components/Playground.tsx",
+                                                           "sha256":  "94fb144333a8fb20f09c8af62789c403dcc6317bfbd7f8aca83e7b915171ab21",
+                                                           "bytes":  5187
+                                                       },
+                                                       {
+                                                           "path":  "src/components/gsap/pages/flow-builder/components/Preview.tsx",
+                                                           "sha256":  "1aa7c35bf16b97880fcdb5670cc092ba7ca6ccdf535aa734177ab75fc4e3622d",
+                                                           "bytes":  3265
+                                                       }
+                                                   ]
+                                   },
+                                   {
+                                       "id":  "rolling-number",
+                                       "kind":  "internal helper used by GitHub Star Counter; not docs or registry-published",
+                                       "sourceStatus":  "source-reviewed",
+                                       "appearance":  "Digit-column rolling number display used to animate star count changes.",
+                                       "behavior":  "Private implementation helper was examined with GitHub Star Counter; it supports that reviewed component and is not an independent public offering.",
+                                       "fit":  "supporting-dependency",
+                                       "fitRationale":  "Catalog only as dependency behavior, not a standalone Flozio pattern.",
+                                       "sources":  [
+                                                       {
+                                                           "path":  "src/components/gsap/rolling-number.tsx",
+                                                           "sha256":  "0916d41901223f217679746d71a313e201cc477e8eb28d5ca9ef7723071f72c7",
+                                                           "bytes":  2049
+                                                       }
+                                                   ]
+                                   }
+                               ]
+}

@@ -13,6 +13,8 @@ const aceternityApp = resolve(root, '.component-lab-cache/aceternity-app');
 const aceternityNext = resolve(aceternityApp, 'node_modules/next/dist/bin/next');
 const kokonutApp = resolve(root, '.component-lab-cache/kokonutui-source');
 const kokonutNext = resolve(kokonutApp, 'node_modules/next/dist/bin/next');
+const reactBitsApp = resolve(root, '.component-lab-cache/react-bits-source');
+const reactBitsVite = resolve(reactBitsApp, 'node_modules/vite/bin/vite.js');
 const children = [];
 
 function launch(label, command, args, options) {
@@ -79,6 +81,14 @@ if (existsSync(kokonutNext) && existsSync(resolve(kokonutApp, 'app/lab/page.tsx'
     env: { ...process.env, PORT: '38474' },
   });
   console.log('Kokonut UI component lab: http://localhost:38474/lab');
+}
+
+if (existsSync(reactBitsVite) && existsSync(resolve(reactBitsApp, 'src/main.jsx'))) {
+  launch('ReactBits free component lab', process.execPath, [reactBitsVite, '--host', '127.0.0.1', '--port', '38475'], {
+    cwd: reactBitsApp,
+    env: { ...process.env },
+  });
+  console.log('ReactBits free component lab: http://localhost:38475');
 }
 
 console.log('Flozio: http://localhost:38471');

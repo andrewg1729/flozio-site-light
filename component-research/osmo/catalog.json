@@ -1,0 +1,36 @@
+﻿{
+    "library":  "Osmo Supply",
+    "officialSite":  "https://www.osmo.supply/",
+    "retrieved":  "2026-10-30",
+    "sourceRevision":  null,
+    "license":  "Osmo Supply proprietary membership license; integration permitted for licensed end products; redistribution/recreation-for-distribution prohibited",
+    "licenseUrl":  "https://www.osmo.supply/legal/licensing-agreement",
+    "counts":  {
+                   "publicCollectionTotal":  "unavailable (official page displays 000)",
+                   "freeDemoItems":  20,
+                   "demoAccess":  "sign-up required",
+                   "sourceReviewed":  0,
+                   "pending":  0,
+                   "liveVerified":  0
+               },
+    "cursor":  {
+                   "status":  "skipped",
+                   "reason":  "No account or membership credentials; implementations and the identity of demo items are not public."
+               },
+    "records":  [
+                    {
+                        "id":  "collection:osmo-vault",
+                        "kind":  "collection",
+                        "name":  "Osmo Vault resources",
+                        "status":  "source-missing",
+                        "sourceUrl":  "https://www.osmo.supply/collection",
+                        "analysis":  "Public page provides names/categories/preview image links but placeholder total 000; 20-item demo requires sign-up. No source implementation or exact free/paid per-item status was accessible. Do not infer behavior from label or image.",
+                        "tags":  [
+                                     "membership-library",
+                                     "webflow",
+                                     "html-css-js",
+                                     "source-inaccessible"
+                                 ]
+                    }
+                ]
+}

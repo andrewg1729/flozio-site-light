@@ -1,0 +1,1381 @@
+{
+  "generatedFrom": "component-research/**/catalog.json",
+  "canonicalSource": "Per-library catalog.json files; this index is generated and must not be edited directly.",
+  "generatedAt": "2026-11-02T02:59:37.124Z",
+  "countMeaning": "Entries combine components, blocks, examples, support APIs and other inventory types. Counts are not unique component totals.",
+  "libraries": 104,
+  "entries": 16363,
+  "sourceReviewedEntries": 10131,
+  "recordsExplicitlyMarkedLiveVerified": 0,
+  "librarySummaries": [
+    {
+      "library": "8bit CNLibs",
+      "librarySlug": "8bit-cnlibs",
+      "officialSite": "https://8bit.cnlibs.com/",
+      "sourceRevision": "",
+      "status": "blocked-implementation-payload-access",
+      "collections": {
+        "records": 57
+      },
+      "entries": 57,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "8bitcn",
+      "librarySlug": "8bitcn",
+      "officialSite": "https://www.8bitcn.com/",
+      "sourceRevision": "56066c038165223b8505a344309279ae27757a81",
+      "status": "status-not-normalized",
+      "collections": {
+        "records": 121
+      },
+      "entries": 121,
+      "sourceReviewed": 121,
+      "liveVerified": 0
+    },
+    {
+      "library": "Aceternity UI",
+      "librarySlug": "aceternity",
+      "officialSite": "https://ui.aceternity.com",
+      "sourceRevision": "",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 347
+      },
+      "entries": 347,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "Agent Elements",
+      "librarySlug": "agent-elements",
+      "officialSite": "https://agent-elements.21st.dev/",
+      "sourceRevision": "b04b36cb6381a1dd1a0e86cc7c90564ddcd56d37",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 25
+      },
+      "entries": 25,
+      "sourceReviewed": 25,
+      "liveVerified": 0
+    },
+    {
+      "library": "AI SDK Elements",
+      "librarySlug": "ai-sdk-elements",
+      "officialSite": "",
+      "sourceRevision": "",
+      "status": "status-not-normalized",
+      "collections": {
+        "records": 141
+      },
+      "entries": 141,
+      "sourceReviewed": 141,
+      "liveVerified": 0
+    },
+    {
+      "library": "AICSS",
+      "librarySlug": "aicss",
+      "officialSite": "",
+      "sourceRevision": "7f9dc408ec1137db52e0b1753e72b49b2363d947",
+      "status": "complete for pinned public React package; site-only source gap explicitly excluded",
+      "collections": {
+        "components": 12,
+        "excludedSiteOnlyItems": 8
+      },
+      "entries": 20,
+      "sourceReviewed": 12,
+      "liveVerified": 0
+    },
+    {
+      "library": "Airbnb visx",
+      "librarySlug": "airbnb-visx",
+      "officialSite": "https://visx.airbnb.tech/",
+      "sourceRevision": "",
+      "status": "source-reviewed components, gallery examples, and scoped public support APIs; utility export classification complete",
+      "collections": {
+        "items": 179,
+        "examples": 46,
+        "supportApis": 18
+      },
+      "entries": 241,
+      "sourceReviewed": 241,
+      "liveVerified": 0
+    },
+    {
+      "library": "Animata",
+      "librarySlug": "animata",
+      "officialSite": "https://animata.design/",
+      "sourceRevision": "25c27e5a874c60a56dcc1609df3b2c4f5f8456f8",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 155
+      },
+      "entries": 155,
+      "sourceReviewed": 155,
+      "liveVerified": 0
+    },
+    {
+      "library": "Animate UI",
+      "librarySlug": "animate-ui",
+      "officialSite": "https://animate-ui.com/",
+      "sourceRevision": "",
+      "status": "source-review-in-progress",
+      "collections": {},
+      "entries": 0,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "Ant Design",
+      "librarySlug": "ant-design",
+      "officialSite": "https://ant.design/",
+      "sourceRevision": "",
+      "status": "status-not-normalized",
+      "collections": {
+        "components": 80
+      },
+      "entries": 80,
+      "sourceReviewed": 80,
+      "liveVerified": 0
+    },
+    {
+      "library": "Astryx",
+      "librarySlug": "astryx",
+      "officialSite": "https://astryx.atmeta.com/",
+      "sourceRevision": "v0.7.5 / 776dfd37e4de643cff05503b9eada1c31cbad7c9",
+      "status": "source-goal complete for pinned v0.7.5 web scope: stable Core denominator reconciled at 170 visual/control components plus 3 separately tracked nonvisual providers (all 173 CLI-listed entries mapped); all 326 catalog records have source-reviewed status; all 669 CLI example/doc pairs reviewed; all 286 package docs modules owner-linked; all seven public themes and stable RichText records source-reviewed; canary charts/lab/Vega are separately inventoried and source-reviewed. Native package excluded from web scope. Live verification 0.",
+      "collections": {
+        "records": 326
+      },
+      "entries": 326,
+      "sourceReviewed": 326,
+      "liveVerified": 0
+    },
+    {
+      "library": "Avenra",
+      "librarySlug": "avenra",
+      "officialSite": "https://docs.avenra.online/",
+      "sourceRevision": "3092b5b57f2b8a4253e3bf15a2c7a39e75394d1b",
+      "status": "source-complete: 14/14 unique package UI factories and 3/3 React registry wrappers; pinned revision, source hashes, official demo/flavor comparisons, license/dependencies, behavior/limits/Flozio fit/tags recorded. Live verification 0.",
+      "collections": {
+        "records": 3,
+        "adjacentPackageApis": 16,
+        "factoryReviews": 11,
+        "excludedRecords": 2
+      },
+      "entries": 32,
+      "sourceReviewed": 25,
+      "liveVerified": 0
+    },
+    {
+      "library": "Babelize Elements",
+      "librarySlug": "babelize-elements",
+      "officialSite": "https://elements.babelize.co/",
+      "sourceRevision": "",
+      "status": "blocked-implementation-source-unavailable-inventory-reconciliation-pending",
+      "collections": {
+        "records": 4
+      },
+      "entries": 4,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "Badtz UI",
+      "librarySlug": "badtz-ui",
+      "officialSite": "https://www.badtz-ui.com/",
+      "sourceRevision": "0938aaa25b9ecfc25d95b3c4ce28f1d8f0c1b058",
+      "status": "source-goal complete; inventory, source, examples, and documentation reconciled",
+      "collections": {
+        "items": 35,
+        "examples": 40,
+        "supportRecords": 3,
+        "unavailableAndPaid": 10
+      },
+      "entries": 88,
+      "sourceReviewed": 75,
+      "liveVerified": 0
+    },
+    {
+      "library": "Base UI",
+      "librarySlug": "base-ui",
+      "officialSite": "https://base-ui.com/",
+      "sourceRevision": "",
+      "status": "in-progress",
+      "collections": {
+        "components": 38
+      },
+      "entries": 38,
+      "sourceReviewed": 38,
+      "liveVerified": 0
+    },
+    {
+      "library": "Bevel UI",
+      "librarySlug": "bevel-ui",
+      "officialSite": "https://bevel-ui.vercel.app/",
+      "sourceRevision": "",
+      "status": "blocked-official-site-and-component-source-unavailable",
+      "collections": {},
+      "entries": 0,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "BG.Ibelick / Background Snippets",
+      "librarySlug": "bg-ibelick",
+      "officialSite": "https://bg.ibelick.com/",
+      "sourceRevision": "e4dbb135364867f9cb5b3f3bd4a98a493f49cf5f",
+      "status": "source-complete for source-grounded cataloging: all 22 static background snippets, official preview/copy wrapper, page usage, dependencies, exact pinned source and hashes reviewed. License remains unresolved and reuse must wait for permission clarification.",
+      "collections": {
+        "records": 22
+      },
+      "entries": 22,
+      "sourceReviewed": 22,
+      "liveVerified": 0
+    },
+    {
+      "library": "Bklit UI",
+      "librarySlug": "bklit",
+      "officialSite": "https://bklit.com/",
+      "sourceRevision": "",
+      "status": "skipped-source-inaccessible-in-workspace-per-user-instruction",
+      "collections": {},
+      "entries": 0,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "Chanh Dai",
+      "librarySlug": "chanhdai",
+      "officialSite": "https://chanhdai.com/",
+      "sourceRevision": "0c711db320a909e2032d43336b5021d0c9879d2f",
+      "status": "source-goal-complete",
+      "collections": {
+        "items": 72
+      },
+      "entries": 72,
+      "sourceReviewed": 72,
+      "liveVerified": 0
+    },
+    {
+      "library": "Chetan Verma UI",
+      "librarySlug": "chetan-verma",
+      "officialSite": "https://ui.chetanverma.com/",
+      "sourceRevision": "027a1fed586a998af70f72735b0d0dac5cff2041",
+      "status": "status-not-normalized",
+      "collections": {
+        "components": 18,
+        "unlistedSourceItems": 1
+      },
+      "entries": 19,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "Cojeev UI",
+      "librarySlug": "cojeev-ui",
+      "officialSite": "https://cojeev.com/ui/",
+      "sourceRevision": "",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 1876
+      },
+      "entries": 1876,
+      "sourceReviewed": 172,
+      "liveVerified": 0
+    },
+    {
+      "library": "COSS UI",
+      "librarySlug": "coss-ui",
+      "officialSite": "https://coss.com/ui",
+      "sourceRevision": "3d8ca28e7d90123e9e0f44665944dc240b026ccb",
+      "status": "status-not-normalized",
+      "collections": {
+        "particles": 529
+      },
+      "entries": 529,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "Cult UI",
+      "librarySlug": "cult-ui",
+      "officialSite": "https://www.cult-ui.com/",
+      "sourceRevision": "7f031dc812f7bda10213bab62752dd6d080297ff",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 307
+      },
+      "entries": 307,
+      "sourceReviewed": 307,
+      "liveVerified": 0
+    },
+    {
+      "library": "Delta Components",
+      "librarySlug": "delta-components",
+      "officialSite": "https://www.deltacomponents.dev/",
+      "sourceRevision": "",
+      "status": "skipped-user-direction-source-unavailable",
+      "collections": {},
+      "entries": 0,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "Efferd",
+      "librarySlug": "efferd",
+      "officialSite": "https://efferd.com/",
+      "sourceRevision": "",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 77,
+        "excludedPaid": 106
+      },
+      "entries": 183,
+      "sourceReviewed": 77,
+      "liveVerified": 0
+    },
+    {
+      "library": "Eldora UI",
+      "librarySlug": "eldora-ui",
+      "officialSite": "https://www.eldoraui.site/",
+      "sourceRevision": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 115
+      },
+      "entries": 115,
+      "sourceReviewed": 115,
+      "liveVerified": 0
+    },
+    {
+      "library": "Eldora UI",
+      "librarySlug": "eldoraui",
+      "officialSite": "https://www.eldoraui.site/",
+      "sourceRevision": "",
+      "status": "queued",
+      "collections": {},
+      "entries": 0,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "ElevenLabs UI",
+      "librarySlug": "elevenlabs-ui",
+      "officialSite": "https://ui.elevenlabs.io/",
+      "sourceRevision": "3a28ebab197f8cfa599934f52db12ad1396e54f4",
+      "status": "source-complete",
+      "collections": {
+        "records": 51
+      },
+      "entries": 51,
+      "sourceReviewed": 49,
+      "liveVerified": 0
+    },
+    {
+      "library": "Evil Charts",
+      "librarySlug": "evilcharts",
+      "officialSite": "https://evilcharts.com/",
+      "sourceRevision": "8b9c26d1f6b21033506f0cc8017e7940c7c26ad4",
+      "status": "Inventory and direct source review complete (279/279); ECharts provider records remain unavailable/unreleased.",
+      "collections": {
+        "records": 279
+      },
+      "entries": 279,
+      "sourceReviewed": 279,
+      "liveVerified": 0
+    },
+    {
+      "library": "Extend UI",
+      "librarySlug": "extend-ui",
+      "officialSite": "https://www.extend-ui.com/",
+      "sourceRevision": "b36b2262c65a859c906b883ca6a8afc1667d00c7",
+      "status": "source-goal-complete-for-pinned-revision",
+      "collections": {
+        "families": 11
+      },
+      "entries": 11,
+      "sourceReviewed": 11,
+      "liveVerified": 0
+    },
+    {
+      "library": "Fancy Components",
+      "librarySlug": "fancy-components",
+      "officialSite": "https://www.fancycomponents.dev/",
+      "sourceRevision": "f9f62c61207b2dd3210476dd98af3c9a5be24094",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 45
+      },
+      "entries": 45,
+      "sourceReviewed": 45,
+      "liveVerified": 0
+    },
+    {
+      "library": "Fluid Functionalism",
+      "librarySlug": "fluid-functionalism",
+      "officialSite": "https://www.fluidfunctionalism.com/",
+      "sourceRevision": "154c70f25426d1a448e4000245641c9467120222",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 84
+      },
+      "entries": 84,
+      "sourceReviewed": 84,
+      "liveVerified": 0
+    },
+    {
+      "library": "Forge UI",
+      "librarySlug": "forgeui",
+      "officialSite": "https://forgeui.in/",
+      "sourceRevision": "",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 24
+      },
+      "entries": 24,
+      "sourceReviewed": 24,
+      "liveVerified": 0
+    },
+    {
+      "library": "Frimousse",
+      "librarySlug": "frimousse",
+      "officialSite": "https://frimousse.liveblocks.io/",
+      "sourceRevision": "5723fc11a8162b3b795cd2f5d1164bd6795ae30e",
+      "status": "source-complete",
+      "collections": {
+        "records": 1
+      },
+      "entries": 1,
+      "sourceReviewed": 1,
+      "liveVerified": 0
+    },
+    {
+      "library": "Fumadocs",
+      "librarySlug": "fumadocs",
+      "officialSite": "https://www.fumadocs.dev/",
+      "sourceRevision": "c308d523f3e20e9f07aa14ae48ab00ef9e610b9d",
+      "status": "Source-goal complete for documented UI inventory: 25/25 records reviewed at pinned revision. No live verification.",
+      "collections": {
+        "records": 25
+      },
+      "entries": 25,
+      "sourceReviewed": 25,
+      "liveVerified": 0
+    },
+    {
+      "library": "Vercel Geist Design System",
+      "librarySlug": "geist",
+      "officialSite": "https://vercel.com/geist/introduction",
+      "sourceRevision": "",
+      "status": "skipped-source-unavailable-per-user-instruction",
+      "collections": {
+        "components": 76
+      },
+      "entries": 76,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "Great UI",
+      "librarySlug": "great-ui",
+      "officialSite": "https://www.great-ui.com/",
+      "sourceRevision": "b419aa4da51476b594f5ada5da0fb2537fa0a796",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 52
+      },
+      "entries": 52,
+      "sourceReviewed": 52,
+      "liveVerified": 0
+    },
+    {
+      "library": "HeroUI",
+      "librarySlug": "heroui",
+      "officialSite": "https://heroui.com/",
+      "sourceRevision": "",
+      "status": "reconciled-current-branch-and-release",
+      "collections": {
+        "records": 73
+      },
+      "entries": 73,
+      "sourceReviewed": 73,
+      "liveVerified": 0
+    },
+    {
+      "library": "Hexta UI",
+      "librarySlug": "hextaui",
+      "officialSite": "https://hextaui.com/",
+      "sourceRevision": "2d312d6b3fca8be8d6af7ac5e301a0a674622296",
+      "status": "status-not-normalized",
+      "collections": {
+        "components": 66
+      },
+      "entries": 66,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "Hirael",
+      "librarySlug": "hirael",
+      "officialSite": "https://hirael.com/",
+      "sourceRevision": "306000d7b017d766615beb85edbabd9adf146126",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 308
+      },
+      "entries": 308,
+      "sourceReviewed": 308,
+      "liveVerified": 0
+    },
+    {
+      "library": "Hover.dev",
+      "librarySlug": "hover",
+      "officialSite": "https://www.hover.dev/",
+      "sourceRevision": "",
+      "status": "status-not-normalized",
+      "collections": {
+        "records": 1
+      },
+      "entries": 1,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "Illos.dev",
+      "librarySlug": "illos",
+      "officialSite": "https://illos.dev/",
+      "sourceRevision": "Official mutable registry payloads fingerprinted individually; no Git commit",
+      "status": "50/50 free registry payloads source-reviewed; 78 Pro records tracked and excluded because they require paid access. Every free payload records source/content hashes, embedded behavior description, style/shader path, duration/keyframes, trigger/reduced-motion/hover handling, props, license boundary, and Flozio context. Live 0.",
+      "collections": {
+        "records": 128
+      },
+      "entries": 128,
+      "sourceReviewed": 50,
+      "liveVerified": 0
+    },
+    {
+      "library": "Intent UI",
+      "librarySlug": "intentui",
+      "officialSite": "https://intentui.com/",
+      "sourceRevision": "999440debcd646054c293f926c61d313286b1419",
+      "status": "source-review-in-progress",
+      "collections": {
+        "records": 136
+      },
+      "entries": 136,
+      "sourceReviewed": 80,
+      "liveVerified": 0
+    },
+    {
+      "library": "Interior.dev",
+      "librarySlug": "interior-dev",
+      "officialSite": "https://www.interior.dev/",
+      "sourceRevision": "",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 54
+      },
+      "entries": 54,
+      "sourceReviewed": 54,
+      "liveVerified": 0
+    },
+    {
+      "library": "Jason Mohabali",
+      "librarySlug": "jason-mohabali",
+      "officialSite": "https://jasonmohabali.com/",
+      "sourceRevision": "",
+      "status": "reviewed-excluded",
+      "collections": {
+        "excludedRecords": 1
+      },
+      "entries": 1,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "JollyUI",
+      "librarySlug": "jollyui",
+      "officialSite": "https://www.jollyui.dev/",
+      "sourceRevision": "aac97a84f8e0c2071a5e255c2f6ec190e238c1c2",
+      "status": "status-not-normalized",
+      "collections": {
+        "records": 314,
+        "officialDocs": 43
+      },
+      "entries": 315,
+      "sourceReviewed": 314,
+      "liveVerified": 0
+    },
+    {
+      "library": "Joly UI",
+      "librarySlug": "jolyui",
+      "officialSite": "https://www.jolyui.dev/",
+      "sourceRevision": "",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 199
+      },
+      "entries": 199,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "Kaif UI",
+      "librarySlug": "kaif-ui",
+      "officialSite": "https://kaif-ui.vercel.app/",
+      "sourceRevision": "a00dd136da5bf433986f1f87f5bf1d0de74b5b4a",
+      "status": "source-goal-complete",
+      "collections": {
+        "components": 12,
+        "blocks": 4
+      },
+      "entries": 16,
+      "sourceReviewed": 16,
+      "liveVerified": 0
+    },
+    {
+      "library": "Kibo UI",
+      "librarySlug": "kibo-ui",
+      "officialSite": "https://www.kibo-ui.com/",
+      "sourceRevision": "3d63cdb15b79d972e3dc38a10997987672f9b263",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 69
+      },
+      "entries": 69,
+      "sourceReviewed": 69,
+      "liveVerified": 0
+    },
+    {
+      "library": "Kokonut UI",
+      "librarySlug": "kokonutui",
+      "officialSite": "https://kokonutui.com/",
+      "sourceRevision": "0f74d07da5da529668efe971b7a0fd983b234549",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 80
+      },
+      "entries": 80,
+      "sourceReviewed": 80,
+      "liveVerified": 0
+    },
+    {
+      "library": "Launch UI Components",
+      "librarySlug": "launch-ui-components",
+      "officialSite": "https://www.launchuicomponents.com/",
+      "sourceRevision": "b0d4d5bce91d13523450416ce1797109076b2787",
+      "status": "status-not-normalized",
+      "collections": {
+        "records": 31
+      },
+      "entries": 31,
+      "sourceReviewed": 31,
+      "liveVerified": 0
+    },
+    {
+      "library": "Launch UI Components",
+      "librarySlug": "launchui-components",
+      "officialSite": "https://www.launchuicomponents.com/",
+      "sourceRevision": "b0d4d5bce91d13523450416ce1797109076b2787",
+      "status": "source-goal-complete-with-source-missing-exclusions",
+      "collections": {
+        "freeItems": 14,
+        "paidOrUnavailable": 8
+      },
+      "entries": 22,
+      "sourceReviewed": 11,
+      "liveVerified": 0
+    },
+    {
+      "library": "LayroPro",
+      "librarySlug": "layropro",
+      "officialSite": "https://layropro.com/",
+      "sourceRevision": "",
+      "status": "inventory-complete-access-blocked-no-account-token",
+      "collections": {
+        "items": 233
+      },
+      "entries": 233,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "Lina",
+      "librarySlug": "lina-ui",
+      "officialSite": "https://lina.sameer.sh/",
+      "sourceRevision": "6c1934820003c6289dd603ea9bceb0de066c8489",
+      "status": "source-goal-complete",
+      "collections": {
+        "records": 10
+      },
+      "entries": 10,
+      "sourceReviewed": 10,
+      "liveVerified": 0
+    },
+    {
+      "library": "LNDev Circle",
+      "librarySlug": "lndev-circle",
+      "officialSite": "https://circle.lndev.me/lndev-ui/team/CORE/all",
+      "sourceRevision": "b0ba7ddcc3d0f4c16092236ca6a01b56c0614810",
+      "status": "Source-goal complete; route examples reviewed; live verification 0.",
+      "collections": {
+        "records": 101
+      },
+      "entries": 101,
+      "sourceReviewed": 101,
+      "liveVerified": 0
+    },
+    {
+      "library": "LNDev Square",
+      "librarySlug": "lndev-square",
+      "officialSite": "https://square.lndevui.com/",
+      "sourceRevision": "8985cb634cc10d57988a187441ae9c971ed890ed",
+      "status": "Inventory reconciled; all twenty free families (40 flavors) source-reviewed. Remaining 0 free flavor records pending.",
+      "collections": {
+        "records": 60
+      },
+      "entries": 60,
+      "sourceReviewed": 40,
+      "liveVerified": 0
+    },
+    {
+      "library": "Lukacho UI",
+      "librarySlug": "lukacho-ui",
+      "officialSite": "https://ui.lukacho.com/",
+      "sourceRevision": "",
+      "status": "queued",
+      "collections": {},
+      "entries": 0,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "Motion Primitives",
+      "librarySlug": "motion-primitives",
+      "officialSite": "https://motion-primitives.com/",
+      "sourceRevision": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "status": "status-not-normalized",
+      "collections": {
+        "components": 33,
+        "excluded": 1
+      },
+      "entries": 34,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "Motiq",
+      "librarySlug": "motiq",
+      "officialSite": "https://motiq.dev/",
+      "sourceRevision": "7b1cf5e596b53be801b2a13a2b015678b71f2d44",
+      "status": "in-progress",
+      "collections": {
+        "registryItems": 100
+      },
+      "entries": 100,
+      "sourceReviewed": 74,
+      "liveVerified": 0
+    },
+    {
+      "library": "Motoko UI",
+      "librarySlug": "motokoui",
+      "officialSite": "https://www.motokoui.com/",
+      "sourceRevision": "be95b4e59d600c0052751f41b92a359127663fb9",
+      "status": "source-goal-complete",
+      "collections": {
+        "components": 18,
+        "scopeExceptions": 2
+      },
+      "entries": 20,
+      "sourceReviewed": 18,
+      "liveVerified": 0
+    },
+    {
+      "library": "MVP Subha Blocks",
+      "librarySlug": "mvp-subha",
+      "officialSite": "https://blocks.mvp-subha.me/",
+      "sourceRevision": "fad3e1a7b29591c20878b9b99650b8aeec967ad4",
+      "status": "source-retrieved-review-in-progress",
+      "collections": {
+        "records": 259
+      },
+      "entries": 259,
+      "sourceReviewed": 259,
+      "liveVerified": 0
+    },
+    {
+      "library": "Neobrutalism components",
+      "librarySlug": "neobrutalism",
+      "officialSite": "https://www.neobrutalism.dev/",
+      "sourceRevision": "3306a802724874a85f93079702b2795370a279d4",
+      "status": "status-not-normalized",
+      "collections": {
+        "registryItems": 111
+      },
+      "entries": 111,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "Nur UI",
+      "librarySlug": "nurui",
+      "officialSite": "https://www.nurui.dev/",
+      "sourceRevision": "7d562b4b59a3a4de58a3c2a8d91d3d266276abf3",
+      "status": "status-not-normalized",
+      "collections": {
+        "components": 67,
+        "docsIndex": 68
+      },
+      "entries": 68,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "OpenStatus",
+      "librarySlug": "openstatus",
+      "officialSite": "https://www.openstatus.dev/",
+      "sourceRevision": "",
+      "status": "reviewed-excluded",
+      "collections": {
+        "excludedRecords": 1
+      },
+      "entries": 1,
+      "sourceReviewed": 1,
+      "liveVerified": 0
+    },
+    {
+      "library": "Origin UI NG",
+      "librarySlug": "originui-ng",
+      "officialSite": "https://www.originui-ng.com/",
+      "sourceRevision": "d785a610f510f5197a145f8c1a24249309bacd2d",
+      "status": "status-not-normalized",
+      "collections": {
+        "examples": 175
+      },
+      "entries": 175,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "Osmo Supply",
+      "librarySlug": "osmo",
+      "officialSite": "https://www.osmo.supply/",
+      "sourceRevision": "",
+      "status": "status-not-normalized",
+      "collections": {
+        "records": 1
+      },
+      "entries": 1,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "Pace UI",
+      "librarySlug": "paceui",
+      "officialSite": "https://paceui.com/",
+      "sourceRevision": "f450324eed0906ccb7f1dfef45dfe69e576600e8",
+      "status": "source-complete-with-no-unreviewed-accessible-docs",
+      "collections": {
+        "components": 28,
+        "scopeExceptions": 4
+      },
+      "entries": 32,
+      "sourceReviewed": 28,
+      "liveVerified": 0
+    },
+    {
+      "library": "Pasta UI",
+      "librarySlug": "pastaui",
+      "officialSite": "https://pastaui.com/",
+      "sourceRevision": "",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 55
+      },
+      "entries": 55,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "Path to Resilience",
+      "librarySlug": "path-to-resilience",
+      "officialSite": "https://www.pathtoresilience.nl/",
+      "sourceRevision": "",
+      "status": "reviewed-excluded",
+      "collections": {
+        "excludedRecords": 1
+      },
+      "entries": 1,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "PrebuiltUI",
+      "librarySlug": "prebuiltui",
+      "officialSite": "https://prebuiltui.com/",
+      "sourceRevision": "e6bf1133d86dd677eff542791be8574a6aae62d6",
+      "status": "source-partial",
+      "collections": {
+        "components": 2
+      },
+      "entries": 2,
+      "sourceReviewed": 2,
+      "liveVerified": 0
+    },
+    {
+      "library": "Prompt Kit",
+      "librarySlug": "prompt-kit",
+      "officialSite": "https://www.prompt-kit.com/",
+      "sourceRevision": "de80375967400aa0c6ebab9d3ba4f9258ab79fcc",
+      "status": "source-goal-complete",
+      "collections": {
+        "components": 21
+      },
+      "entries": 21,
+      "sourceReviewed": 21,
+      "liveVerified": 0
+    },
+    {
+      "library": "Rapid UI",
+      "librarySlug": "rapidui",
+      "officialSite": "https://rapidui.dev/",
+      "sourceRevision": "",
+      "status": "status-not-normalized",
+      "collections": {},
+      "entries": 0,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "ReactBits",
+      "librarySlug": "reactbits",
+      "officialSite": "https://reactbits.dev/",
+      "sourceRevision": "e12c22192ac7b4b452c5e2feb9b586d74765d696",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 217
+      },
+      "entries": 217,
+      "sourceReviewed": 93,
+      "liveVerified": 0
+    },
+    {
+      "library": "Reaviz",
+      "librarySlug": "reaviz",
+      "officialSite": "https://reaviz.dev/",
+      "sourceRevision": "9a0db375afa05b50c83f3d145969e47ba17b5b44",
+      "status": "status-not-normalized",
+      "collections": {
+        "components": 155,
+        "stories": 63,
+        "blocks": 40
+      },
+      "entries": 258,
+      "sourceReviewed": 258,
+      "liveVerified": 0
+    },
+    {
+      "library": "Remocn",
+      "librarySlug": "remocn",
+      "officialSite": "https://remocn.dev/",
+      "sourceRevision": "7aebcbe6514ed9e54e3a4a6786f83f8425a4a9af",
+      "status": "Source-goal complete: every published registry component and support library has a direct source review. Live verification remains separate.",
+      "collections": {
+        "items": 438
+      },
+      "entries": 438,
+      "sourceReviewed": 438,
+      "liveVerified": 0
+    },
+    {
+      "library": "ReUI",
+      "librarySlug": "reui",
+      "officialSite": "https://reui.io/components",
+      "sourceRevision": "067aa0dc7f8bbfec1cd76fc5ad31f842be5f569a",
+      "status": "status-not-normalized",
+      "collections": {
+        "examples": 1264
+      },
+      "entries": 1264,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "Ruixen UI",
+      "librarySlug": "ruixen",
+      "officialSite": "https://ruixen.com/",
+      "sourceRevision": "f6b20860623fa39122ac2b5f0e5bd29a9eb10941",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 212,
+        "blocks": 2
+      },
+      "entries": 214,
+      "sourceReviewed": 2,
+      "liveVerified": 0
+    },
+    {
+      "library": "Serenity UI",
+      "librarySlug": "serenity-ui",
+      "officialSite": "",
+      "sourceRevision": "c19872c281f29809eccee60cf9c73daa41828818",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 13
+      },
+      "entries": 13,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "shadcn-extension",
+      "librarySlug": "shadcn-extension",
+      "officialSite": "https://github.com/BelkacemYerfa/shadcn-extension",
+      "sourceRevision": "d678d7f5493aa480615b4e0200c0255ba92ad8c9",
+      "status": "10/10 documentation extension components plus 1/1 supporting tree-view-api entry reviewed; default/new-york variants compared. Registry dependencies, local UI imports, examples and source hashes captured. MIT; live verification 0.",
+      "collections": {
+        "records": 11
+      },
+      "entries": 11,
+      "sourceReviewed": 11,
+      "liveVerified": 0
+    },
+    {
+      "library": "shadcn/ui",
+      "librarySlug": "shadcn-ui",
+      "officialSite": "https://ui.shadcn.com/",
+      "sourceRevision": "96da9cc7f1aa10580a3741664e2a77c721206c00",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 477
+      },
+      "entries": 477,
+      "sourceReviewed": 477,
+      "liveVerified": 0
+    },
+    {
+      "library": "ShadcnSpace",
+      "librarySlug": "shadcnspace",
+      "officialSite": "https://shadcnspace.com/",
+      "sourceRevision": "cb1197f3d4cae3f544cfe3176ccb2dc33d77f1d1",
+      "status": "status-not-normalized",
+      "collections": {
+        "components": 504,
+        "currentFreeRecords": 561
+      },
+      "entries": 578,
+      "sourceReviewed": 559,
+      "liveVerified": 0
+    },
+    {
+      "library": "Shadcn Studio",
+      "librarySlug": "shadcnstudio",
+      "officialSite": "https://shadcnstudio.com/",
+      "sourceRevision": "",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 659
+      },
+      "entries": 659,
+      "sourceReviewed": 659,
+      "liveVerified": 0
+    },
+    {
+      "library": "Shadcn UI Kit",
+      "librarySlug": "shadcnuikit",
+      "officialSite": "https://shadcnuikit.com/",
+      "sourceRevision": "2b9cac0795ead5b7e3975d4ad43ec3d08b72fc6b",
+      "status": "status-not-normalized",
+      "collections": {
+        "components": 530,
+        "blocks": 17,
+        "examples": 14,
+        "excludedRecords": 1
+      },
+      "entries": 562,
+      "sourceReviewed": 560,
+      "liveVerified": 0
+    },
+    {
+      "library": "Simple AI",
+      "librarySlug": "simple-ai",
+      "officialSite": "https://www.simple-ai.dev/",
+      "sourceRevision": "",
+      "status": "status-not-normalized",
+      "collections": {
+        "records": 6,
+        "staleDocsOnly": 8
+      },
+      "entries": 14,
+      "sourceReviewed": 6,
+      "liveVerified": 0
+    },
+    {
+      "library": "SmoothUI",
+      "librarySlug": "smoothui",
+      "officialSite": "https://smoothui.dev/",
+      "sourceRevision": "",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 261
+      },
+      "entries": 261,
+      "sourceReviewed": 261,
+      "liveVerified": 0
+    },
+    {
+      "library": "Spectrum HQ",
+      "librarySlug": "spectrum-hq",
+      "officialSite": "https://ui.spectrumhq.in/",
+      "sourceRevision": "",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 465
+      },
+      "entries": 465,
+      "sourceReviewed": 465,
+      "liveVerified": 0
+    },
+    {
+      "library": "Spell UI",
+      "librarySlug": "spell",
+      "officialSite": "https://spell.sh/",
+      "sourceRevision": "a6441b7742b47d99932a8d687e895100bdf736be",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 33
+      },
+      "entries": 33,
+      "sourceReviewed": 33,
+      "liveVerified": 0
+    },
+    {
+      "library": "SSYCH",
+      "librarySlug": "ssych",
+      "officialSite": "https://ssych.com/",
+      "sourceRevision": "be95b4e59d600c0052751f41b92a359127663fb9",
+      "status": "in-progress",
+      "collections": {
+        "components": 116
+      },
+      "entries": 116,
+      "sourceReviewed": 115,
+      "liveVerified": 0
+    },
+    {
+      "library": "Subframe",
+      "librarySlug": "subframe",
+      "officialSite": "https://www.subframe.com/",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "status": "20 public @subframe/core component modules and all seven Radix wrapper export groups source-reviewed at pinned revision; gallery-generated/customer-specific design exports excluded. ISC package license. No live verification.",
+      "collections": {
+        "records": 27,
+        "excludedRecords": 1
+      },
+      "entries": 28,
+      "sourceReviewed": 27,
+      "liveVerified": 0
+    },
+    {
+      "library": "Systaliko UI",
+      "librarySlug": "systaliko-ui",
+      "officialSite": "https://systaliko-ui.vercel.app/",
+      "sourceRevision": "",
+      "status": "status-not-normalized",
+      "collections": {
+        "components": 174,
+        "examples": 88,
+        "templates": 8
+      },
+      "entries": 269,
+      "sourceReviewed": 261,
+      "liveVerified": 0
+    },
+    {
+      "library": "Tactile UI",
+      "librarySlug": "tactile-ui",
+      "officialSite": "https://tactileui.dev/",
+      "sourceRevision": "be95b4e59d600c0052751f41b92a359127663fb9",
+      "status": "source-complete-public-scope",
+      "collections": {
+        "records": 6,
+        "excludedRecords": 2
+      },
+      "entries": 8,
+      "sourceReviewed": 6,
+      "liveVerified": 0
+    },
+    {
+      "library": "Tailark OSS kits",
+      "librarySlug": "tailark",
+      "officialSite": "https://tailark.com/",
+      "sourceRevision": "8139698115c1341bfd2e3e286c04bb4d8146f472",
+      "status": "status-not-normalized",
+      "collections": {
+        "components": 196,
+        "excluded": 2
+      },
+      "entries": 198,
+      "sourceReviewed": 94,
+      "liveVerified": 0
+    },
+    {
+      "library": "ThreeUI Community",
+      "librarySlug": "threeui",
+      "officialSite": "",
+      "sourceRevision": "",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 58
+      },
+      "entries": 58,
+      "sourceReviewed": 23,
+      "liveVerified": 0
+    },
+    {
+      "library": "UI Tripled",
+      "librarySlug": "tripled",
+      "officialSite": "https://ui.tripled.work/",
+      "sourceRevision": "05d18376db775072ed61d0cab8ea184f8f527429",
+      "status": "status-not-normalized",
+      "collections": {
+        "components": 282
+      },
+      "entries": 282,
+      "sourceReviewed": 282,
+      "liveVerified": 0
+    },
+    {
+      "library": "UAI Blocks",
+      "librarySlug": "uaiblocks",
+      "officialSite": "https://uaiblocks.dev/",
+      "sourceRevision": "b78beb59cc7402fe352e03a7f669c1e49a1044ff",
+      "status": "source-complete",
+      "collections": {
+        "records": 115
+      },
+      "entries": 115,
+      "sourceReviewed": 115,
+      "liveVerified": 0
+    },
+    {
+      "library": "UI Layouts",
+      "librarySlug": "ui-layouts",
+      "officialSite": "https://www.ui-layouts.com/",
+      "sourceRevision": "88d827d7ec342917ca06f6894e5add65fabbe5d8",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 327,
+        "excludedPaid": 1,
+        "unmappedOfficialDocExamples": 4
+      },
+      "entries": 329,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "LukaCho UI",
+      "librarySlug": "ui-lukacho",
+      "officialSite": "https://ui.lukacho.com",
+      "sourceRevision": "",
+      "status": "All 21/21 free component implementations source-reviewed from official unversioned docs. Revision/hash and named license remain unavailable; live verification 0.",
+      "collections": {
+        "records": 22
+      },
+      "entries": 22,
+      "sourceReviewed": 21,
+      "liveVerified": 0
+    },
+    {
+      "library": "UIAble",
+      "librarySlug": "uiable",
+      "officialSite": "https://uiable.com/",
+      "sourceRevision": "e182f747a5597cc2e856f4eaffdeacefcea72f2a",
+      "status": "status-not-normalized",
+      "collections": {
+        "records": 1008
+      },
+      "entries": 1008,
+      "sourceReviewed": 1008,
+      "liveVerified": 0
+    },
+    {
+      "library": "UseLayouts",
+      "librarySlug": "uselayouts",
+      "officialSite": "https://uselayouts.com/",
+      "sourceRevision": "f1a066916515193336cbdb09f817aa42d888a0e2",
+      "status": "status-not-normalized",
+      "collections": {
+        "items": 64
+      },
+      "entries": 64,
+      "sourceReviewed": 64,
+      "liveVerified": 0
+    },
+    {
+      "library": "UVCanvas",
+      "librarySlug": "uvcanvas",
+      "officialSite": "https://uvcanvas.com/",
+      "sourceRevision": "e0ab64089c33ef0251932e2dafc99f82c5feff1b",
+      "status": "8/8 package-exported canvas shaders and public beta Slides reviewed at pinned MIT revision. Active canvas docs gallery lists 7; exported Venturo has a page but is omitted from gallery. Slides explicitly unfinished; five other docs pages are placeholders not exported.",
+      "collections": {
+        "records": 9
+      },
+      "entries": 9,
+      "sourceReviewed": 9,
+      "liveVerified": 0
+    },
+    {
+      "library": "Vault Hyperiux",
+      "librarySlug": "vault-hyperiux",
+      "officialSite": "https://vault.hyperiux.com/",
+      "sourceRevision": "88a7b2e04f9fb78bf88918f6b5f529b0ae9ac73a",
+      "status": "status-not-normalized",
+      "collections": {
+        "records": 70
+      },
+      "entries": 70,
+      "sourceReviewed": 70,
+      "liveVerified": 0
+    },
+    {
+      "library": "Vercel Geist",
+      "librarySlug": "vercel-geist",
+      "officialSite": "",
+      "sourceRevision": "",
+      "status": "status-not-normalized",
+      "collections": {
+        "records": 76
+      },
+      "entries": 76,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "VisX",
+      "librarySlug": "visx",
+      "officialSite": "https://visx.airbnb.tech/",
+      "sourceRevision": "",
+      "status": "queued",
+      "collections": {},
+      "entries": 0,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    },
+    {
+      "library": "Bankk",
+      "librarySlug": "vtx-labs",
+      "officialSite": "",
+      "sourceRevision": "",
+      "status": "status-not-normalized",
+      "collections": {
+        "components": 18
+      },
+      "entries": 18,
+      "sourceReviewed": 0,
+      "liveVerified": 0
+    }
+  ]
+}

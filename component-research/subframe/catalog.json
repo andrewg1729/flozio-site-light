@@ -1,0 +1,1079 @@
+{
+  "schemaVersion": 1,
+  "library": "Subframe",
+  "officialSite": "https://www.subframe.com/",
+  "sourceRepository": "https://github.com/SubframeApp/subframe",
+  "reviewDate": "2026-11-01",
+  "inventoryStatus": "source-reviewed-pinned-package",
+  "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+  "license": "ISC (packages/subframe-core/package.json; design tool and generated customer exports are outside this package catalog scope).",
+  "records": [
+    {
+      "name": "area-chart",
+      "sourcePath": "packages/subframe-core/src/components/area-chart.tsx",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/area-chart.tsx",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/area-chart.tsx",
+        "packages/subframe-core/src/components/area-chart.module.css"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/area-chart.tsx": "2220e35dcce4da3808f2f76c8b18dfd2100a39e9466a62bc7a008dc1aa534e0c",
+        "packages/subframe-core/src/components/area-chart.module.css": "80e4756899ee7cbc4e4b62c07ee6bb64bcc158f44d0f25276dad554fe96c172c"
+      },
+      "appearanceAndBehavior": "Multi-series monotone area chart with blue default palette, per-series vertical gradient fill, active dots, optional stacking, and default axes/grid/tooltip/legend.",
+      "propsDefaults": "categories,data,index required; colors default six blues; dark, stacked, layout, syncId, margin, stackOffset; slots replace grid/axes/tooltip/legend/children.",
+      "dependencies": [
+        "@subframe/core dependencies in package manifest"
+      ],
+      "limitations": "Recharts + AutoSizer; animation explicitly off; wrapper min size 300x200; requires real categorical/numeric data.",
+      "flozioFit": "candidate only for the specific real UI job described; visuals/data/labels are caller-owned.",
+      "tags": [
+        "area-chart",
+        "react",
+        "component-library"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed"
+    },
+    {
+      "name": "bar-chart",
+      "sourcePath": "packages/subframe-core/src/components/bar-chart.tsx",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/bar-chart.tsx",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/bar-chart.tsx"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/bar-chart.tsx": "2950b007156bbee0283e83e0fcd0d46d61020755d69a9b5186dde746737e4e82"
+      },
+      "appearanceAndBehavior": "Responsive multiseries bar chart with Recharts bars, optional shared stack, axes/grid/tooltip/legend; tooltip cursor is softly gray by default.",
+      "propsDefaults": "categories,data,index required; colors default six blues; dark, stacked, layout,syncId,margin,bar gaps/sizes,stackOffset,reverseStackOrder; slots.",
+      "dependencies": [
+        "@subframe/core dependencies in package manifest"
+      ],
+      "limitations": "Animation off; wrapper min size 300x200. Use for truthful comparisons with complete axes/data.",
+      "flozioFit": "candidate only for the specific real UI job described; visuals/data/labels are caller-owned.",
+      "tags": [
+        "bar-chart",
+        "react",
+        "component-library"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed"
+    },
+    {
+      "name": "calendar",
+      "sourcePath": "packages/subframe-core/src/components/calendar.tsx",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/calendar.tsx",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/calendar.tsx"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/calendar.tsx": "ff2bf4a67687929b11de661546ff4605c7df0a4e1ee4ca58dfbcebeadae279fa"
+      },
+      "appearanceAndBehavior": "Thin DayPicker wrapper with outside days visible by default and Feather left/right chevrons.",
+      "propsDefaults": "All DayPickerProps; showOutsideDays defaults true; classNames forwarded, className applies wrapper.",
+      "dependencies": [
+        "@subframe/core dependencies in package manifest"
+      ],
+      "limitations": "Visual styles are mostly caller/RDP classNames; no additional motion or input logic.",
+      "flozioFit": "candidate only for the specific real UI job described; visuals/data/labels are caller-owned.",
+      "tags": [
+        "calendar",
+        "react",
+        "component-library"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed"
+    },
+    {
+      "name": "charts",
+      "sourcePath": "packages/subframe-core/src/components/charts.tsx",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/charts.tsx",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/charts.tsx",
+        "packages/subframe-core/src/components/charts.module.css"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/charts.tsx": "92925e3579df03ce3e243afa2fec8cfb0487b8d81010a43b5ae68a12db4c98ad",
+        "packages/subframe-core/src/components/charts.module.css": "aa9d57f7b53322c760cbdb5f115be18c125f65ca993a4537defe2dd537497134"
+      },
+      "appearanceAndBehavior": "Shared responsive chart container, blue color map, grid/axis wrappers, and context-aware tooltip/legend with colored series dots and dark mode.",
+      "propsDefaults": "Axis and Recharts props; default XAxis removes axis/tick lines, pads 20px and preserves start tick; YAxis width 40 with lines off; grid horizontal only; tooltip no animation; legend right/top.",
+      "dependencies": [
+        "@subframe/core dependencies in package manifest"
+      ],
+      "limitations": "AutoSizer requires bounded parent height; wrapper forces minHeight 200/minWidth 300; categories/colors must align; use chart slots for custom config.",
+      "flozioFit": "candidate only for the specific real UI job described; visuals/data/labels are caller-owned.",
+      "tags": [
+        "charts",
+        "react",
+        "component-library"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed"
+    },
+    {
+      "name": "collapsible",
+      "sourcePath": "packages/subframe-core/src/components/collapsible.tsx",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/collapsible.tsx",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/collapsible.tsx",
+        "packages/subframe-core/src/components/collapsible.module.css"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/collapsible.tsx": "e8f7f23fcfcacb66e8f4796a47e61c5094903cb686c57c373e12fbb5ddda4e38",
+        "packages/subframe-core/src/components/collapsible.module.css": "a7287648b8c3045de28cf35d273ad298cfc8efa865e5ad59a5641410150a2f28"
+      },
+      "appearanceAndBehavior": "Radix disclosure Root/Trigger/Content plus Slot-based Chevron; open state rotates chevron and animates panel height.",
+      "propsDefaults": "Radix root/trigger/content props; Chevron accepts SlotProps.",
+      "dependencies": [
+        "@subframe/core dependencies in package manifest"
+      ],
+      "limitations": "Chevron rotates 180? over 200ms; content opens/closes 200ms using Radix measured height; no reduced-motion branch.",
+      "flozioFit": "candidate only for the specific real UI job described; visuals/data/labels are caller-owned.",
+      "tags": [
+        "collapsible",
+        "react",
+        "component-library"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed"
+    },
+    {
+      "name": "copy-to-clipboard",
+      "sourcePath": "packages/subframe-core/src/components/copy-to-clipboard.tsx",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/copy-to-clipboard.tsx",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/copy-to-clipboard.tsx"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/copy-to-clipboard.tsx": "2fe90c9bef504c7de2109c75356f931c00d6d467e86e5731e899a3f7ae3b8f1a"
+      },
+      "appearanceAndBehavior": "Clones a single child and adds clipboard copy behavior to its click; preserves child ref and original child click.",
+      "propsDefaults": "clipboardText optional, options.format, onCopy callback, one React element child, child DOM props forwarded.",
+      "dependencies": [
+        "@subframe/core dependencies in package manifest"
+      ],
+      "limitations": "If no clipboardText, still calls child click; no child returns null. Caller must provide visible label/feedback; copy helper handles browser clipboard fallback.",
+      "flozioFit": "candidate only for the specific real UI job described; visuals/data/labels are caller-owned.",
+      "tags": [
+        "copy-to-clipboard",
+        "react",
+        "component-library"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed"
+    },
+    {
+      "name": "dialog",
+      "sourcePath": "packages/subframe-core/src/components/dialog.tsx",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/dialog.tsx",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/dialog.tsx",
+        "packages/subframe-core/src/components/dialog.module.css"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/dialog.tsx": "cec833f8a2cb18d95b0bd48b44002a9186539e6574093887ad2dc0e77a8fa499",
+        "packages/subframe-core/src/components/dialog.module.css": "fa6d5d21e7484ad736da22f5e784ad77ca1050dfa759dc609f68742b19332b66"
+      },
+      "appearanceAndBehavior": "Radix modal dialog split into fixed viewport overlay Root and asChild Content; adds visually hidden title and optional initial-focus ref.",
+      "propsDefaults": "Controlled/uncontrolled open, onOpenChange, modal,title default empty; Content Radix props, aria-describedby, initialFocusRef.",
+      "dependencies": [
+        "@subframe/core dependencies in package manifest"
+      ],
+      "limitations": "Radix supplies focus trap/escape/outside behavior; requires caller-built content/close trigger; overlay positioning only, no animation styling.",
+      "flozioFit": "candidate only for the specific real UI job described; visuals/data/labels are caller-owned.",
+      "tags": [
+        "dialog",
+        "react",
+        "component-library"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed"
+    },
+    {
+      "name": "drawer",
+      "sourcePath": "packages/subframe-core/src/components/drawer.tsx",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/drawer.tsx",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/drawer.tsx",
+        "packages/subframe-core/src/components/drawer.module.css"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/drawer.tsx": "6b835ab5f7f0b520dc50f1ceea9d7a03887e7740437960870ed401e8456232ec",
+        "packages/subframe-core/src/components/drawer.module.css": "fa6d5d21e7484ad736da22f5e784ad77ca1050dfa759dc609f68742b19332b66"
+      },
+      "appearanceAndBehavior": "Dialog-like Radix portal and fixed viewport overlay for caller-positioned drawer content, with hidden title and asChild Content.",
+      "propsDefaults": "open/defaultOpen/onOpenChange/modal,title; Radix Dialog content props.",
+      "dependencies": [
+        "@subframe/core dependencies in package manifest"
+      ],
+      "limitations": "No direction or dimensions built in; overlay fills viewport; caller supplies positioning/animation/content.",
+      "flozioFit": "candidate only for the specific real UI job described; visuals/data/labels are caller-owned.",
+      "tags": [
+        "drawer",
+        "react",
+        "component-library"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed"
+    },
+    {
+      "name": "fullscreen-dialog",
+      "sourcePath": "packages/subframe-core/src/components/fullscreen-dialog.tsx",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/fullscreen-dialog.tsx",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/fullscreen-dialog.tsx",
+        "packages/subframe-core/src/components/fullscreen-dialog.module.css"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/fullscreen-dialog.tsx": "6d153b43981d1f3304fdcd87fbc99279d78f5b64329d97d1e5794cbd33b0ef82",
+        "packages/subframe-core/src/components/fullscreen-dialog.module.css": "a06d0be07c205519f03b3a3e19aa8927400114a41c93a71d9840f65b4ec639f7"
+      },
+      "appearanceAndBehavior": "Radix modal overlay containing a full-width/full-height scrolling content surface.",
+      "propsDefaults": "Radix dialog root props forwarded to root wrapper; children asChild content; className applies content.",
+      "dependencies": [
+        "@subframe/core dependencies in package manifest"
+      ],
+      "limitations": "Fills viewport, vertical scrolling. No hidden title helper or custom close/focus API; accessible name/content supplied by caller.",
+      "flozioFit": "candidate only for the specific real UI job described; visuals/data/labels are caller-owned.",
+      "tags": [
+        "fullscreen-dialog",
+        "react",
+        "component-library"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed"
+    },
+    {
+      "name": "icon-wrapper",
+      "sourcePath": "packages/subframe-core/src/components/icon-wrapper.tsx",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/icon-wrapper.tsx",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/icon-wrapper.tsx",
+        "packages/subframe-core/src/components/icon-wrapper.module.css"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/icon-wrapper.tsx": "59dbcd6d81b04cdbe667895c1d44ff1f576bf5d73b621ff4a1a85b875bc5233c",
+        "packages/subframe-core/src/components/icon-wrapper.module.css": "50d6caba5ca25e4a4243ba16167b938b1989599289544d3a935526740ed32a0a"
+      },
+      "appearanceAndBehavior": "Inline-flex span wrapper that aligns an icon vertically and prevents it from shrinking.",
+      "propsDefaults": "HTML span props/ref.",
+      "dependencies": [
+        "@subframe/core dependencies in package manifest"
+      ],
+      "limitations": "No icon glyph included; icon sizing/color inherited from contents and CSS/caller.",
+      "flozioFit": "candidate only for the specific real UI job described; visuals/data/labels are caller-owned.",
+      "tags": [
+        "icon-wrapper",
+        "react",
+        "component-library"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed"
+    },
+    {
+      "name": "icon",
+      "sourcePath": "packages/subframe-core/src/components/icon.tsx",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/icon.tsx",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/icon.tsx"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/icon.tsx": "8d07b715ff8641b838a97c92cab1f37b5b4b0cc7760febae3eebaee203c27fa9"
+      },
+      "appearanceAndBehavior": "Named generated SVG icon selector; null renders nothing, empty renders a blank 1em SVG spacer, valid names render generated SVG within IconWrapper.",
+      "propsDefaults": "name: generated icon name | empty | null; span props forwarded.",
+      "dependencies": [
+        "@subframe/core dependencies in package manifest"
+      ],
+      "limitations": "Invalid name warns then renders empty wrapper; icon set and all variations originate generated assets; title/accessible name must be supplied by caller.",
+      "flozioFit": "candidate only for the specific real UI job described; visuals/data/labels are caller-owned.",
+      "tags": [
+        "icon",
+        "react",
+        "component-library"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed"
+    },
+    {
+      "name": "line-chart",
+      "sourcePath": "packages/subframe-core/src/components/line-chart.tsx",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/line-chart.tsx",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/line-chart.tsx",
+        "packages/subframe-core/src/components/line-chart.module.css"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/line-chart.tsx": "c365126ea86b707095745594fcb5e100db970b9f1ec84ada14879a2da51f9e4d",
+        "packages/subframe-core/src/components/line-chart.module.css": "80e4756899ee7cbc4e4b62c07ee6bb64bcc158f44d0f25276dad554fe96c172c"
+      },
+      "appearanceAndBehavior": "Responsive monotone multiseries line chart, no baseline point dots, 2px rounded colored lines, 5px active dots and default axis/grid/tooltip/legend.",
+      "propsDefaults": "categories,data,index; colors, dark, slots, layout,syncId,margin.",
+      "dependencies": [
+        "@subframe/core dependencies in package manifest"
+      ],
+      "limitations": "Animation off; min chart 300x200; tooltip/legend categories derive context; caller supplies labels and meaningful data.",
+      "flozioFit": "candidate only for the specific real UI job described; visuals/data/labels are caller-owned.",
+      "tags": [
+        "line-chart",
+        "react",
+        "component-library"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed"
+    },
+    {
+      "name": "loader",
+      "sourcePath": "packages/subframe-core/src/components/loader.tsx",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/loader.tsx",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/loader.tsx",
+        "packages/subframe-core/src/components/loader.module.css"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/loader.tsx": "5aa7ad150fa711dc353700bf73211129bec4d77ae13007d6d40c92efd3703ae3",
+        "packages/subframe-core/src/components/loader.module.css": "2016174e3a1a40745f3787c45f0598dd79a598c60fdfa7e5dd00e6f36bb8261a"
+      },
+      "appearanceAndBehavior": "One-em circular CSS spinner with a 0.2em border and transparent top segment.",
+      "propsDefaults": "div HTML props; caller controls size through font-size and color through border color.",
+      "dependencies": [
+        "@subframe/core dependencies in package manifest"
+      ],
+      "limitations": "Linear continuous 1s rotation; no status semantics or reduced-motion rule. Pair with accessible loading text/state.",
+      "flozioFit": "candidate only for the specific real UI job described; visuals/data/labels are caller-owned.",
+      "tags": [
+        "loader",
+        "react",
+        "component-library"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed"
+    },
+    {
+      "name": "pie-chart",
+      "sourcePath": "packages/subframe-core/src/components/pie-chart.tsx",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/pie-chart.tsx",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/pie-chart.tsx",
+        "packages/subframe-core/src/components/pie-chart.module.css"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/pie-chart.tsx": "e301accc2c823786e71cf4400a960f236306f10dc5a3de74310e2776ff29c75f",
+        "packages/subframe-core/src/components/pie-chart.module.css": "133b38fec1b1ff1117970826e7f4a7ec888163087ec6904da6d12deff5cdd3e1"
+      },
+      "appearanceAndBehavior": "Responsive donut chart with 75% inner radius, full-circle sweep from 90? to -270?, per-slice palette, tooltip and legend.",
+      "propsDefaults": "category,data,index required; colors default blue palette, dark, slots, margin.",
+      "dependencies": [
+        "@subframe/core dependencies in package manifest"
+      ],
+      "limitations": "Animation disabled; min 300x200; require truthful numeric slice values and label key; 75% inner radius emphasizes total but center content is not automatically rendered.",
+      "flozioFit": "candidate only for the specific real UI job described; visuals/data/labels are caller-owned.",
+      "tags": [
+        "pie-chart",
+        "react",
+        "component-library"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed"
+    },
+    {
+      "name": "progress",
+      "sourcePath": "packages/subframe-core/src/components/progress.tsx",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/progress.tsx",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/progress.tsx",
+        "packages/subframe-core/src/components/progress.module.css"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/progress.tsx": "802ec2776ad5c8128d15cddf2d25e6c97a497e8c8df3a2956ceed36d6240e523",
+        "packages/subframe-core/src/components/progress.module.css": "2d0e5e707fedbc1c037862057f20e37ee9ef46904b7e030ccc69eda96b8bc18d"
+      },
+      "appearanceAndBehavior": "Radix progress root and indicator; indicator fills width and translates by current percentage with eased 660ms transition.",
+      "propsDefaults": "Radix ProgressProps (value,max,label); Indicator Radix props.",
+      "dependencies": [
+        "@subframe/core dependencies in package manifest"
+      ],
+      "limitations": "Root context uses `value || 0`; progress semantics from Radix. Caller supplies track geometry/color and labeling; no indeterminate custom visual.",
+      "flozioFit": "candidate only for the specific real UI job described; visuals/data/labels are caller-owned.",
+      "tags": [
+        "progress",
+        "react",
+        "component-library"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed"
+    },
+    {
+      "name": "select",
+      "sourcePath": "packages/subframe-core/src/components/select.tsx",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/select.tsx",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/select.tsx",
+        "packages/subframe-core/src/components/select.module.css"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/select.tsx": "35ac5ecbf5c4d51782518b02240c342de80378f6fe84983951891b0ed7313faf",
+        "packages/subframe-core/src/components/select.module.css": "4b6712f4314d997c4c9a0cc524c422e43df66fd779d2d3075deec8e507c5351b"
+      },
+      "appearanceAndBehavior": "Radix select composition with styled trigger/value/item, portaled popper content, viewport, and selectable items.",
+      "propsDefaults": "Full Radix props; Content position defaults popper, sideOffset 4; Value placeholder forwarded (children intentionally ignored).",
+      "dependencies": [
+        "@subframe/core dependencies in package manifest"
+      ],
+      "limitations": "Menu min-width is max(trigger width,128px) and max-height follows available viewport; Item highlighted outline removed; relies on Radix keyboard/typeahead semantics.",
+      "flozioFit": "candidate only for the specific real UI job described; visuals/data/labels are caller-owned.",
+      "tags": [
+        "select",
+        "react",
+        "component-library"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed"
+    },
+    {
+      "name": "skeleton",
+      "sourcePath": "packages/subframe-core/src/components/skeleton.tsx",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/skeleton.tsx",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/skeleton.tsx",
+        "packages/subframe-core/src/components/skeleton.module.css"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/skeleton.tsx": "97995691f6cebfbc76fbd87871fe9595d88dcfacc01c4210aabcbd9e6bcf89f5",
+        "packages/subframe-core/src/components/skeleton.module.css": "aa0beb9556a359bbaeefbf4a57b9039c553eb2921e8616b24eede64423d9c2e4"
+      },
+      "appearanceAndBehavior": "Caller-sized block placeholder with opacity pulse between 1 and .5.",
+      "propsDefaults": "div HTML props; caller supplies size, radius, surface.",
+      "dependencies": [
+        "@subframe/core dependencies in package manifest"
+      ],
+      "limitations": "Infinite 2s pulse, no content semantics or reduced-motion branch; use only to represent actual loading structure.",
+      "flozioFit": "candidate only for the specific real UI job described; visuals/data/labels are caller-owned.",
+      "tags": [
+        "skeleton",
+        "react",
+        "component-library"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed"
+    },
+    {
+      "name": "slider",
+      "sourcePath": "packages/subframe-core/src/components/slider.tsx",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/slider.tsx",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/slider.tsx",
+        "packages/subframe-core/src/components/slider.module.css"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/slider.tsx": "b0ea3a40cf61ec9962d111d8c9b8771973b146d31aa437e168eac19972d81a80",
+        "packages/subframe-core/src/components/slider.module.css": "b78d8160381dba181ff418b3b0ac4b1eced68b21a44ee67808617b4b37e36423"
+      },
+      "appearanceAndBehavior": "Radix accessible range composition with separate Root, Track, Range, Thumb primitives; minimal CSS positions track/range and disables touch scrolling.",
+      "propsDefaults": "Radix slider props; Root defaultValue [27], can be controlled; child parts forward Radix props.",
+      "dependencies": [
+        "@subframe/core dependencies in package manifest"
+      ],
+      "limitations": "Radix provides keyboard/pointer semantics; caller must compose one thumb per value and supply dimensions/colors. touch-action none.",
+      "flozioFit": "candidate only for the specific real UI job described; visuals/data/labels are caller-owned.",
+      "tags": [
+        "slider",
+        "react",
+        "component-library"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed"
+    },
+    {
+      "name": "switch",
+      "sourcePath": "packages/subframe-core/src/components/switch.tsx",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/switch.tsx",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/switch.tsx",
+        "packages/subframe-core/src/components/switch.module.css"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/switch.tsx": "59fbcce66adf299e141bfe2779cdb99a7623953f3293b8c77568d58e7424bd86",
+        "packages/subframe-core/src/components/switch.module.css": "1326abd14abda1fe8823cd2b13f169b6f898521509b6875dd384f8fc7583cf67"
+      },
+      "appearanceAndBehavior": "Radix binary button control; separate thumb translates from left 0 to 100% on checked state.",
+      "propsDefaults": "Radix Switch Root/Thumb props.",
+      "dependencies": [
+        "@subframe/core dependencies in package manifest"
+      ],
+      "limitations": "Thumb state transition 120ms; styles for root are caller-provided; semantics and keyboard behavior from Radix.",
+      "flozioFit": "candidate only for the specific real UI job described; visuals/data/labels are caller-owned.",
+      "tags": [
+        "switch",
+        "react",
+        "component-library"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed"
+    },
+    {
+      "name": "toggle-group",
+      "sourcePath": "packages/subframe-core/src/components/toggle-group.tsx",
+      "sourceReviewed": true,
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/toggle-group.tsx",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/toggle-group.tsx"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/toggle-group.tsx": "04aa37c5b92babf22947e8560742418ef99a34d66749a4c68a03b00687048da2"
+      },
+      "appearanceAndBehavior": "Radix toggle group with root and item; defaults to single selection.",
+      "propsDefaults": "Radix single props with type optional/default single; item directly re-exported.",
+      "dependencies": [
+        "@subframe/core dependencies in package manifest"
+      ],
+      "limitations": "No intrinsic visual CSS; Radix handles roving focus/keyboard/selection; multi-selection requires explicit multiple type API not represented in RootProps type.",
+      "flozioFit": "candidate only for the specific real UI job described; visuals/data/labels are caller-owned.",
+      "tags": [
+        "toggle-group",
+        "react",
+        "component-library"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed"
+    },
+    {
+      "name": "radix-checkbox",
+      "type": "unstyled Radix primitive export group",
+      "dependency": "@radix-ui/react-checkbox",
+      "sourcePath": "packages/subframe-core/src/components/radix/checkbox.ts",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/radix/checkbox.ts",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/radix/checkbox.ts"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/radix/checkbox.ts": "c1a2a4d63d0d5949ecdb56810175774da3610e89de6e489b87fd8b70559102fe"
+      },
+      "sourceReviewed": true,
+      "appearanceAndBehavior": "Checkbox/Indicator/Root and legacy CheckboxIndicator aliases expose Radix tri-state checkbox semantics, pointer/Space activation, focus and indicator state.",
+      "flavors": "Direct upstream component aliases; no visual styling or behavior wrappers are added.",
+      "propsDefaults": "Radix upstream defaults; Subframe adds no defaults or styling.",
+      "dependencies": [
+        "@radix-ui/react-checkbox"
+      ],
+      "limitations": "No Subframe visuals; caller must compose and style exported primitives. Exact event timing/focus mechanics are delegated to pinned Radix dependency version ranges in package.json.",
+      "flozioFit": "Candidate as accessible headless interaction foundation when a custom visual system is needed.",
+      "tags": [
+        "radix",
+        "checkbox",
+        "unstyled",
+        "accessibility",
+        "keyboard"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed-direct-reexport"
+    },
+    {
+      "name": "radix-radio-group",
+      "type": "unstyled Radix primitive export group",
+      "dependency": "@radix-ui/react-radio-group",
+      "sourcePath": "packages/subframe-core/src/components/radix/radio-group.ts",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/radix/radio-group.ts",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/radix/radio-group.ts"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/radix/radio-group.ts": "72e291be5ae25450c065ac0f9529b8667666ffe57660947fa970c1a88f750606"
+      },
+      "sourceReviewed": true,
+      "appearanceAndBehavior": "Root/Item/Indicator and long/short aliases expose Radix single-choice roving-focus radio group, arrow-key navigation and checked indicator.",
+      "flavors": "Direct upstream component aliases; no visual styling or behavior wrappers are added.",
+      "propsDefaults": "Radix upstream defaults; Subframe adds no defaults or styling.",
+      "dependencies": [
+        "@radix-ui/react-radio-group"
+      ],
+      "limitations": "No Subframe visuals; caller must compose and style exported primitives. Exact event timing/focus mechanics are delegated to pinned Radix dependency version ranges in package.json.",
+      "flozioFit": "Candidate as accessible headless interaction foundation when a custom visual system is needed.",
+      "tags": [
+        "radix",
+        "radio-group",
+        "unstyled",
+        "accessibility",
+        "keyboard"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed-direct-reexport"
+    },
+    {
+      "name": "radix-tooltip",
+      "type": "unstyled Radix primitive export group",
+      "dependency": "@radix-ui/react-tooltip",
+      "sourcePath": "packages/subframe-core/src/components/radix/tooltip.ts",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/radix/tooltip.ts",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/radix/tooltip.ts"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/radix/tooltip.ts": "6f0dce9673fe8f78c9cb3cbc14101f849733aaa030718fb5144c9f490eaa418b"
+      },
+      "sourceReviewed": true,
+      "appearanceAndBehavior": "Root/Trigger/Portal/Content/Arrow/Provider expose Radix hover/focus tooltip with delay/skip-delay provider and collision-aware positioning.",
+      "flavors": "Direct upstream component aliases; no visual styling or behavior wrappers are added.",
+      "propsDefaults": "Radix upstream defaults; Subframe adds no defaults or styling.",
+      "dependencies": [
+        "@radix-ui/react-tooltip"
+      ],
+      "limitations": "No Subframe visuals; caller must compose and style exported primitives. Exact event timing/focus mechanics are delegated to pinned Radix dependency version ranges in package.json.",
+      "flozioFit": "Candidate as accessible headless interaction foundation when a custom visual system is needed.",
+      "tags": [
+        "radix",
+        "tooltip",
+        "unstyled",
+        "accessibility",
+        "keyboard"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed-direct-reexport"
+    },
+    {
+      "name": "radix-hover-card",
+      "type": "unstyled Radix primitive export group",
+      "dependency": "@radix-ui/react-hover-card",
+      "sourcePath": "packages/subframe-core/src/components/radix/hover-card.ts",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/radix/hover-card.ts",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/radix/hover-card.ts"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/radix/hover-card.ts": "ce9667c6dbef337d00c8568be8b7c4aefa8f842493f84b84a19f8662e95da9fa"
+      },
+      "sourceReviewed": true,
+      "appearanceAndBehavior": "Root/Trigger/Portal/Content/Arrow expose Radix hover-intent preview card; open/close timing and pointer/focus behavior come from Radix.",
+      "flavors": "Direct upstream component aliases; no visual styling or behavior wrappers are added.",
+      "propsDefaults": "Radix upstream defaults; Subframe adds no defaults or styling.",
+      "dependencies": [
+        "@radix-ui/react-hover-card"
+      ],
+      "limitations": "No Subframe visuals; caller must compose and style exported primitives. Exact event timing/focus mechanics are delegated to pinned Radix dependency version ranges in package.json.",
+      "flozioFit": "Candidate as accessible headless interaction foundation when a custom visual system is needed.",
+      "tags": [
+        "radix",
+        "hover-card",
+        "unstyled",
+        "accessibility",
+        "keyboard"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed-direct-reexport"
+    },
+    {
+      "name": "radix-popover",
+      "type": "unstyled Radix primitive export group",
+      "dependency": "@radix-ui/react-popover",
+      "sourcePath": "packages/subframe-core/src/components/radix/popover.ts",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/radix/popover.ts",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/radix/popover.ts"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/radix/popover.ts": "f70a7bb1af25f6222d5848c2668c911d069e36d80caf44a5ef8624e368e7be60"
+      },
+      "sourceReviewed": true,
+      "appearanceAndBehavior": "Root/Trigger/Anchor/Portal/Content/Arrow/Close expose Radix anchored popover with focus and dismiss behavior.",
+      "flavors": "Direct upstream component aliases; no visual styling or behavior wrappers are added.",
+      "propsDefaults": "Radix upstream defaults; Subframe adds no defaults or styling.",
+      "dependencies": [
+        "@radix-ui/react-popover"
+      ],
+      "limitations": "No Subframe visuals; caller must compose and style exported primitives. Exact event timing/focus mechanics are delegated to pinned Radix dependency version ranges in package.json.",
+      "flozioFit": "Candidate as accessible headless interaction foundation when a custom visual system is needed.",
+      "tags": [
+        "radix",
+        "popover",
+        "unstyled",
+        "accessibility",
+        "keyboard"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed-direct-reexport"
+    },
+    {
+      "name": "radix-dropdown-menu",
+      "type": "unstyled Radix primitive export group",
+      "dependency": "@radix-ui/react-dropdown-menu",
+      "sourcePath": "packages/subframe-core/src/components/radix/dropdown-menu.ts",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/radix/dropdown-menu.ts",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/radix/dropdown-menu.ts"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/radix/dropdown-menu.ts": "b5d417fa1ff8dd1b978b3bf9c9922fca46473fe1783cdc10fd903d4eac491239"
+      },
+      "sourceReviewed": true,
+      "appearanceAndBehavior": "Root/Trigger/Portal/Content/Group/Label/Item/CheckboxItem/RadioGroup/RadioItem/Sub/Separator/Arrow expose Radix menu, selection, keyboard navigation and nested submenu primitives.",
+      "flavors": "Direct upstream component aliases; no visual styling or behavior wrappers are added.",
+      "propsDefaults": "Radix upstream defaults; Subframe adds no defaults or styling.",
+      "dependencies": [
+        "@radix-ui/react-dropdown-menu"
+      ],
+      "limitations": "No Subframe visuals; caller must compose and style exported primitives. Exact event timing/focus mechanics are delegated to pinned Radix dependency version ranges in package.json.",
+      "flozioFit": "Candidate as accessible headless interaction foundation when a custom visual system is needed.",
+      "tags": [
+        "radix",
+        "dropdown-menu",
+        "unstyled",
+        "accessibility",
+        "keyboard"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed-direct-reexport"
+    },
+    {
+      "name": "radix-context-menu",
+      "type": "unstyled Radix primitive export group",
+      "dependency": "@radix-ui/react-context-menu",
+      "sourcePath": "packages/subframe-core/src/components/radix/context-menu.tsx",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/radix/context-menu.tsx",
+      "sourceRevision": "c391ed54c264dce63541433ce17c0df2bdc85f40",
+      "sourceFiles": [
+        "packages/subframe-core/src/components/radix/context-menu.tsx"
+      ],
+      "sourceHashes": {
+        "packages/subframe-core/src/components/radix/context-menu.tsx": "9991ca28bdaa93f8727fbfa3cc42ce1282f64daa6444c2566b145ebdeb41a752"
+      },
+      "sourceReviewed": true,
+      "appearanceAndBehavior": "Root/Trigger/Portal/Content/Group/Item/CheckboxItem/RadioGroup/RadioItem/Sub/Separator/Arrow expose Radix pointer context menu with keyboard navigation and nested menu primitives.",
+      "flavors": "Direct upstream component aliases; no visual styling or behavior wrappers are added.",
+      "propsDefaults": "Radix upstream defaults; Subframe adds no defaults or styling.",
+      "dependencies": [
+        "@radix-ui/react-context-menu"
+      ],
+      "limitations": "No Subframe visuals; caller must compose and style exported primitives. Exact event timing/focus mechanics are delegated to pinned Radix dependency version ranges in package.json.",
+      "flozioFit": "Candidate as accessible headless interaction foundation when a custom visual system is needed.",
+      "tags": [
+        "radix",
+        "context-menu",
+        "unstyled",
+        "accessibility",
+        "keyboard"
+      ],
+      "liveVerified": false,
+      "status": "source-reviewed-direct-reexport"
+    }
+  ],
+  "excludedRecords": [
+    {
+      "name": "Subframe design editor/export catalog",
+      "reason": "The live site and docs describe a design tool and code export workflow; a reusable public component catalog is not exposed there. The repository does expose a separate @subframe/core package, which is the in-scope portion recorded above."
+    }
+  ],
+  "completion": {
+    "sourceReviewed": 27,
+    "sourceTotal": 27,
+    "liveVerified": 0,
+    "sourceGoalStatus": "20 public @subframe/core component modules and all seven Radix wrapper export groups source-reviewed at pinned revision; gallery-generated/customer-specific design exports excluded. ISC package license. No live verification."
+  },
+  "accessNotes": "Public sparse checkout pinned at c391ed54c264dce63541433ce17c0df2bdc85f40; package version 1.155.0; package license ISC. Recharts/DayPicker/AutoSizer and Radix exports are recorded as dependencies/inherited behavior. Design-editor components and generated exports are not the same public reusable package.",
+  "inventory": {
+    "coreComponentModules": 20,
+    "radixWrapperGroups": 7,
+    "sourceReviewed": 27,
+    "liveVerified": 0,
+    "packageVersion": "1.155.0",
+    "sourceFilesHashed": 50
+  },
+  "sharedSourceFiles": [
+    {
+      "path": "packages/subframe-core/src/components/area-chart.module.css",
+      "sha256": "80e4756899ee7cbc4e4b62c07ee6bb64bcc158f44d0f25276dad554fe96c172c",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/area-chart.module.css"
+    },
+    {
+      "path": "packages/subframe-core/src/components/area-chart.tsx",
+      "sha256": "2220e35dcce4da3808f2f76c8b18dfd2100a39e9466a62bc7a008dc1aa534e0c",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/area-chart.tsx"
+    },
+    {
+      "path": "packages/subframe-core/src/components/bar-chart.tsx",
+      "sha256": "2950b007156bbee0283e83e0fcd0d46d61020755d69a9b5186dde746737e4e82",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/bar-chart.tsx"
+    },
+    {
+      "path": "packages/subframe-core/src/components/calendar.tsx",
+      "sha256": "ff2bf4a67687929b11de661546ff4605c7df0a4e1ee4ca58dfbcebeadae279fa",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/calendar.tsx"
+    },
+    {
+      "path": "packages/subframe-core/src/components/charts.module.css",
+      "sha256": "aa9d57f7b53322c760cbdb5f115be18c125f65ca993a4537defe2dd537497134",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/charts.module.css"
+    },
+    {
+      "path": "packages/subframe-core/src/components/charts.tsx",
+      "sha256": "92925e3579df03ce3e243afa2fec8cfb0487b8d81010a43b5ae68a12db4c98ad",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/charts.tsx"
+    },
+    {
+      "path": "packages/subframe-core/src/components/collapsible.module.css",
+      "sha256": "a7287648b8c3045de28cf35d273ad298cfc8efa865e5ad59a5641410150a2f28",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/collapsible.module.css"
+    },
+    {
+      "path": "packages/subframe-core/src/components/collapsible.tsx",
+      "sha256": "e8f7f23fcfcacb66e8f4796a47e61c5094903cb686c57c373e12fbb5ddda4e38",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/collapsible.tsx"
+    },
+    {
+      "path": "packages/subframe-core/src/components/copy-to-clipboard.tsx",
+      "sha256": "2fe90c9bef504c7de2109c75356f931c00d6d467e86e5731e899a3f7ae3b8f1a",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/copy-to-clipboard.tsx"
+    },
+    {
+      "path": "packages/subframe-core/src/components/dialog.module.css",
+      "sha256": "fa6d5d21e7484ad736da22f5e784ad77ca1050dfa759dc609f68742b19332b66",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/dialog.module.css"
+    },
+    {
+      "path": "packages/subframe-core/src/components/dialog.tsx",
+      "sha256": "cec833f8a2cb18d95b0bd48b44002a9186539e6574093887ad2dc0e77a8fa499",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/dialog.tsx"
+    },
+    {
+      "path": "packages/subframe-core/src/components/drawer.module.css",
+      "sha256": "fa6d5d21e7484ad736da22f5e784ad77ca1050dfa759dc609f68742b19332b66",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/drawer.module.css"
+    },
+    {
+      "path": "packages/subframe-core/src/components/drawer.tsx",
+      "sha256": "6b835ab5f7f0b520dc50f1ceea9d7a03887e7740437960870ed401e8456232ec",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/drawer.tsx"
+    },
+    {
+      "path": "packages/subframe-core/src/components/fullscreen-dialog.module.css",
+      "sha256": "a06d0be07c205519f03b3a3e19aa8927400114a41c93a71d9840f65b4ec639f7",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/fullscreen-dialog.module.css"
+    },
+    {
+      "path": "packages/subframe-core/src/components/fullscreen-dialog.tsx",
+      "sha256": "6d153b43981d1f3304fdcd87fbc99279d78f5b64329d97d1e5794cbd33b0ef82",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/fullscreen-dialog.tsx"
+    },
+    {
+      "path": "packages/subframe-core/src/components/icon-wrapper.module.css",
+      "sha256": "50d6caba5ca25e4a4243ba16167b938b1989599289544d3a935526740ed32a0a",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/icon-wrapper.module.css"
+    },
+    {
+      "path": "packages/subframe-core/src/components/icon-wrapper.tsx",
+      "sha256": "59dbcd6d81b04cdbe667895c1d44ff1f576bf5d73b621ff4a1a85b875bc5233c",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/icon-wrapper.tsx"
+    },
+    {
+      "path": "packages/subframe-core/src/components/icon.tsx",
+      "sha256": "8d07b715ff8641b838a97c92cab1f37b5b4b0cc7760febae3eebaee203c27fa9",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/icon.tsx"
+    },
+    {
+      "path": "packages/subframe-core/src/components/line-chart.module.css",
+      "sha256": "80e4756899ee7cbc4e4b62c07ee6bb64bcc158f44d0f25276dad554fe96c172c",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/line-chart.module.css"
+    },
+    {
+      "path": "packages/subframe-core/src/components/line-chart.tsx",
+      "sha256": "c365126ea86b707095745594fcb5e100db970b9f1ec84ada14879a2da51f9e4d",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/line-chart.tsx"
+    },
+    {
+      "path": "packages/subframe-core/src/components/loader.module.css",
+      "sha256": "2016174e3a1a40745f3787c45f0598dd79a598c60fdfa7e5dd00e6f36bb8261a",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/loader.module.css"
+    },
+    {
+      "path": "packages/subframe-core/src/components/loader.tsx",
+      "sha256": "5aa7ad150fa711dc353700bf73211129bec4d77ae13007d6d40c92efd3703ae3",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/loader.tsx"
+    },
+    {
+      "path": "packages/subframe-core/src/components/pie-chart.module.css",
+      "sha256": "133b38fec1b1ff1117970826e7f4a7ec888163087ec6904da6d12deff5cdd3e1",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/pie-chart.module.css"
+    },
+    {
+      "path": "packages/subframe-core/src/components/pie-chart.tsx",
+      "sha256": "e301accc2c823786e71cf4400a960f236306f10dc5a3de74310e2776ff29c75f",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/pie-chart.tsx"
+    },
+    {
+      "path": "packages/subframe-core/src/components/progress.module.css",
+      "sha256": "2d0e5e707fedbc1c037862057f20e37ee9ef46904b7e030ccc69eda96b8bc18d",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/progress.module.css"
+    },
+    {
+      "path": "packages/subframe-core/src/components/progress.tsx",
+      "sha256": "802ec2776ad5c8128d15cddf2d25e6c97a497e8c8df3a2956ceed36d6240e523",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/progress.tsx"
+    },
+    {
+      "path": "packages/subframe-core/src/components/select.module.css",
+      "sha256": "4b6712f4314d997c4c9a0cc524c422e43df66fd779d2d3075deec8e507c5351b",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/select.module.css"
+    },
+    {
+      "path": "packages/subframe-core/src/components/select.tsx",
+      "sha256": "35ac5ecbf5c4d51782518b02240c342de80378f6fe84983951891b0ed7313faf",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/select.tsx"
+    },
+    {
+      "path": "packages/subframe-core/src/components/skeleton.module.css",
+      "sha256": "aa0beb9556a359bbaeefbf4a57b9039c553eb2921e8616b24eede64423d9c2e4",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/skeleton.module.css"
+    },
+    {
+      "path": "packages/subframe-core/src/components/skeleton.tsx",
+      "sha256": "97995691f6cebfbc76fbd87871fe9595d88dcfacc01c4210aabcbd9e6bcf89f5",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/skeleton.tsx"
+    },
+    {
+      "path": "packages/subframe-core/src/components/slider.module.css",
+      "sha256": "b78d8160381dba181ff418b3b0ac4b1eced68b21a44ee67808617b4b37e36423",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/slider.module.css"
+    },
+    {
+      "path": "packages/subframe-core/src/components/slider.tsx",
+      "sha256": "b0ea3a40cf61ec9962d111d8c9b8771973b146d31aa437e168eac19972d81a80",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/slider.tsx"
+    },
+    {
+      "path": "packages/subframe-core/src/components/switch.module.css",
+      "sha256": "1326abd14abda1fe8823cd2b13f169b6f898521509b6875dd384f8fc7583cf67",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/switch.module.css"
+    },
+    {
+      "path": "packages/subframe-core/src/components/switch.tsx",
+      "sha256": "59fbcce66adf299e141bfe2779cdb99a7623953f3293b8c77568d58e7424bd86",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/switch.tsx"
+    },
+    {
+      "path": "packages/subframe-core/src/components/toggle-group.tsx",
+      "sha256": "04aa37c5b92babf22947e8560742418ef99a34d66749a4c68a03b00687048da2",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/toggle-group.tsx"
+    },
+    {
+      "path": "packages/subframe-core/src/components/radix/checkbox.ts",
+      "sha256": "c1a2a4d63d0d5949ecdb56810175774da3610e89de6e489b87fd8b70559102fe",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/radix/checkbox.ts"
+    },
+    {
+      "path": "packages/subframe-core/src/components/radix/context-menu.tsx",
+      "sha256": "9991ca28bdaa93f8727fbfa3cc42ce1282f64daa6444c2566b145ebdeb41a752",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/radix/context-menu.tsx"
+    },
+    {
+      "path": "packages/subframe-core/src/components/radix/dropdown-menu.ts",
+      "sha256": "b5d417fa1ff8dd1b978b3bf9c9922fca46473fe1783cdc10fd903d4eac491239",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/radix/dropdown-menu.ts"
+    },
+    {
+      "path": "packages/subframe-core/src/components/radix/hover-card.ts",
+      "sha256": "ce9667c6dbef337d00c8568be8b7c4aefa8f842493f84b84a19f8662e95da9fa",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/radix/hover-card.ts"
+    },
+    {
+      "path": "packages/subframe-core/src/components/radix/index.ts",
+      "sha256": "3d13650b516a4e636f726e7c8c061b29a3b910a228eca8c971feea4f8670eac7",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/radix/index.ts"
+    },
+    {
+      "path": "packages/subframe-core/src/components/radix/popover.ts",
+      "sha256": "f70a7bb1af25f6222d5848c2668c911d069e36d80caf44a5ef8624e368e7be60",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/radix/popover.ts"
+    },
+    {
+      "path": "packages/subframe-core/src/components/radix/radio-group.ts",
+      "sha256": "72e291be5ae25450c065ac0f9529b8667666ffe57660947fa970c1a88f750606",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/radix/radio-group.ts"
+    },
+    {
+      "path": "packages/subframe-core/src/components/radix/tooltip.ts",
+      "sha256": "6f0dce9673fe8f78c9cb3cbc14101f849733aaa030718fb5144c9f490eaa418b",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/components/radix/tooltip.ts"
+    },
+    {
+      "path": "packages/subframe-core/src/index.ts",
+      "sha256": "db7f730164e87eb1779165a5cb83ba496077a2fdcca2529d49b74fb5fc26648e",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/index.ts"
+    },
+    {
+      "path": "packages/subframe-core/src/lib/compose-react-refs.ts",
+      "sha256": "dfeec6167578a54e56332054329905eddd83a90434e831bb8a2c13cac421f135",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/lib/compose-react-refs.ts"
+    },
+    {
+      "path": "packages/subframe-core/src/lib/typescript-helpers.ts",
+      "sha256": "f372f752018261a5763378750705c23f7d0b8fcacd300310fa2fcf56918cf324",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/lib/typescript-helpers.ts"
+    },
+    {
+      "path": "packages/subframe-core/src/lib/tw-classnames.ts",
+      "sha256": "f6a7a294728f0180cc9e1a4661a5b1cb42763e501e14ef1e0b3ae20b3d1c5316",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/lib/tw-classnames.ts"
+    },
+    {
+      "path": "packages/subframe-core/src/utilities/colors.module.css",
+      "sha256": "b3fd4dd41cc89d682ea8ef10f0ca85f200a1748c36ff1cc6df0ec28f78e4b979",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/src/utilities/colors.module.css"
+    },
+    {
+      "path": "packages/subframe-core/package.json",
+      "sha256": "4ff7851df11b7b1451f799dfc504e84ccf8122f69f8122be4a015ef7a0ed0ef7",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/package.json"
+    },
+    {
+      "path": "packages/subframe-core/README.md",
+      "sha256": "7d417bafd5afd1876c9cc4b3694ca8ea870189f892cc220d7fac26b4157c1352",
+      "sourceUrl": "https://github.com/SubframeApp/subframe/blob/c391ed54c264dce63541433ce17c0df2bdc85f40/packages/subframe-core/README.md"
+    }
+  ]
+}

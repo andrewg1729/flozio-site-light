@@ -110,6 +110,7 @@ async function waitLocalImages() {
 
 function chooseInput(source, row) {
   const key = `${row.item.name}:${row.variant.id}`;
+  if (/createGlobe|onRender\s*:\s*\(/.test(source)) return "scroll";
   const scrollComponents = new Set(["moving-line", "tracing-beam", "container-scroll-animation", "sticky-scroll-reveal", "floating-navbar", "macbook-scroll", "parallax-scroll", "parallax-scroll-2", "hero-parallax", "timeline", "resizable-navbar", "sticky-banner"]);
   if (scrollComponents.has(row.item.name)) return "scroll";
   if (["floating-dock", "magnetic-button"].includes(row.item.name)) return "hover";
@@ -154,6 +155,8 @@ async function applyInput(input, row) {
   if (input === "wait") {
     const key = `${row.item.name}:${row.variant.id}`;
     const delay = row.item.name === "background-beams" ? 8_000
+      : row.item.name === "placeholders-and-vanish-input" ? 5_500
+      : row.item.name === "layout-text-flip" ? 3_500
       : row.item.name === "meteors" ? 6_000
       : row.item.name === "infinite-moving-cards" ? 2_500
       : row.item.name === "card-stack" ? 5_500
@@ -164,7 +167,12 @@ async function applyInput(input, row) {
     return { action: "wait", targetFound: true };
   }
   if (input === "scroll") {
-    const movement = await evaluate(`(() => { const el=document.querySelector('.lab-canvas'); if(!el) return null; const root=el.getBoundingClientRect(); const max=Math.max(0,document.documentElement.scrollHeight-innerHeight); const target=Math.min(max,Math.max(0,root.top+Math.min(root.height*.45,innerHeight*.52))); const before=window.scrollY; window.scrollTo({top:target,behavior:'instant'}); const after=window.scrollY; el.scrollTop=Math.max(0,Math.round(el.scrollHeight*.45)); return {before,after,componentHeight:Math.round(root.height),componentVisible:(root.top<innerHeight&&root.bottom>0)} })()`);
+    if (row.item.name === "features-section-demo-3") {
+      const movement = await evaluate("(() => {const canvas=document.querySelector('.lab-canvas canvas');if(!canvas)return null;const before=window.scrollY;canvas.scrollIntoView({block:'center',behavior:'instant'});const r=canvas.getBoundingClientRect();return{before,after:window.scrollY,top:Math.round(r.top),bottom:Math.round(r.bottom),visible:r.top<innerHeight&&r.bottom>0}})()");
+      await new Promise((resolve) => setTimeout(resolve, 900));
+      return { action: "scroll-canvas-into-view", targetFound: Boolean(movement), ...movement };
+    }
+    const movement = await evaluate(`(() => { const el=document.querySelector('.lab-canvas'); if(!el) return null; const root=el.getBoundingClientRect(); const max=Math.max(0,document.documentElement.scrollHeight-innerHeight); const target=Math.min(max,Math.max(0,root.top+Math.min(root.height*.45,innerHeight*.52))); const before=window.scrollY; window.scrollTo({top:target,behavior:'instant'}); const after=window.scrollY; const scrollTarget=el.querySelector('.overflow-y-auto')||el; scrollTarget.scrollTop=Math.max(0,Math.round(scrollTarget.scrollHeight*.45)); return {before,after,componentHeight:Math.round(root.height),componentVisible:(root.top<innerHeight&&root.bottom>0),internalScrollTop:scrollTarget.scrollTop,internalScrollHeight:scrollTarget.scrollHeight} })()`);
     await new Promise((resolve) => setTimeout(resolve, 900));
     return { action: "scroll", targetFound: Boolean(movement), ...movement };
   }
@@ -352,8 +360,14 @@ try {
       if (entry.level !== "error" && entry.level !== "warning") return;
       consoleMessages.push({ type: entry.level, source: entry.source ?? "", url: entry.url ?? "", text: String(entry.text ?? "").slice(0, 500) });
     });
+    // Each previous route ends with mobile touch emulation enabled. Reset it
+    // before desktop probes so hover media queries and pointer behavior match.
+    await send("Emulation.setTouchEmulationEnabled", { enabled: false });
     await send("Emulation.setDeviceMetricsOverride", { width: 1440, height: 960, deviceScaleFactor: 1, mobile: false });
     await send("Emulation.setEmulatedMedia", { features: [] });
+    if (row.item.name === "features-section-demo-3") {
+      await send("Page.addScriptToEvaluateOnNewDocument", { source: "window.__auditRafCount=0;const __auditNativeRaf=window.requestAnimationFrame.bind(window);window.requestAnimationFrame=(callback)=>__auditNativeRaf((time)=>{window.__auditRafCount++;callback(time)})" });
+    }
     await send("Page.navigate", { url: routeUrl });
     let ready;
     try { ready = await waitReady(); } catch (error) { ready = { nextError: true, body: error.message }; }
@@ -367,22 +381,52 @@ try {
       const sourcePath = path.join(libraryRoot, "examples", row.variant.exampleFile);
       try { source = await fs.readFile(sourcePath, "utf8"); } catch {}
     }
-    const componentRecord = JSON.parse(await fs.readFile(path.join(libraryRoot, "registry", `${row.item.name}.json`), "utf8"));
+    const componentRecordPath = row.item.kind === "example-variant"
+      ? path.join(libraryRoot, "registry-extras", `${row.item.name}.json`)
+      : path.join(libraryRoot, "registry", `${row.item.name}.json`);
+    const componentRecord = JSON.parse((await fs.readFile(componentRecordPath, "utf8")).replace(/^\uFEFF/, ""));
     source += `\n${componentRecord.files.filter((file) => file.content).map((file) => file.content).join("\n")}`;
     const input = chooseInput(source, row);
     const initial = await evaluate(`(() => { const root=document.querySelector('.lab-canvas'), r=root?.getBoundingClientRect(); return {title:document.querySelector('main h1')?.textContent||document.title, body:document.body?.innerText?.slice(0,600)||'', canvas:!!root, width:r?.width||0,height:r?.height||0,overflows:document.documentElement.scrollWidth>1440, svg:document.querySelectorAll('.lab-canvas svg').length, canvases:document.querySelectorAll('.lab-canvas canvas').length, buttons:[...document.querySelectorAll('.lab-canvas button,[role=button]')].length, images:[...document.querySelectorAll('.lab-canvas img')].map(x=>({src:x.currentSrc||x.src,loaded:x.complete&&x.naturalWidth>0})), animations:document.getAnimations({subtree:true}).length, reducedMotion:matchMedia('(prefers-reduced-motion: reduce)').matches} })()`);
     const initialShot = await capture(row, "desktop-initial");
+    const interactionStylesBefore = await evaluate(`(() => [...document.querySelectorAll('.lab-canvas *')].filter(el => /group-hover|hover:/.test(String(el.className?.baseVal??el.className??''))).slice(0,24).map(el => {const s=getComputedStyle(el),r=el.getBoundingClientRect();return {className:String(el.className?.baseVal??el.className??'').slice(0,160),opacity:s.opacity,transform:s.transform,backgroundColor:s.backgroundColor,backgroundImage:s.backgroundImage,height:Math.round(r.height),width:Math.round(r.width)}}))()`);
     await evaluate(`(() => {window.__auditPointerMoves=0;document.querySelectorAll('.lab-canvas canvas').forEach(canvas=>canvas.addEventListener('pointermove',()=>window.__auditPointerMoves++))})()`);
     let interaction;
     try { interaction = await applyInput(input, row); } catch (error) { interaction = { action: input, targetFound: false, error: error.message }; }
+    let continuousMotionProbe = null;
+    if (/createGlobe|onRender\s*:\s*\(/.test(source)) {
+      const rafCountBefore = await evaluate("window.__auditRafCount ?? null");
+      const before = await capture(row, "desktop-continuous-motion-before");
+      await new Promise((resolve) => setTimeout(resolve, 1400));
+      const after = await capture(row, "desktop-continuous-motion-after");
+      const rafCountAfter = await evaluate("window.__auditRafCount ?? null");
+      continuousMotionProbe = { surface: "viewport-screenshot", before, after, changed: before.sha256 !== after.sha256, rafCountBefore, rafCountAfter, rafCallbacksObserved: Number.isFinite(rafCountBefore) && Number.isFinite(rafCountAfter) ? rafCountAfter - rafCountBefore : null, trigger: "continuous canvas animation sampled with its canvas centered in the viewport" };
+    }
+    let secondaryInteraction = null;
+    if (row.item.name === "features-section-demo-3") {
+      const hoverTarget = await evaluate("(() => {const root=document.querySelector('.lab-canvas');const el=root?.querySelector(\"[class*='group/image']\");if(!el)return null;el.scrollIntoView({block:'center',behavior:'instant'});const r=el.getBoundingClientRect();return{x:r.left+r.width/2,y:r.top+r.height/2,top:Math.round(r.top),filter:getComputedStyle(el.querySelector('img')||el).filter}})()");
+      if (hoverTarget) {
+        await send("Input.dispatchMouseEvent", { type: "mouseMoved", x: hoverTarget.x, y: hoverTarget.y, button: "none" });
+        await new Promise((resolve) => setTimeout(resolve, 350));
+        const afterFilter = await evaluate("(() => {const el=document.querySelector(\".lab-canvas [class*='group/image']\");return el?getComputedStyle(el.querySelector('img')||el).filter:null})()");
+        const hoverShot = await capture(row, "desktop-secondary-hover");
+        secondaryInteraction = { action: "hover-image", targetFound: true, target: hoverTarget, filterAfter: afterFilter, changed: hoverTarget.filter !== afterFilter, screenshot: hoverShot };
+      } else secondaryInteraction = { action: "hover-image", targetFound: false, reason: "no image hover group in preview" };
+    }
+    const interactionStylesAfter = await evaluate(`(() => [...document.querySelectorAll('.lab-canvas *')].filter(el => /group-hover|hover:/.test(String(el.className?.baseVal??el.className??''))).slice(0,24).map(el => {const s=getComputedStyle(el),r=el.getBoundingClientRect();return {className:String(el.className?.baseVal??el.className??'').slice(0,160),opacity:s.opacity,transform:s.transform,backgroundColor:s.backgroundColor,backgroundImage:s.backgroundImage,height:Math.round(r.height),width:Math.round(r.width)}}))()`);
     const active = await evaluate(`(() => {const root=document.querySelector('.lab-canvas');const card=root?.querySelector('[class*="group/card"]');const hovered=[...(root?.querySelectorAll(':hover')||[])].slice(0,12).map(x=>({tag:x.tagName,className:String(x.className?.baseVal??x.className??'').slice(0,100)}));const overlay=card?.querySelector('div.absolute.inset-0.rounded-2xl.bg-gradient-to-r');return {animations:document.getAnimations({subtree:true}).length,scrollY:window.scrollY,scrollTop:root?.scrollTop||0,canvasPointerMoves:window.__auditPointerMoves||0,svg:[...document.querySelectorAll('.lab-canvas svg path')].map(x=>({stroke:x.getAttribute('stroke'),dashoffset:x.getAttribute('stroke-dashoffset'),opacity:getComputedStyle(x).opacity})),text:root?.innerText?.slice(0,250)||'',hovered,effect:card?{matchesHover:card.matches(':hover'),background:getComputedStyle(card).backgroundImage,overlayOpacity:overlay?getComputedStyle(overlay).opacity:null}:null}})()`);
     const activeShot = await capture(row, "desktop-active");
-    await send("Emulation.setDeviceMetricsOverride", { width: 390, height: 844, deviceScaleFactor: 1, mobile: true });
+    // Keep Chromium's CSS viewport exactly 390px. `mobile: true` causes this
+    // headless setup to use a 570px layout viewport despite the viewport meta,
+    // which invalidates responsive breakpoints and overflow measurements.
+    await send("Emulation.setDeviceMetricsOverride", { width: 390, height: 844, deviceScaleFactor: 1, mobile: false });
     await send("Emulation.setTouchEmulationEnabled", { enabled: true, maxTouchPoints: 1 });
     await send("Emulation.setEmulatedMedia", { features: [{ name: "prefers-reduced-motion", value: "reduce" }] });
     // Resize and emulate reduced motion in place. Navigating to the same route
     // unmounts React Three Fiber Html portals and can throw during Drei cleanup.
     await new Promise((resolve) => setTimeout(resolve, 300));
+    await evaluate(`(() => {const root=document.querySelector('.lab-canvas');if(root){const r=root.getBoundingClientRect();window.scrollTo({top:Math.max(0,r.top+window.scrollY-16),behavior:'instant'});}return true})()`);
+    await new Promise((resolve) => setTimeout(resolve, 200));
     const mobile = await evaluate(`(() => ({emulatedWidth:390,width:innerWidth,clientWidth:document.documentElement.clientWidth,visualViewportWidth:visualViewport?.width??null,height:innerHeight,bodyWidth:document.documentElement.scrollWidth,overflow:document.documentElement.scrollWidth>390,canvas:!!document.querySelector('.lab-canvas'),animations:document.getAnimations({subtree:true}).length,reducedMotion:matchMedia('(prefers-reduced-motion: reduce)').matches}))()`);
     const mobileShot = await capture(row, "mobile-reduced");
     let mobileInteraction;
@@ -391,7 +435,7 @@ try {
     try { keyboard = await applyKeyboardInput(input); } catch (error) { keyboard = { applicable: input === "click", targetFound: false, error: error.message }; }
     const entry = {
       key, route: row.variant.route, title: row.variant.title, status: ready?.nextError ? "render-failed" : ready?.canvas ? "rendered" : "preview-not-found",
-      interaction, inputInferredFromSource: input, initial, active, mobile, mobileInteraction, keyboard, consoleErrors, consoleMessages,
+      interaction, secondaryInteraction, interactionStylesBefore, interactionStylesAfter, continuousMotionProbe, inputInferredFromSource: input, initial, active, mobile, mobileInteraction, keyboard, consoleErrors, consoleMessages,
       screenshots: { initial: initialShot, active: activeShot, mobileReduced: mobileShot },
       screenshotChangedAfterInput: initialShot.sha256 !== activeShot.sha256 || initialShot.sha256 !== (interaction?.duringGestureScreenshot?.sha256 ?? activeShot.sha256),
       recordedAt: new Date().toISOString(),

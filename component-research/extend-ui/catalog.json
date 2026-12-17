@@ -1,0 +1,770 @@
+{
+  "schemaVersion": 1,
+  "library": "Extend UI",
+  "officialSite": "https://www.extend-ui.com/",
+  "sourceRepository": "https://github.com/extendlabs/ui",
+  "sourceRevision": "b36b2262c65a859c906b883ca6a8afc1667d00c7",
+  "sourceCommitDate": "2025-04-13",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE",
+    "gitBlobSha1": "af979016cd0bd2016f30a624ec2890e4865189e2",
+    "note": "The pinned repository's LICENSE is the MIT text. Third-party dependencies/assets retain their own terms; no separate trademark notice file was found in the pinned tree."
+  },
+  "availabilityAssessment": {
+    "sourceAccess": "Public repository; all 62 documentation-linked flavors have source files at the pinned revision.",
+    "paidBoundary": "No per-item paid marker appears in this repository inventory. The live site advertises pricing, but a complete current free/paid membership boundary was not verified; do not infer all site content is free from the MIT repository alone.",
+    "unreleasedOrStale": "No unreleased labels were found among the pinned docs-linked records. The pinned revision is from 2025-04-13; current upstream HEAD/release freshness is not verified, so conclusions are explicitly for this revision.",
+    "sourceMissing": 0,
+    "unlinkedSourceExamples": 2
+  },
+  "status": "source-goal-complete-for-pinned-revision",
+  "publishedScope": {
+    "homepageComponentFamilies": 6,
+    "homepageClaimedVariantCounts": {"Banner": "1+", "Button": "25+", "Input": "17+", "Select": "7+", "Command": "3+", "Date picker": "5+", "Cards": 4, "File Upload": 1, "Forms": 2},
+    "documentationComponentFamilies": 7,
+    "documentationBlockFamilies": 4,
+    "documentationLinkedFlavors": 62,
+    "sourcePresentButDocumentationUnlinkedExamples": [
+      "src/showcase/components/button/button-create-new.tsx",
+      "src/showcase/blocks/cards/pricing-card-01.tsx"
+    ],
+    "countingNote": "Includes the docs-published Stepper and Alert Dialog examples even though they are absent from the current homepage list. Counts component/block example files linked by repository docs; generic shadcn/Radix primitives are dependencies, not Extend UI offerings. Two source-visible unlinked examples are tracked separately."
+  },
+  "sourceReviewedFamilies": 11,
+  "sourceReviewedFlavors": 62,
+  "liveVerifiedFamilies": 0,
+  "liveVerifiedFlavors": 0,
+  "sourceCursor": "complete-for-pinned-revision",
+  "standout": {
+    "flavor": "Credit Card 3D",
+    "source": "src/showcase/blocks/cards/credit-card-02.tsx",
+    "gitBlobSha1": "a8ab2b56e9dfb471680cef283affe1f57ad16a02",
+    "sourceGroundedDescription": "Emerald-to-cyan 320x192 card, eye-button reveal of masked sample details, and pointer/touch tilt up to ±5 degrees in 400px perspective.",
+    "flozioContext": "Illustrative billing-method preview only; replace the sample data and do not present it as payment processing."
+  },
+  "families": [
+    {
+      "id": "banner",
+      "name": "Banner",
+      "kind": "component",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "flavorCount": 12,
+      "flavorReviewedCount": 12,
+      "appearanceAndBehavior": "Compound alert strip with optional leading/trailing icon, description/link, and dismiss control. Ten color treatments, four placements, three sizes, four width choices; seven separately implemented Motion entrance/exit flavors. Source-inferred; no live render checked.",
+      "propsDefaults": {
+        "variant": "default",
+        "position": "top",
+        "size": "default",
+        "width": "default/full",
+        "defaultVisible": true,
+        "variants": ["default", "primary", "destructive", "success", "warning", "info", "outline", "subtle", "ghost", "shimmer"],
+        "positions": ["top", "bottom", "center", "static"],
+        "sizes": ["default", "sm", "lg"],
+        "widths": ["default/full", "auto", "fixed (max-width: 28rem)"],
+        "otherProps": ["link", "onDismiss"]
+      },
+      "dependencies": [
+        "react ^19.0.0-rc.1",
+        "class-variance-authority ^0.7.0",
+        "lucide-react ^0.445.0",
+        "framer-motion ^12.0.0-alpha.1 (Motion flavors)",
+        "Tailwind CSS v3 and repository utility-class/configuration"
+      ],
+      "limits": [
+        "A supplied onDismiss callback must remove the root itself; internal state hides/unmounts only when no callback is supplied.",
+        "Banner.Dismiss accepts onClick but does not call it.",
+        "Banner.Description's HTML-prop forwarding filter tests string keys with React.isValidElement, so forwarded props are dropped.",
+        "Positioned banners are absolute relative to the nearest positioned ancestor, not fixed to the viewport.",
+        "The fixed width option sets max-w-md rather than a fixed width.",
+        "Icon and description layout detection only recognizes direct compound children.",
+        "No reduced-motion alternative is defined for shimmer or Motion examples; alert role is always applied."
+      ],
+      "flozioFit": "Use for concise, important product or workflow notices. Prefer static in-flow placement or explicitly position an overlay container. Avoid assertive alert semantics for routine decoration; replace demo links and avoid relying on shimmer to convey meaning.",
+      "tags": ["announcement-banner", "compound-component", "dismissible", "top-bottom-center-static", "10-color-variants", "spring-motion", "fade-zoom-scale-slide", "infinite-shimmer", "accessibility-review", "flozio-product-notice"],
+      "sourceFiles": [
+        {"path": "src/components/extendui/banner.tsx", "gitBlobSha1": "7cd772da7ef7818cbc5fe38625716cbfa9730e48"},
+        {"path": "src/showcase/components/banners/banner.tsx", "gitBlobSha1": "5ec7a8c13f693eb21e0845affa612ab7812daeb2"},
+        {"path": "src/showcase/components/banners/banner-leftIcon.tsx", "gitBlobSha1": "e5a78ea20cd2fd0adbfb3e29637374b2b0caa30e"},
+        {"path": "src/showcase/components/banners/banner-rightIcon.tsx", "gitBlobSha1": "1dec65f3fa889e72b31708dd7bfd41dbf8870213"},
+        {"path": "src/showcase/components/banners/banner-dismissed.tsx", "gitBlobSha1": "8d3732e99d5a98a6ab80ac92ff0c9f012def0976"},
+        {"path": "src/showcase/components/banners/banner-extended.tsx", "gitBlobSha1": "48b501d5d1ebee5ac7adb74b4a6701fe28e79980"},
+        {"path": "src/showcase/components/banners/banner-fade.tsx", "gitBlobSha1": "dbb1184b69ec3a3a49ee7a5a984a0f49559037bd"},
+        {"path": "src/showcase/components/banners/banner-zoom.tsx", "gitBlobSha1": "00bbc59333c050761ad2ac26be5b26da3c0e874f"},
+        {"path": "src/showcase/components/banners/banner-scale.tsx", "gitBlobSha1": "611df323cdb820723c4109510544b4cf878ebfc5"},
+        {"path": "src/showcase/components/banners/banner-slideUp.tsx", "gitBlobSha1": "21e575fe95e507d8182344ab37763bb4c5eea797"},
+        {"path": "src/showcase/components/banners/banner-slideDown.tsx", "gitBlobSha1": "ccee836ade06551ef3dec3f06c0be458be91e012"},
+        {"path": "src/showcase/components/banners/banner-slideLeft.tsx", "gitBlobSha1": "4f4ea085438af14924a5a3ef19720905088e4f3e"},
+        {"path": "src/showcase/components/banners/banner-slideRight.tsx", "gitBlobSha1": "abfde4d27eb79aed99ba0d6fc75117e87f45bd0e"}
+      ],
+      "documentationFiles": [
+        {"path": "src/content/docs/components/banner.mdx", "gitBlobSha1": "51038ac017a1c6ce18edd88d2b6934ac1667d09e"},
+        {"path": "src/content/docs/components/banner-extended.mdx", "gitBlobSha1": "08c946ad920a6c34486066a59f7a69507f3c6099"},
+        {"path": "src/content/docs/components/banner-motion.mdx", "gitBlobSha1": "7e332e1b51754c56059e039ba76a3f443596fe03"}
+      ],
+      "flavors": [
+        {"id": "base-settings", "name": "Base/settings", "source": "src/showcase/components/banners/banner.tsx", "gitBlobSha1": "5ec7a8c13f693eb21e0845affa612ab7812daeb2", "sourceReviewed": true, "liveVerified": false, "summary": "Settings select color, position, size and title; initial title Banner component, top/default/full-width; parent unmounts on dismiss; demo link is #."},
+        {"id": "left-icon", "name": "Left icon", "source": "src/showcase/components/banners/banner-leftIcon.tsx", "gitBlobSha1": "e5a78ea20cd2fd0adbfb3e29637374b2b0caa30e", "sourceReviewed": true, "liveVerified": false, "summary": "Default strip with decorative rocket before centered copy."},
+        {"id": "right-icon", "name": "Right icon", "source": "src/showcase/components/banners/banner-rightIcon.tsx", "gitBlobSha1": "1dec65f3fa889e72b31708dd7bfd41dbf8870213", "sourceReviewed": true, "liveVerified": false, "summary": "Default strip with decorative rocket after centered copy."},
+        {"id": "dismissed", "name": "Dismiss affordance", "source": "src/showcase/components/banners/banner-dismissed.tsx", "gitBlobSha1": "8d3732e99d5a98a6ab80ac92ff0c9f012def0976", "sourceReviewed": true, "liveVerified": false, "summary": "Centered copy and X dismiss; no callback is passed, so internal visibility removes the root."},
+        {"id": "extended", "name": "Extended linked strip", "source": "src/showcase/components/banners/banner-extended.tsx", "gitBlobSha1": "48b501d5d1ebee5ac7adb74b4a6701fe28e79980", "sourceReviewed": true, "liveVerified": false, "summary": "Centered linked description with close action; link target is placeholder # and opens a new tab."},
+        {"id": "fade", "name": "Fade", "source": "src/showcase/components/banners/banner-fade.tsx", "gitBlobSha1": "dbb1184b69ec3a3a49ee7a5a984a0f49559037bd", "sourceReviewed": true, "liveVerified": false, "summary": "AnimatePresence spring wrapper; opacity 0 to 1 to 0."},
+        {"id": "zoom", "name": "Zoom", "source": "src/showcase/components/banners/banner-zoom.tsx", "gitBlobSha1": "00bbc59333c050761ad2ac26be5b26da3c0e874f", "sourceReviewed": true, "liveVerified": false, "summary": "Spring wrapper scales 1.5 to 1 on entry and 1 to 1.5 on exit with opacity fade."},
+        {"id": "scale", "name": "Scale", "source": "src/showcase/components/banners/banner-scale.tsx", "gitBlobSha1": "611df323cdb820723c4109510544b4cf878ebfc5", "sourceReviewed": true, "liveVerified": false, "summary": "Spring wrapper scales 0 to 1 on entry and 1 to 0 on exit with opacity fade."},
+        {"id": "slide-up", "name": "Slide Up", "source": "src/showcase/components/banners/banner-slideUp.tsx", "gitBlobSha1": "21e575fe95e507d8182344ab37763bb4c5eea797", "sourceReviewed": true, "liveVerified": false, "summary": "Spring enters from y=-100 and exits to y=-100, with opacity fade."},
+        {"id": "slide-down", "name": "Slide Down", "source": "src/showcase/components/banners/banner-slideDown.tsx", "gitBlobSha1": "ccee836ade06551ef3dec3f06c0be458be91e012", "sourceReviewed": true, "liveVerified": false, "summary": "Spring enters from y=100 and exits to y=100, with opacity fade."},
+        {"id": "slide-left", "name": "Slide Left", "source": "src/showcase/components/banners/banner-slideLeft.tsx", "gitBlobSha1": "4f4ea085438af14924a5a3ef19720905088e4f3e", "sourceReviewed": true, "liveVerified": false, "summary": "Spring enters from x=-100 and exits to x=-100, with opacity fade."},
+        {"id": "slide-right", "name": "Slide Right", "source": "src/showcase/components/banners/banner-slideRight.tsx", "gitBlobSha1": "abfde4d27eb79aed99ba0d6fc75117e87f45bd0e", "sourceReviewed": true, "liveVerified": false, "summary": "Spring enters from x=100 and exits to x=100, with opacity fade."}
+      ]
+    },
+    {
+      "id": "button",
+      "name": "Button",
+      "kind": "component",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "flavorCount": 15,
+      "flavorReviewedCount": 15,
+      "appearanceAndBehavior": "CVA button with 11 styles and four sizes (44 style/size combinations), asChild/loading/tooltip props, plus 14 additional documented state and motion examples. Source-inferred; no live render checked.",
+      "propsDefaults": {
+        "variant": "default",
+        "size": "default",
+        "asChild": false,
+        "loading": false,
+        "loadingText": "Processing...",
+        "tooltipText": "undefined",
+        "variants": ["default", "destructive", "outline", "secondary", "ghost", "link", "ringHover", "glowingRing", "shimmer", "perimeterShimmer", "bouncing"],
+        "sizes": ["default", "sm", "lg", "icon"],
+        "otherProps": ["standard button attributes", "asChild", "loading", "loadingText", "tooltipText"]
+      },
+      "dependencies": [
+        "react ^19.0.0-rc.1",
+        "class-variance-authority ^0.7.0",
+        "@radix-ui/react-slot ^1.1.2",
+        "@radix-ui/react-tooltip ^1.1.4",
+        "lucide-react ^0.445.0",
+        "framer-motion ^12.0.0-alpha.1 (motion flavors)",
+        "sonner ^1.7.4 (base showcase toast)",
+        "Tailwind CSS v3 and repository utility-class/configuration"
+      ],
+      "limits": [
+        "TooltipTrigger defaults to a native button and wraps the native core button, creating nested buttons.",
+        "loading-derived disabled is followed by caller props, so an explicit disabled prop can override it.",
+        "asChild anchor use retains a button ref type and HTML disabled cannot disable an anchor.",
+        "Several example components spread caller props after internal handlers, allowing caller onClick to disable the showcased state transition.",
+        "Motion wrappers mostly react to hover/touch, with no explicit reduced-motion path; tilt wrappers use touch-none.",
+        "Expanding Dot accepts ButtonProps but only forwards children; it is a standalone native motion.button.",
+        "Flip faces remain in the DOM without hidden/aria-hidden semantics; duplicated attributes and refs are possible.",
+        "Pulse, shimmer, perimeter shimmer and core bounce effects loop continuously with no reduced-motion override."
+      ],
+      "flozioFit": "Use the core button for real product actions. Connect sending states to actual asynchronous operations rather than the fixed demo timer; avoid drag-to-submit for essential actions because it has no keyboard path. Keep infinite motion and hover-only decoration away from key decision controls.",
+      "tags": ["11-button-styles", "4-button-sizes", "44-style-size-combinations", "loading", "tooltip", "asChild", "sending-state", "subscribe-toggle", "drag-to-submit", "pointer-tilt", "3d-tilt", "hover-scale-bounce", "expanding-dot", "infinite-pulse", "flip-x-y", "keyboard-accessibility-review", "reduced-motion-review"],
+      "sourceFiles": [
+        {"path": "src/components/extendui/button.tsx", "gitBlobSha1": "c533a896f9c5e8d488387592b8f345b635d1dace"},
+        {"path": "src/components/ui/tooltip.tsx", "gitBlobSha1": "5038d12ae0240c99a7055c76c8196ca0a680d0f1"},
+        {"path": "src/lib/utils.ts", "gitBlobSha1": "b9a80e58481c855a9e959b63e9dedcd6d8b72c2b"},
+        {"path": "src/showcase/components/button/button.tsx", "gitBlobSha1": "728f56784b2e63db299adb1e3105fc4ade48873f"},
+        {"path": "src/showcase/components/button/button-sending-01.tsx", "gitBlobSha1": "611473c7ade6c07cedf8f44df477e4b39f28cb00"},
+        {"path": "src/showcase/components/button/button-sending-02.tsx", "gitBlobSha1": "c792dd8c41b6626899090b842e429cdc05d09fa0"},
+        {"path": "src/showcase/components/button/button-subscribe.tsx", "gitBlobSha1": "8bdb7ff3729752364abdd3dce50e64939d8952c8"},
+        {"path": "src/showcase/components/button/button-slide.tsx", "gitBlobSha1": "8d870f783581d1b5a85926fe4e66a02530ef77bb"},
+        {"path": "src/showcase/components/button/button-click-slide.tsx", "gitBlobSha1": "5eaabbdcb67f108b8539b993fcd61a0006205c53"},
+        {"path": "src/showcase/components/button/button-rotating.tsx", "gitBlobSha1": "2652dc1b0cb73f6b052e889e7f29bbf4ae118c68"},
+        {"path": "src/showcase/components/button/button-3d-rotating.tsx", "gitBlobSha1": "76bee92c094236ee66efc2001b0fe0f5aa8ea702"},
+        {"path": "src/showcase/components/button/button-scaling.tsx", "gitBlobSha1": "9423b59d589401db7dd4ae28d3e93415c625be4f"},
+        {"path": "src/showcase/components/button/button-bouncing.tsx", "gitBlobSha1": "335270d569346c787d654cf16131edf20164b227"},
+        {"path": "src/showcase/components/button/button-expanding-dot.tsx", "gitBlobSha1": "e5a696ecc611215311aa7b6016ad29cbc7708a56"},
+        {"path": "src/showcase/components/button/button-pulsating.tsx", "gitBlobSha1": "bf8b6fd2d6e09f8a8eb2e729895726d46993b7e9"},
+        {"path": "src/showcase/components/button/button-pulsating-outline.tsx", "gitBlobSha1": "d348dec8ccc22a5022f1a602a856e569c8960d54"},
+        {"path": "src/showcase/components/button/button-flipX.tsx", "gitBlobSha1": "00458a9662b0436a451d54687be5cdb181a4cf2d"},
+        {"path": "src/showcase/components/button/button-flipY.tsx", "gitBlobSha1": "750c9ed2df70be3989ee382972ca7468f08be361"}
+      ],
+      "documentationFiles": [
+        {"path": "src/content/docs/components/button.mdx", "gitBlobSha1": "ebfc6e6d235f5b719c94b42c509cbeae175883f7"},
+        {"path": "src/content/docs/components/button-extended.mdx", "gitBlobSha1": "c3c4cda677552a9379734561548381c537c450cf"},
+        {"path": "src/content/docs/components/button-motion.mdx", "gitBlobSha1": "6141b34043e32ff577c6da9758806f6a65c08861"}
+      ],
+      "configurationFiles": [
+        {"path": "tailwindcss.config.js", "gitBlobSha1": "788f02078996593d1b95fcbcf1b3179b6d369a3e"},
+        {"path": "package.json", "gitBlobSha1": "50fa6679a00c5ab7259019b6ca942d7c55c74d75"}
+      ],
+      "flavors": [
+        {"id": "base-settings", "name": "Base/settings", "source": "src/showcase/components/button/button.tsx", "gitBlobSha1": "728f56784b2e63db299adb1e3105fc4ade48873f", "sourceReviewed": true, "liveVerified": false, "summary": "Store-driven style, size, loading, background, tooltip; default click emits a toast."},
+        {"id": "sending-success", "name": "Sending Button", "source": "src/showcase/components/button/button-sending-01.tsx", "gitBlobSha1": "611473c7ade6c07cedf8f44df477e4b39f28cb00", "sourceReviewed": true, "liveVerified": false, "summary": "Send glyph to 2s spinner/disabled to success check; fixed local timer."},
+        {"id": "sending-error", "name": "Sending Button 2", "source": "src/showcase/components/button/button-sending-02.tsx", "gitBlobSha1": "c792dd8c41b6626899090b842e429cdc05d09fa0", "sourceReviewed": true, "liveVerified": false, "summary": "Send glyph to 2s spinner/disabled to destructive error X; fixed local timer."},
+        {"id": "subscribe", "name": "Subscribe Button", "source": "src/showcase/components/button/button-subscribe.tsx", "gitBlobSha1": "8bdb7ff3729752364abdd3dce50e64939d8952c8", "sourceReviewed": true, "liveVerified": false, "summary": "Reversible outline-to-filled subscribe state, checkmark, y-lifted label and hover chevron."},
+        {"id": "drag-submit", "name": "Slide Button", "source": "src/showcase/components/button/button-slide.tsx", "gitBlobSha1": "8d870f783581d1b5a85926fe4e66a02530ef77bb", "sourceReviewed": true, "liveVerified": false, "summary": "Drag 155px track to 90% threshold; progress fills, then 2s spinner and success; no keyboard path/reset."},
+        {"id": "click-sliding-lock", "name": "Click Sliding Button", "source": "src/showcase/components/button/button-click-slide.tsx", "gitBlobSha1": "5eaabbdcb67f108b8539b993fcd61a0006205c53", "sourceReviewed": true, "liveVerified": false, "summary": "Lock travels 172px and spins 360 degrees; label changes to OPENED after 750ms."},
+        {"id": "rotating", "name": "Rotating Button", "source": "src/showcase/components/button/button-rotating.tsx", "gitBlobSha1": "2652dc1b0cb73f6b052e889e7f29bbf4ae118c68", "sourceReviewed": true, "liveVerified": false, "summary": "Mouse/touch x-offset drives up to ±15-degree rotation; springs back on leave."},
+        {"id": "rotating-3d", "name": "3D Rotating Button", "source": "src/showcase/components/button/button-3d-rotating.tsx", "gitBlobSha1": "76bee92c094236ee66efc2001b0fe0f5aa8ea702", "sourceReviewed": true, "liveVerified": false, "summary": "Mouse/touch x/y offsets drive ±20-degree 3D tilt within 400px perspective; resets on leave."},
+        {"id": "scaling", "name": "Scaling Button", "source": "src/showcase/components/button/button-scaling.tsx", "gitBlobSha1": "9423b59d589401db7dd4ae28d3e93415c625be4f", "sourceReviewed": true, "liveVerified": false, "summary": "Hover scale 1.1; press scale .9; spring 400/12."},
+        {"id": "bouncing", "name": "Bouncing Button", "source": "src/showcase/components/button/button-bouncing.tsx", "gitBlobSha1": "335270d569346c787d654cf16131edf20164b227", "sourceReviewed": true, "liveVerified": false, "summary": "Hover rises 10px; press returns and scales .95; spring 300/8."},
+        {"id": "expanding-dot", "name": "Expanding Dot Button", "source": "src/showcase/components/button/button-expanding-dot.tsx", "gitBlobSha1": "e5a696ecc611215311aa7b6016ad29cbc7708a56", "sourceReviewed": true, "liveVerified": false, "summary": "24-to-28px icon well, dot changes into white circle, arrow fades/scales in on hover; extra props ignored."},
+        {"id": "pulsating-shadow", "name": "Pulsating Shadow Button", "source": "src/showcase/components/button/button-pulsating.tsx", "gitBlobSha1": "bf8b6fd2d6e09f8a8eb2e729895726d46993b7e9", "sourceReviewed": true, "liveVerified": false, "summary": "Blurred emerald layer pulses opacity and scale over 2.5s forever; hover stops it."},
+        {"id": "pulsating-outline-shadow", "name": "Pulsating Outline Shadow Button", "source": "src/showcase/components/button/button-pulsating-outline.tsx", "gitBlobSha1": "d348dec8ccc22a5022f1a602a856e569c8960d54", "sourceReviewed": true, "liveVerified": false, "summary": "Infinite blurred glow behind outline; dynamic runtime Tailwind color classes may not be generated."},
+        {"id": "flip-x", "name": "Flip Button X", "source": "src/showcase/components/button/button-flipX.tsx", "gitBlobSha1": "00458a9662b0436a451d54687be5cdb181a4cf2d", "sourceReviewed": true, "liveVerified": false, "summary": "Two stacked faces exchange z-order as parent rotates 180 degrees around X."},
+        {"id": "flip-y", "name": "Flip Button Y", "source": "src/showcase/components/button/button-flipY.tsx", "gitBlobSha1": "750c9ed2df70be3989ee382972ca7468f08be361", "sourceReviewed": true, "liveVerified": false, "summary": "Two stacked faces exchange z-order as parent rotates 180 degrees around Y."}
+      ]
+    },
+    {
+      "id": "input",
+      "name": "Input",
+      "kind": "component",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "flavorCount": 13,
+      "flavorReviewedCount": 13,
+      "appearanceAndBehavior": "Controlled-first compound input with five CVA treatments, floating label, optional icons, password reveal, clear button, error copy and max-length counter; 12 docs-linked composed examples. Source-inferred; no live render checked.",
+      "propsDefaults": {
+        "variant": "default",
+        "error": false,
+        "textError": "undefined",
+        "maxLength": "undefined",
+        "value": "controlled input value (no internal value state)",
+        "variants": ["default", "filled", "flushed", "flushedfilled", "dashed"],
+        "compoundParts": ["Group", "Label", "LeftIcon", "RightIcon", "PasswordToggle", "ClearButton"],
+        "otherProps": ["standard input attributes", "children", "error", "textError", "maxLength"]
+      },
+      "dependencies": [
+        "react ^19.0.0-rc.1",
+        "class-variance-authority ^0.7.0",
+        "lucide-react ^0.445.0",
+        "repository hasNestedElementOfType helper and cn utility",
+        "Extend UI Button and Select (composed example flavors)",
+        "sonner ^1.7.4 (button-adornment toast example)",
+        "react-payment-inputs ^1.2.0 and bundled card images (credit-card example)"
+      ],
+      "limits": [
+        "Value-dependent label/counter/clear context uses String(value || '') and is stale during uncontrolled typing; numeric zero is treated as empty.",
+        "Error text has no source-wired aria-invalid or aria-describedby association.",
+        "Password and clear icon buttons have no default accessible names; clear only works through a consumer callback.",
+        "PasswordToggle caller onClick spread overrides internal visibility toggle.",
+        "Accessory controls do not inherit disabled state from the root input.",
+        "Example icon controls omit labels and explicit type=button; within a form they may submit."
+      ],
+      "flozioFit": "Good for labeled form fields, account/settings inputs, file selection, bounded quantity, and payment-field presentation. Use controlled state for value-driven features; add accessible names/error associations and button types. The credit-card sample only formats/parses fields and is not payment processing.",
+      "tags": ["controlled-first-input", "5-input-styles", "floating-label", "left-right-icons", "password-reveal", "clear-control", "select-adornment", "button-adornment", "native-file-input", "quantity-stepper", "credit-card-fields", "error-state", "maxlength-counter", "accessibility-review", "form-composition"],
+      "sourceFiles": [
+        {"path": "src/components/extendui/input.tsx", "gitBlobSha1": "dc99970d5bb138258a33ac582413af7629abb4dd"},
+        {"path": "src/helpers/hasNestedElementOfType.ts", "gitBlobSha1": "a64fced98982c0ea8f953defdf5bf661fd70f850"},
+        {"path": "src/lib/utils.ts", "gitBlobSha1": "b9a80e58481c855a9e959b63e9dedcd6d8b72c2b"},
+        {"path": "src/showcase/components/input/input.tsx", "gitBlobSha1": "236e4322150bfc2fcb664706e6fd31a05160d5e9"},
+        {"path": "src/showcase/components/input/input-extended.tsx", "gitBlobSha1": "74324d7b56c9426222b198aa35f8d00814ecb5f2"},
+        {"path": "src/showcase/components/input/input-iconLeft.tsx", "gitBlobSha1": "b7d108f53a4df9bd5e66bab16d975f3343ed3563"},
+        {"path": "src/showcase/components/input/input-iconRight.tsx", "gitBlobSha1": "de1bd59c35a3e796a43416849d15e71dab484e30"},
+        {"path": "src/showcase/components/input/input-password.tsx", "gitBlobSha1": "bdb893e21514209a48033ae8d70b070c41bc98f3"},
+        {"path": "src/showcase/components/input/input-clear.tsx", "gitBlobSha1": "789233dcbabe7c762a000262f326863fe12df478"},
+        {"path": "src/showcase/components/input/input-label.tsx", "gitBlobSha1": "5f7a6d93bd3d92eba7293840eee3e8530121b0c0"},
+        {"path": "src/showcase/components/input/input-selectRight.tsx", "gitBlobSha1": "5a31b40bc59cd0854d8da8deb37c94c4fef6d416"},
+        {"path": "src/showcase/components/input/input-selectLeft.tsx", "gitBlobSha1": "635f6cee40ee31d125daeca5ec1cfcc9615e2528"},
+        {"path": "src/showcase/components/input/input-button-right.tsx", "gitBlobSha1": "f46710ccd888dcc8239daaeddb797f425cdc66e5"},
+        {"path": "src/showcase/components/input/input-file.tsx", "gitBlobSha1": "aaf57435ebe4e9c9d4b9f1398e34bf4ee842cc9e"},
+        {"path": "src/showcase/components/input/input-decrease-increase.tsx", "gitBlobSha1": "474d7c91d56d485bf94f3793c84ed32a41a374d6"},
+        {"path": "src/showcase/components/input/input-credit-card.tsx", "gitBlobSha1": "002a049024155cc7e4f393025aa165f671952d79"}
+      ],
+      "documentationFiles": [
+        {"path": "src/content/docs/components/input.mdx", "gitBlobSha1": "8ddc8b0e90d8a0fb6d67956f789cff2707c5014a"},
+        {"path": "src/content/docs/components/input-extended.mdx", "gitBlobSha1": "42f6849d0d46ae123dead4806aa7f27b84546052"}
+      ],
+      "configurationFiles": [
+        {"path": "package.json", "gitBlobSha1": "50fa6679a00c5ab7259019b6ca942d7c55c74d75"}
+      ],
+      "flavors": [
+        {"id": "base-settings", "name": "Base/settings", "source": "src/showcase/components/input/input.tsx", "gitBlobSha1": "236e4322150bfc2fcb664706e6fd31a05160d5e9", "sourceReviewed": true, "liveVerified": false, "summary": "Controlled text field with settings for style/error/disabled/required and error copy."},
+        {"id": "extended", "name": "Extended compound input", "source": "src/showcase/components/input/input-extended.tsx", "gitBlobSha1": "74324d7b56c9426222b198aa35f8d00814ecb5f2", "sourceReviewed": true, "liveVerified": false, "summary": "Flushed controlled Username with floating label, left User icon and value-dependent X clear."},
+        {"id": "icon-left", "name": "Input Icon Left", "source": "src/showcase/components/input/input-iconLeft.tsx", "gitBlobSha1": "b7d108f53a4df9bd5e66bab16d975f3343ed3563", "sourceReviewed": true, "liveVerified": false, "summary": "Controlled text field with User icon positioned on left."},
+        {"id": "icon-right", "name": "Input Icon Right", "source": "src/showcase/components/input/input-iconRight.tsx", "gitBlobSha1": "de1bd59c35a3e796a43416849d15e71dab484e30", "sourceReviewed": true, "liveVerified": false, "summary": "Controlled text field with User icon positioned on right."},
+        {"id": "password", "name": "Input with Password", "source": "src/showcase/components/input/input-password.tsx", "gitBlobSha1": "bdb893e21514209a48033ae8d70b070c41bc98f3", "sourceReviewed": true, "liveVerified": false, "summary": "Controlled password field with Eye/EyeOff visibility toggle."},
+        {"id": "clear", "name": "Input with Clear", "source": "src/showcase/components/input/input-clear.tsx", "gitBlobSha1": "789233dcbabe7c762a000262f326863fe12df478", "sourceReviewed": true, "liveVerified": false, "summary": "Controlled field where X invokes consumer handler to clear value."},
+        {"id": "label", "name": "Input with Label", "source": "src/showcase/components/input/input-label.tsx", "gitBlobSha1": "5f7a6d93bd3d92eba7293840eee3e8530121b0c0", "sourceReviewed": true, "liveVerified": false, "summary": "Controlled Username field with label that floats on focus/value."},
+        {"id": "select-right", "name": "Input with Select Right", "source": "src/showcase/components/input/input-selectRight.tsx", "gitBlobSha1": "5a31b40bc59cd0854d8da8deb37c94c4fef6d416", "sourceReviewed": true, "liveVerified": false, "summary": "Flexible text field joined to .com/.io/.xyz suffix select."},
+        {"id": "select-left", "name": "Input with Select Left", "source": "src/showcase/components/input/input-selectLeft.tsx", "gitBlobSha1": "635f6cee40ee31d125daeca5ec1cfcc9615e2528", "sourceReviewed": true, "liveVerified": false, "summary": "Protocol select (http/https) joined to a flexible field."},
+        {"id": "button-right", "name": "Input with Button Right", "source": "src/showcase/components/input/input-button-right.tsx", "gitBlobSha1": "f46710ccd888dcc8239daaeddb797f425cdc66e5", "sourceReviewed": true, "liveVerified": false, "summary": "Send icon button disabled while empty; toast shows value; icon reacts to mouse press."},
+        {"id": "file", "name": "File Input", "source": "src/showcase/components/input/input-file.tsx", "gitBlobSha1": "aaf57435ebe4e9c9d4b9f1398e34bf4ee842cc9e", "sourceReviewed": true, "liveVerified": false, "summary": "Native file picker with primary-colored file button and divider."},
+        {"id": "quantity", "name": "Input Decrease & Increase", "source": "src/showcase/components/input/input-decrease-increase.tsx", "gitBlobSha1": "474d7c91d56d485bf94f3793c84ed32a41a374d6", "sourceReviewed": true, "liveVerified": false, "summary": "Read-only numeric field with clamped min/max/step and adjacent minus/plus controls."},
+        {"id": "credit-card", "name": "Credit Card Input", "source": "src/showcase/components/input/input-credit-card.tsx", "gitBlobSha1": "002a049024155cc7e4f393025aa165f671952d79", "sourceReviewed": true, "liveVerified": false, "summary": "Payment-input parsing for number/expiry/CVC; shows detected brand image or fallback card icon."}
+      ]
+    },
+    {
+      "id": "select",
+      "name": "Select",
+      "kind": "component",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "flavorCount": 3,
+      "flavorReviewedCount": 3,
+      "appearanceAndBehavior": "Radix compound select with five visual treatments, custom trigger icon/leading text, helper text, visual error state, and portal content with animated state/side transitions. Three docs-linked examples. Source-inferred; no live render checked.",
+      "propsDefaults": {
+        "variant": "default",
+        "error": false,
+        "disabled": false,
+        "variants": ["default", "filled", "flushed", "flushedfilled", "dashed"],
+        "triggerProps": ["openIcon", "icon", "leftText", "error", "variant"],
+        "compoundParts": ["Group", "Value", "Icon", "Trigger", "Content", "Label", "Item", "Separator", "ScrollUpButton", "ScrollDownButton", "HelperText"]
+      },
+      "dependencies": [
+        "react ^19.0.0-rc.1",
+        "@radix-ui/react-select ^2.1.1",
+        "@radix-ui/react-icons",
+        "class-variance-authority ^0.7.0",
+        "lucide-react ^0.445.0 (examples)",
+        "next/image and remote utfs.io portraits (avatar example)",
+        "Tailwind CSS v3 and repository animation utility classes"
+      ],
+      "limits": [
+        "Root component declares forwardRef but does not forward the ref to Radix Root.",
+        "Error is visual styling/helper color; no automatic aria-invalid or helper-text association is added.",
+        "Avatar example depends on remote images from utfs.io; its Next config includes a host-specific remotePatterns entry that consumers must reproduce if needed.",
+        "Published examples demonstrate five-option lists; larger lists may need a searchable pattern."
+      ],
+      "flozioFit": "Use for bounded choices such as status, owner, category, protocol or domain suffix. Prefer an appropriate searchable pattern when the option set grows. Add accessible error/helper associations where the field participates in validation.",
+      "tags": ["radix-select", "keyboard-selection", "5-visual-treatments", "status-options", "avatar-owner-select", "leading-icon", "leftText", "helper-copy", "portal-content", "remote-images", "error-accessibility-review", "root-ref-forwarding-defect"],
+      "sourceFiles": [
+        {"path": "src/components/extendui/select.tsx", "gitBlobSha1": "7ed3a4ea73d06bef0c56b206fcdd740a5bfc5271"},
+        {"path": "src/showcase/components/select/select.tsx", "gitBlobSha1": "b3af01029523ac769824dc8aa39503681f4aa6d0"},
+        {"path": "src/showcase/components/select/select-status.tsx", "gitBlobSha1": "38bb5e676d957d87399601a035556c62a7d49484"},
+        {"path": "src/showcase/components/select/select-avatar-decription.tsx", "gitBlobSha1": "42de185ab60fa79a5dc29025a4bf04f15e24327a"}
+      ],
+      "documentationFiles": [
+        {"path": "src/content/docs/components/select.mdx", "gitBlobSha1": "c7ec9fff0efafc79eb8f3253b0ed74e0214032e5"},
+        {"path": "src/content/docs/components/select-extended.mdx", "gitBlobSha1": "4c836030c044ec042410687f7ea8fdae79194484"}
+      ],
+      "configurationFiles": [
+        {"path": "package.json", "gitBlobSha1": "50fa6679a00c5ab7259019b6ca942d7c55c74d75"},
+        {"path": "next.config.mjs", "gitBlobSha1": "7f8ca27adb2539a48a359c1d02aff7335c2afb78"}
+      ],
+      "flavors": [
+        {"id": "base-settings", "name": "Base/settings", "source": "src/showcase/components/select/select.tsx", "gitBlobSha1": "b3af01029523ac769824dc8aa39503681f4aa6d0", "sourceReviewed": true, "liveVerified": false, "summary": "Settings-driven fruit choices with optional utensil icon, left text, trigger caret, style/error/disabled state, helper copy."},
+        {"id": "status", "name": "Status Select", "source": "src/showcase/components/select/select-status.tsx", "gitBlobSha1": "38bb5e676d957d87399601a035556c62a7d49484", "sourceReviewed": true, "liveVerified": false, "summary": "Initially Completed; five statuses with color-coded dots."},
+        {"id": "avatar-description", "name": "Avatar Description Select", "source": "src/showcase/components/select/select-avatar-decription.tsx", "gitBlobSha1": "42de185ab60fa79a5dc29025a4bf04f15e24327a", "sourceReviewed": true, "liveVerified": false, "summary": "Five people with round remote portraits, names and handles; first user selected initially."}
+      ]
+    },
+    {
+      "id": "date-picker",
+      "name": "Date Picker",
+      "kind": "component",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "flavorCount": 1,
+      "flavorReviewedCount": 1,
+      "appearanceAndBehavior": "A single-date text/native date field with floating label and Radix popover containing a DayPicker calendar. The example parses/formats yyyy-MM-dd, disables Sundays and exposes three calendar appearance variants. Source-inferred; no live render checked.",
+      "propsDefaults": {
+        "selectionMode": "single",
+        "fieldType": "date",
+        "fieldWidth": "180px",
+        "showOutsideDays": true,
+        "calendarVariants": ["default", "glowingRing", "outline"],
+        "demoDisabledDays": "Sunday",
+        "otherDayPickerProps": "forwarded through Calendar wrapper"
+      },
+      "dependencies": [
+        "react ^19.0.0-rc.1",
+        "date-fns ^3.6.0",
+        "react-day-picker ^8.10.1",
+        "Radix Popover",
+        "Extend UI Input and Button",
+        "lucide-react ^0.445.0",
+        "Tailwind CSS and documented animate-glow keyframe"
+      ],
+      "limits": [
+        "Custom PopoverTrigger is attached to an Input.RightIcon div, not a keyboard-focusable button with a name.",
+        "Disabled input does not disable the icon popover trigger.",
+        "Clearing the DayPicker selection sets selected date undefined but leaves the input string and popover state unchanged.",
+        "Invalid text remains visible while selected date is cleared; error copy lacks Input's programmatic association.",
+        "The example disables Sundays as a demo business rule.",
+        "Pinned docs contain a misspelled setup heading, malformed-looking npx install command, and registry URL not live-verified."
+      ],
+      "flozioFit": "Useful for one date such as a planned review, billing date or project milestone. Keep native date entry available on small screens, provide a labeled keyboard-operable popover trigger, and apply Sunday restrictions only when product rules require them.",
+      "tags": ["single-date", "date-fns-parse-format", "radix-popover", "day-picker", "controlled-month", "native-date-input", "default-glow-outline-calendar", "disabled-sunday-demo-rule", "keyboard-trigger-accessibility-review", "disabled-trigger-review", "input-clear-state-edge-case"],
+      "sourceFiles": [
+        {"path": "src/showcase/components/date-picker/date-picker.tsx", "gitBlobSha1": "04c997b8a9611f7e83ebc1913f443b1f3f8ca40f"},
+        {"path": "src/showcase/components/date-picker/settings-engine.tsx", "gitBlobSha1": "d9e7d23291f83cdb1c3633b2f15a891aa03f687c"},
+        {"path": "src/components/extendui/calendar.tsx", "gitBlobSha1": "d22bce30cd52102ec36a850102d1d3a8eafeddf3"},
+        {"path": "src/components/ui/popover.tsx", "gitBlobSha1": "1296081c84a9ff6d9a4451d74a12a9d627cbdcf2"},
+        {"path": "src/components/extendui/input.tsx", "gitBlobSha1": "dc99970d5bb138258a33ac582413af7629abb4dd"},
+        {"path": "src/components/extendui/button.tsx", "gitBlobSha1": "c533a896f9c5e8d488387592b8f345b635d1dace"},
+        {"path": "src/lib/utils.ts", "gitBlobSha1": "b9a80e58481c855a9e959b63e9dedcd6d8b72c2b"}
+      ],
+      "documentationFiles": [
+        {"path": "src/content/docs/components/date-picker.mdx", "gitBlobSha1": "096b54b823fbdedb6ee9b8248b19d7445edc15cb"}
+      ],
+      "configurationFiles": [
+        {"path": "tailwindcss.config.js", "gitBlobSha1": "788f02078996593d1b95fcbcf1b3179b6d369a3e"},
+        {"path": "package.json", "gitBlobSha1": "50fa6679a00c5ab7259019b6ca942d7c55c74d75"}
+      ],
+      "flavors": [
+        {"id": "single-date", "name": "Date Picker", "source": "src/showcase/components/date-picker/date-picker.tsx", "gitBlobSha1": "04c997b8a9611f7e83ebc1913f443b1f3f8ca40f", "sourceReviewed": true, "liveVerified": false, "summary": "Single date entry with floating label/popover calendar; Sunday disabled; three calendar visual variants."}
+      ],
+      "appearanceVariants": [
+        {"id": "default", "source": "src/components/extendui/calendar.tsx", "gitBlobSha1": "d22bce30cd52102ec36a850102d1d3a8eafeddf3", "summary": "Padding-only calendar wrapper."},
+        {"id": "glowingRing", "source": "src/components/extendui/calendar.tsx", "gitBlobSha1": "d22bce30cd52102ec36a850102d1d3a8eafeddf3", "summary": "Animated primary ring using animate-glow config from docs."},
+        {"id": "outline", "source": "src/components/extendui/calendar.tsx", "gitBlobSha1": "d22bce30cd52102ec36a850102d1d3a8eafeddf3", "summary": "Two-pixel border and shadow treatment."}
+      ]
+    },
+    {
+      "id": "command",
+      "name": "Command",
+      "kind": "component",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "flavorCount": 2,
+      "flavorReviewedCount": 2,
+      "appearanceAndBehavior": "cmdk compound command surface with search field, 300px scroll list, empty/groups/items/separators/shortcuts and optional Dialog composition. Published flavors are status and grouped-avatar searchable comboboxes in popovers. Source-inferred; no live render checked.",
+      "propsDefaults": {
+        "listMaxHeight": "300px",
+        "compoundParts": ["Root", "Dialog", "Input", "List", "Empty", "Group", "Separator", "Item", "Shortcut"],
+        "globalHotkey": "not implemented by this component source",
+        "filtering": "cmdk item value and keywords"
+      },
+      "dependencies": [
+        "react ^19.0.0-rc.1",
+        "cmdk ^1.0.0",
+        "Radix Dialog and Popover",
+        "Extend UI Button",
+        "lucide-react ^0.445.0",
+        "next/image and external utfs.io portraits (avatar example)"
+      ],
+      "limits": [
+        "Base status command uses slug item values while rendering human labels, so built-in filtering may require searching slugs.",
+        "Avatar command selection stores name but compares check visibility to user slug, so selected checkmark never appears.",
+        "Command.Dialog wraps all command children inside DialogTitle rather than a concise title string.",
+        "No global shortcut registration is included; action execution and shortcut policy belong to consumer.",
+        "Avatar example uses remote image host requiring Next remotePatterns configuration."
+      ],
+      "flozioFit": "Good for compact searchable status or owner selection and can underpin an action palette. Match filter values to visible labels, wire actual actions/keyboard shortcut behavior deliberately, and retain text labels alongside icons.",
+      "tags": ["cmdk", "searchable-combobox", "grouped-options", "empty-state", "status-select", "avatar-owner-select", "keyboard-filtering", "popover-composition", "dialog-composition", "no-global-hotkey", "slug-search-mismatch", "selected-check-mismatch", "remote-images"],
+      "sourceFiles": [
+        {"path": "src/components/extendui/command.tsx", "gitBlobSha1": "e164a671d241a92c8a99fe85719c7a255595653e"},
+        {"path": "src/components/ui/dialog.tsx", "gitBlobSha1": "bba3cd838ce37efc1a393fe8f0572ee0d882552f"},
+        {"path": "src/components/ui/popover.tsx", "gitBlobSha1": "1296081c84a9ff6d9a4451d74a12a9d627cbdcf2"},
+        {"path": "src/showcase/components/command/command.tsx", "gitBlobSha1": "117ada6aad0941d98aa51fe8c5d9c361af734417"},
+        {"path": "src/showcase/components/command/command-avatar-description.tsx", "gitBlobSha1": "f89cc1d04369c8684490c9da0439ac206f259568"},
+        {"path": "src/showcase/components/command/settings-engine.tsx", "gitBlobSha1": "a3581f6f6c302df6be77ff77c232fb5f0aa4848c"},
+        {"path": "src/lib/utils.ts", "gitBlobSha1": "b9a80e58481c855a9e959b63e9dedcd6d8b72c2b"}
+      ],
+      "documentationFiles": [
+        {"path": "src/content/docs/components/command.mdx", "gitBlobSha1": "400c96d57179fbca8c3f494edc409ab097e0c98e"},
+        {"path": "src/content/docs/components/command-extended.mdx", "gitBlobSha1": "20fa0d395e6a222f74dd50776f0ad01c83aa4786"}
+      ],
+      "configurationFiles": [
+        {"path": "package.json", "gitBlobSha1": "50fa6679a00c5ab7259019b6ca942d7c55c74d75"},
+        {"path": "next.config.mjs", "gitBlobSha1": "7f8ca27adb2539a48a359c1d02aff7335c2afb78"}
+      ],
+      "flavors": [
+        {"id": "status-command", "name": "Base/settings status command", "source": "src/showcase/components/command/command.tsx", "gitBlobSha1": "117ada6aad0941d98aa51fe8c5d9c361af734417", "sourceReviewed": true, "liveVerified": false, "summary": "Five status combobox options, optional colored dots, check, clear-on-repeat selection, settings-driven labels/empty state."},
+        {"id": "avatar-command", "name": "Command Grouped Avatar Description", "source": "src/showcase/components/command/command-avatar-description.tsx", "gitBlobSha1": "f89cc1d04369c8684490c9da0439ac206f259568", "sourceReviewed": true, "liveVerified": false, "summary": "Searchable Frontend/DevOps grouped user list; selected avatar/name/handle displays in trigger; selected check comparison uses mismatched name and slug."}
+      ]
+    },
+    {
+      "id": "stepper",
+      "name": "Stepper",
+      "kind": "component",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "flavorCount": 6,
+      "flavorReviewedCount": 6,
+      "appearanceAndBehavior": "Compound multi-step workflow indicator with horizontal/vertical layouts, number/check/loading marker, separators, labels/descriptions and Previous/Next patterns. Three marker styles and two orientations. Source-inferred; no live render checked.",
+      "propsDefaults": {
+        "defaultValue": 0,
+        "orientation": "horizontal",
+        "separatorWidth": "50px",
+        "controlledValue": "optional",
+        "itemProps": ["step", "completed", "disabled", "loading"],
+        "indicatorVariants": ["default", "outline", "dotted"],
+        "compoundParts": ["Item", "Trigger", "Indicator", "Title", "Description", "Separator"]
+      },
+      "dependencies": [
+        "react ^19.0.0-rc.1",
+        "@radix-ui/react-slot ^1.1.2",
+        "class-variance-authority ^0.7.0",
+        "lucide-react ^0.445.0",
+        "@radix-ui/react-icons (icon flavor)",
+        "Extend UI Button (navigation examples)"
+      ],
+      "limits": [
+        "Stepper.Trigger asChild omits onClick and disabled forwarding, making asChild triggers inert.",
+        "Published icon, labeled, loading and progress flavors use asChild; their markers cannot activate steps.",
+        "Progress flavor sets Indicator asChild without children, causing its indicator to render no segment content.",
+        "No explicit current-step/list semantics or ARIA linkage is supplied.",
+        "Loading is data-loading while data-state stays active; loading spinner has no textual status label."
+      ],
+      "flozioFit": "Use for multi-stage onboarding, setup, or checkout only alongside actual stage content and working navigation. Fix asChild activation and progress rendering before reuse; provide keyboard-operable controls and current-step semantics.",
+      "tags": ["multi-step-workflow", "controlled-uncontrolled-step", "horizontal-vertical", "number-check-spinner-indicators", "default-outline-dotted", "labeled-stepper", "progress-segment-demo-defect", "asChild-trigger-defect", "loading-state", "keyboard-accessibility-review", "onboarding-checkout"],
+      "sourceFiles": [
+        {"path": "src/components/extendui/stepper.tsx", "gitBlobSha1": "dfe56d0237b6162f4e7a09614c9f60a114ac3621"},
+        {"path": "src/showcase/components/stepper/stepper.tsx", "gitBlobSha1": "99dab682d6f07b6a832d2a8d24e1e3333c23b195"},
+        {"path": "src/showcase/components/stepper/stepper-loading.tsx", "gitBlobSha1": "3618aefec6afd1e29a68052f87bc3644713f4cd6"},
+        {"path": "src/showcase/components/stepper/stepper-icons.tsx", "gitBlobSha1": "bce8e4a177f336435254f38cb6fd603f9c074f73"},
+        {"path": "src/showcase/components/stepper/stepper-labeled.tsx", "gitBlobSha1": "d9bc4c191d4ab168c62502be92c1f8ec6877dcd8"},
+        {"path": "src/showcase/components/stepper/stepper-progress.tsx", "gitBlobSha1": "3f72d64adb51e44fb719df378bde477c8c3b8916"},
+        {"path": "src/showcase/components/stepper/stepper-labeled-02.tsx", "gitBlobSha1": "8e244e90e56a9f37b2aaffc76a3291580bf50300"},
+        {"path": "src/showcase/components/stepper/settings-engine.tsx", "gitBlobSha1": "3208b5ffea02f2e51118afbde94351e85827501d"},
+        {"path": "src/lib/utils.ts", "gitBlobSha1": "b9a80e58481c855a9e959b63e9dedcd6d8b72c2b"}
+      ],
+      "documentationFiles": [
+        {"path": "src/content/docs/components/stepper.mdx", "gitBlobSha1": "af56c3b2cdffd82ec11697af08c5447f17798ce9"},
+        {"path": "src/content/docs/components/stepper-extended.mdx", "gitBlobSha1": "ba67619b51573a49f3697aa4cbacf2cfecb6c108"}
+      ],
+      "configurationFiles": [
+        {"path": "package.json", "gitBlobSha1": "50fa6679a00c5ab7259019b6ca942d7c55c74d75"}
+      ],
+      "flavors": [
+        {"id": "base-settings", "name": "Base/settings", "source": "src/showcase/components/stepper/stepper.tsx", "gitBlobSha1": "99dab682d6f07b6a832d2a8d24e1e3333c23b195", "sourceReviewed": true, "liveVerified": false, "summary": "Four numbered steps; settings control style, orientation, step, disabled/loading/completed and separator width; standard button triggers work."},
+        {"id": "loading", "name": "Loading", "source": "src/showcase/components/stepper/stepper-loading.tsx", "gitBlobSha1": "3618aefec6afd1e29a68052f87bc3644713f4cd6", "sourceReviewed": true, "liveVerified": false, "summary": "Three steps, active spinner for 500ms during Next; separate Previous/Next navigation works; markers inert asChild."},
+        {"id": "icons", "name": "Icons", "source": "src/showcase/components/stepper/stepper-icons.tsx", "gitBlobSha1": "bce8e4a177f336435254f38cb6fd603f9c074f73", "sourceReviewed": true, "liveVerified": false, "summary": "Face/image/check icons in rounded 40px markers; separate Previous/Next works; markers inert asChild."},
+        {"id": "labeled", "name": "Labeled", "source": "src/showcase/components/stepper/stepper-labeled.tsx", "gitBlobSha1": "d9bc4c191d4ab168c62502be92c1f8ec6877dcd8", "sourceReviewed": true, "liveVerified": false, "summary": "Three horizontal icon cards with title/description; descriptions hidden below sm; separate navigation works."},
+        {"id": "progress", "name": "Progress", "source": "src/showcase/components/stepper/stepper-progress.tsx", "gitBlobSha1": "3f72d64adb51e44fb719df378bde477c8c3b8916", "sourceReviewed": true, "liveVerified": false, "summary": "Intended four progress segments and stage copy; nested asChild Indicator has no child and renders no segment."},
+        {"id": "vertical-labeled", "name": "Vertical Labeled", "source": "src/showcase/components/stepper/stepper-labeled-02.tsx", "gitBlobSha1": "8e244e90e56a9f37b2aaffc76a3291580bf50300", "sourceReviewed": true, "liveVerified": false, "summary": "Same three icon/title/description stages in vertical orientation; descriptions hidden below sm; separate navigation works."}
+      ]
+    },
+    {
+      "id": "file-upload",
+      "name": "File Upload",
+      "kind": "block",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "flavorCount": 1,
+      "flavorReviewedCount": 1,
+      "appearanceAndBehavior": "Responsive card with dashed drag/drop area, native picker, simulated 3-second progress/cancel flow, and animated metadata list. Defaults to one PDF up to 5MB. Source-inferred; no live render checked.",
+      "propsDefaults": {
+        "maxSizeInMB": 5,
+        "acceptedFileTypes": ["application/pdf"],
+        "multiple": false,
+        "onUploadComplete": "toast success default; callback signature receives File",
+        "onUploadError": "toast error default",
+        "onDelete": "toast success default; callback signature claims File"
+      },
+      "dependencies": [
+        "react ^19.0.0-rc.1",
+        "framer-motion ^12.0.0-alpha.1",
+        "sonner ^1.7.4",
+        "Extend UI Button and Input",
+        "local shadcn Card primitives",
+        "lucide-react ^0.445.0"
+      ],
+      "limits": [
+        "Upload is simulated locally with a 100-step timer; no file bytes are sent to a server.",
+        "multiple=true starts every file but each simulation clears the previous timer; only the last file in a selected batch completes.",
+        "Uploaded list stores metadata; onDelete receives that metadata cast to File, not the original File object.",
+        "No timer cleanup on component unmount.",
+        "Drop zone is not keyboard-operable; only the native picker button is.",
+        "File-size formatter supports only Bytes/KB/MB labels."
+      ],
+      "flozioFit": "Useful as an attachment UI pattern, but production requires real upload transport, server-side validation, corrected batch handling and callback types, accessible drop interaction, and lifecycle cleanup.",
+      "tags": ["file-upload", "drag-and-drop", "native-file-input", "mime-filter", "max-size", "duplicate-check", "simulated-progress", "cancel", "uploaded-file-list", "multiple-mode-defect", "onDelete-file-type-defect", "no-server-upload", "keyboard-drop-accessibility"],
+      "sourceFiles": [
+        {"path": "src/showcase/blocks/file-upload.tsx", "gitBlobSha1": "3695eac03a9e1cf71d5d937addd526d257fba233"},
+        {"path": "src/components/extendui/button.tsx", "gitBlobSha1": "c533a896f9c5e8d488387592b8f345b635d1dace"},
+        {"path": "src/components/extendui/input.tsx", "gitBlobSha1": "dc99970d5bb138258a33ac582413af7629abb4dd"},
+        {"path": "src/components/ui/card.tsx", "gitBlobSha1": "c7fb2d07292d89e1d7b4bad83eb0013300ed58e7"}
+      ],
+      "documentationFiles": [
+        {"path": "src/content/docs/blocks/file-upload.mdx", "gitBlobSha1": "65f85fc12dc99cf8aa6f867f85fad71caea9bf52"}
+      ],
+      "configurationFiles": [
+        {"path": "package.json", "gitBlobSha1": "50fa6679a00c5ab7259019b6ca942d7c55c74d75"}
+      ],
+      "flavors": [
+        {"id": "file-upload", "name": "File Upload", "source": "src/showcase/blocks/file-upload.tsx", "gitBlobSha1": "3695eac03a9e1cf71d5d937addd526d257fba233", "sourceReviewed": true, "liveVerified": false, "summary": "One-PDF default drop/picker flow, simulated percentage, cancel and animated uploaded metadata list; multiple and onDelete APIs have source defects."}
+      ]
+    },
+    {
+      "id": "sign-in-form",
+      "name": "Sign-in Forms",
+      "kind": "block",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "flavorCount": 2,
+      "flavorReviewedCount": 2,
+      "appearanceAndBehavior": "Static login card and animated compact icon-to-card login panel; Zod/React Hook Form validates email and minimum password length. Both demos toast serialized submitted credentials and have placeholder/no-op auth actions. Source-inferred; no live render checked.",
+      "propsDefaults": {
+        "initialForm": {"email": "", "password": ""},
+        "validation": {"email": "valid email format", "password": "minimum 8 characters"},
+        "onSubmit": "success toast containing JSON form values (including password)",
+        "googleLogin": "no handler",
+        "forgotPasswordAndSignUp": "href # placeholders",
+        "animatedVariantClosedSize": "42x42",
+        "animatedVariantOpenSize": "360x420"
+      },
+      "dependencies": [
+        "react ^19.0.0-rc.1",
+        "react-hook-form",
+        "zod",
+        "@hookform/resolvers",
+        "sonner ^1.7.4",
+        "next/link",
+        "Extend UI Button and Input",
+        "local Card primitives",
+        "framer-motion ^12.0.0-alpha.1 (animated flavor)",
+        "lucide-react ^0.445.0 (animated flavor)"
+      ],
+      "limits": [
+        "Submit handler exposes the full submitted password in a success toast; unsafe for real authentication.",
+        "No backend authentication or Google auth integration; external auth buttons are inert and links use #.",
+        "Animated icon trigger has no accessible name and expanding panel has no dialog/focus/Escape semantics.",
+        "Animated card uses fixed 360x420 dimensions inside overflow-hidden, risking clipping on narrow/tall layouts.",
+        "Validation copy is shown visually but not connected to field with aria-describedby."
+      ],
+      "flozioFit": "Use as a structural form-layout reference only. Replace the submit path, link targets and auth actions; never retain the credential toast. Add accessible labels, error associations, focus handling and responsive dialog sizing before product use.",
+      "tags": ["authentication-form-layout", "zod-validation", "email-password", "clear-password-reveal", "static-card", "animated-compact-modal", "toast-leaks-password", "placeholder-auth-actions", "no-backend-auth", "modal-accessibility-review", "fixed-size-overflow-risk"],
+      "sourceFiles": [
+        {"path": "src/showcase/blocks/forms/sign-in-01.tsx", "gitBlobSha1": "4b84fc00216861e38430db0bc506322dc2200c21"},
+        {"path": "src/showcase/blocks/forms/sign-in-02.tsx", "gitBlobSha1": "26f40b6488930957a857b25d6139c28c8f6dfa26"},
+        {"path": "src/components/extendui/button.tsx", "gitBlobSha1": "c533a896f9c5e8d488387592b8f345b635d1dace"},
+        {"path": "src/components/extendui/input.tsx", "gitBlobSha1": "dc99970d5bb138258a33ac582413af7629abb4dd"},
+        {"path": "src/components/ui/card.tsx", "gitBlobSha1": "c7fb2d07292d89e1d7b4bad83eb0013300ed58e7"}
+      ],
+      "documentationFiles": [
+        {"path": "src/content/docs/blocks/forms/sign-in.mdx", "gitBlobSha1": "e21c29d71fe4bbfd0dd4ef6907cfc43c6626b453"}
+      ],
+      "configurationFiles": [
+        {"path": "package.json", "gitBlobSha1": "50fa6679a00c5ab7259019b6ca942d7c55c74d75"}
+      ],
+      "flavors": [
+        {"id": "static-signin", "name": "Sign-in 01", "source": "src/showcase/blocks/forms/sign-in-01.tsx", "gitBlobSha1": "4b84fc00216861e38430db0bc506322dc2200c21", "sourceReviewed": true, "liveVerified": false, "summary": "Static validated login card; submit displays full serialized credentials in toast; auth links and Google action are placeholders."},
+        {"id": "animated-signin", "name": "Sign-in 02", "source": "src/showcase/blocks/forms/sign-in-02.tsx", "gitBlobSha1": "26f40b6488930957a857b25d6139c28c8f6dfa26", "sourceReviewed": true, "liveVerified": false, "summary": "42px user button expands to 360x420 login card; same credential toast and placeholder actions; no dialog semantics."}
+      ]
+    },
+    {
+      "id": "cards",
+      "name": "Cards (Pricing and Credit Card)",
+      "kind": "block-family",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "flavorCount": 4,
+      "flavorReviewedCount": 4,
+      "appearanceAndBehavior": "Two pricing-card compositions and two illustrated masked-card previews. Plan cards animate feature lists and featured badges; card previews reveal hard-coded sample number/expiry, with one pointer/touch 3D tilt variant. Source-inferred; no live render checked.",
+      "propsDefaults": {
+        "planCardProps": ["title", "description", "buttonText", "href", "features", "price", "interval", "priceTagline", "featured"],
+        "creditCardPreview": "hard-coded sample data; hidden number and expiry revealed by labeled Eye button",
+        "3dTiltRange": "±5 degrees",
+        "3dPerspective": "400px"
+      },
+      "dependencies": [
+        "react ^19.0.0-rc.1",
+        "framer-motion ^12.0.0-alpha.1",
+        "lucide-react ^0.445.0",
+        "Extend UI ScalingButton",
+        "site-local ContactDialog, ContactForm, Dialog, send-email action and schema (PricingCard flavor)"
+      ],
+      "limits": [
+        "PricingCard hardcodes site-local ContactDialog and ignores declared buttonText/href plan props.",
+        "PricingCard02 Subscribe button has no purchase handler; demo prices/features are illustrative.",
+        "Credit card preview contains static sample account data and is not a payment interface.",
+        "Fixed 320x192 card footprint; 3D touch tilt prevents default touch behavior; no reduced-motion branch."
+      ],
+      "flozioFit": "Use actual approved plan data and a working action for pricing comparison. Use card art only as clearly illustrative UI; never retain sample credentials or imply card visuals process payments.",
+      "tags": ["pricing-comparison", "featured-plan", "feature-list-motion", "site-coupled-contact-dialog", "ignored-cta-props", "inert-subscribe", "illustrative-price-copy", "credit-card-visual", "masked-reveal", "sample-card-data", "3d-tilt-5deg", "fixed-card-size", "no-payment-processing", "no-reduced-motion"],
+      "sourceFiles": [
+        {"path": "src/components/extendui/pricing-card.tsx", "gitBlobSha1": "f901d2ef96936a56be29fc037e2745e295004280"},
+        {"path": "src/showcase/blocks/cards/pricing-card-02.tsx", "gitBlobSha1": "b3e692d439d4797ead591e850581a61eb02a3795"},
+        {"path": "src/showcase/blocks/cards/credit-card-01.tsx", "gitBlobSha1": "7247b3828bcb508ec92c1a570f804197811ac4ae"},
+        {"path": "src/showcase/blocks/cards/credit-card-02.tsx", "gitBlobSha1": "a8ab2b56e9dfb471680cef283affe1f57ad16a02"},
+        {"path": "src/app/pricing/_components/contact-dialog.tsx", "gitBlobSha1": "f10d626889f67dbd916c420684c3859c5ac7066b"},
+        {"path": "src/components/contact-form.tsx", "gitBlobSha1": "5f60cf252d66b92cf781051afc403a4295508ffe"},
+        {"path": "src/app/actions/send-email.ts", "gitBlobSha1": "2c32987d19c2613a881e21034d9b1ea6d4e264ba"},
+        {"path": "src/lib/schemas.ts", "gitBlobSha1": "361e15e4f1f45a86baaf58b0405df349dc9459a6"},
+        {"path": "src/showcase/components/button/button-scaling.tsx", "gitBlobSha1": "9423b59d589401db7dd4ae28d3e93415c625be4f"}
+      ],
+      "documentationFiles": [
+        {"path": "src/content/docs/blocks/cards/pricing-card.mdx", "gitBlobSha1": "cf8967b01ca87eec7a3f851216c0ee5bcc9dfb28"},
+        {"path": "src/content/docs/blocks/cards/credit-card.mdx", "gitBlobSha1": "fea5edda2a8121fa6aa8982dbefb29a238a9fe12"}
+      ],
+      "configurationFiles": [
+        {"path": "package.json", "gitBlobSha1": "50fa6679a00c5ab7259019b6ca942d7c55c74d75"}
+      ],
+      "flavors": [
+        {"id": "pricing-plan", "name": "Pricing Card", "source": "src/components/extendui/pricing-card.tsx", "gitBlobSha1": "f901d2ef96936a56be29fc037e2745e295004280", "sourceReviewed": true, "liveVerified": false, "summary": "Plan-driven card with featured variant and animated benefits; CTA is site-specific ContactDialog and ignores buttonText/href."},
+        {"id": "subscription-plan", "name": "Subscription Card", "source": "src/showcase/blocks/cards/pricing-card-02.tsx", "gitBlobSha1": "b3e692d439d4797ead591e850581a61eb02a3795", "sourceReviewed": true, "liveVerified": false, "summary": "Dark $499/month Startup Plan with six claims and Most Popular badge; Subscribe is inert."},
+        {"id": "credit-card-base", "name": "Credit Card Base", "source": "src/showcase/blocks/cards/credit-card-01.tsx", "gitBlobSha1": "7247b3828bcb508ec92c1a570f804197811ac4ae", "sourceReviewed": true, "liveVerified": false, "summary": "Lime VISA card with staged entrance and eye-button reveal of static sample number/expiry."},
+        {"id": "credit-card-3d", "name": "Credit Card 3D", "source": "src/showcase/blocks/cards/credit-card-02.tsx", "gitBlobSha1": "a8ab2b56e9dfb471680cef283affe1f57ad16a02", "sourceReviewed": true, "liveVerified": false, "summary": "Emerald-cyan card with same reveal and pointer/touch tilt up to 5 degrees."}
+      ]
+    },
+    {
+      "id": "alert-dialogs",
+      "name": "Alert Dialogs",
+      "kind": "block",
+      "sourceReviewed": true,
+      "liveVerified": false,
+      "flavorCount": 3,
+      "flavorReviewedCount": 3,
+      "appearanceAndBehavior": "Destructive confirmation, dark error alert, and notifications summary with a custom right-side all-notifications panel. Source-inferred; no live render checked.",
+      "propsDefaults": {
+        "primitives": ["AlertDialog", "Trigger", "Content", "Header", "Title", "Description", "Footer", "Cancel", "Action"],
+        "alertDialog01Action": "visual-only Delete; no deletion callback",
+        "alertDialog02Action": "visual-only Contact Support; no handler",
+        "notifications": "five hard-coded local records"
+      },
+      "dependencies": [
+        "react ^19.0.0-rc.1",
+        "@radix-ui/react-alert-dialog wrapper",
+        "generic shadcn Button primitive",
+        "lucide-react ^0.445.0",
+        "repository cn utility"
+      ],
+      "limits": [
+        "Delete and Contact Support actions only close their dialogs; they perform no operation.",
+        "Notifications drawer is manually built, with no Escape/backdrop close, focus management, or dialog semantics.",
+        "Manual body overflow lock may remain if drawer is abandoned/unmounted before explicit close/action.",
+        "Notification rows are clickable divs without keyboard semantics.",
+        "Notification data/read state is hard-coded and not persisted; use ordinary dialog/drawer semantics for non-destructive notifications."
+      ],
+      "flozioFit": "Use the first two only as confirmation/error layout references after wiring accurate actions and copy. Use a standard accessible drawer/dialog for notifications, with keyboard-operable rows and persisted data.",
+      "tags": ["destructive-confirmation", "error-recovery", "notification-summary", "unread-badge", "right-side-notification-drawer", "radix-alert-dialog", "actions-not-wired", "hard-coded-notifications", "in-memory-read-state", "non-keyboard-notification-rows", "manual-scroll-lock-cleanup", "drawer-accessibility-review"],
+      "sourceFiles": [
+        {"path": "src/showcase/blocks/dialogs/alert-dialog-01.tsx", "gitBlobSha1": "3eb2ec94ad20cdfefba042edafb77c310ff2a694"},
+        {"path": "src/showcase/blocks/dialogs/alert-dialog-02.tsx", "gitBlobSha1": "70e573e33581f874eff20e4c92a8dbbbd3768963"},
+        {"path": "src/showcase/blocks/dialogs/alert-dialog-03.tsx", "gitBlobSha1": "4fdd5b19ca9145da7eb6c371f47f1622f9ca0a96"},
+        {"path": "src/components/ui/alert-dialog.tsx", "gitBlobSha1": "3b7d75d9098ddb8aef229c54372d505024d535d8"},
+        {"path": "src/components/ui/button.tsx", "gitBlobSha1": "c56be7694e43eff1a78a8d143ce6008fcab59b8c"},
+        {"path": "src/lib/utils.ts", "gitBlobSha1": "b9a80e58481c855a9e959b63e9dedcd6d8b72c2b"}
+      ],
+      "documentationFiles": [
+        {"path": "src/content/docs/blocks/dialogs/alert-dialogs.mdx", "gitBlobSha1": "dfb86e1990e4e12a5254b3e98406fccb8be01e3d"}
+      ],
+      "configurationFiles": [
+        {"path": "package.json", "gitBlobSha1": "50fa6679a00c5ab7259019b6ca942d7c55c74d75"}
+      ],
+      "flavors": [
+        {"id": "icon-confirmation", "name": "Icon Alert Dialog", "source": "src/showcase/blocks/dialogs/alert-dialog-01.tsx", "gitBlobSha1": "3eb2ec94ad20cdfefba042edafb77c310ff2a694", "sourceReviewed": true, "liveVerified": false, "summary": "Trash-icon Delete Account confirmation; Cancel and Delete are not wired to app actions."},
+        {"id": "error-alert", "name": "Error Alert Dialog", "source": "src/showcase/blocks/dialogs/alert-dialog-02.tsx", "gitBlobSha1": "70e573e33581f874eff20e4c92a8dbbbd3768963", "sourceReviewed": true, "liveVerified": false, "summary": "Dark error alert with fixed 500 message; Contact Support is not wired."},
+        {"id": "notifications", "name": "Notifications Alert Dialog", "source": "src/showcase/blocks/dialogs/alert-dialog-03.tsx", "gitBlobSha1": "4fdd5b19ca9145da7eb6c371f47f1622f9ca0a96", "sourceReviewed": true, "liveVerified": false, "summary": "Unread summary plus custom all-notifications drawer; five hard-coded records, manual scroll lock, inaccessible clickable rows."}
+      ]
+    }
+  ],
+  "previewSettingsFiles": [
+    {"path": "src/showcase/components/banners/settings-engine.tsx", "gitBlobSha1": "88ab4dd3de98397610cbb50c159f874ee4e0aa39"},
+    {"path": "src/zustand/stores/useEngineSettingsBanner.tsx", "gitBlobSha1": "ef65c60acdf38450a2923de2515da1de90aa2587"},
+    {"path": "src/showcase/components/button/settings-engine.tsx", "gitBlobSha1": "a9cd7947ab36171390fadf65b671e6366add68b9"},
+    {"path": "src/zustand/stores/useEngineSettings.tsx", "gitBlobSha1": "f20442943458ecd99830e04b8da015f6b193aea2"},
+    {"path": "src/showcase/components/input/settings-engine.tsx", "gitBlobSha1": "f7e999274fbecc74789c603203e9cdc22dafcecd"},
+    {"path": "src/zustand/stores/useEngineSettingsInput.tsx", "gitBlobSha1": "5cbc485977ddfb0ca40fe560c1b63c2417aa2364"},
+    {"path": "src/showcase/components/select/settings-engine.tsx", "gitBlobSha1": "7e89051fb9e8860e6740b2a65899310f45ecc018"},
+    {"path": "src/zustand/stores/useEngineSettingsSelect.tsx", "gitBlobSha1": "256506e1a5e6d60819f79eda87039bc6f0e71af9"},
+    {"path": "src/showcase/components/date-picker/settings-engine.tsx", "gitBlobSha1": "d9e7d23291f83cdb1c3633b2f15a891aa03f687c"},
+    {"path": "src/zustand/stores/useEngineSettingsDatePicker.tsx", "gitBlobSha1": "09e0aa05409615b2f7e543faea555d5063308d51"},
+    {"path": "src/showcase/components/command/settings-engine.tsx", "gitBlobSha1": "a3581f6f6c302df6be77ff77c232fb5f0aa4848c"},
+    {"path": "src/zustand/stores/useEngineSettingsCommand.tsx", "gitBlobSha1": "c72684cdaba1c50dde7149d36b1fc9dda97ba3c2"},
+    {"path": "src/showcase/components/stepper/settings-engine.tsx", "gitBlobSha1": "3208b5ffea02f2e51118afbde94351e85827501d"},
+    {"path": "src/zustand/stores/useEngineSettingsStepper.tsx", "gitBlobSha1": "9fbc8ad30c411a943d4f781d6109de7350e17f6d"}
+  ],
+  "undocumentedSourceExamples": [
+    {
+      "path": "src/showcase/components/button/button-create-new.tsx",
+      "gitBlobSha1": "7c6b9b8e0fc7d2498a268db3cad950f38edbdb73",
+      "status": "source-reviewed",
+      "liveVerified": false,
+      "note": "Reviewed separately: animated centered Create New panel with six no-op actions; uses the generic shadcn Button rather than Extend UI's Button. Not linked from component docs and excluded from the 62 public flavors."
+    },
+    {
+      "path": "src/showcase/blocks/cards/pricing-card-01.tsx",
+      "gitBlobSha1": "b3c2dfece7f0840965847f007b4ef160eb29e3a2",
+      "status": "source-reviewed",
+      "liveVerified": false,
+      "note": "Unlinked dark Extend MVP $3,000/month card with five feature bullets and Order Now hover-scale button; excluded from documented flavor count."
+    }
+  ],
+  "liveReviewStatus": "not-performed",
+  "liveReviewNote": "Source-first completion is the goal. No browser rendering checks have been performed for this catalog."
+}

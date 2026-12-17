@@ -1,0 +1,35 @@
+{
+  "builtFrom": "scripts/build-flozio-section-library.mjs",
+  "sources": [
+    {
+      "name": "pipeline",
+      "path": ".component-lab-cache/hirael-source/registry/hirael/bases/radix/blocks/integrations-05/integrations-05.tsx",
+      "sha256": "5a2b6f1355e0584897042c0ca8d9ee1be10b5205d84b47dcf88144e161c74898",
+      "implementation": "Original component, copy/icons/brand/link inputs changed; same geometry and animation."
+    },
+    {
+      "name": "topology",
+      "path": ".component-lab-cache/motiq-source/packages/registry/registry/backgrounds/workflow-topology-field.tsx",
+      "sha256": "4097e14f094110c2ecc1e74dcb620b2da081e714774aed623bdb124ba1d9d241",
+      "implementation": "Imported directly, implementation unchanged."
+    },
+    {
+      "name": "transcript",
+      "path": ".component-lab-cache/kokonutui-source/components/kokonutui/synced-transcript.tsx",
+      "sha256": "819e2918fff0017bc4adadac0bfc5c97d249984bcb5eaf3c30cf0bdf3c40016d",
+      "implementation": "Imported directly, implementation unchanged."
+    },
+    {
+      "name": "citations",
+      "path": ".component-lab-cache/kokonutui-source/components/kokonutui/ai-citations.tsx",
+      "sha256": "c108a449958e076c4fa867c2fb8ecd39f52b9cee058e213edcab2a502d2e5d61",
+      "implementation": "Imported directly, implementation unchanged."
+    },
+    {
+      "name": "gallery",
+      "path": ".component-lab-cache/motiq-source/packages/registry/registry/media/orbital-gallery.tsx",
+      "sha256": "3eb6a7baf2c033836f36812fef5ea87cd48284ed62885d613b42fdcb4dabc135",
+      "implementation": "Imported directly, implementation unchanged."
+    }
+  ]
+}
