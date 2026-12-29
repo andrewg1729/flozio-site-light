@@ -8,7 +8,7 @@ export async function getMosaicInputs() {
   assert(entries.every(e=>e.label.trim().split(/\s+/).length<=2),'Maximum two words per mosaic cell');
   assert.equal(new Set(entries.map(e=>e.slug)).size, entries.length, 'Duplicate mosaic topic');
   assert.equal(new Set(entries.map(e=>e.icon)).size, entries.length, 'Every mosaic tile needs a distinct icon');
-  const require = createRequire(new URL('../.component-lab-cache/kokonutui-source/package.json', import.meta.url));
+  const require = createRequire(new URL('../component-previews/homepage-v3/build-deps/package.json', import.meta.url));
   const React = require('react');
   const {renderToStaticMarkup} = require('react-dom/server');
   const lucide = require('lucide-react');

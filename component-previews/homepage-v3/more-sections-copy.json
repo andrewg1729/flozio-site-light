@@ -1,0 +1,70 @@
+[
+  {
+    "slug": "hero",
+    "heading": "Give your team more time to sell.",
+    "body": "Calls, email, follow-ups, and deals in one sales platform. Flozio takes care of the busywork.",
+    "reference": "Apollo / Attio centered homepage hero; Ruixen Grid Frame Hero actual layout",
+    "visual": "Ruixen Grid Frame Hero complete published component",
+    "sourceReview": "component-research/ruixen/source-reviews.md",
+    "evidence": "HOMEPAGE_V3_CONTEXT.md Q1/Q2/Q3/Q11/Q12/Q22",
+    "headingLines": [
+      "Give your team",
+      "more time to sell."
+    ]
+  },
+  {
+    "slug": "daily-work",
+    "heading": "A clear next move. Every day.",
+    "body": "Calls, email, and follow-ups, ready when your reps are.",
+    "reference": "CuHomeVideoSection4on",
+    "visual": "Ruixen Event Scheduler complete published example",
+    "sourceReview": "component-research/ruixen/source-reviews.md",
+    "evidence": "HOMEPAGE_V3_CONTEXT.md Q11"
+  },
+  {
+    "slug": "outreach",
+    "eyebrow": "MULTICHANNEL FLOWS",
+    "heading": "Keep the conversation moving.",
+    "body": "Email, calls, and SMS in one flow. Stay with the buyer from first touch to follow-up.",
+    "reference": "Saved ClickUp HomeBrain2Section pillarsBand / pillarsHeader and Brain2WhatsNew container",
+    "visual": "Ruixen Split Feature Showcase with actual saved ClickUp Every AI Unlimited card renderer and styles in right visual slot",
+    "sourceReview": "component-research/ruixen/source-reviews.md",
+    "evidence": "HOMEPAGE_V3_CONTEXT.md Q6/Q13/Q22 and additional feature confirmation",
+    "supportingSourceReview": "scripts/build-homepage-v3-clickup-flow.mjs"
+  },
+  {
+    "slug": "sales-floors",
+    "eyebrow": "SALES FLOORS",
+    "heading": "Make sales a team sport.",
+    "body": "Call alongside your team. See who's active, listen in, and share the momentum.",
+    "reference": "ClickUp sales ui-two-column-content-box / _o5dei_",
+    "visual": "Launch UI MockupFrame and responsive Mockup published example with existing authorized Orum screenshot",
+    "sourceReview": "component-research/launchui-components/source-reviews.md#mockup--3-free-examples",
+    "evidence": "HOMEPAGE_V3_CONTEXT.md Q10/Q18"
+  },
+  {
+    "slug": "intelligence",
+    "heading": "Less admin. More momentum.",
+    "body": "Notes, follow-ups, and deal updates. Choose what runs automatically and what needs your approval.",
+    "reference": "ClickUp HomeBrain2Section dark treatment with Ruixen Integration and Stats layout",
+    "visual": "Shadcn UI Kit Meeting Notes, accepted Intelligence checklist and Astryx deal metadata",
+    "sourceReview": "component-previews/homepage-v3/README.md",
+    "evidence": "HOMEPAGE_V3_CONTEXT.md Q11/Q13/Q19/Q21"
+  },
+  {
+    "slug": "capabilities",
+    "heading": "Preserve the accepted mosaic verbatim",
+    "body": "Existing accepted content, center tiles, wrappers, positions and native cell styling are protected.",
+    "reference": "CuWallOfFeatures",
+    "visual": "Founder-authorized existing mosaic exception",
+    "evidence": "Latest founder mosaic correction and current conversation"
+  },
+  {
+    "slug": "book-demo",
+    "heading": "See your next sales day in Flozio.",
+    "body": "",
+    "reference": "Lp4AiCta",
+    "visual": "Native closing composition with Flozio identity; no product illustration",
+    "evidence": "HOMEPAGE_V3_CONTEXT.md Q7/Q17"
+  }
+]

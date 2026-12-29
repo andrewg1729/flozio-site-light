@@ -1,0 +1,320 @@
+{
+  "status": "complete-published-implementations",
+  "originalVisualCompositionPreserved": true,
+  "contentAdapters": [
+    {
+      "file": ".component-lab-cache/homepage-v3/reset/grid-frame-hero.tsx",
+      "sourceHash": "132c1db7530d4ec69e55b2168fdc1eefc0a0480f976c2c2a1295c6afb3f02409",
+      "contentAdapterHash": "bac5aadc5539955b53e6583808f06aaf3de5f06666bc4b15a1c92f2aa7c8a240",
+      "scope": "Supplied copy, fixed sample data, icons/avatar inputs, initial grouping, accessible control attributes, right-visual content slot and static external-anchor portability only. Complete source composition/classes/motion retained."
+    },
+    {
+      "file": ".component-lab-cache/homepage-v3/reset/event-scheduler.tsx",
+      "sourceHash": "d40e12ecf2ec494f609b6896754f3a01cd3919650632018ba5bbd64dd45e0d57",
+      "contentAdapterHash": "d870cf4b606666fbbe5dbf00fbe8b2ca7c5b85fad5814dc0ef89a2dbda3af133",
+      "scope": "Supplied copy, fixed sample data, icons/avatar inputs, initial grouping, accessible control attributes, right-visual content slot and static external-anchor portability only. Complete source composition/classes/motion retained."
+    },
+    {
+      "file": ".component-lab-cache/homepage-v3/reset/split-feature-showcase.tsx",
+      "sourceHash": "a08af8c6d493fd08784fef2803b93ac0ee372a672712c29cd144e562c3a0fc93",
+      "contentAdapterHash": "2c967eaf39f28f319ba7b2934741f6a1868fe48b3d208b89dbd86e98c7c6e3a3",
+      "scope": "Supplied copy, fixed sample data, icons/avatar inputs, initial grouping, accessible control attributes, right-visual content slot and static external-anchor portability only. Complete source composition/classes/motion retained."
+    },
+    {
+      "file": ".component-lab-cache/homepage-v3/reset/admin-library/post-call-layout.tsx",
+      "sourceHash": "971c1d721932d050521dbdf136fd4d8fee74da5c871abe0deea1564d1877ad8f",
+      "contentAdapterHash": "ab4a74a742fc2ad685e7208dc00b5964ee54c48b6fc2b804780723824db961a7",
+      "scope": "Supplied copy, fixed sample data, icons/avatar inputs, initial grouping, accessible control attributes, right-visual content slot and static external-anchor portability only. Complete source composition/classes/motion retained."
+    },
+    {
+      "file": ".component-lab-cache/homepage-v3/reset/admin-library/meeting-notes.tsx",
+      "sourceHash": "92febb8860faef77b40193148bd4b2ae3287d69f654a37a840fdd3641a4541a4",
+      "contentAdapterHash": "f6695fcf3bb96e0edad329651a2c8d19a050154fdd3b09657830f0b03867fe3b",
+      "scope": "Supplied copy, fixed sample data, icons/avatar inputs, initial grouping, accessible control attributes, right-visual content slot and static external-anchor portability only. Complete source composition/classes/motion retained."
+    },
+    {
+      "file": ".component-lab-cache/homepage-v3/reset/admin-library/text-generate.tsx",
+      "sourceHash": "f2a73f7adcb16395da2323b2485b2eed0c59caddcdb3b6ac2c0fadae81d1c22f",
+      "contentAdapterHash": "ae97ce019b92a98abfe24006b96b5be7b3a96f4454b06824ee10c2e9e6171c5f",
+      "scope": "Supplied copy, fixed sample data, icons/avatar inputs, initial grouping, accessible control attributes, right-visual content slot and static external-anchor portability only. Complete source composition/classes/motion retained."
+    },
+    {
+      "file": ".component-lab-cache/homepage-v3/reset/admin-library/avatar.tsx",
+      "sourceHash": "d165dd2ad5ea1b990c34182fba97ca33cbedb558e52faeec4315bc0d9f640bf0",
+      "contentAdapterHash": "2a1c174c59f51f3312d1d83374b4194173ed22042a43d8ae72007f9fe2903a84",
+      "scope": "Supplied copy, fixed sample data, icons/avatar inputs, initial grouping, accessible control attributes, right-visual content slot and static external-anchor portability only. Complete source composition/classes/motion retained."
+    }
+  ],
+  "adminReference": {
+    "source": "Ruixen Integration and Stats Section shell inside the saved ClickUp dark band",
+    "layoutSource": "https://raw.githubusercontent.com/ruixenui/ruixen.com/f6b20860623fa39122ac2b5f0e5bd29a9eb10941/registry/ruixenui/integration-and-stats-section.tsx",
+    "visuals": [
+      {
+        "slot": "call-notes",
+        "component": "Shadcn UI Kit Meeting Notes with Aceternity Text Generate Effect in the summary text slot",
+        "source": "https://raw.githubusercontent.com/bundui/shadcn-ui-kit/2b9cac0795ead5b7e3975d4ad43ec3d08b72fc6b/contents/components/card/6/index.tsx",
+        "animationSource": "https://ui.aceternity.com/registry/text-generate-effect.json"
+      },
+      {
+        "slot": "follow-through",
+        "component": "IntelligenceCardVisual",
+        "source": "Saved ClickUp modules 15522 and 54596",
+        "adaptation": "Accepted renderer, copy, duration and icons"
+      },
+      {
+        "slot": "deal-fields",
+        "component": "Astryx MetadataList 0.7.5",
+        "source": "https://astryx.atmeta.com/",
+        "adaptation": "Native definition list of saved stage, previous stage and next action for Harborline"
+      }
+    ]
+  },
+  "outreachReference": {
+    "generated": "C:\\flozio-site-light\\.component-lab-cache\\homepage-v3\\reset\\clickup-every-model.js",
+    "sourceFiles": [
+      "public/assets/clickup-reference/next/chunks/7227-7fc431dbaf6f712f.js",
+      "public/assets/clickup-reference/next/chunks/pages/_app-cb5d6468faa1ef36.js",
+      "public/assets/clickup-reference/next/chunks/7630-cfd335b3b6a13a62.js",
+      "public/assets/clickup-reference/next/chunks/7684-ed6a6c061bc05fa9.js",
+      "public/assets/clickup-reference/next/chunks/586-7d33d12c40d8a7a2.js",
+      "public/assets/clickup-reference/next/chunks/2889-6aa2a05a8655589b.js",
+      "public/assets/clickup-reference/next/chunks/main-7b938394a677bf1c.js",
+      "public/assets/clickup-reference/next/chunks/981-f9a640549a08e587.js",
+      "public/assets/clickup-reference/next/chunks/5056-8516b2e080296d6d.js",
+      "public/assets/clickup-reference/next/chunks/4053-4ebe631286ac9a56.js",
+      "public/assets/clickup-reference/next/chunks/framework-fb7c428fa7b4a71d.js",
+      "public/assets/clickup-reference/next/chunks/9286-7bcbcc3faae3dab9.js",
+      "public/assets/clickup-reference/next/css/33a73236ab6f2164.css",
+      "public/assets/clickup-reference/responses/278eee329e464fb6ef70.css",
+      "public/assets/clickup-reference/responses/5b37efb62de1e86b1e5f.css"
+    ],
+    "visualInputFiles": [],
+    "sourceModules": [
+      25656,
+      37344,
+      64903,
+      90012,
+      95131,
+      97393,
+      90642,
+      15522,
+      54596,
+      31107,
+      31094,
+      87334,
+      64918,
+      65201,
+      40946,
+      96520
+    ],
+    "hashes": {
+      "public/assets/clickup-reference/next/chunks/7227-7fc431dbaf6f712f.js": "434c7e6078eaf82f50349eab10b87279d3b06b58b41fb8d14579362c723ed61b",
+      "public/assets/clickup-reference/next/chunks/pages/_app-cb5d6468faa1ef36.js": "f872947f3b3498dd12dea62385e698ac7888a2f43553732ef3e731f7c3c38c72",
+      "public/assets/clickup-reference/next/chunks/7630-cfd335b3b6a13a62.js": "8c3e3359c87ab0594a2f776328aa14b370cb7592865f40b6bcb9fce5a8037cb1",
+      "public/assets/clickup-reference/next/chunks/7684-ed6a6c061bc05fa9.js": "2d61c6db8e449cd69f93d93ae5908a3f58a587b4b30157c0c5d94c7bbb4698e7",
+      "public/assets/clickup-reference/next/chunks/586-7d33d12c40d8a7a2.js": "de0be7548c5da581b57cf754711d5035ab88ca8ae93d383fb851bf8510158dd7",
+      "public/assets/clickup-reference/next/chunks/2889-6aa2a05a8655589b.js": "3651ca92e8e27a138de221213c754b5de4871cbdfbb820a90da71c8bbac1ec3d",
+      "public/assets/clickup-reference/next/chunks/main-7b938394a677bf1c.js": "c2a052b365713aecffa943da3110b07b87153e2a0f7c77e24ff2120260da129b",
+      "public/assets/clickup-reference/next/chunks/981-f9a640549a08e587.js": "a95f44647ed12ef4946d91ef580b374c3a26cd69cc0abb2d11471a68f2c78875",
+      "public/assets/clickup-reference/next/chunks/5056-8516b2e080296d6d.js": "e5457d23244e5dcf8d641fe7f1a003128d753ac65bf4431d4c50d894d768aeae",
+      "public/assets/clickup-reference/next/chunks/4053-4ebe631286ac9a56.js": "ade925718e7752492a28cd9633ac909a368e8b9432a7cc04c8bddf53de6b25be",
+      "public/assets/clickup-reference/next/chunks/framework-fb7c428fa7b4a71d.js": "711eb2f8f9c8475c2266be42b5e150c243c09f0f7c095e3b93e7b9b4c19f643b",
+      "public/assets/clickup-reference/next/chunks/9286-7bcbcc3faae3dab9.js": "b3f742f24f535f378782db4385de2343bcd748798039caa04e8882ecf7573c75",
+      "public/assets/clickup-reference/next/css/33a73236ab6f2164.css": "04406fd30b9caf481cc9a0ff6ebe462ba993af65cc290376461d4b59023098f6",
+      "public/assets/clickup-reference/responses/278eee329e464fb6ef70.css": "b63ece3b0556a91e358cdd8b5d220e9f2c7572a665c39359c637afa10716c885",
+      "public/assets/clickup-reference/responses/5b37efb62de1e86b1e5f.css": "3eb9f1b66aad18eb665964c027dbd06c70d20fd1746008a1d1496e77997186a8"
+    },
+    "adminReuse": "The accepted checklist keeps its original Brain card renderer and playback.",
+    "adaptations": "The accepted middle card is mounted in the lower media slot.",
+    "sectionReference": {
+      "source": "Saved ClickUp HomeBrain2Section pillarsBand / pillarsHeader, Brain2WhatsNew container",
+      "css": "public/assets/clickup-reference/responses/5b37efb62de1e86b1e5f.css",
+      "theme": "Ruixen published dark tokens enabled for outreach only; original split showcase geometry and original flow renderer retained"
+    }
+  },
+  "hero": {
+    "source": "Ruixen Grid Frame Hero",
+    "host": "Static source render in declarative shadow DOM; native source CSS isolated without overriding other sections",
+    "linkAdapter": "The source Next Link renders the same external demo anchor without a Next runtime",
+    "benchmarkUrls": [
+      "https://www.apollo.io/",
+      "https://attio.com/"
+    ],
+    "cssHostReset": "UA default text color and Tailwind source line height retained at the host boundary"
+  },
+  "reviews": [
+    "component-research/ruixen/source-reviews.md",
+    "component-research/launchui-components/source-reviews.md",
+    "component-research/spectrum-hq/source-reviews.md",
+    "component-research/kokonutui/catalog.json"
+  ],
+  "mediaInputs": [
+    {
+      "file": "public/v3/placeholders/sales-floor.webp",
+      "source": "Previously authorized Orum Sales Floor screenshot; restored at founder request",
+      "actualFlozioInterface": false,
+      "sha256": "8b1194d292efbdd50db6afd0fc37a05bd88ba27ee2cca83d09138298d089a98a"
+    }
+  ],
+  "files": [
+    {
+      "file": ".component-lab-cache/motiq-source/packages/registry/registry/lib/utils.ts",
+      "sha256": "7354906162759d477ac95829bc2972a2ea4f7ac5b11bae705adbb4060ead24c5"
+    },
+    {
+      "file": ".component-lab-cache/homepage-v3/reset/grid-frame-hero.tsx",
+      "sha256": "132c1db7530d4ec69e55b2168fdc1eefc0a0480f976c2c2a1295c6afb3f02409"
+    },
+    {
+      "file": ".component-lab-cache/homepage-v3/reset/event-scheduler.tsx",
+      "sha256": "d40e12ecf2ec494f609b6896754f3a01cd3919650632018ba5bbd64dd45e0d57"
+    },
+    {
+      "file": ".component-lab-cache/homepage-v3/reset/split-feature-showcase.tsx",
+      "sha256": "a08af8c6d493fd08784fef2803b93ac0ee372a672712c29cd144e562c3a0fc93"
+    },
+    {
+      "file": ".component-lab-cache/homepage-v3/reset/mockup.tsx",
+      "sha256": "07ee1a74664856d10c795e3f8b51928f99ec70b3fbc681baa508196b1bb284a3"
+    },
+    {
+      "file": ".component-lab-cache/homepage-v3/reset/admin-library/post-call-layout.tsx",
+      "sha256": "971c1d721932d050521dbdf136fd4d8fee74da5c871abe0deea1564d1877ad8f"
+    },
+    {
+      "file": ".component-lab-cache/homepage-v3/reset/admin-library/text-generate.tsx",
+      "sha256": "f2a73f7adcb16395da2323b2485b2eed0c59caddcdb3b6ac2c0fadae81d1c22f"
+    },
+    {
+      "file": ".component-lab-cache/homepage-v3/reset/admin-library/avatar.tsx",
+      "sha256": "d165dd2ad5ea1b990c34182fba97ca33cbedb558e52faeec4315bc0d9f640bf0"
+    },
+    {
+      "file": ".component-lab-cache/homepage-v3/reset/admin-library/card.tsx",
+      "sha256": "bbb460ae572236c6bf5133104d27043c7bc3e54b0190fe3b4d165be657e5f1fa"
+    },
+    {
+      "file": ".component-lab-cache/homepage-v3/reset/admin-library/meeting-notes.tsx",
+      "sha256": "92febb8860faef77b40193148bd4b2ae3287d69f654a37a840fdd3641a4541a4"
+    },
+    {
+      "file": "component-previews/homepage-v3/admin-library.tsx",
+      "sha256": "1a3bbce212c8c3ad4fb24a040032c44b5fc3682e733ca91c762fb4d65d877344"
+    },
+    {
+      "file": "component-previews/homepage-v3/story-visuals.tsx",
+      "sha256": "1843a87b01070798f558bc33ca73f1d45e4b7ee78b44cf76683c8f6641e3fab7"
+    },
+    {
+      "file": "public/assets/clickup-reference/next/chunks/7227-7fc431dbaf6f712f.js",
+      "sha256": "434c7e6078eaf82f50349eab10b87279d3b06b58b41fb8d14579362c723ed61b"
+    },
+    {
+      "file": "public/assets/clickup-reference/next/chunks/pages/_app-cb5d6468faa1ef36.js",
+      "sha256": "f872947f3b3498dd12dea62385e698ac7888a2f43553732ef3e731f7c3c38c72"
+    },
+    {
+      "file": "public/assets/clickup-reference/next/chunks/7630-cfd335b3b6a13a62.js",
+      "sha256": "8c3e3359c87ab0594a2f776328aa14b370cb7592865f40b6bcb9fce5a8037cb1"
+    },
+    {
+      "file": "public/assets/clickup-reference/next/chunks/7684-ed6a6c061bc05fa9.js",
+      "sha256": "2d61c6db8e449cd69f93d93ae5908a3f58a587b4b30157c0c5d94c7bbb4698e7"
+    },
+    {
+      "file": "public/assets/clickup-reference/next/chunks/586-7d33d12c40d8a7a2.js",
+      "sha256": "de0be7548c5da581b57cf754711d5035ab88ca8ae93d383fb851bf8510158dd7"
+    },
+    {
+      "file": "public/assets/clickup-reference/next/chunks/2889-6aa2a05a8655589b.js",
+      "sha256": "3651ca92e8e27a138de221213c754b5de4871cbdfbb820a90da71c8bbac1ec3d"
+    },
+    {
+      "file": "public/assets/clickup-reference/next/chunks/main-7b938394a677bf1c.js",
+      "sha256": "c2a052b365713aecffa943da3110b07b87153e2a0f7c77e24ff2120260da129b"
+    },
+    {
+      "file": "public/assets/clickup-reference/next/chunks/981-f9a640549a08e587.js",
+      "sha256": "a95f44647ed12ef4946d91ef580b374c3a26cd69cc0abb2d11471a68f2c78875"
+    },
+    {
+      "file": "public/assets/clickup-reference/next/chunks/5056-8516b2e080296d6d.js",
+      "sha256": "e5457d23244e5dcf8d641fe7f1a003128d753ac65bf4431d4c50d894d768aeae"
+    },
+    {
+      "file": "public/assets/clickup-reference/next/chunks/4053-4ebe631286ac9a56.js",
+      "sha256": "ade925718e7752492a28cd9633ac909a368e8b9432a7cc04c8bddf53de6b25be"
+    },
+    {
+      "file": "public/assets/clickup-reference/next/chunks/framework-fb7c428fa7b4a71d.js",
+      "sha256": "711eb2f8f9c8475c2266be42b5e150c243c09f0f7c095e3b93e7b9b4c19f643b"
+    },
+    {
+      "file": "public/assets/clickup-reference/next/chunks/9286-7bcbcc3faae3dab9.js",
+      "sha256": "b3f742f24f535f378782db4385de2343bcd748798039caa04e8882ecf7573c75"
+    },
+    {
+      "file": "public/assets/clickup-reference/next/css/33a73236ab6f2164.css",
+      "sha256": "04406fd30b9caf481cc9a0ff6ebe462ba993af65cc290376461d4b59023098f6"
+    },
+    {
+      "file": "public/assets/clickup-reference/responses/278eee329e464fb6ef70.css",
+      "sha256": "b63ece3b0556a91e358cdd8b5d220e9f2c7572a665c39359c637afa10716c885"
+    },
+    {
+      "file": "public/assets/clickup-reference/responses/5b37efb62de1e86b1e5f.css",
+      "sha256": "3eb9f1b66aad18eb665964c027dbd06c70d20fd1746008a1d1496e77997186a8"
+    },
+    {
+      "file": "scripts/build-homepage-v3-clickup-flow.mjs",
+      "sha256": "7f8f067737e9e9a2aedfb88a3ac6913f80ff1e31431096eb2a7919d65886baf2"
+    },
+    {
+      "file": ".component-lab-cache/motiq-source/packages/tokens/styles.css",
+      "sha256": "dfbd4a39f17f84992bb9e08b01966e410ee61f8ef7a9fdb4984ede681a30be87"
+    },
+    {
+      "file": ".component-lab-cache/homepage-v3/reset/ruixen-globals.css",
+      "sha256": "863b7501ab32fc9fc3d42a2df5eb5a94495ebbd8d50e7067c9e81b736ac85622"
+    },
+    {
+      "file": "component-previews/homepage-v3/build-deps/node_modules/@astryxdesign/core/dist/astryx.css",
+      "sha256": "423906bab53d68e6f1bec05ed165efccf8b1f9f2ac8115185c63a8971b40c0ca"
+    },
+    {
+      "file": "component-previews/homepage-v3/build-deps/node_modules/@astryxdesign/theme-neutral/dist/theme.css",
+      "sha256": "cc31c17d0c64fc622c898fada5fc71611b6a17b3710ce7b8f164e722b7ffee18"
+    }
+  ],
+  "references": [
+    "https://raw.githubusercontent.com/ruixenui/ruixen.com/f6b20860623fa39122ac2b5f0e5bd29a9eb10941/registry/ruixenui/grid-frame-hero.tsx",
+    "https://raw.githubusercontent.com/ruixenui/ruixen.com/f6b20860623fa39122ac2b5f0e5bd29a9eb10941/registry/ruixenui/event-scheduler.tsx",
+    "https://raw.githubusercontent.com/ruixenui/ruixen.com/f6b20860623fa39122ac2b5f0e5bd29a9eb10941/registry/ruixenui/split-feature-showcase.tsx",
+    "https://raw.githubusercontent.com/launch-ui/launch-ui/b0d4d5bce91d13523450416ce1797109076b2787/components/ui/mockup.tsx"
+  ],
+  "people": {
+    "source": "Spectrum HQ bundled stock avatars; illustrative profiles, not Flozio employees",
+    "files": [
+      {
+        "file": "public/v3/examples/people/person-1.jpg",
+        "sha256": "a6537b3b8a330050425f5182cce0724a787097fa554c5488663b8a2a0aa5facd"
+      },
+      {
+        "file": "public/v3/examples/people/person-2.jpg",
+        "sha256": "5f911ff815bbd7f173f19aa31fe4f0827cad92306742ca626ac8c4126bab898a"
+      },
+      {
+        "file": "public/v3/examples/people/person-3.jpg",
+        "sha256": "d173b9cbb42e8bac15d8cb614c32e224117c8befd51d2c8a5fb19765d614e5e7"
+      },
+      {
+        "file": "public/v3/examples/people/person-4.jpg",
+        "sha256": "edb50aac24799f140fc1b502f97c6c5f4af834ccf3f3d701df7c50f4c0a84b61"
+      },
+      {
+        "file": "public/v3/examples/people/person-5.jpg",
+        "sha256": "9713d5f0c281641f190bdf137ce7c843f7ba99556b8da85bd4300f6cdff33c0b"
+      }
+    ]
+  }
+}

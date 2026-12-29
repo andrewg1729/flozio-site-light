@@ -1,36 +1,40 @@
 {
-  "status": "private-preview-placeholders",
+  "status": "local-complete-section-replacements",
   "publishBlocked": true,
-  "requiredScreens": [
-    "daily-task queue",
-    "flows and email",
-    "power dialer",
-    "conversation review",
-    "deal intelligence",
-    "Sales Floor",
-    "daily-task execution",
-    "routing and scheduling"
-  ],
-  "placeholders": [
+  "storyboard": "component-previews/homepage-v3/more-sections-copy.json",
+  "slots": [
     {
-      "file": "placeholders/workspace.png",
-      "source": "Hirael App Shell 04, unadapted published example",
-      "capture": ".component-lab-cache/homepage-v3/source-captures/source-workspace-1280.png"
-    },
-    {
-      "file": "placeholders/outreach.png",
-      "source": "Hirael App Shell 03, unadapted published example",
-      "capture": ".component-lab-cache/homepage-v3/source-captures/source-outreach-1280.png"
-    },
-    {
+      "section": "sales-floors",
       "file": "placeholders/sales-floor.webp",
-      "source": "https://www.orum.com/platform/salesfloor",
-      "asset": "https://cdn.sanity.io/images/w0eqmudi/production/b579515ad86f1fee4ed7be7e3184dca43dfda68f-1312x1400.heif?fm=webp&w=1312"
+      "source": "Previously authorized Orum Sales Floor screenshot",
+      "actualFlozioInterface": false,
+      "replaceBeforeLaunch": true
+    }
+  ],
+  "examples": [
+    {
+      "section": "hero",
+      "source": "Ruixen Grid Frame Hero"
+    },
+    {
+      "section": "daily-work",
+      "source": "Ruixen Event Scheduler"
+    },
+    {
+      "section": "outreach",
+      "source": "Ruixen Split Feature Showcase"
+    },
+    {
+      "section": "sales-floors",
+      "source": "Launch UI MockupFrame + responsive Mockup; Orum screenshot input"
+    },
+    {
+      "section": "intelligence",
+      "source": "Ruixen Integration and Stats layout, Shadcn UI Kit Meeting Notes, accepted Intelligence checklist, and Astryx MetadataList"
     }
   ],
   "launchDependencies": [
-    "Replace every third-party screenshot with an approved Flozio capture",
-    "Verify actual external CRM connectors and sync claims",
-    "Founder design acceptance"
+    "Founder design acceptance",
+    "Verify any external CRM connector claims before adding them"
   ]
 }

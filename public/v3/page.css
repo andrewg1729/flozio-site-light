@@ -31,3 +31,6 @@
   .flozio-v3 [class*="_column_jp7j6_"]>button[aria-expanded="false"]+ul { display:none; }
 }
 @media(prefers-reduced-motion:reduce) { .flozio-v3 { scroll-behavior:auto; } }
+
+/* Native black pillars-band muted text role; scoped illustrative caption only. */
+.flozio-v3 #outreach .v3-caption { color:#b4b4b4; }
